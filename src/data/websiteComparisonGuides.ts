@@ -1,4 +1,5 @@
 import type { ComparisonDecisionGuide } from './comparisonDecisionGuides';
+import { unbounceLeadpagesGuide } from './landingPageComparisonGuide';
 
 export const websiteVisuals = { 'b12-vs-wix': { src: '/tool-media/b12/official-1.webp', name: 'B12' } };
 export const websiteOffers = { 'b12-vs-wix': [
@@ -7,6 +8,7 @@ export const websiteOffers = { 'b12-vs-wix': [
 ] };
 const sources = [{ label: 'B12 · Pricing', url: 'https://www.b12.io/pricing/' }, { label: 'Wix · Plans', url: 'https://www.wix.com/plans' }];
 export const websiteComparisonGuides: Record<string, Record<'fr' | 'en', ComparisonDecisionGuide>> = {
+  'unbounce-vs-leadpages': unbounceLeadpagesGuide,
   'b12-vs-wix': {
     fr: {
       checkedAt: '2026-09-27', scope: '',

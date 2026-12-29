@@ -1,0 +1,400 @@
+{
+  "id": "hubstaff",
+  "slug": "hubstaff",
+  "name": "Hubstaff",
+  "websiteUrl": "https://hubstaff.com/",
+  "affiliateLink": "",
+  "category": "productivity-tracking",
+  "tool_type": "satellite",
+  "substitutable": true,
+  "substitution_cluster_v2": "time-tracking",
+  "covers": [
+    "time-tracking",
+    "facturation",
+    "project-management"
+  ],
+  "functional_needs": [
+    "time-tracking",
+    "facturation",
+    "project-management"
+  ],
+  "alternatives": [
+    "toggl",
+    "clockify",
+    "harvest"
+  ],
+  "soloRelevance": "medium",
+  "teamRelevance": "high",
+  "verticals": [
+    "consultant-b2b"
+  ],
+  "prescription_quality": "contextual",
+  "defaultMonthlyPrice": 0,
+  "operatingSystems": [
+    "Web",
+    "Windows",
+    "macOS",
+    "Linux",
+    "iOS",
+    "Android"
+  ],
+  "lifecycle": {
+    "status": "active",
+    "checkedOn": "2026-12-29",
+    "note": null
+  },
+  "shortDescription": "Du temps passé sur les projets aux feuilles d’heures et aux paiements d’équipe.",
+  "description": "Du temps passé sur les projets aux feuilles d’heures et aux paiements d’équipe.",
+  "shortDescriptionEn": "Project time tracking, timesheets and team payments in one workflow.",
+  "tagline": {
+    "fr": "Du temps passé sur les projets aux feuilles d’heures et aux paiements d’équipe.",
+    "en": "Project time tracking, timesheets and team payments in one workflow."
+  },
+  "longDescription": "Une agence qui travaille avec trois prestataires à distance a deux besoins différents : vérifier combien d'heures ont été consacrées à chaque projet, puis régler les heures validées. Hubstaff rapproche ces deux opérations. Les membres enregistrent leurs sessions par projet ou tâche depuis un ordinateur, un navigateur ou un mobile. Les heures remontent dans des relevés consultables et exportables. Grow ajoute les budgets projet et les dépenses ; Team permet notamment d'approuver les feuilles d'heures, d'organiser les horaires et de préparer ou automatiser des paiements via des services compatibles. Hubstaff ne calcule pas les taxes de paie : il ne remplace donc pas à lui seul un logiciel de paie ou la comptabilité.\n\nLa différence avec un simple compteur d'heures tient au suivi d'activité. Selon le type d'application et les réglages, Hubstaff peut relever les applications et sites utilisés, la fréquence d'activité clavier/souris et prendre des captures d'écran. Il ne mémorise pas les touches frappées, mais une capture peut contenir des informations confidentielles. Une réunion, une lecture ou un travail de réflexion ne se mesure pas au nombre de mouvements de souris. Pour gérer des budgets et facturer des prestations, privilégie les heures par tâche et les livrables ; active uniquement les collectes nécessaires, après vérification de leur proportionnalité, information des personnes et conditions applicables. Le dialogue de consentement du chronomètre désactive le démarrage du suivi si la personne refuse ; il ne suffit pas à démontrer la conformité d’un dispositif de surveillance. En France, la CNIL demande notamment information préalable et proportionnalité. L'éditeur documente aussi un mode automatique sur appareils professionnels : ne pas confondre cette option avec le chronomètre démarré par l'utilisateur.\n\nLe prix se calcule sur les sièges et sur les fonctions nécessaires. Une équipe de quatre membres sur Grow paie 360 $/an au tarif annuel publié, contre 480 $/an pour Team. Les 120 $ d'écart par an se justifient si l'approbation des heures, les horaires et les paiements intégrés sont utiles. Si le besoin s'arrête aux relevés d'heures, compare d'abord Toggl ou Clockify ; pour les budgets et factures clients, Harvest est également pertinent. Analyse fondée sur la documentation publique, sans essai en conditions réelles.",
+  "longDescriptionEn": "An agency working with several remote contractors needs to know how much time went into each client project and how much to pay the people who worked on it. Hubstaff brings those records together. Team members log time against projects or tasks using desktop, browser or mobile timers. That time flows into reports and exportable timesheets. Grow adds project budgets and expenses; Team adds features such as timesheet approvals, scheduling and payments through supported providers. Hubstaff does not handle payroll taxes, so it is not a substitute for a complete local payroll or accounting system.\n\nUnlike a basic timer, Hubstaff also offers activity monitoring. Depending on the app and configuration, it can record computer applications and URLs, keyboard and mouse activity rates, and screenshots. It does not record the keys typed, but screenshots can expose sensitive information. A low activity reading says little about someone attending a meeting, reading a specification or thinking through a design. For billing and budget management, start with task-level hours and deliverables. Limit collection to what is needed, tell people what is recorded and check the applicable privacy and employment requirements. Declining data collection in the desktop consent dialog disables the timer’s start button; that dialog alone does not establish workplace privacy compliance. Automatic tracking on managed company devices is a separate option from a user-controlled timer.\n\nChoose the plan based on who needs a seat and what you need to do with the hours. Four members on Grow cost $360 a year at the published annual rate; Team costs $480. That $120 annual difference makes sense if approvals, scheduling and integrated payments replace work you already do. For straightforward time logs, compare Toggl or Clockify first; for project budgets and client invoices, consider Harvest. This assessment is based on public documentation, not hands-on testing.",
+  "pros": [
+    "Associe heures, tâches et projets ; feuilles d'heures exportables en CSV/PDF.",
+    "Grow ajoute budgets, dépenses et une intégration.",
+    "Team ajoute validation des relevés, horaires et paiements via prestataires compatibles.",
+    "Capture d'écran et suivi des sites/applications configurables ; ils peuvent être désactivés."
+  ],
+  "cons": [
+    "Starter, Grow et Team : deux sièges payants minimum, même si une seule personne utilise le suivi.",
+    "Les captures d'écran et les indicateurs clavier/souris peuvent porter atteinte à la confidentialité ; ils ne démontrent pas la qualité du travail.",
+    "Les budgets, le planning et l'approbation des feuilles d'heures n'arrivent pas tous sur Starter.",
+    "Paiements : connexion à un prestataire nécessaire, fiscalité non prise en charge par Hubstaff."
+  ],
+  "useCases": [
+    "Rassembler les heures de sous-traitants par projet avant facturation client.",
+    "Sur Grow, suivre les heures et dépenses d'une prestation en regard du budget.",
+    "Sur Team, valider les feuilles d'heures avant de payer une équipe à distance.",
+    "Exporter les relevés pour un rapprochement avec la facturation existante."
+  ],
+  "relevantFor": [
+    "Agences de services",
+    "Petites équipes distantes",
+    "Indépendants qui coordonnent des prestataires"
+  ],
+  "prosEn": [
+    "Links time entries to projects and tasks, with CSV/PDF timesheet exports.",
+    "Grow adds project budgets, expenses and one integration.",
+    "Team adds timesheet approval, scheduling and payments via supported providers.",
+    "Screenshot and app/URL collection can be switched off."
+  ],
+  "consEn": [
+    "Starter, Grow and Team require at least two paid seats, even if only one member tracks time.",
+    "Screenshots and keyboard/mouse metrics create privacy risks and do not establish work quality.",
+    "Starter does not include all budget, scheduling and approval features.",
+    "Payment workflows require a supported provider; Hubstaff does not handle payroll taxes."
+  ],
+  "useCasesEn": [
+    "Consolidate contractor time by project before invoicing a client.",
+    "On Grow, track project hours and expenses against a budget.",
+    "On Team, approve timesheets before paying a remote team.",
+    "Export work records for reconciliation with existing invoicing software."
+  ],
+  "relevantForEn": [
+    "Service agencies",
+    "Small distributed teams",
+    "Freelancers coordinating contractors"
+  ],
+  "verdict": {
+    "keepIf": [
+      "Tu factures ou pilotes régulièrement le temps de plusieurs collaborateurs par projet.",
+      "Tu as besoin de valider les relevés avant des paiements périodiques et Team remplace des manipulations existantes.",
+      "Tu peux définir, expliquer et limiter les données réellement nécessaires."
+    ],
+    "avoidIf": [
+      "Tu travailles seul et veux seulement un compteur d'heures gratuit ou très simple.",
+      "Tu as besoin d'une paie complète avec calcul fiscal ou déclarations locales.",
+      "Tu cherches à déduire la productivité individuelle de captures d'écran ou d'activité clavier/souris."
+    ],
+    "threshold": "Le choix devient pertinent lorsqu'il relie des heures multi-projets à des décisions de budget ou de paiement. Pour un relevé simple, n'ajoute pas une couche de surveillance ou plusieurs licences.",
+    "billingTraps": [
+      {
+        "title": "Deux sièges minimum",
+        "text": "À deux sièges, Starter revient à 14 $/mois ou 119,76 $/an au tarif annuel publié. À quatre sièges, Grow revient à 36 $/mois (360 $/an si annuel), Team à 48 $/mois (480 $/an si annuel). Le tarif annuel est payé à l'avance ; au mois, un siège ajouté est facturé pour le cycle entier. La suppression d'un membre ne rembourse pas le siège en cours de période. L'offre Essentials n'est pas universellement disponible."
+      }
+    ]
+  },
+  "verdictEn": {
+    "keepIf": [
+      "You regularly bill or manage project time across several people.",
+      "Timesheet approvals and recurring payments replace manual work you already do.",
+      "You can make monitoring settings necessary, proportionate and transparent."
+    ],
+    "avoidIf": [
+      "You work alone and only need a free or simple timer.",
+      "You need full local payroll, tax calculations or filings.",
+      "You intend to grade individuals solely by screenshots or keyboard/mouse activity."
+    ],
+    "threshold": "Choose Hubstaff when several people's project hours feed budget or payment decisions. For simple time logs, avoid buying extra seats or adding unnecessary monitoring.",
+    "billingTraps": [
+      {
+        "title": "Two-seat minimum",
+        "text": "Two Starter seats cost $14 per month or $119.76 annually at the published yearly rate. With four seats, Grow costs $36 monthly or $360 annually; Team costs $48 monthly or $480 annually. Annual billing is upfront. Monthly additions are billed for the full cycle; removed seats are not refunded during the current billing term. Essentials is not offered to every organization."
+      }
+    ]
+  },
+  "pricing": {
+    "free": "Essai de 14 jours sans carte bancaire. Le support décrit une formule gratuite pour un seul propriétaire, mais la FAQ commerciale actuelle n'annonce que l'essai : disponibilité du gratuit à confirmer, notamment après l'essai.",
+    "paid": "Starter 7 $/siège/mois au mois (4,99 $ équivalent mensuel payé à l'année), Grow 9 $ (7,50 $ annuels), Team 12 $ (10 $ annuels) ; deux sièges minimum. Enterprise : conditions et prix à confirmer. Essentials, offre annuelle conditionnelle pour certaines nouvelles organisations : 144 $/an pour trois sièges et le propriétaire gratuit, quatre membres maximum. Taxes, extensions et frais de prestataires à vérifier."
+  },
+  "pricingEn": {
+    "free": "14-day trial, no credit card required. The help centre describes a one-owner free plan, but the current commercial FAQ only advertises a trial: confirm free-plan availability, particularly after the trial.",
+    "paid": "Starter $7/seat/month billed monthly ($4.99/month annual equivalent), Grow $9 ($7.50 annual equivalent), Team $12 ($10 annual equivalent); two-seat minimum. Enterprise terms and price need confirmation. Conditional Essentials annual offer for eligible new organizations: $144/year for three seats plus the free owner seat, four members maximum. Check taxes, add-ons and payment-provider fees separately."
+  },
+  "toolTrimRating": {
+    "valeurAjoutee": 3,
+    "simplicite": 3,
+    "utilisation": 3,
+    "puissance": 4,
+    "reversibilite": 3,
+    "evidence": {
+      "valeurAjoutee": "Liaison heures, budgets et paiements selon forfait ; coût minimum de deux sièges. Analyse documentaire, sans essai. https://hubstaff.com/hubstaff-pricing-guide",
+      "simplicite": "Chronomètres multi-support et paramétrage documentés, prise en main non testée. Analyse documentaire, sans essai. https://support.hubstaff.com/time-tracker-apps-overview/",
+      "utilisation": "Usages projet et paiement réguliers ; collecte de données à limiter. Analyse documentaire, sans essai. https://hubstaff.com/how-tracking-works Choix de collecte et limites : https://support.hubstaff.com/hubstaff-data-collection-consent/ ; https://www.cnil.fr/fr/controle-de-lactivite-des-personnes-employees",
+      "puissance": "Budgets Grow ; approbations, horaires et paiements Team, fiscalité non calculée. Analyse documentaire, sans essai. https://support.hubstaff.com/new-pricing-and-plans/",
+      "reversibilite": "Exports CSV/PDF documentés ; restauration et migration complètes non testées. Analyse documentaire, sans essai. https://support.hubstaff.com/export-timesheet/"
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "Links time, budgets and payments by plan; two-seat minimum. Documentation-based assessment, not hands-on testing. https://hubstaff.com/hubstaff-pricing-guide",
+      "simplicite": "Multi-device timers and configuration documented; learning time not tested. Documentation-based assessment, not hands-on testing. https://support.hubstaff.com/time-tracker-apps-overview/",
+      "utilisation": "Recurring project and payment workflows; monitoring must be limited. Documentation-based assessment, not hands-on testing. https://hubstaff.com/how-tracking-works Collection settings and limits: https://support.hubstaff.com/hubstaff-data-collection-consent/ ; https://www.cnil.fr/fr/controle-de-lactivite-des-personnes-employees",
+      "puissance": "Grow budgets; Team approvals, scheduling and payments, taxes not handled. Documentation-based assessment, not hands-on testing. https://support.hubstaff.com/new-pricing-and-plans/",
+      "reversibilite": "CSV/PDF exports documented; complete migration and restoration not tested. Documentation-based assessment, not hands-on testing. https://support.hubstaff.com/export-timesheet/"
+    },
+    "notedOn": "2026-12-29",
+    "lastActivityVerifiedOn": null
+  },
+  "research": {
+    "researchedOn": "2026-12-29",
+    "sources": 8
+  },
+  "pricing_v5": {
+    "compare_price_monthly_eur": null,
+    "compare_plan_name": "Starter — 2 sièges min.",
+    "compare_plan_kind": "paid",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-29",
+    "official_source_url": "https://hubstaff.com/pricing",
+    "source_domain": "hubstaff.com",
+    "location_sensitive": true,
+    "usage_sensitive": true,
+    "cautions": [
+      "Starter 7 $/siège/mois au mois (4,99 $ équivalent mensuel payé à l'année), Grow 9 $ (7,50 $ annuels), Team 12 $ (10 $ annuels) ; deux sièges minimum. Enterprise : conditions et prix à confirmer. Essentials, offre annuelle conditionnelle pour certaines nouvelles organisations : 144 $/an pour trois sièges et le propriétaire gratuit, quatre membres maximum. Taxes, extensions et frais de prestataires à vérifier.",
+      "Essai de 14 jours sans carte bancaire. Le support décrit une formule gratuite pour un seul propriétaire, mais la FAQ commerciale actuelle n'annonce que l'essai : disponibilité du gratuit à confirmer, notamment après l'essai."
+    ],
+    "plans": [
+      {
+        "planKey": "starter",
+        "displayName": "Starter — 2 sièges min.",
+        "nativeAmount": 7,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "summary": "7 $/siège/mois au mois ; 4,99 $ équiv. mensuel annuel. Deux sièges minimum. Suivi du temps, relevés, 5 clients ; captures et suivi apps/URL limités.",
+        "featureHighlights": [
+          "Suivi du temps, relevés, 5 clients ; captures et suivi apps/URL limités."
+        ],
+        "detailsSourceUrl": "https://hubstaff.com/hubstaff-pricing-guide",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": true,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      },
+      {
+        "planKey": "grow",
+        "displayName": "Grow — 2 sièges min.",
+        "nativeAmount": 9,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "summary": "9 $/siège/mois au mois ; 7,5 $ équiv. mensuel annuel. Deux sièges minimum. Budgets projet, dépenses, rapports planifiés, une intégration.",
+        "featureHighlights": [
+          "Budgets projet, dépenses, rapports planifiés, une intégration."
+        ],
+        "detailsSourceUrl": "https://hubstaff.com/hubstaff-pricing-guide",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      },
+      {
+        "planKey": "team",
+        "displayName": "Team — 2 sièges min.",
+        "nativeAmount": 12,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "summary": "12 $/siège/mois au mois ; 10 $ équiv. mensuel annuel. Deux sièges minimum. Approbations, horaires, paiements et intégrations ; Insights essai 3 mois.",
+        "featureHighlights": [
+          "Approbations, horaires, paiements et intégrations ; Insights essai 3 mois."
+        ],
+        "detailsSourceUrl": "https://hubstaff.com/hubstaff-pricing-guide",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      },
+      {
+        "planKey": "enterprise",
+        "displayName": "Enterprise",
+        "nativeAmount": null,
+        "nativeCurrency": null,
+        "billingPeriod": null,
+        "billingCommitment": null,
+        "summary": "Conditions et prix à confirmer.",
+        "featureHighlights": [],
+        "detailsSourceUrl": "https://hubstaff.com/pricing",
+        "pricingUnit": "custom",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "unknown"
+      }
+    ]
+  },
+  "pricing_v5En": {
+    "compare_price_monthly_eur": null,
+    "compare_plan_name": "Starter — 2-seat min.",
+    "compare_plan_kind": "paid",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-29",
+    "official_source_url": "https://hubstaff.com/pricing",
+    "source_domain": "hubstaff.com",
+    "location_sensitive": true,
+    "usage_sensitive": true,
+    "cautions": [
+      "Starter $7/seat/month billed monthly ($4.99/month annual equivalent), Grow $9 ($7.50 annual equivalent), Team $12 ($10 annual equivalent); two-seat minimum. Enterprise terms and price need confirmation. Conditional Essentials annual offer for eligible new organizations: $144/year for three seats plus the free owner seat, four members maximum. Check taxes, add-ons and payment-provider fees separately.",
+      "14-day trial, no credit card required. The help centre describes a one-owner free plan, but the current commercial FAQ only advertises a trial: confirm free-plan availability, particularly after the trial."
+    ],
+    "plans": [
+      {
+        "planKey": "starter",
+        "displayName": "Starter — 2-seat min.",
+        "nativeAmount": 7,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "summary": "$7/seat/month monthly; $4.99 monthly equivalent annually. Two-seat minimum. Time tracking, timesheets, five clients; limited screenshots and app/URL tracking.",
+        "featureHighlights": [
+          "Time tracking, timesheets, five clients; limited screenshots and app/URL tracking."
+        ],
+        "detailsSourceUrl": "https://hubstaff.com/hubstaff-pricing-guide",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": true,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      },
+      {
+        "planKey": "grow",
+        "displayName": "Grow — 2-seat min.",
+        "nativeAmount": 9,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "summary": "$9/seat/month monthly; $7.5 monthly equivalent annually. Two-seat minimum. Project budgets, expenses, scheduled reports, one integration.",
+        "featureHighlights": [
+          "Project budgets, expenses, scheduled reports, one integration."
+        ],
+        "detailsSourceUrl": "https://hubstaff.com/hubstaff-pricing-guide",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      },
+      {
+        "planKey": "team",
+        "displayName": "Team — 2-seat min.",
+        "nativeAmount": 12,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "summary": "$12/seat/month monthly; $10 monthly equivalent annually. Two-seat minimum. Approvals, scheduling, payments and integrations; three-month Insights trial.",
+        "featureHighlights": [
+          "Approvals, scheduling, payments and integrations; three-month Insights trial."
+        ],
+        "detailsSourceUrl": "https://hubstaff.com/hubstaff-pricing-guide",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      },
+      {
+        "planKey": "enterprise",
+        "displayName": "Enterprise",
+        "nativeAmount": null,
+        "nativeCurrency": null,
+        "billingPeriod": null,
+        "billingCommitment": null,
+        "summary": "Confirm price and terms.",
+        "featureHighlights": [],
+        "detailsSourceUrl": "https://hubstaff.com/pricing",
+        "pricingUnit": "custom",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "unknown"
+      }
+    ]
+  },
+  "seo": {
+    "presentationTitleFr": "Hubstaff : suivi du temps et paiements d’équipe",
+    "presentationTitleEn": "Hubstaff: team time tracking and payments",
+    "presentationMetaDescriptionFr": "Suivi des heures par projet, budgets Grow et paiements Team, avec les limites du suivi d’activité.",
+    "presentationMetaDescriptionEn": "Track hours by project, manage budgets on Grow and team payments on Team, with activity monitoring limits explained.",
+    "prixTitleFr": "Prix Hubstaff : combien coûtent les sièges ?",
+    "prixTitleEn": "Hubstaff pricing: minimum seats and real cost",
+    "prixMetaDescriptionFr": "Starter, Grow, Team : tarifs par siège, minimum de deux et coût réel pour deux ou quatre membres.",
+    "prixMetaDescriptionEn": "Starter, Grow, Team: per-seat pricing, two-seat minimum and actual costs for two or four members.",
+    "altTitleFr": "Alternatives à Hubstaff : Toggl, Clockify, Harvest",
+    "altTitleEn": "Hubstaff alternatives: Toggl, Clockify, Harvest",
+    "altMetaDescriptionFr": "Toggl ou Clockify pour les relevés ; Harvest pour les factures et budgets. Quand choisir Hubstaff ?",
+    "altMetaDescriptionEn": "Toggl or Clockify for time records; Harvest for budgeting and billing. When does Hubstaff make sense?",
+    "avisTitleFr": "Avis Hubstaff : budgets, heures et confidentialité",
+    "avisTitleEn": "Hubstaff review: project time, payments and privacy",
+    "avisMetaDescriptionFr": "Hubstaff, {rating} : évaluation documentaire du suivi des heures, des budgets et des risques de confidentialité.",
+    "avisMetaDescriptionEn": "Hubstaff, {rating}: a documentation-based assessment of project time, budgets and privacy risks."
+  }
+}

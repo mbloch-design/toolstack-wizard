@@ -755,7 +755,7 @@
   {
     "id": "beefree",
     "slug": "beefree",
-    "name": "Beefree",
+    "name": "RGE Studio (ex-Beefree App)",
     "category": "email-productivity",
     "bestFor": [
       "all"
@@ -786,15 +786,15 @@
     "shortDescription": "Conception collaborative d’emails HTML, sans remplacer votre plateforme d’envoi.",
     "shortDescriptionEn": "Collaborative HTML email design without replacing your sending platform.",
     "description": "Conception collaborative d’emails HTML, sans remplacer votre plateforme d’envoi.",
-    "longDescription": "La page tarifaire de Beefree présente désormais son environnement de création comme RGE Studio. Il sert à concevoir, relire et approuver des emails et des pages. Il ne gère pas l’envoi, les contacts ou les automatisations de campagne : ces fonctions restent dans votre ESP ou CRM. Les visuels éditeur montrent encore la marque Beefree pendant cette transition.\n\nPour ToolTrim, il est pertinent si votre éditeur email actuel limite la production ou les validations. Professional prévoit deux sièges ; Business ajoute espaces, contrôles de marque et approbations. Les exports HTML/ZIP et connecteurs facilitent la réutilisation, mais testez le rendu et les champs de personnalisation dans votre plateforme d’envoi. Pour quelques emails simples, l’éditeur déjà inclus peut suffire.",
-    "longDescriptionEn": "Beefree's pricing page now presents its creation environment as RGE Studio. It is used to design, review and approve emails and pages. It does not manage sending, contacts or campaign automation: those remain in your ESP or CRM. Publisher visuals still display the Beefree brand during this transition.\n\nToolTrim sees a fit when your current email editor limits production or approvals. Professional provides two seats; Business adds workspaces, brand controls and approvals. HTML/ZIP exports and connectors support reuse, but test rendering and personalization fields in your sending platform. For a few simple emails, the editor you already have may suffice.",
+    "longDescription": "RGE Studio est le nouveau nom de Beefree App. Tu peux y composer des e-mails HTML et des pages, partager tes modèles et organiser leur validation avant export vers ta plateforme d'envoi. Le changement de nom conserve les comptes, les créations et les contrats ; certains connecteurs peuvent demander de se reconnecter.\n\nSi tu réalises quelques newsletters simples, commence par l'éditeur déjà inclus dans ton outil d'envoi. RGE Studio devient pertinent lorsque la mise en page, les blocs réutilisables, le contrôle des styles ou la validation des créations constituent un travail à part entière. Starter limite le portefeuille à 10 designs et les exports à 6 par mois ; Professional ajoute notamment les dossiers et les créations illimitées, puis Business des espaces séparés et des fonctions de validation. Les données de contacts, l'envoi et les scénarios marketing restent dans ton ESP/CRM : vérifie notamment les champs dynamiques et le rendu des e-mails importés. Évaluation documentaire, sans essai.",
+    "longDescriptionEn": "RGE Studio is the new name for Beefree App. It is a design environment for HTML emails and landing pages, with reusable assets and review workflows before export to your sending platform. Existing accounts, designs and contracts carry over, although some connectors may require reauthentication.\n\nIf you send a few straightforward newsletters, start by checking the editor in your existing email platform. RGE Studio becomes worthwhile when layouts, reusable blocks, brand controls or approvals need a dedicated workflow. Starter stores up to 10 designs and allows six exports per month; Professional adds folders and unlimited designs, while Business adds separate workspaces and approval tools. Your sending platform still manages contacts, campaign automation and delivery. Verify dynamic fields and rendering in that platform before sending. Documentation-based assessment, not hands-on testing.",
     "pricing": {
-      "free": "Starter : 10 designs et 6 exports par mois. Essai Business de 15 jours.",
-      "paid": "Professional 30 USD/mois, Business 160 USD/mois en mensuel. Équivalents annuels affichés : 25 et 134 USD/mois. Enterprise sur devis. Plateforme d’envoi non incluse, taxes à confirmer."
+      "free": "Starter : jusqu'à 10 designs enregistrés, 6 exports par mois. Essai Business 15 jours.",
+      "paid": "Professional 30 $/mois et Business 160 $/mois, au mois. En annuel, équivalents mensuels affichés à 25 et 134 $. Enterprise sur devis. Plateforme d'envoi distincte ; taxes à confirmer."
     },
     "pricingEn": {
-      "free": "Starter: 10 designs and 6 exports per month. 15-day Business trial.",
-      "paid": "Professional $30/month, Business $160/month with monthly billing. Displayed annual equivalents: $25 and $134/month. Enterprise by quote. Sending platform not included; tax treatment unconfirmed."
+      "free": "Starter: up to 10 stored designs, six exports per month. 15-day Business trial.",
+      "paid": "Professional $30/month and Business $160/month on monthly billing; displayed yearly equivalents $25 and $134/month. Enterprise by quote. Separate sending platform required; taxes unconfirmed."
     },
     "pros": [
       "Exports HTML et ZIP.",
@@ -831,39 +831,59 @@
     "seo": {
       "metaDescription": "RGE Studio (Beefree) : avis, tarifs et limites. Conception collaborative d’emails HTML, sans remplacer votre plateforme d’envoi.",
       "metaDescriptionEn": "RGE Studio (Beefree): review, pricing and limitations. Collaborative HTML email design without replacing your sending platform.",
-      "presentationTitleEn": "Beefree: collaborative HTML email design",
-      "presentationTitleFr": "Beefree : conception d'e-mails HTML en équipe",
-      "presentationMetaDescriptionEn": "Beefree designs HTML emails collaboratively with reusable templates, approvals and HTML or ZIP exports, without replacing your sending platform.",
-      "presentationMetaDescriptionFr": "Beefree conçoit vos e-mails HTML à plusieurs, avec modèles réutilisables, validations et exports HTML ou ZIP, sans remplacer votre plateforme d'envoi.",
-      "prixTitleEn": "Beefree pricing: Professional {price}/mo",
-      "prixTitleFr": "Prix de Beefree : Professional {price}/mois",
-      "prixMetaDescriptionEn": "Beefree pricing: Professional at {price}/mo billed monthly, lower on yearly billing, then Business and Enterprise. Sending platform not included.",
-      "prixMetaDescriptionFr": "Prix de Beefree : Professional à {price}/mois en mensuel, moins cher à l'année, puis Business et Enterprise. La plateforme d'envoi n'est pas incluse.",
-      "altTitleEn": "Beefree alternatives: Brevo, Mailchimp, Kit",
-      "altTitleFr": "Alternatives à Beefree : Brevo, Mailchimp, Kit",
-      "altMetaDescriptionEn": "Is your sending platform's editor enough? Brevo, Mailchimp and Kit compared with Beefree on email design, approvals and price.",
-      "altMetaDescriptionFr": "L'éditeur de votre outil d'envoi vous suffit ? Brevo, Mailchimp et Kit comparés à Beefree sur la conception d'e-mails, les validations et le prix.",
-      "avisTitleEn": "Beefree review: design apart from sending",
-      "avisTitleFr": "Avis Beefree : concevoir à part de l'envoi",
-      "avisMetaDescriptionEn": "Beefree review, rated {rating}: clean HTML exports and approvals separate from sending; you still need an ESP, and dynamic content must be tested there.",
-      "avisMetaDescriptionFr": "Avis Beefree, noté {rating} : exports HTML propres et validations séparées de l'envoi ; il faut un outil d'envoi, où tester la personnalisation."
+      "presentationTitleEn": "RGE Studio (formerly Beefree): collaborative HTML email design",
+      "presentationTitleFr": "RGE Studio (ex-Beefree) : conception d'e-mails HTML en équipe",
+      "presentationMetaDescriptionEn": "RGE Studio (formerly Beefree) designs HTML emails collaboratively with reusable templates, approvals and HTML or ZIP exports, without replacing your sending platform.",
+      "presentationMetaDescriptionFr": "RGE Studio (ex-Beefree) conçoit vos e-mails HTML à plusieurs, avec modèles réutilisables, validations et exports HTML ou ZIP, sans remplacer votre plateforme d'envoi.",
+      "prixTitleEn": "RGE Studio (Beefree) pricing and export limits",
+      "prixTitleFr": "Prix RGE Studio (Beefree) : plans et exports",
+      "prixMetaDescriptionEn": "Starter: 10 stored designs, 6 exports/month. Professional and Business plans exclude your sending platform.",
+      "prixMetaDescriptionFr": "Starter : 10 designs stockés, 6 exports/mois. Professional et Business : abonnements distincts de l’outil d’envoi.",
+      "altTitleEn": "RGE Studio (formerly Beefree) alternatives: Brevo, Mailchimp, Kit",
+      "altTitleFr": "Alternatives à RGE Studio (ex-Beefree) : Brevo, Mailchimp, Kit",
+      "altMetaDescriptionEn": "Is your sending platform's editor enough? Brevo, Mailchimp and Kit compared with RGE Studio (formerly Beefree) on email design, approvals and price.",
+      "altMetaDescriptionFr": "L'éditeur de votre outil d'envoi vous suffit ? Brevo, Mailchimp et Kit comparés à RGE Studio (ex-Beefree) sur la conception d'e-mails, les validations et le prix.",
+      "avisTitleEn": "RGE Studio (formerly Beefree) review: design apart from sending",
+      "avisTitleFr": "Avis RGE Studio (ex-Beefree) : concevoir à part de l'envoi",
+      "avisMetaDescriptionEn": "RGE Studio (formerly Beefree) review, rated {rating}: clean HTML exports and approvals separate from sending; you still need an ESP, and dynamic content must be tested there.",
+      "avisMetaDescriptionFr": "Avis RGE Studio (ex-Beefree), noté {rating} : exports HTML propres et validations séparées de l'envoi ; il faut un outil d'envoi, où tester la personnalisation."
     },
     "defaultMonthlyPrice": 0,
     "pricing_v5": {
       "cautions": [
-        "Professional 30 USD/mois, Business 160 USD/mois en mensuel. Équivalents annuels affichés : 25 et 134 USD/mois. Enterprise sur devis. Plateforme d’envoi non incluse, taxes à confirmer."
+        "Professional 30 $/mois et Business 160 $/mois, au mois. En annuel, équivalents mensuels affichés à 25 et 134 $. Enterprise sur devis. Plateforme d'envoi distincte ; taxes à confirmer."
       ],
-      "verified_on": "2026-09-27",
-      "source_domain": "beefree.io",
+      "verified_on": "2026-12-29",
+      "source_domain": "reallygoodemails.com",
       "usage_sensitive": true,
       "compare_plan_kind": "paid",
       "compare_plan_name": "Professional",
       "price_reliability": "high",
       "location_sensitive": true,
-      "official_source_url": "https://beefree.io/pricing",
+      "official_source_url": "https://reallygoodemails.com/pricing",
       "verification_status": "official_explicit",
       "compare_price_monthly_eur": null,
       "plans": [
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "Starter : jusqu'à 10 designs enregistrés, 6 exports par mois. Essai Business 15 jours.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://reallygoodemails.com/pricing",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "free"
+        },
         {
           "planKey": "professional",
           "displayName": "Professional",
@@ -873,11 +893,12 @@
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
-          "summary": "Professional 30 USD/mois, Business 160 USD/mois en mensuel. Équivalents annuels affichés : 25 et 134 USD/mois. Enterprise sur devis. Plateforme d’envoi non incluse, taxes à confirmer. Starter : 10 designs et 6 exports par mois. Essai Business de 15 jours.",
-          "detailsSourceUrl": "https://beefree.io/pricing",
+          "summary": "Professional : 30 $/mois ; 25 $/mois équiv. annuel.",
+          "detailsSourceUrl": "https://reallygoodemails.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "business",
@@ -888,13 +909,35 @@
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
-          "summary": "Facturation mensuelle. Vérifiez les quotas et options de ce forfait sur la source officielle.",
-          "detailsSourceUrl": "https://beefree.io/pricing",
+          "summary": "Business : 160 $/mois ; 134 $/mois équiv. annuel affiché.",
+          "detailsSourceUrl": "https://reallygoodemails.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "enterprise",
+          "displayName": "Enterprise",
+          "nativeAmount": null,
+          "nativeCurrency": null,
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "summary": "Sur devis.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://reallygoodemails.com/pricing",
+          "pricingUnit": "custom",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "quote"
         }
-      ]
+      ],
+      "free_plan_card": "Starter : 10 designs enregistrés, 6 exports par mois."
     },
     "verdict": {
       "keepIf": [
@@ -910,19 +953,39 @@
     ],
     "pricing_v5En": {
       "cautions": [
-        "Professional $30/month, Business $160/month with monthly billing. Displayed annual equivalents: $25 and $134/month. Enterprise by quote. Sending platform not included; tax treatment unconfirmed."
+        "Professional $30/month and Business $160/month on monthly billing; displayed yearly equivalents $25 and $134/month. Enterprise by quote. Separate sending platform required; taxes unconfirmed."
       ],
-      "verified_on": "2026-09-27",
-      "source_domain": "beefree.io",
+      "verified_on": "2026-12-29",
+      "source_domain": "reallygoodemails.com",
       "usage_sensitive": true,
       "compare_plan_kind": "paid",
       "compare_plan_name": "Professional",
       "price_reliability": "high",
       "location_sensitive": true,
-      "official_source_url": "https://beefree.io/pricing",
+      "official_source_url": "https://reallygoodemails.com/pricing",
       "verification_status": "official_explicit",
       "compare_price_monthly_eur": null,
       "plans": [
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "Starter: up to 10 stored designs, six exports per month. 15-day Business trial.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://reallygoodemails.com/pricing",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "free"
+        },
         {
           "planKey": "professional",
           "displayName": "Professional",
@@ -932,11 +995,12 @@
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
-          "summary": "Professional $30/month, Business $160/month with monthly billing. Displayed annual equivalents: $25 and $134/month. Enterprise by quote. Sending platform not included; tax treatment unconfirmed. Starter: 10 designs and 6 exports per month. 15-day Business trial.",
-          "detailsSourceUrl": "https://beefree.io/pricing",
+          "summary": "Professional: $30/month; $25/month annual equivalent.",
+          "detailsSourceUrl": "https://reallygoodemails.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "business",
@@ -947,13 +1011,35 @@
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
-          "summary": "Monthly billing. Check this plan’s quotas and add-ons on the official source.",
-          "detailsSourceUrl": "https://beefree.io/pricing",
+          "summary": "Business: $160/month; displayed $134/month annual equivalent.",
+          "detailsSourceUrl": "https://reallygoodemails.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "enterprise",
+          "displayName": "Enterprise",
+          "nativeAmount": null,
+          "nativeCurrency": null,
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "summary": "By quote.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://reallygoodemails.com/pricing",
+          "pricingUnit": "custom",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "quote"
         }
-      ]
+      ],
+      "free_plan_card": "Starter: 10 stored designs, 6 exports per month."
     },
     "verdictEn": {
       "keepIf": [
@@ -121141,8 +121227,8 @@
     "description": "Leadpages réunit pages de campagne, formulaires et tests de conversion. À privilégier pour des campagnes récurrentes, plutôt que pour doubler un CMS déjà suffisant.",
     "category": "nocode-web",
     "pricing": {
-      "free": "Essai de 7 jours avec carte bancaire.",
-      "paid": "EUR affichés : Grow 115 €/mois, Optimize 229 €, Scale 399 € en mensuel. Équivalents mensuels payés annuellement : 91,67 €, 183,33 €, 319,17 €. HTML Pub distinct. Taxes à confirmer."
+      "free": "Essai mensuel de sept jours avec carte. Certaines offres annuelles sont payées immédiatement, sans essai.",
+      "paid": "Tarifs USD réguliers : Pro 29 $, Business 49 $, Grow 99 $, Optimize 199 $/mois. Enterprise dès 399 $ à confirmer. Grow 948 $/an ; Optimize 1 908 $/an. Taxes et prix locaux à confirmer."
     },
     "website": "https://leadpages.com/",
     "affiliateLink": "https://try.leadpages.com/dzadrshoyk4d",
@@ -121154,7 +121240,7 @@
     ],
     "cons": [
       "Coût élevé pour une page occasionnelle.",
-      "Cartes de chaleur dès Optimize seulement.",
+      "Une page avec carte de chaleur sur Grow ; cartes de chaleur sur toutes les pages et Smart Traffic à partir d’Optimize.",
       "Quotas IA et connexions selon forfait.",
       "Export complet du site à confirmer."
     ],
@@ -121169,7 +121255,7 @@
     "freeAlternative": null,
     "soloRelevance": "medium",
     "teamRelevance": "high",
-    "defaultMonthlyPrice": 115,
+    "defaultMonthlyPrice": 0,
     "relevantFor": [
       "Marketeurs numériques",
       "Propriétaires de petites entreprises",
@@ -121185,7 +121271,21 @@
         "Votre CMS actuel suffit.",
         "Votre trafic ne permet pas encore de tests utiles."
       ],
-      "threshold": "Pertinent pour tester des campagnes récurrentes. Comparez le coût et les limites à votre CMS avant d’ajouter un abonnement."
+      "threshold": "Pro ou Business pour publier ; Grow pour tester régulièrement ; Optimize si trois sièges et cartes de chaleur partout remplacent un vrai besoin.",
+      "billingTraps": [
+        {
+          "title": "Quand Grow vaut-il ses 50 $ de plus que Business ?",
+          "text": "Par exemple, une agence publie une page pour remplir un formulaire de rendez-vous. Business permet de publier cette page ; Grow permet de tester une accroche contre une autre depuis la même URL, avec un objectif de conversion défini. L'écart de 50 $/mois se justifie si le test aide réellement à décider quelle version conserver. En revanche, si tes pages ont peu de visites ou si tu n'as pas de conversion mesurable, payer plus n'accélère pas magiquement les résultats. Compare des visiteurs d'origines similaires et évite de changer toutes les variables à la fois."
+        },
+        {
+          "title": "Trafic illimité, pas toutes les fonctions.",
+          "text": "Leadpages annonce l'absence de quota de trafic et de frais de dépassement sur ses offres payantes. Le forfait impose toutefois des limites sur les domaines, les crédits de génération IA et les connexions à d'autres outils : Grow prévoit cinq connexions actives et 40 000 crédits par cycle mensuel ; Optimize dix connexions et 80 000 crédits. Il est donc possible d'accueillir davantage de trafic sans payer plus au visiteur, mais une agence avec plusieurs marques, des collaborateurs ou beaucoup de créations IA peut avoir besoin d'une offre supérieure. Vérifie les coûts des outils tiers et des crédits supplémentaires."
+        },
+        {
+          "title": "Essai et renouvellement.",
+          "text": "Le prix régulier est affiché en dollars américains ; devise et taxes dépendent du marché. Le support documente 948 $/an pour Grow (79 $/mois en équivalent annuel) et 1 908 $/an pour Optimize (159 $/mois), hors conditions promotionnelles. L'essai mensuel de sept jours demande une carte et se transforme en abonnement si tu ne l'annules pas. Certaines offres annuelles sont payées immédiatement, pas après un essai : lis le montant du renouvellement et les règles de remboursement. Si tu pars, exporte tes prospects en CSV et vérifie séparément le transfert des pages, des médias, du domaine et des connexions CRM."
+        }
+      ]
     },
     "alternatives": [
       "unbounce",
@@ -121199,10 +121299,10 @@
       "presentationTitleFr": "Leadpages : landing pages et tests A/B",
       "presentationMetaDescriptionEn": "Leadpages builds AI-assisted landing pages with A/B testing, lead capture forms, CSV export and CRM connections for recurring campaigns. Grow from {price}/mo.",
       "presentationMetaDescriptionFr": "Leadpages crée des landing pages assistées par IA, avec tests A/B, formulaires, export CSV et lien CRM pour vos campagnes récurrentes. Grow dès {price}/mois.",
-      "prixTitleEn": "Leadpages pricing: Grow from {price}/mo",
-      "prixTitleFr": "Prix de Leadpages : Grow dès {price}/mois",
-      "prixMetaDescriptionEn": "Leadpages pricing: Grow from {price}/mo with A/B testing, then Optimize and above for heatmaps; localized prices vary and extra AI credits cost more.",
-      "prixMetaDescriptionFr": "Prix de Leadpages : Grow dès {price}/mois avec tests A/B, puis Optimize et au-delà pour les heatmaps ; prix variables selon le pays, crédits IA en sus.",
+      "prixTitleEn": "Leadpages pricing: publishing vs A/B testing",
+      "prixTitleFr": "Prix Leadpages : publication ou tests A/B ?",
+      "prixMetaDescriptionEn": "Pro and Business for publishing, Grow for A/B tests: domain limits, credits and heatmaps explained.",
+      "prixMetaDescriptionFr": "Pro et Business pour publier, Grow pour les tests A/B ; limites des domaines, crédits et cartes de chaleur.",
       "altTitleEn": "Leadpages alternatives: Unbounce, Instapage",
       "altTitleFr": "Alternatives à Leadpages : Unbounce, Instapage",
       "altMetaDescriptionEn": "Is your CMS enough for an occasional page? Unbounce, Instapage and Framer compared with Leadpages on testing, design and price.",
@@ -121231,68 +121331,128 @@
     "ia_use_case": null,
     "slug": "leadpages",
     "shortDescriptionEn": "AI-assisted landing pages, A/B testing and lead capture.",
-    "longDescription": "Leadpages réunit création de pages, formulaires et tests A/B. L’éditeur assisté par IA couvre les landing pages, sites et blogs. Les contacts peuvent être transmis au CRM ou exportés en CSV. La galerie présente des modèles de l’éditeur, pas des résultats commerciaux ToolTrim.\n\nPour ToolTrim, l’intérêt dépend de vos campagnes : définissez une action cible, vérifiez la remontée d’un prospect test dans votre CRM, puis comparez deux variantes. Un faible trafic ralentit l’obtention de conclusions fiables. Aucune hausse de conversion n’est garantie.\n\nLa gamme distingue HTML Pub pour publier simplement et Leadpages Grow, Optimize et Scale pour optimiser les conversions. Grow inclut les tests A/B manuels ; cartes de chaleur et Smart Traffic commencent avec Optimize. Les crédits IA, domaines et connexions actives restent limités selon le forfait. Évitez ce coût si votre CMS couvre déjà le besoin.\n\nL’essai de sept jours demande une carte bancaire. Vérifiez les conditions au paiement et annulez avant l’échéance si vous ne poursuivez pas. Exportez vos contacts avant de partir ; confirmez séparément la récupération des pages et médias, car un export CSV ne garantit pas une reprise complète du site.",
-    "longDescriptionEn": "Leadpages combines campaign pages, forms and A/B testing. Its AI-assisted editor supports landing pages, websites and blogs. Leads can flow into your CRM or be exported as CSV. Gallery images show publisher templates, not ToolTrim business results.\n\nToolTrim sees the strongest fit in recurring campaigns: define a target action, verify a test lead reaches your CRM, then compare two variants. Low traffic makes reliable conclusions slower. Higher conversion is not guaranteed.\n\nThe range separates HTML Pub for simple publishing from Leadpages Grow, Optimize and Scale for conversion optimization. Grow includes manual A/B tests; heatmaps and Smart Traffic start with Optimize. AI credits, domains and active connections remain tier-limited. Avoid this cost if your CMS already covers the need.\n\nThe seven-day trial requires a card. Check checkout terms and cancel before the deadline if you do not continue. Export contacts before leaving; confirm page and asset recovery separately, since CSV export does not guarantee a fully portable website.",
+    "longDescription": "Si ton besoin est de publier une page d'inscription ou un site de campagne, les offres Pro et Business suffisent. Le tarif mensuel de référence est de 29 $ pour Pro (25 pages, un domaine personnalisé) et 49 $ pour Business (50 pages, deux domaines). Elles n'incluent pas les tests A/B. Grow, à 99 $/mois, permet de comparer jusqu'à six versions d'une page, d'en publier autant que nécessaire sur quatre domaines et de visualiser une carte de chaleur sur une page. Optimize, à 199 $/mois, ajoute l'orientation automatique des visiteurs vers les variantes, les cartes de chaleur sur chaque page et trois sièges d'édition. L'offre Enterprise affichée à partir de 399 $/mois s'adresse à une organisation plus large ; ses conditions sont à confirmer auprès de l'éditeur.\n\nAnalyse documentaire, sans essai.",
+    "longDescriptionEn": "For an event signup page or campaign website, Pro and Business are the publishing plans. Their regular monthly USD rates are $29 for Pro (25 pages, one custom domain) and $49 for Business (50 pages, two custom domains). Neither includes A/B testing. Grow at $99 a month adds manual tests with up to six variants per page, unlimited pages, four domains and a heatmap on one page. Optimize at $199 adds automated traffic routing, heatmaps on every page and three editing seats. The public Enterprise offer starts at $399 a month, with final terms to be confirmed through the vendor.\n\nDocumentation-based assessment, not hands-on testing.",
     "pricingEn": {
-      "free": "7-day trial requiring a payment card.",
-      "paid": "Observed EUR prices: Grow €115/month, Optimize €229, Scale €399 monthly. Annual monthly equivalents: €91.67, €183.33, €319.17, paid annually. HTML Pub is separate. Tax treatment to confirm."
+      "free": "Seven-day monthly trial requiring a card. Some annual offers charge upfront with no trial.",
+      "paid": "Regular USD rates: Pro $29, Business $49, Grow $99, Optimize $199/month. Enterprise from $399, confirm terms. Grow $948/year, Optimize $1,908/year. Local prices and taxes unconfirmed."
     },
     "pricing_v5": {
-      "cautions": [
-        "EUR observés dans le navigateur. Tarifs localisés variables, taxes à confirmer, crédits supplémentaires payants."
-      ],
-      "verified_on": "2026-09-26",
-      "source_domain": "leadpages.com",
-      "usage_sensitive": true,
-      "compare_plan_kind": "paid",
+      "compare_price_monthly_eur": null,
       "compare_plan_name": "Grow",
-      "price_reliability": "high",
-      "location_sensitive": true,
-      "official_source_url": "https://leadpages.com/pricing",
+      "compare_plan_kind": "paid",
+      "price_reliability": "official_explicit",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 115,
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://leadpages.com/pricing",
+      "source_domain": "leadpages.com",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Tarifs USD réguliers : Pro 29 $, Business 49 $, Grow 99 $, Optimize 199 $/mois. Enterprise dès 399 $ à confirmer. Grow 948 $/an ; Optimize 1 908 $/an. Taxes et prix locaux à confirmer.",
+        "Leadpages annonce l'absence de quota de trafic et de frais de dépassement sur ses offres payantes. Le forfait impose toutefois des limites sur les domaines, les crédits de génération IA et les connexions à d'autres outils : Grow prévoit cinq connexions actives et 40 000 crédits par cycle mensuel ; Optimize dix connexions et 80 000 crédits. Il est donc possible d'accueillir davantage de trafic sans payer plus au visiteur, mais une agence avec plusieurs marques, des collaborateurs ou beaucoup de créations IA peut avoir besoin d'une offre supérieure. Vérifie les coûts des outils tiers et des crédits supplémentaires.",
+        "Le prix régulier est affiché en dollars américains ; devise et taxes dépendent du marché. Le support documente 948 $/an pour Grow (79 $/mois en équivalent annuel) et 1 908 $/an pour Optimize (159 $/mois), hors conditions promotionnelles. L'essai mensuel de sept jours demande une carte et se transforme en abonnement si tu ne l'annules pas. Certaines offres annuelles sont payées immédiatement, pas après un essai : lis le montant du renouvellement et les règles de remboursement. Si tu pars, exporte tes prospects en CSV et vérifie séparément le transfert des pages, des médias, du domaine et des connexions CRM."
+      ],
       "plans": [
+        {
+          "planKey": "pro",
+          "displayName": "Pro",
+          "nativeAmount": 29,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "25 pages, un domaine, 12 000 crédits IA ; sans tests A/B.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://leadpages.com/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "business",
+          "displayName": "Business",
+          "nativeAmount": 49,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "50 pages, 2 domaines, 20 000 crédits, 5 connexions ; sans tests A/B.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://leadpages.com/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
         {
           "planKey": "grow",
           "displayName": "Grow",
+          "nativeAmount": 99,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "Pages illimitées, 4 domaines, 40 000 crédits, 5 connexions, 1 siège. Tests A/B 6 variantes et carte de chaleur sur une page. 948 $/an au tarif annuel standard.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://leadpages.com/pricing",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 115,
-          "nativeCurrency": "EUR",
-          "billingPeriod": "monthly",
-          "summary": "Équivalent annuel affiché : 91,67 €/mois, payé annuellement. 4 domaines, 5 connexions actives, 40000 crédits IA/mois. Tests A/B manuels. Taxes à confirmer.",
-          "detailsSourceUrl": "https://leadpages.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-26",
-          "lastConfirmedOn": "2026-09-26"
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "optimize",
           "displayName": "Optimize",
+          "nativeAmount": 199,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "6 domaines, 80 000 crédits, 10 connexions, 3 sièges. Smart Traffic et cartes de chaleur sur chaque page. 1 908 $/an standard.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://leadpages.com/pricing",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 229,
-          "nativeCurrency": "EUR",
-          "billingPeriod": "monthly",
-          "summary": "Équivalent annuel affiché : 183,33 €/mois, payé annuellement. 6 domaines, 10 connexions actives, 80000 crédits IA/mois. Ajoute cartes de chaleur et Smart Traffic, 3 sièges. Taxes à confirmer.",
-          "detailsSourceUrl": "https://leadpages.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-26",
-          "lastConfirmedOn": "2026-09-26"
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "scale",
-          "displayName": "Scale",
+          "displayName": "Enterprise (support : Scale)",
+          "nativeAmount": 399,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "Prix public dès 399 $/mois, conditions à confirmer. Site : Enterprise ; support : Scale. 10 domaines, 160 000 crédits, 25 connexions, 10 sièges au tableau public.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://leadpages.com/pricing",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 399,
-          "nativeCurrency": "EUR",
-          "billingPeriod": "monthly",
-          "summary": "Équivalent annuel affiché : 319,17 €/mois, payé annuellement. 10 domaines, 25 connexions actives, 160000 crédits IA/mois. Ajoute automatisation des tests et espaces de travail, 10 sièges. Taxes à confirmer.",
-          "detailsSourceUrl": "https://leadpages.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-26",
-          "lastConfirmedOn": "2026-09-26"
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         }
       ]
     },
@@ -121307,7 +121467,21 @@
         "Your current CMS is enough.",
         "Your traffic is too low for useful testing."
       ],
-      "threshold": "A fit for recurring campaign testing. Compare costs and limits with your CMS before adding a subscription."
+      "threshold": "Pro or Business for publishing; Grow for regular tests; Optimize when three seats and all-page heatmaps meet a real need.",
+      "billingTraps": [
+        {
+          "title": "When is Grow worth $50 more than Business?",
+          "text": "Suppose an agency wants more qualified appointment requests. Business publishes the form page. Grow lets the team test one headline against another on the same URL against a defined conversion goal. The extra $50 a month is worth considering if that experiment actually informs which version stays live. Low traffic or an unclear conversion goal will not become useful just because you pay more. Compare similar traffic sources and avoid changing several variables at once."
+        },
+        {
+          "title": "Unlimited traffic does not mean unlimited everything.",
+          "text": "Leadpages advertises no visitor caps or traffic overage fees on its paid plans. Domains, AI credits and integration connections still have limits: Grow includes five active connections and 40,000 AI credits per monthly billing cycle; Optimize includes ten connections and 80,000 credits. A busy campaign need not increase the bill per visitor, but multiple brands, editing seats or intensive AI generation may still require an upgrade. Check third-party software fees and credit top-up costs separately."
+        },
+        {
+          "title": "Trial and renewal.",
+          "text": "Regular monthly prices are published in USD; local currency and tax may differ. The help centre documents standard annual Grow billing at $948 ($79 a month equivalent) and Optimize at $1,908 ($159 a month equivalent), excluding promotional offers. The seven-day monthly trial requires a card and becomes a paid plan unless canceled. Some annual offers charge upfront with no trial, so check the renewal amount and refund conditions. You can export leads as CSV; verify page, media, domain and CRM portability separately."
+        }
+      ]
     },
     "prosEn": [
       "Pages and tests together.",
@@ -121317,7 +121491,7 @@
     ],
     "consEn": [
       "Costly for an occasional page.",
-      "Heatmaps require Optimize or above.",
+      "One page heatmap on Grow; all-page heatmaps and Smart Traffic from Optimize.",
       "Tier-specific AI and connection limits.",
       "Complete site export unconfirmed."
     ],
@@ -121369,61 +121543,121 @@
       "/tool-media/leadpages/real-estate-template.jpg"
     ],
     "pricing_v5En": {
-      "cautions": [
-        "EUR observed in the browser. Localized prices vary; tax treatment unconfirmed; extra credits cost more."
-      ],
-      "verified_on": "2026-09-26",
-      "source_domain": "leadpages.com",
-      "usage_sensitive": true,
-      "compare_plan_kind": "paid",
+      "compare_price_monthly_eur": null,
       "compare_plan_name": "Grow",
-      "price_reliability": "high",
-      "location_sensitive": true,
-      "official_source_url": "https://leadpages.com/pricing",
+      "compare_plan_kind": "paid",
+      "price_reliability": "official_explicit",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 115,
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://leadpages.com/pricing",
+      "source_domain": "leadpages.com",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Regular USD rates: Pro $29, Business $49, Grow $99, Optimize $199/month. Enterprise from $399, confirm terms. Grow $948/year, Optimize $1,908/year. Local prices and taxes unconfirmed.",
+        "Leadpages advertises no visitor caps or traffic overage fees on its paid plans. Domains, AI credits and integration connections still have limits: Grow includes five active connections and 40,000 AI credits per monthly billing cycle; Optimize includes ten connections and 80,000 credits. A busy campaign need not increase the bill per visitor, but multiple brands, editing seats or intensive AI generation may still require an upgrade. Check third-party software fees and credit top-up costs separately.",
+        "Regular monthly prices are published in USD; local currency and tax may differ. The help centre documents standard annual Grow billing at $948 ($79 a month equivalent) and Optimize at $1,908 ($159 a month equivalent), excluding promotional offers. The seven-day monthly trial requires a card and becomes a paid plan unless canceled. Some annual offers charge upfront with no trial, so check the renewal amount and refund conditions. You can export leads as CSV; verify page, media, domain and CRM portability separately."
+      ],
       "plans": [
+        {
+          "planKey": "pro",
+          "displayName": "Pro",
+          "nativeAmount": 29,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "25 pages, one domain, 12,000 AI credits; no A/B tests.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://leadpages.com/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "business",
+          "displayName": "Business",
+          "nativeAmount": 49,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "50 pages, two domains, 20,000 credits, five integrations; no A/B testing.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://leadpages.com/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
         {
           "planKey": "grow",
           "displayName": "Grow",
+          "nativeAmount": 99,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "Unlimited pages, four domains, 40,000 credits, five integrations, one seat. Six A/B variants and a heatmap on one page. $948/year standard annual billing.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://leadpages.com/pricing",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 115,
-          "nativeCurrency": "EUR",
-          "billingPeriod": "monthly",
-          "summary": "Displayed annual equivalent: €91.67/month paid annually. 4 domains, 5 active connections, 40000 AI credits/month. Manual A/B testing. Tax treatment to confirm.",
-          "detailsSourceUrl": "https://leadpages.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-26",
-          "lastConfirmedOn": "2026-09-26"
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "optimize",
           "displayName": "Optimize",
+          "nativeAmount": 199,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "Six domains, 80,000 credits, ten integrations, three seats. Smart Traffic and heatmaps on every page. $1,908/year standard annual billing.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://leadpages.com/pricing",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 229,
-          "nativeCurrency": "EUR",
-          "billingPeriod": "monthly",
-          "summary": "Displayed annual equivalent: €183.33/month paid annually. 6 domains, 10 active connections, 80000 AI credits/month. Adds heatmaps and Smart Traffic, 3 seats. Tax treatment to confirm.",
-          "detailsSourceUrl": "https://leadpages.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-26",
-          "lastConfirmedOn": "2026-09-26"
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "scale",
-          "displayName": "Scale",
+          "displayName": "Enterprise (help centre: Scale)",
+          "nativeAmount": 399,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "Public starting rate $399/month, terms to confirm. Sales site: Enterprise; support: Scale. Ten domains, 160,000 credits, 25 integrations, ten seats in public table.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://leadpages.com/pricing",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 399,
-          "nativeCurrency": "EUR",
-          "billingPeriod": "monthly",
-          "summary": "Displayed annual equivalent: €319.17/month paid annually. 10 domains, 25 active connections, 160000 AI credits/month. Adds automated testing and workspaces, 10 seats. Tax treatment to confirm.",
-          "detailsSourceUrl": "https://leadpages.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-26",
-          "lastConfirmedOn": "2026-09-26"
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         }
       ]
     },
@@ -121439,14 +121673,14 @@
         "valeurAjoutee": "Pages et tests réunis ; ROI non mesuré. https://leadpages.com/ (2026-09-26).",
         "simplicite": "Configuration CRM et domaines nécessaire. Analyse documentaire, pas de test terrain. https://leadpages.com/product/ai-page-builder (2026-09-26).",
         "utilisation": "Pertinence liée aux campagnes et au trafic. https://leadpages.com/ (2026-09-26).",
-        "puissance": "Tests dès Grow, cartes de chaleur dès Optimize ; quotas applicables. https://leadpages.com/pricing (2026-09-26).",
+        "puissance": "Tests A/B et carte de chaleur sur une page dès Grow ; Smart Traffic et cartes de chaleur sur toutes les pages dès Optimize. Analyse documentaire, quotas applicables. https://leadpages.com/pricing (2026-12-29).",
         "reversibilite": "CSV confirmé ; reprise complète du site non établie. https://leadpages.com/product/form-collection (2026-09-26)."
       },
       "evidenceEn": {
         "valeurAjoutee": "Pages and tests together; ROI not measured. https://leadpages.com/ (2026-09-26).",
         "simplicite": "CRM and domain setup needed. Desk research, not a hands-on test. https://leadpages.com/product/ai-page-builder (2026-09-26).",
         "utilisation": "Fit depends on campaigns and traffic. https://leadpages.com/ (2026-09-26).",
-        "puissance": "Testing from Grow, heatmaps from Optimize; quotas apply. https://leadpages.com/pricing (2026-09-26).",
+        "puissance": "A/B tests and one-page heatmap on Grow; Smart Traffic and all-page heatmaps on Optimize. Documentation-based assessment; quotas apply. https://leadpages.com/pricing (2026-12-29).",
         "reversibilite": "CSV confirmed; full website portability not established. https://leadpages.com/product/form-collection (2026-09-26)."
       }
     }
@@ -241413,8 +241647,8 @@
     "description": "Landing pages de campagne et tests de conversion.",
     "category": "nocode-web",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 74 $/mois, plan Build."
+      "free": "Essai 14 jours, sans domaine personnalisé et limité en trafic. Conditions de carte à vérifier.",
+      "paid": "Starter 29 $, Build 99 $, Experiment 149 $, Optimize 249 $/mois. Équivalents annuels affichés 22/74/112/187 $. Frais de dépassement éventuels au compte."
     },
     "website": "https://unbounce.com",
     "affiliateLink": "https://unbounce.partnerlinks.io/qkwrva723hqq",
@@ -241424,7 +241658,7 @@
     ],
     "cons": [
       "Les tests A/B, la fonctionnalité centrale d'optimisation de conversion, sont réservés au plan Experiment et au-delà.",
-      "Chaque plan impose un plafond de visiteurs mensuels, donc un pic de trafic peut forcer une mise à niveau imprévue."
+      "Quota de visiteurs au compte : le dépassement peut entraîner 80 $ par tranche entamée de 10 000 visites supplémentaires."
     ],
     "bestFor": [
       "all"
@@ -241435,7 +241669,7 @@
     "freeAlternative": null,
     "soloRelevance": "medium",
     "teamRelevance": "high",
-    "defaultMonthlyPrice": 63.55,
+    "defaultMonthlyPrice": 0,
     "relevantFor": [
       "Marketeurs",
       "Growth marketers",
@@ -241448,7 +241682,17 @@
       "avoidIf": [
         "Tu as juste besoin d'une ou deux pages simples sans tests A/B, où un constructeur mono-page moins cher suffit."
       ],
-      "threshold": "Prévois 99 $/mois (74 $/mois en facturation annuelle) pour Build, le premier plan sans plafond de pages ; ajoute Experiment à 149 $/mois pour les tests A/B."
+      "threshold": "Starter dès 29 $/mois ; Build à 99 $ pour les pages illimitées, Experiment à 149 $ pour les tests A/B, tarifs USD mensuels. Choisis selon visiteurs, utilisateurs et domaines.",
+      "billingTraps": [
+        {
+          "title": "Attention au coût d'un mois qui marche bien.",
+          "text": "Le dépassement du volume de visiteurs n'arrête pas tes pages. D'après la documentation Unbounce, il peut entraîner 80 $ de frais par tranche entamée de 10 000 visites supplémentaires, sauf adaptation du forfait. Avec Build à 99 $, un mois de 20 001 visiteurs peut donc revenir à 179 $ si ces frais s'appliquent et que tu conserves l'abonnement. Le quota porte sur le compte, pas sur chacune des pages. Vérifie le coût d'un mois fort avant d'augmenter ton budget publicitaire."
+        },
+        {
+          "title": "Faut-il s'engager pour un an ?",
+          "text": "Les équivalents mensuels affichés en annuel sont 22 $ (Starter), 74 $ (Build), 112 $ (Experiment) et 187 $ (Optimize), à régler sur une année. Si tu ne publies que ponctuellement, compare au coût des seuls mois dont tu as besoin. L'essai de 14 jours permet d'explorer les fonctionnalités avec certaines limites : un utilisateur, pas de domaine personnalisé et trafic limité. La page tarifaire indique que tu peux démarrer sans carte ; un article de support plus ancien décrit un parcours avec carte. Vérifie les conditions affichées au démarrage."
+        }
+      ]
     },
     "alternatives": [
       "leadpages",
@@ -241466,10 +241710,10 @@
       "presentationTitleFr": "Unbounce : landing pages et tests A/B",
       "presentationMetaDescriptionEn": "Unbounce builds landing pages by drag and drop, with AI copywriting, A/B testing and 1,000+ integrations, priced by monthly visitors. Build from {price}/mo.",
       "presentationMetaDescriptionFr": "Unbounce crée des landing pages par glisser-déposer, avec rédaction IA, tests A/B et plus de 1 000 intégrations, selon vos visiteurs. Dès {price}/mois.",
-      "prixTitleEn": "Unbounce pricing: Build from {price}/mo",
-      "prixTitleFr": "Prix d'Unbounce : Build dès {price}/mois",
-      "prixMetaDescriptionEn": "Unbounce pricing: Build from {price}/mo, the first plan without a page cap; every plan limits monthly visitors, and A/B testing needs Experiment.",
-      "prixMetaDescriptionFr": "Prix d'Unbounce : Build dès {price}/mois, première offre sans limite de pages ; chaque offre plafonne les visiteurs, et l'A/B testing exige Experiment.",
+      "prixTitleEn": "Unbounce pricing: plans, A/B tests and traffic fees",
+      "prixTitleFr": "Prix Unbounce : Starter, tests A/B et trafic",
+      "prixMetaDescriptionEn": "Starter through Optimize: visitor allowances, A/B testing and the cost of exceeding your plan.",
+      "prixMetaDescriptionFr": "Starter, Build, Experiment et Optimize : plafonds de visiteurs, tests A/B et coût en cas de dépassement.",
       "altTitleEn": "Unbounce alternatives: Leadpages, Instapage, Carrd",
       "altTitleFr": "Alternatives à Unbounce : Leadpages, Instapage, Carrd",
       "altMetaDescriptionEn": "Just one or two simple pages, without A/B tests? Leadpages, Instapage, Webflow and Carrd compared with Unbounce on price and visitor caps.",
@@ -241499,26 +241743,27 @@
     "ia_use_case": null,
     "slug": "unbounce",
     "shortDescriptionEn": "Unbounce is a landing page builder with drag-and-drop design, AI copywriting and A/B testing, priced by monthly visitor cap.",
-    "longDescription": "Unbounce est un constructeur de landing pages en glisser-déposer avec plus de 100 modèles, une rédaction IA, des popups, des barres collantes et des formulaires multi-étapes, plus de 1 000 intégrations tierces. Les tests A/B avec variantes illimitées deviennent disponibles à partir du plan Experiment.\n\nChaque plan comporte un plafond de visiteurs mensuels, de 500 sur Starter (29 $/mois) à 50 000 sur Optimize (249 $/mois) ; Build, à 99 $/mois (74 $ en facturation annuelle), est le premier plan sans limite de pages. Il convient aux consultants marketing qui pilotent des campagnes de trafic payant.",
-    "longDescriptionEn": "Unbounce is a drag-and-drop landing page builder with 100+ templates, AI copywriting, popups, sticky bars and multi-step forms for on-site conversion, plus 1,000+ third-party integrations. Built-in A/B testing with unlimited variants and statistical confidence intervals becomes available from the Experiment plan up.\n\nEvery plan carries a monthly visitor cap, from 500 on Starter ($29/month) to 50,000 on Optimize ($249/month); Build, at $99/month ($74 billed annually), is the first plan without a page limit. It suits marketing consultants and small teams running paid-traffic campaigns who need dedicated landing pages separate from their main site.",
+    "longDescription": "Une page créée pour un webinaire peut commencer sur Starter : 29 $/mois, cinq pages et 500 visiteurs uniques par mois, toutes pages réunies. Build (99 $/mois) retire la limite de pages et porte le trafic à 20 000 visiteurs, mais garde un seul utilisateur et un domaine racine. Les tests A/B intégrés commencent sur Experiment, à 149 $/mois, avec 30 000 visiteurs, trois utilisateurs et deux domaines racines. Optimize ajoute Smart Traffic, qui choisit la variante selon le profil du visiteur, et 50 000 visiteurs pour 249 $/mois. Ce sont les tarifs USD mensuels publiés ; taxes à confirmer.\n\nAnalyse documentaire, sans essai.",
+    "longDescriptionEn": "A webinar registration page can start on Starter at $29 a month: five pages and 500 monthly unique visitors across the account. Build at $99 removes the page limit and raises traffic to 20,000, but still includes one user and one root domain. Experiment at $149 adds native A/B testing, 30,000 visitors, three users and two root domains. Optimize at $249 adds Smart Traffic, which routes visitors to variants based on their characteristics, and raises the visitor allowance to 50,000. These are published monthly USD rates; tax treatment is unconfirmed.\n\nDocumentation-based assessment, not hands-on testing.",
     "pricingEn": {
-      "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $74/mo, Build plan."
+      "free": "14-day trial, no custom domain and limited traffic. Check card requirements at signup.",
+      "paid": "Starter $29, Build $99, Experiment $149, Optimize $249 monthly. Displayed annual equivalents $22/$74/$112/$187. Account-wide visitor overage fees may apply."
     },
     "pricing_v5": {
       "cautions": [
-        "Le plan d'entrée Starter plafonne les visiteurs à 500/mois et ne donne que 5 pages, bien en dessous des besoins de la plupart des campagnes de landing pages actives ; Build est le premier plan sans plafond de pages."
+        "Starter 29 $, Build 99 $, Experiment 149 $, Optimize 249 $/mois. Équivalents annuels affichés 22/74/112/187 $. Frais de dépassement éventuels au compte.",
+        "Le dépassement du volume de visiteurs n'arrête pas tes pages. D'après la documentation Unbounce, il peut entraîner 80 $ de frais par tranche entamée de 10 000 visites supplémentaires, sauf adaptation du forfait. Avec Build à 99 $, un mois de 20 001 visiteurs peut donc revenir à 179 $ si ces frais s'appliquent et que tu conserves l'abonnement. Le quota porte sur le compte, pas sur chacune des pages. Vérifie le coût d'un mois fort avant d'augmenter ton budget publicitaire."
       ],
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "source_domain": "unbounce.com",
-      "usage_sensitive": false,
+      "usage_sensitive": true,
       "compare_plan_kind": "account",
       "compare_plan_name": "Build",
       "price_reliability": "high",
       "location_sensitive": true,
-      "official_source_url": "https://unbounce.com/pricing/",
+      "official_source_url": "https://unbounce.com/compare-plan-features/",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 63.55,
+      "compare_price_monthly_eur": null,
       "plans": [
         {
           "planKey": "starter",
@@ -241527,7 +241772,7 @@
           "featureHighlights": [
             "5 pages, jusqu'à 500 visiteurs mensuels, 1 utilisateur, 1 domaine racine."
           ],
-          "detailsSourceUrl": "https://unbounce.com/pricing/",
+          "detailsSourceUrl": "https://unbounce.com/compare-plan-features/",
           "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
@@ -241537,8 +241782,9 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "build",
@@ -241547,7 +241793,7 @@
           "featureHighlights": [
             "Pages illimitées, jusqu'à 20 000 visiteurs mensuels, 1 utilisateur, 1 domaine racine ; inclut popups, barres collantes, formulaires multi-étapes, rédaction IA, plus de 1 000 intégrations."
           ],
-          "detailsSourceUrl": "https://unbounce.com/pricing/",
+          "detailsSourceUrl": "https://unbounce.com/compare-plan-features/",
           "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": true,
@@ -241557,8 +241803,9 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "experiment",
@@ -241567,7 +241814,7 @@
           "featureHighlights": [
             "Tests A/B illimités, jusqu'à 30 000 visiteurs mensuels, 3 utilisateurs, 2 domaines racines, variantes illimitées, répartition manuelle du trafic, intervalles de confiance, remplacement dynamique de texte."
           ],
-          "detailsSourceUrl": "https://unbounce.com/pricing/",
+          "detailsSourceUrl": "https://unbounce.com/compare-plan-features/",
           "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
@@ -241577,8 +241824,9 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "optimize",
@@ -241587,7 +241835,7 @@
           "featureHighlights": [
             "Optimisation du trafic par IA, jusqu'à 50 000 visiteurs mensuels, 5 utilisateurs, 3 domaines racines, planification de pages/popups, déclencheurs avancés, comparaison sectorielle, analyse d'audience."
           ],
-          "detailsSourceUrl": "https://unbounce.com/pricing/",
+          "detailsSourceUrl": "https://unbounce.com/compare-plan-features/",
           "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
@@ -241597,17 +241845,18 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "concierge",
-          "displayName": "Concierge & Agency",
+          "displayName": "Concierge",
           "summary": "Sur devis.",
           "featureHighlights": [
-            "Pages illimitées, plus de 100 000 visiteurs mensuels, limites d'utilisateurs/domaines plus élevées, chargé de compte dédié, services d'implémentation."
+            "100 000+ visiteurs mensuels, 5 domaines racines, 15 utilisateurs."
           ],
-          "detailsSourceUrl": "https://unbounce.com/pricing/",
+          "detailsSourceUrl": "https://unbounce.com/compare-plan-features/",
           "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
@@ -241617,8 +241866,29 @@
           "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "unknown"
+        },
+        {
+          "planKey": "agency",
+          "displayName": "Agency (dès, annuel)",
+          "nativeAmount": 349,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "summary": "Dès 349 $/mois, équivalent annuel ; 50 000+ visiteurs et 10+ domaines racines.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://unbounce.com/compare-plan-features/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         }
       ],
       "cautionsEn": [
@@ -241634,7 +241904,17 @@
       "avoidIf": [
         "You just need one or two simple pages without A/B testing, where a cheaper single-page builder costs less."
       ],
-      "threshold": "Budget $99/month ($74/month billed annually) for Build, the first plan without a page cap; add Experiment at $149/month for A/B testing."
+      "threshold": "Starter from $29/month; Build at $99 for unlimited pages, Experiment at $149 for A/B tests, regular monthly USD rates. Choose around traffic, users and domains.",
+      "billingTraps": [
+        {
+          "title": "Budget for a good month, too.",
+          "text": "Exceeding the visitor allowance does not take your pages offline. Unbounce documents a usage fee of $80 for each additional block of 10,000 visits, rounded up, unless you adjust the subscription. A Build customer on $99 a month could owe $179 in a month with 20,001 unique visitors if the fee applies and the plan remains unchanged. The allowance is not per page. Check what happens to your bill before increasing ad spend."
+        },
+        {
+          "title": "Should you pay annually?",
+          "text": "The published monthly equivalents on yearly billing are $22 for Starter, $74 for Build, $112 for Experiment and $187 for Optimize. If you only run campaigns occasionally, compare the cost of the months you actually need to buy with paying for a full year. The 14-day trial has restrictions including one user, no custom domain and limited traffic. The current pricing page says you can start without a card; an older support article describes a card-based flow. Check the terms shown at signup."
+        }
+      ]
     },
     "prosEn": [
       "Drag-and-drop builder with AI copywriting gets a campaign-specific landing page live without a developer.",
@@ -241642,7 +241922,7 @@
     ],
     "consEn": [
       "A/B testing, the tool's core conversion-optimization feature, is locked behind the Experiment plan and above.",
-      "Every plan enforces a monthly visitor cap, so a traffic spike can force an unplanned upgrade."
+      "Account-wide visitor allowance: exceeding it can incur $80 per extra block of 10,000 visits, rounded up."
     ],
     "useCases": [
       "Consultant marketing : construire une landing page dédiée pour la campagne publicitaire d'un client avec la rédaction IA du plan Build, sans toucher au site principal.",
@@ -241688,18 +241968,19 @@
     ],
     "pricing_v5En": {
       "cautions": [
-        "The entry Starter plan caps visitors at 500/month and provides only 5 pages, well below what most active landing-page campaigns need; Build is the first plan without a page cap."
+        "Starter $29, Build $99, Experiment $149, Optimize $249 monthly. Displayed annual equivalents $22/$74/$112/$187. Account-wide visitor overage fees may apply.",
+        "Exceeding the visitor allowance does not take your pages offline. Unbounce documents a usage fee of $80 for each additional block of 10,000 visits, rounded up, unless you adjust the subscription. A Build customer on $99 a month could owe $179 in a month with 20,001 unique visitors if the fee applies and the plan remains unchanged. The allowance is not per page. Check what happens to your bill before increasing ad spend."
       ],
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "source_domain": "unbounce.com",
-      "usage_sensitive": false,
+      "usage_sensitive": true,
       "compare_plan_kind": "account",
       "compare_plan_name": "Build",
       "price_reliability": "high",
       "location_sensitive": true,
-      "official_source_url": "https://unbounce.com/pricing/",
+      "official_source_url": "https://unbounce.com/compare-plan-features/",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 63.55,
+      "compare_price_monthly_eur": null,
       "plans": [
         {
           "planKey": "starter",
@@ -241708,7 +241989,7 @@
           "featureHighlights": [
             "5 pages, up to 500 monthly visitors, 1 user, 1 root domain."
           ],
-          "detailsSourceUrl": "https://unbounce.com/pricing/",
+          "detailsSourceUrl": "https://unbounce.com/compare-plan-features/",
           "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
@@ -241718,8 +241999,9 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "build",
@@ -241728,7 +242010,7 @@
           "featureHighlights": [
             "Unlimited pages, up to 20,000 monthly visitors, 1 user, 1 root domain; includes popups, sticky bars, multi-step forms, AI copywriting, 1,000+ integrations."
           ],
-          "detailsSourceUrl": "https://unbounce.com/pricing/",
+          "detailsSourceUrl": "https://unbounce.com/compare-plan-features/",
           "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": true,
@@ -241738,8 +242020,9 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "experiment",
@@ -241748,7 +242031,7 @@
           "featureHighlights": [
             "Unlimited A/B testing, up to 30,000 monthly visitors, 3 users, 2 root domains, unlimited variants, manual traffic allocation, confidence intervals, dynamic text replacement."
           ],
-          "detailsSourceUrl": "https://unbounce.com/pricing/",
+          "detailsSourceUrl": "https://unbounce.com/compare-plan-features/",
           "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
@@ -241758,8 +242041,9 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "optimize",
@@ -241768,7 +242052,7 @@
           "featureHighlights": [
             "AI traffic optimization, up to 50,000 monthly visitors, 5 users, 3 root domains, page/popup scheduling, advanced triggers, industry benchmarking, audience insights."
           ],
-          "detailsSourceUrl": "https://unbounce.com/pricing/",
+          "detailsSourceUrl": "https://unbounce.com/compare-plan-features/",
           "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
@@ -241778,17 +242062,18 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "concierge",
-          "displayName": "Concierge & Agency",
+          "displayName": "Concierge",
           "summary": "Custom quote.",
           "featureHighlights": [
-            "Unlimited pages, 100,000+ monthly visitors, higher user/domain limits, dedicated success manager, implementation services."
+            "100,000+ monthly visitors, 5 root domains, 15 users."
           ],
-          "detailsSourceUrl": "https://unbounce.com/pricing/",
+          "detailsSourceUrl": "https://unbounce.com/compare-plan-features/",
           "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
@@ -241798,8 +242083,29 @@
           "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "unknown"
+        },
+        {
+          "planKey": "agency",
+          "displayName": "Agency (from, annual)",
+          "nativeAmount": 349,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "summary": "From $349/month annual equivalent; 50,000+ visitors and 10+ root domains.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://unbounce.com/compare-plan-features/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         }
       ]
     },
