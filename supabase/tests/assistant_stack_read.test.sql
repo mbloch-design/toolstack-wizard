@@ -24,7 +24,7 @@ select set_config('test.state','{"version":4,"selection":{"version":3,"needs":[]
 
 -- A token in hand gives nothing straight at the database: neither the tables nor the functions.
 select assistant_test.ok(not has_table_privilege(r,t,p),r||' has no '||p||' on '||t)
- from unnest(array['anon','authenticated']) r, unnest(array['public.stack_snapshots','public.profiles','public.item_reviews']) t, unnest(array['select','insert','update','delete']) p;
+ from unnest(array['anon','authenticated']) r, unnest(array['public.stack_snapshots','public.profiles','public.item_reviews','public.assistant_rights','public.assistant_review_log']) t, unnest(array['select','insert','update','delete']) p;
 select assistant_test.ok(not has_function_privilege(r,'public.read_stack_for_assistant(uuid,uuid,uuid)','execute'),r||' cannot call the reader') from unnest(array['anon','authenticated']) r;
 select assistant_test.ok((select provolatile='s' and not prosecdef and proconfig=array['search_path=pg_catalog'] from pg_proc where proname='read_stack_for_assistant'),'the reader is stable, invoker, fixed search path');
 
@@ -42,10 +42,18 @@ select assistant_test.throws(format('select public.%s',call),'PT401',call) from 
  'update_personal_profile(''00000000-0000-0000-0000-000000000081'',''10000000-0000-0000-0000-000000000091'',''Robot'')',
  'import_personal_oauth_profile(''00000000-0000-0000-0000-000000000081'',''10000000-0000-0000-0000-000000000091'',''google'',''Robot'',null,null)',
  'accounts_dashboard(''00000000-0000-0000-0000-000000000081'',''10000000-0000-0000-0000-000000000091'',''{}''::jsonb)',
+ 'list_assistant_rights(''00000000-0000-0000-0000-000000000081'',''10000000-0000-0000-0000-000000000091'')',
+ 'set_assistant_rights(''00000000-0000-0000-0000-000000000081'',''10000000-0000-0000-0000-000000000091'',''20000000-0000-0000-0000-000000000001'',true,true)',
  'read_my_item_review(''00000000-0000-0000-0000-000000000081'',''10000000-0000-0000-0000-000000000091'',''tool'',''notion'')',
  'save_item_review(''00000000-0000-0000-0000-000000000081'',''10000000-0000-0000-0000-000000000091'',''tool'',''notion'',5,''Un avis de robot.'',''fr'')',
  'delete_item_review(''00000000-0000-0000-0000-000000000081'',''10000000-0000-0000-0000-000000000091'',''tool'',''notion'')'
 ]) call;
+
+-- Connected is not allowed: without the person's choice it reads nothing, and writing reviews does not open the stack.
+select assistant_test.throws('select public.read_stack_for_assistant(''00000000-0000-0000-0000-000000000081'',''10000000-0000-0000-0000-000000000091'',''20000000-0000-0000-0000-000000000001'')','PT403','no right yet');
+select public.set_assistant_rights('00000000-0000-0000-0000-000000000081','10000000-0000-0000-0000-000000000081','20000000-0000-0000-0000-000000000001',false,true);
+select assistant_test.throws('select public.read_stack_for_assistant(''00000000-0000-0000-0000-000000000081'',''10000000-0000-0000-0000-000000000091'',''20000000-0000-0000-0000-000000000001'')','PT403','reviews only');
+select public.set_assistant_rights('00000000-0000-0000-0000-000000000081','10000000-0000-0000-0000-000000000081','20000000-0000-0000-0000-000000000001',true,false);
 
 -- Its one door: the stack, without the day rate.
 select assistant_test.ok(r->'state'->'selection'->'pinnedToolSlugs'='["notion"]'::jsonb and not (r->'state' ? 'dailyRate') and r->'state'->>'trade'='dev','reads the stack without the day rate')
