@@ -37,12 +37,6 @@ export type ComparisonJsonLdInput = {
   toolB: ComparisonToolRef;
 };
 
-const AUTHOR_NAME = "Michael Bloch";
-const AUTHOR_JOB_TITLE: Record<Lang, string> = {
-  fr: "Directeur créatif",
-  en: "Creative director",
-};
-
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}/;
 
 /** La première date ISO valide de la liste, tronquée au jour (ordre de confiance). */
@@ -138,12 +132,8 @@ export function comparisonJsonLd(input: ComparisonJsonLdInput): Record<string, u
     datePublished,
     dateModified,
     inLanguage: lang,
-    author: {
-      "@type": "Person",
-      name: AUTHOR_NAME,
-      jobTitle: AUTHOR_JOB_TITLE[language],
-      url: `${base}/${lang}/about`,
-    },
+    // No person is named on the site (Michael, 29/12/2026): the publication signs.
+    author: { "@type": "Organization", name: "ToolTrim", url: `${base}/${lang}/about` },
     publisher: { "@type": "Organization", name: "ToolTrim", url: base },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     about: [toolA, toolB].map((tool) => ({
