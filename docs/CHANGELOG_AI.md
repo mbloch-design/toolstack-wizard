@@ -1,3 +1,9 @@
+## 2026-12-29 · Agents · Un assistant peut publier des avis (branche `claude/avis-assistant`, fermé par défaut)
+
+- Choix de Michael : l'avis part sans relecture, avec la mention « Écrit par un assistant ». Droit à part de la lecture de Ma stack, décoché au départ, retirable dans les paramètres du compte.
+- Un avis par fiche et par personne, 3 par jour, 20 par mois, ajout seulement. Comptés à part de la note des membres. Détails et limites : `docs/ASSISTANT_STACK.md`.
+- Vérifié en local : base éphémère, tests API et page d'accord. Rien d'appliqué dans le Supabase en ligne ; restent Storybook, le navigateur et un vrai serveur OAuth.
+
 ## 2026-12-29 · Agents · « Connecter mon assistant » (branche `claude/copier-ma-stack`)
 
 - Demande de Michael, d'après la fenêtre de Toolfolio, dans le style ToolTrim : trois étapes, un bouton qui copie la ligne, le guide. Bouton secondaire sur l'accueil, principal en haut d'Outils pour l'IA, et dans la page Ma stack. La fenêtre se charge au premier clic. Mesure : `assistant_connect_open`, `assistant_connect_copy`.

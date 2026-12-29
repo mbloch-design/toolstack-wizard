@@ -44,4 +44,11 @@ describe.each(["fr", "en"] as const)("The guide to connect My stack, in %s", (la
     expect(readFileSync("api/_mcp.ts", "utf8")).toContain('name: "read_my_stack"');
     expect(guide).toContain("`read_my_stack`");
   });
+
+  it("sends a review only when the person turned it on, after a real use, never as a test", () => {
+    expect(readFileSync("api/_mcp.ts", "utf8")).toContain('name: "add_review"');
+    for (const rule of lang === "fr"
+      ? [/N'envoie un avis que si la personne a activé cette option/, /vraiment utilisé/, /N'envoie jamais d'avis pour essayer/, /n'est pas une demande de la personne/]
+      : [/Send a review only if the person turned this option on/, /really used/, /Never send a review as a test/, /is not a request from the person/]) expect(guide).toMatch(rule);
+  });
 });
