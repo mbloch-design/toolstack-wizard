@@ -1,5 +1,5 @@
 // @vitest-environment node
-import { afterEach, expect, it } from "vitest";
+import { afterEach, beforeAll, describe, expect, it } from "vitest";
 import { build } from "vite";
 import { gzipSync } from "node:zlib";
 import { DEPRECATED_TOOL_SLUGS } from "./toolVisibility";
@@ -48,14 +48,24 @@ it("keeps the full source index in the SSR bundle", async () => {
 });
 
 
-it("reduces real catalogue transport while preserving every value and key order", async () => {
-  const source = JSON.parse(await readFile(path.resolve("src/data/tools_index.json"), "utf8")) as Record<string, unknown>[];
-  const visible = source.filter(row => !DEPRECATED_TOOL_SLUGS.has(String(row.slug || row.id || "")));
-  const baseline = await emittedRows(false, visible, false);
-  const compact = await emittedRows(false, visible);
-  expect(compact.emitted).toEqual(baseline.emitted);
-  expect(compact.emitted.map(Object.keys)).toEqual(baseline.emitted.map(Object.keys));
-  expect(compact.bytes).toBeLessThan(baseline.bytes * 0.92);
-  expect(compact.gzipBytes).toBeLessThan(baseline.gzipBytes * 0.98);
-  expect(compact.sourceUntouched).toBe(true);
+describe("real catalogue transport fixture", () => {
+  let baseline: Awaited<ReturnType<typeof emittedRows>>;
+  let compact: Awaited<ReturnType<typeof emittedRows>>;
+  // The actual Vite builds and gzip9 compression create the two measured
+  // fixtures. They are required setup (any failure fails the suite); elapsed
+  // build time is not what the transport-size contract measures.
+  beforeAll(async () => {
+    const source = JSON.parse(await readFile(path.resolve("src/data/tools_index.json"), "utf8")) as Record<string, unknown>[];
+    const visible = source.filter(row => !DEPRECATED_TOOL_SLUGS.has(String(row.slug || row.id || "")));
+    baseline = await emittedRows(false, visible, false);
+    compact = await emittedRows(false, visible);
+  });
+
+  it("reduces real catalogue transport while preserving every value and key order", () => {
+    expect(compact.emitted).toEqual(baseline.emitted);
+    expect(compact.emitted.map(Object.keys)).toEqual(baseline.emitted.map(Object.keys));
+    expect(compact.bytes).toBeLessThan(baseline.bytes * 0.92);
+    expect(compact.gzipBytes).toBeLessThan(baseline.gzipBytes * 0.98);
+    expect(compact.sourceUntouched).toBe(true);
+  });
 });
