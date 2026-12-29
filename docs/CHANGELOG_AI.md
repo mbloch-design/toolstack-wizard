@@ -1,3 +1,8 @@
+## 2026-12-29 · Ma stack · Copier ma stack pour mon assistant IA (branche `claude/copier-ma-stack`)
+
+- Sous « Mes outils », un bouton copie la stack en texte, en français ou en anglais : outils par coût, montants saisis distingués des prix du catalogue, usage, métier, doublons à revoir, liens vers les fiches. Sans compte ni service ; le tarif journalier et le prénom ne sont pas copiés, et la page le dit avant le clic.
+- `src/lib/stackExport.ts` (texte) et `src/test/ma-stack/stackExport.test.ts`. Mesure : `stack_copy_for_assistant`, avec le nombre d'outils seulement. Contrôle dans le navigateur à faire.
+
 ## 2026-12-28 · Confiance · Ne rien afficher qu'on ne puisse prouver (branche `claude/project-thread-pb6o88`, local)
 
 - Demande de Michael : gagner en notoriété et en sérieux face à Toolfolio, son concurrent principal.
