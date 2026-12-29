@@ -43,6 +43,10 @@ export function appCategoryFor(tool: any): string {
 }
 
 export function operatingSystemFor(tool: any): string | undefined {
+  const documented = Array.isArray(tool?.operatingSystems)
+    ? tool.operatingSystems.filter((os: unknown): os is string => typeof os === "string" && !!os.trim())
+    : [];
+  if (documented.length) return documented.join(", ");
   const host = String(tool?.host_app || "").toLowerCase();
   if (host === "macos") return "macOS";
   if (host) return undefined;

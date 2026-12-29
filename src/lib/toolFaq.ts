@@ -25,7 +25,7 @@ export function buildToolFaqs(
   alternatives: Tool[]
 ): ToolFaqEntry[] {
   const isFr = lang !== "en";
-  const freeAlts = alternatives.filter((a) => a.defaultMonthlyPrice === 0).slice(0, 3);
+  const freeAlts = alternatives.filter((a) => a.defaultMonthlyPrice === 0 && hasConfirmedFreeTier(a)).slice(0, 3);
   const topAlts = alternatives.slice(0, 5).map((a) => a.name).join(", ");
   const planLabel = localizePlanName(tool.pricing_v5?.compare_plan_name, lang);
   const plan = planLabel

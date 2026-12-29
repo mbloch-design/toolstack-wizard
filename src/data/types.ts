@@ -310,6 +310,8 @@ export interface Tool {
   tool_type: ToolType;
   substitutable: boolean;
   host_app?: string | null;
+  /** Explicit vendor-documented platforms; absent uses the legacy schema fallback. */
+  operatingSystems?: string[];
   bundle_parent?: string | null;
   verticals: string[];
   functional_needs: string[];

@@ -1,0 +1,348 @@
+{
+  "id": "videoscribe",
+  "slug": "videoscribe",
+  "name": "VideoScribe",
+  "websiteUrl": "https://www.videoscribe.co/",
+  "affiliateLink": "",
+  "category": "creation",
+  "tool_type": "satellite",
+  "substitutable": true,
+  "substitution_cluster_v2": "content-creation",
+  "covers": [
+    "creation-contenu-video",
+    "montage-video",
+    "presentations"
+  ],
+  "functional_needs": [
+    "creation-contenu-video",
+    "montage-video",
+    "presentations"
+  ],
+  "alternatives": [
+    "canva",
+    "adobe-after-effects",
+    "flexclip"
+  ],
+  "soloRelevance": "high",
+  "teamRelevance": "medium",
+  "description": "Expliquer un concept en vidéo dessinée, avec illustrations et narration.",
+  "tagline": {
+    "fr": "Expliquer un concept en vidéo dessinée, avec illustrations et narration.",
+    "en": "Explain a concept with illustrated, drawing-style video and narration."
+  },
+  "toolTrimRating": {
+    "valeurAjoutee": 4,
+    "simplicite": 3,
+    "utilisation": 3,
+    "puissance": 3,
+    "reversibilite": 2,
+    "evidence": {
+      "valeurAjoutee": "Animation dessinée, narration et ressources intégrées ; prix dépend des droits client. Source : https://www.videoscribe.co/pricing/ et https://help.videoscribe.co/knowledge/make-money-from-scribe-videos",
+      "simplicite": "Bibliothèque et animation préconfigurée documentées ; temps de production non testé. Source : https://www.videoscribe.co/pricing/",
+      "utilisation": "Import et export vidéo documentés ; production réelle non testée. Source : https://help.videoscribe.co/knowledge/finding-images-in-our-library et https://help.videoscribe.co/knowledge/publish-and-share-projects",
+      "puissance": "Caméra, visuels, voix et quotas de durée ; plafond 20 minutes. Source : https://www.videoscribe.co/pricing/",
+      "reversibilite": "Export MP4 et GIF, mais pas de partage autonome de projet éditable dans la version actuelle. Source : https://help.videoscribe.co/knowledge/publish-and-share-projects et https://help.videoscribe.co/knowledge/switching-from-videoscribe-legacy-guide"
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "Drawing animation, narration and assets combined; client rights determine pricing. Source: https://www.videoscribe.co/pricing/ and https://help.videoscribe.co/knowledge/make-money-from-scribe-videos",
+      "simplicite": "Library and preset animation documented; production time not tested. Source: https://www.videoscribe.co/pricing/",
+      "utilisation": "Image import and video export documented; real production not tested. Source: https://help.videoscribe.co/knowledge/finding-images-in-our-library and https://help.videoscribe.co/knowledge/publish-and-share-projects",
+      "puissance": "Camera, visuals, narration and runtime limits; twenty-minute ceiling. Source: https://www.videoscribe.co/pricing/",
+      "reversibilite": "MP4 and GIF export, but no self-service editable-project sharing in the current version. Source: https://help.videoscribe.co/knowledge/publish-and-share-projects and https://help.videoscribe.co/knowledge/switching-from-videoscribe-legacy-guide"
+    },
+    "notedOn": "2026-12-29",
+    "lastActivityVerifiedOn": null
+  },
+  "lifecycle": {
+    "status": "active",
+    "checkedOn": "2026-12-29",
+    "note": null
+  },
+  "research": {
+    "researchedOn": "2026-12-29",
+    "sources": 7
+  },
+  "shortDescription": "Expliquer un concept en vidéo dessinée, avec illustrations et narration.",
+  "longDescription": "VideoScribe sert à fabriquer des vidéos d'explication où les dessins, textes et schémas apparaissent progressivement. Il permet de choisir des illustrations, d'importer ses images, de régler les mouvements de caméra et d'ajouter la narration. L'application existe sur navigateur, Windows et Mac ; sur petit écran mobile, l'éditeur indique que seules prévisualisation et téléchargement sont proposés. Ce n'est pas un substitut à un logiciel de montage généraliste : son intérêt est de transformer un sujet abstrait en séquence illustrée sans animer chaque tracé à la main.\n\nPour une équipe qui produit des modules de formation, Lite suffit si les vidéos restent inférieures ou égales à cinq minutes, avec cinq téléchargements par mois et sans illustration premium nécessaire. Core monte à dix minutes et trente téléchargements, supprime le filigrane des contenus premium et permet de partager un lien de prévisualisation. Max atteint vingt minutes, retire la limite mensuelle de téléchargements et apporte les droits de revente.\n\nCes droits changent le choix du forfait : si tu factures une vidéo à un client, Max est nécessaire même pour un seul clip. Si tu produis uniquement les vidéos de ton entreprise, Lite ou Core peuvent convenir. L'essai de sept jours permet de tester un véritable script, mais ses trois téléchargements sont limités et les vidéos portent un filigrane. Évaluation documentaire, sans test de production.",
+  "pricing": {
+    "free": "Essai 7 jours sans carte ; 3 téléchargements, durée maximale 5 min, filigrane. Pas de plan gratuit permanent.",
+    "paid": "Tarifs annuels USD affichés par licence : Lite 150 $/an (12,50 $/mois équivalent), Core 255 $/an (21,25 $/mois), Max 320 $/an (26,67 $/mois arrondi). Facturation annuelle ; prix mensuels sans engagement non vérifiés."
+  },
+  "pros": [
+    "Animation dessinée et mouvements de caméra avec narration.",
+    "Import de JPEG, PNG, SVG et GIF documenté.",
+    "Export MP4 Full HD et projets sans plafond dans les abonnements.",
+    "Prévisualisation par lien avec Core/Max."
+  ],
+  "cons": [
+    "Max nécessaire pour facturer des productions à des tiers.",
+    "Lite limité à cinq téléchargements de cinq minutes par mois et filigrane si image premium.",
+    "Vidéos limitées à vingt minutes même avec Max ; générations IA soumises à des quotas.",
+    "Dans la version actuelle, pas de partage autonome du projet éditable avec un autre utilisateur ; ne promets pas un fichier source modifiable par le client."
+  ],
+  "useCases": [
+    "Expliquer les étapes d'un processus de service dans un tutoriel illustré.",
+    "Créer une vidéo pédagogique à partir d'un script de formation.",
+    "Livrer une vidéo dessinée à un client avec le forfait Max."
+  ],
+  "relevantFor": [
+    "Formateurs",
+    "Créateurs de contenus pédagogiques",
+    "Indépendants et agences de communication"
+  ],
+  "verdict": {
+    "keepIf": [
+      "Tu veux un format d'explication par dessin plutôt qu'un montage de rushes.",
+      "Tu comptes le nombre de téléchargements, la durée et les droits nécessaires."
+    ],
+    "avoidIf": [
+      "Tu veux créer des films à partir de rushes ou faire du compositing complexe.",
+      "Tu factures des vidéos aux clients et ton budget ne couvre pas Max."
+    ],
+    "threshold": "Pour une vidéo vendue à un client, choisis Max. Pour une communication interne, essaie Lite ou Core selon la longueur et le nombre d'exports.",
+    "billingTraps": [
+      {
+        "title": "Puis-je vendre une vidéo faite avec Lite ou Core ?",
+        "text": "Non selon l'éditeur. Tous les abonnements autorisent la promotion de sa propre activité, mais Max seul inclut les droits de revente à des clients. Max coûte 320 $US/an par licence au tarif affiché."
+      },
+      {
+        "title": "Cinq téléchargements, est-ce cinq projets ?",
+        "text": "Non. Les projets sont sans limite annoncée ; Lite limite les téléchargements de vidéos à cinq par mois et cinq minutes par vidéo. Si tu dois exporter plusieurs versions, utilise les liens de prévisualisation avec Core ou Max pour les retours."
+      }
+    ]
+  },
+  "shortDescriptionEn": "Explain a concept with illustrated, drawing-style video and narration.",
+  "longDescriptionEn": "VideoScribe creates explainer videos in which drawings, text and diagrams appear progressively. You can choose illustrations, import images, control camera movement and add narration. The app runs in a browser and on Windows or Mac; small mobile screens are limited to previews and downloads. It is not a general-purpose video editor: its appeal is building an illustrated sequence without animating every stroke manually.\n\nFor a team making short training clips, Lite may suffice for videos no longer than five minutes, with five downloads each month and no need for premium images. Core supports ten-minute videos and thirty downloads, removes premium-image watermarks and adds preview links. Max extends the limit to twenty minutes, removes the monthly download cap and includes reseller rights.\n\nThose rights determine the plan when you invoice a client, even for one video: Max is required. If you only create videos for your own business, Lite or Core may cover your workflow. The seven-day trial lets you try a genuine script but limits downloads to three and watermarks the resulting videos. This is a documentation-based assessment, not a production test.",
+  "pricingEn": {
+    "free": "Seven-day trial without a card; three downloads, five-minute maximum duration and watermark. No permanent free plan.",
+    "paid": "Displayed annual USD price per license: Lite $150/year ($12.50/month equivalent), Core $255/year ($21.25/month), Max $320/year (rounded $26.67/month). Annual billing; flexible monthly prices not verified."
+  },
+  "prosEn": [
+    "Drawing-style animation and camera movement with narration.",
+    "JPEG, PNG, SVG and GIF import documented.",
+    "Full HD MP4 output and unlimited project count on paid plans.",
+    "Shareable previews with Core and Max."
+  ],
+  "consEn": [
+    "Max required for paid client work.",
+    "Lite: five monthly downloads, five-minute videos and premium-image watermarks.",
+    "Even Max caps video duration at twenty minutes; AI generation has quotas.",
+    "The current version does not offer self-service sharing of editable project files with another user; do not promise an editable client deliverable."
+  ],
+  "useCasesEn": [
+    "Explain the steps of a service process in an illustrated tutorial.",
+    "Make a training video from a short script.",
+    "Deliver a whiteboard-style client video with a Max subscription."
+  ],
+  "relevantForEn": [
+    "Training teams",
+    "Educational content creators",
+    "Independent creators and agencies"
+  ],
+  "verdictEn": {
+    "keepIf": [
+      "You need illustrated explanations rather than footage editing.",
+      "You know your download count, runtime and licensing needs."
+    ],
+    "avoidIf": [
+      "You primarily edit recorded footage or need complex compositing.",
+      "You sell videos to clients but cannot budget for Max."
+    ],
+    "threshold": "Choose Max for commissioned videos; for in-house communication, consider Lite or Core based on runtime and exports.",
+    "billingTraps": [
+      {
+        "title": "Can I sell videos under Lite or Core?",
+        "text": "Not under VideoScribe's published terms. All paid plans cover promoting your own business, but only Max includes reseller rights for paid third-party videos. Its listed annual price is $320 per license."
+      },
+      {
+        "title": "Do five downloads mean five projects?",
+        "text": "No. Project count is unlimited on paid plans; Lite caps video downloads at five a month and video length at five minutes. For multiple rounds of edits, use preview links for feedback with Core or Max."
+      }
+    ]
+  },
+  "seo": {
+    "metaDescriptionFr": "Expliquer un concept en vidéo dessinée, avec illustrations et narration.",
+    "presentationTitleFr": "VideoScribe : animation dessinée et vidéo explicative",
+    "presentationMetaDescriptionFr": "Vidéo explicative dessinée sur ordinateur ou navigateur. Tarifs de référence en équivalent mensuel facturé à l'année ; Max pour les prestations clients.",
+    "prixTitleFr": "Prix VideoScribe : Lite, Core ou Max ?",
+    "prixMetaDescriptionFr": "Compare le nombre d'exports, la durée des vidéos et les droits de revente inclus dans Max.",
+    "altTitleFr": "Alternatives à VideoScribe",
+    "altMetaDescriptionFr": "Canva, After Effects et FlexClip : autres façons de produire une explication animée, selon le style.",
+    "avisTitleFr": "Avis VideoScribe : vidéo dessinée",
+    "avisMetaDescriptionFr": "VideoScribe, {rating} : animation dessinée, durée, téléchargements et droits de revente.",
+    "idealForFr": "Formateurs, Créateurs de contenus pédagogiques, Indépendants et agences de communication",
+    "metaDescriptionEn": "Explain a concept with illustrated, drawing-style video and narration.",
+    "presentationTitleEn": "VideoScribe: whiteboard animation and explainer videos",
+    "presentationMetaDescriptionEn": "Drawing-style explainers for desktop and web. Reference price is a monthly equivalent billed annually; Max is required for client work.",
+    "prixTitleEn": "VideoScribe pricing: Lite, Core or Max?",
+    "prixMetaDescriptionEn": "Compare download allowances, video lengths and Max reseller rights.",
+    "altTitleEn": "VideoScribe alternatives",
+    "altMetaDescriptionEn": "Canva, After Effects and FlexClip offer different approaches to animated explainers.",
+    "avisTitleEn": "VideoScribe review: illustrated explainers",
+    "avisMetaDescriptionEn": "VideoScribe, {rating}: drawing-style animation, runtime, downloads and reseller rights.",
+    "idealForEn": "Training teams, Educational content creators, Independent creators and agencies"
+  },
+  "pricing_v5": {
+    "compare_price_monthly_eur": null,
+    "compare_plan_name": "Lite",
+    "compare_plan_kind": "annual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-29",
+    "official_source_url": "https://www.videoscribe.co/pricing/",
+    "source_domain": "www.videoscribe.co",
+    "location_sensitive": true,
+    "usage_sensitive": true,
+    "cautions": [
+      "Lite représente l'entrée payante, mais Max est obligatoire pour les vidéos facturées aux tiers ; prix annuel par licence."
+    ],
+    "plans": [
+      {
+        "planKey": "lite",
+        "displayName": "Lite",
+        "nativeAmount": 150,
+        "nativeCurrency": "USD",
+        "billingPeriod": "annual",
+        "billingCommitment": "annual_prepaid",
+        "summary": "5 exports/mois, 5 minutes. Par licence, facturation annuelle.",
+        "detailsSourceUrl": "https://www.videoscribe.co/pricing/",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": true,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      },
+      {
+        "planKey": "core",
+        "displayName": "Core",
+        "nativeAmount": 255,
+        "nativeCurrency": "USD",
+        "billingPeriod": "annual",
+        "billingCommitment": "annual_prepaid",
+        "summary": "30 exports/mois, 10 minutes, prévisualisation. Par licence, facturation annuelle.",
+        "detailsSourceUrl": "https://www.videoscribe.co/pricing/",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      },
+      {
+        "planKey": "max",
+        "displayName": "Max",
+        "nativeAmount": 320,
+        "nativeCurrency": "USD",
+        "billingPeriod": "annual",
+        "billingCommitment": "annual_prepaid",
+        "summary": "Exports sans plafond, 20 minutes, droits de revente. Par licence, facturation annuelle.",
+        "detailsSourceUrl": "https://www.videoscribe.co/pricing/",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      }
+    ]
+  },
+  "pricing_v5En": {
+    "compare_price_monthly_eur": null,
+    "compare_plan_name": "Lite",
+    "compare_plan_kind": "annual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-29",
+    "official_source_url": "https://www.videoscribe.co/pricing/",
+    "source_domain": "www.videoscribe.co",
+    "location_sensitive": true,
+    "usage_sensitive": true,
+    "cautions": [
+      "Lite is the entry price, but Max is required for paid third-party video work; annual per-license pricing."
+    ],
+    "plans": [
+      {
+        "planKey": "lite",
+        "displayName": "Lite",
+        "nativeAmount": 150,
+        "nativeCurrency": "USD",
+        "billingPeriod": "annual",
+        "billingCommitment": "annual_prepaid",
+        "summary": "5 downloads/month, 5 minutes. Per license, annual billing.",
+        "detailsSourceUrl": "https://www.videoscribe.co/pricing/",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": true,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      },
+      {
+        "planKey": "core",
+        "displayName": "Core",
+        "nativeAmount": 255,
+        "nativeCurrency": "USD",
+        "billingPeriod": "annual",
+        "billingCommitment": "annual_prepaid",
+        "summary": "30 downloads/month, 10 minutes, preview links. Per license, annual billing.",
+        "detailsSourceUrl": "https://www.videoscribe.co/pricing/",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      },
+      {
+        "planKey": "max",
+        "displayName": "Max",
+        "nativeAmount": 320,
+        "nativeCurrency": "USD",
+        "billingPeriod": "annual",
+        "billingCommitment": "annual_prepaid",
+        "summary": "Unlimited downloads, 20 minutes, reseller rights. Per license, annual billing.",
+        "detailsSourceUrl": "https://www.videoscribe.co/pricing/",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      }
+    ]
+  },
+  "verticals": [
+    "coach-formateur",
+    "createur-contenu"
+  ],
+  "prescription_quality": "question",
+  "prescription_context_questions": [
+    "publishing_frequency",
+    "distribution_requirement"
+  ],
+  "defaultMonthlyPrice": 0,
+  "operatingSystems": [
+    "Web",
+    "Windows",
+    "macOS"
+  ]
+}
