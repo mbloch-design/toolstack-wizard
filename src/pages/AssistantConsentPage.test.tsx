@@ -6,10 +6,11 @@ import ConnectedAssistants from "@/components/account/ConnectedAssistants";
 import { assistantDestination } from "@/lib/assistantAccess";
 
 const mocks = vi.hoisted(() => ({
-  flags: { STACK_ASSISTANT_ENABLED: true, ASSISTANT_REVIEWS_ENABLED: true }, fetch: vi.fn(), getSession: vi.fn(), account: {} as Record<string, unknown>, openAuth: vi.fn(), assign: vi.fn(),
+  flags: { STACK_ASSISTANT_ENABLED: true, ASSISTANT_REVIEWS_ENABLED: true }, fetch: vi.fn(), getSession: vi.fn(), account: {} as Record<string, unknown>, openAuth: vi.fn(), assign: vi.fn(), track: vi.fn(),
   oauth: { getAuthorizationDetails: vi.fn(), approveAuthorization: vi.fn(), denyAuthorization: vi.fn(), listGrants: vi.fn(), revokeGrant: vi.fn() },
 }));
 vi.mock("@/config/features", async (original) => ({ ...await original<object>(), get STACK_ASSISTANT_ENABLED() { return mocks.flags.STACK_ASSISTANT_ENABLED; }, get ASSISTANT_REVIEWS_ENABLED() { return mocks.flags.ASSISTANT_REVIEWS_ENABLED; } }));
+vi.mock("@/lib/analytics", async (original) => ({ ...await original<object>(), trackEvent: mocks.track }));
 vi.mock("@/hooks/useStackAccount", () => ({ useStackAccount: () => mocks.account }));
 vi.mock("@/components/account/AccountExperienceProvider", () => ({ useAccountExperience: () => ({ openAuth: mocks.openAuth }) }));
 vi.mock("@/integrations/supabase/client", () => ({ supabase: { auth: { oauth: mocks.oauth, getSession: mocks.getSession } } }));
@@ -67,6 +68,14 @@ describe("the page where a person lets an assistant into their account", () => {
     fireEvent.click(screen.getByRole("button", { name: "Autoriser" }));
     expect(await screen.findByRole("alert")).toBeTruthy();
     expect(mocks.oauth.approveAuthorization).not.toHaveBeenCalled();
+  });
+
+  it("counts the steps, never which assistant", async () => {
+    mocks.account = { ...mocks.account, user: { id: "A", email: "a@example.test", created_at: new Date().toISOString() } };
+    view();
+    fireEvent.click(await screen.findByRole("button", { name: "Autoriser" }));
+    await waitFor(() => expect(mocks.assign).toHaveBeenCalled());
+    expect(mocks.track.mock.calls).toEqual([["assistant_consent_view", { new_account: true }], ["assistant_stack_connected", { new_account: true, stack: true, reviews: false }]]);
   });
 
   it("does not offer to publish while reviews are closed", async () => {

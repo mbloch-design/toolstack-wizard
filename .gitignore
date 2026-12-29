@@ -85,3 +85,6 @@ skills-lock.json
 
 # Collecte brute des fiches soumises : copie du texte des sites, jamais versionnée.
 research/submissions/*/intake.json
+
+# Essai local de l'assistant : clés du projet de test et fichiers produits
+.essai-assistant/
