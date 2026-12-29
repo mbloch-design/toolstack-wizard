@@ -84536,60 +84536,59 @@
     "slug": "fredo6-bundle",
     "name": "Fredo6 Bundle",
     "categoryId": "design-tools",
-    "shortDescription": "Fredo6 Bundle regroupe plus de 40 extensions de modélisation gratuites pour SketchUp (FredoScale, Curviloft, etc.), avec quelques-unes vendues séparément.",
-    "shortDescriptionEn": "Fredo6 Bundle is a collection of over 40 free SketchUp modeling plugins (FredoScale, Curviloft and others), with a couple sold separately.",
+    "shortDescription": "Fredo6 Bundle 2022 est un pack payant de huit extensions SketchUp pour les courbes, extrusions, transformations et surfaces, avec licences perpétuelles.",
+    "shortDescriptionEn": "Fredo6 Bundle 2022 is a paid pack of eight perpetual SketchUp extension licenses for curves, extrusions, transformations and surfaces.",
     "pricing": {
-      "free": "Plan gratuit : La plupart des extensions Fredo6 (FredoScale, FredoCorner, FredoBend, Curviloft, etc.) sont gratuites ; seules quelques-unes (FredoPortrait, FredoSpline) sont payantes sous licence",
-      "paid": "Dès 0 $ (licence à vie), plan Free plugins."
+      "free": "Pas de plan gratuit permanent pour le bundle de huit licences. FredoScale, Curviloft et Joint Push Pull proposent un essai complet de 30 jours par extension.",
+      "paid": "50 $ en paiement unique pour huit licences perpétuelles. Tarif de 30 $ réservé aux membres Premium SketchUcation ; TVA UE éventuellement ajoutée."
     },
     "pricingEn": {
-      "free": "Free plan: Most Fredo6 plugins (FredoScale, FredoCorner, FredoBend, Curviloft, etc.) are free; only a few (FredoPortrait, FredoSpline) are marked licensed/paid",
-      "paid": "From $0 (lifetime license), Free plugins plan."
+      "free": "No permanent free plan for the eight-license bundle. FredoScale, Curviloft and Joint Push Pull each offer a 30-day full-feature trial.",
+      "paid": "USD 50 one-time for eight perpetual licenses. USD 30 for SketchUcation Premium members only; EU VAT may be added."
     },
     "defaultMonthlyPrice": 0,
-    "affiliateLink": "https://sketchucation.com/pluginstore?pauthor=fredo6",
-    "websiteUrl": "https://sketchucation.com/pluginstore?pauthor=fredo6",
+    "affiliateLink": "https://sketchucation.com/shop/bundles/fredo6-bundle-2022",
+    "websiteUrl": "https://sketchucation.com/shop/bundles/fredo6-bundle-2022",
     "logo": "",
     "category": "design-tools",
-    "description": "Suite de plugins SketchUp spécialisés dans la modélisation avancée. Le bundle Fredo6 regroupe des outils comme FredoCorner (coins arrondis), FredoScale (transformations), FredoBend (déformation de géométrie), et autres extensions pour optimiser les workflows de conception architecturale et paramétrique.\n\nFonctions clés : FredoCorner — arrondissement des coins et bords ; FredoScale — transformations géométriques (mise à l'échelle, effilement) ; FredoBend — déformation de géométrie confinée ; Curviloft — génération de surfaces à partir de contours ; Joint Push Pull — extrusion de faces avec plusieurs méthodes ; Compatibilité SketchUp 2017+.\n\nLe bundle Fredo6 s'impose pour les architects et modélisateurs SketchUp sérieux ; pour un usage occasionnel, les plugins gratuits suffisent.",
-    "longDescription": "Fredo6 Bundle n'est pas un produit unique mais un ensemble de plus de 40 extensions SketchUp spécialisées, distribuées individuellement sur SketchUcation : FredoScale pour redimensionner et courber, FredoCorner pour arrondir les angles, Curviloft pour créer des surfaces courbes par lissage, et d'autres pour la transformation géométrique et le tracé de courbes. Toutes nécessitent la bibliothèque partagée LibFredo6, sur SketchUp 2017 ou version ultérieure.\n\nLa plupart des extensions sont gratuites à télécharger ; seules FredoPortrait et FredoSpline demandent une licence payante séparée, dont le prix n'est pas publié sur la page de la boutique. Comme chaque extension s'installe et se met à jour séparément, il n'existe ni achat groupé unique ni changelog commun.",
-    "longDescriptionEn": "Fredo6 Bundle is not a single product but a set of more than 40 specialized SketchUp extensions distributed individually on SketchUcation: FredoScale for scaling and bending, FredoCorner for rounding edges, Curviloft for lofted curved surfaces, and others covering geometric transformation and curve drawing. All of them need the shared LibFredo6 library to run, on SketchUp 2017 or later.\n\nMost of the plugins are free to download; only FredoPortrait and FredoSpline require a separate paid license, with prices not published on the listing page. Because each extension is installed and updated on its own, there is no single bundle purchase or unified changelog.",
+    "description": "Le Fredo6 Bundle 2022 regroupe huit licences perpétuelles dans SketchUp : RoundCorner, Joint Push Pull Interactive, Curviloft, FredoScale, TopoShaper, Curvizard, VisuHole et Tools On Surface. Le catalogue complet du développeur Fredo6 comprend d'autres extensions gratuites et payantes : il ne faut pas le confondre avec ce pack. FredoCorner est distinct de RoundCorner. Les extensions nécessitent leur installation dans SketchUp ; FredoScale, Curviloft et Joint Push Pull demandent aussi LibFredo6 et les outils SketchUcation de licence. Les versions actuelles de ces trois extensions indiquent SketchUp 2017 ou plus récent sur Windows et macOS.\n\nLa boutique affiche 50 $ pour le pack, contre 120 $ pour les huit licences séparées et 30 $ pour les membres Premium. La TVA peut être ajoutée dans l'UE. FredoScale, Curviloft et Joint Push Pull coûtent chacun 15 $ séparément avec un essai complet de 30 jours. Télécharger une extension ne signifie donc pas la posséder gratuitement après l'essai. Pour un seul besoin, une licence individuelle est moins chère ; le pack devient financièrement pertinent dès quatre extensions à 15 $.",
+    "longDescription": "Le Fredo6 Bundle 2022 regroupe huit licences perpétuelles dans SketchUp : RoundCorner, Joint Push Pull Interactive, Curviloft, FredoScale, TopoShaper, Curvizard, VisuHole et Tools On Surface. Le catalogue complet du développeur Fredo6 comprend d'autres extensions gratuites et payantes : il ne faut pas le confondre avec ce pack. FredoCorner est distinct de RoundCorner. Les extensions nécessitent leur installation dans SketchUp ; FredoScale, Curviloft et Joint Push Pull demandent aussi LibFredo6 et les outils SketchUcation de licence. Les versions actuelles de ces trois extensions indiquent SketchUp 2017 ou plus récent sur Windows et macOS.\n\nLa boutique affiche 50 $ pour le pack, contre 120 $ pour les huit licences séparées et 30 $ pour les membres Premium. La TVA peut être ajoutée dans l'UE. FredoScale, Curviloft et Joint Push Pull coûtent chacun 15 $ séparément avec un essai complet de 30 jours. Télécharger une extension ne signifie donc pas la posséder gratuitement après l'essai. Pour un seul besoin, une licence individuelle est moins chère ; le pack devient financièrement pertinent dès quatre extensions à 15 $.",
+    "longDescriptionEn": "Fredo6 Bundle 2022 contains eight perpetual SketchUp licenses: RoundCorner, Joint Push Pull Interactive, Curviloft, FredoScale, TopoShaper, Curvizard, VisuHole and Tools On Surface. Fredo6's wider creator catalogue includes other free and paid extensions; it is not the same product as the bundle. FredoCorner is distinct from RoundCorner. Plugins must be installed inside SketchUp; FredoScale, Curviloft and Joint Push Pull also require LibFredo6 and the SketchUcation licensing tools. Current versions of those three plugins list SketchUp 2017 or later on Windows and macOS.\n\nThe store lists the bundle at $50, versus $120 for the eight licenses separately, or $30 for Premium members. VAT may be added for EU buyers. FredoScale, Curviloft and Joint Push Pull are each $15 individually with a 30-day full-feature trial. A downloadable extension is therefore not necessarily free to keep using after its trial. For one task, an individual license costs less; the pack becomes financially compelling at four $15 extensions.",
     "pricing_v5": {
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "source_domain": "sketchucation.com",
-      "official_source_url": "https://sketchucation.com/pluginstore?pauthor=fredo6",
+      "official_source_url": "https://sketchucation.com/shop/bundles/fredo6-bundle-2022",
       "verification_status": "official_explicit",
-      "compare_plan_kind": "account",
-      "compare_plan_name": "Free plugins",
+      "compare_plan_kind": "one_time",
+      "compare_plan_name": "Fredo6 Bundle 2022",
       "price_reliability": "high",
       "compare_price_monthly_eur": 0,
       "usage_sensitive": false,
       "cautions": [
-        "Le « bundle » n'est pas un achat unique : c'est une collection de plus de 40 extensions distribuées individuellement, la plupart gratuites, deux payantes, nécessitant la bibliothèque partagée LibFredo6."
-      ],
-      "cautionsEn": [
-        "The 'bundle' is not a single purchase: it is a collection of 40+ individually distributed plugins, most free, a couple paid, requiring the shared LibFredo6 library."
+        "Le catalogue complet Fredo6 n'est pas le pack 2022 de huit licences.",
+        "Prix public du pack 50 $, 30 $ réservé aux membres Premium SketchUcation ; TVA éventuellement ajoutée dans l'UE.",
+        "Les essais de 30 jours confirmés concernent FredoScale, Curviloft et Joint Push Pull, pas un plan gratuit permanent du bundle."
       ],
       "plans": [
         {
-          "planKey": "free-plugins",
-          "displayName": "Free plugins",
-          "summary": null,
+          "planKey": "bundle-2022",
+          "displayName": "Fredo6 Bundle 2022",
+          "summary": "Huit licences perpétuelles, paiement unique.",
           "featureHighlights": [
-            "La plupart des 40+ extensions du bundle (FredoScale, FredoCorner, Curviloft, etc.) sont gratuites à télécharger"
+            "RoundCorner, Joint Push Pull Interactive, Curviloft, FredoScale, TopoShaper, Curvizard, VisuHole, Tools On Surface"
           ],
-          "detailsSourceUrl": "https://sketchucation.com/pluginstore?pauthor=fredo6",
+          "detailsSourceUrl": "https://sketchucation.com/shop/bundles/fredo6-bundle-2022",
           "pricingUnit": "one_time",
-          "isFree": true,
+          "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 0,
+          "nativeAmount": 50,
           "nativeCurrency": "USD",
           "billingPeriod": null,
           "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": null,
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
@@ -84611,20 +84610,22 @@
     "substitutable": true,
     "verdict": {
       "keepIf": [
-        "Garde Fredo6 Bundle si tu modélises déjà dans SketchUp et que tu veux des outils gratuits et spécialisés pour le redimensionnement, les courbes ou les angles."
+        "Choisis ce pack si tu travailles régulièrement dans SketchUp et utilises plusieurs de ses huit extensions."
       ],
       "avoidIf": [
-        "Évite-le si tu veux un seul installeur et un seul changelog : chaque extension se gère séparément sur SketchUcation."
+        "Évite le pack si le Pousser/Tirer natif suffit ou si une seule extension résout ton besoin."
       ],
-      "threshold": "La plupart des extensions ne coûtent rien ; seules FredoPortrait et FredoSpline sont payantes, à un prix non publié, donc prévois un budget nul pour le socle et vérifie la page de la boutique avant d'acheter ces deux-là."
+      "threshold": "Compare le tarif du pack et les licences individuelles ; à partir de quatre extensions facturées au tarif individuel standard de 15 $, le pack à 50 $ coûte moins. Le tarif Premium dépend de ton adhésion existante."
     },
     "pros": [
-      "La plupart des 40+ extensions sont gratuites et couvrent un large éventail de besoins de modélisation (redimensionnement, angles, surfaces courbes).",
-      "Chaque extension est ciblée, donc on installe facilement seulement ce dont une tâche de modélisation a besoin."
+      "Huit outils spécialisés pour arrondir, extruder, transformer, créer des surfaces et traiter des terrains dans SketchUp.",
+      "Le pack coûte moins que quatre licences individuelles à 15 $ au tarif public.",
+      "Licences perpétuelles, sans abonnement obligatoire au pack."
     ],
     "cons": [
-      "Pas un produit unifié : chaque extension s'installe et se met à jour séparément, sans page d'achat groupée.",
-      "Demande d'installer d'abord la bibliothèque partagée LibFredo6, une étape de configuration supplémentaire avant que les extensions fonctionnent."
+      "Pack destiné à SketchUp desktop, pas une application autonome.",
+      "Installation des extensions et de la bibliothèque LibFredo6 ; outils de licence à configurer.",
+      "Le pack ne comprend pas toutes les extensions du développeur ; le tarif Premium est conditionnel."
     ],
     "articles": [],
     "alternatives": [
@@ -84633,44 +84634,46 @@
     ],
     "ogImageUrl": "/og-screenshots/fredo6-bundle.jpg",
     "seo": {
-      "idealForFr": "Utilisateurs de SketchUp (designers, architectes) qui veulent des extensions de modélisation gratuites et spécialisées pour le redimensionnement, les courbes et les angles.",
-      "idealForEn": "SketchUp users (designers, architects) who want free, specialized modeling extensions for scaling, curves and edges.",
-      "presentationTitleEn": "Fredo6 plugins: 40+ free SketchUp tools",
-      "presentationTitleFr": "Plugins Fredo6 : plus de 40 outils SketchUp gratuits",
-      "presentationMetaDescriptionEn": "Fredo6 is a collection of 40+ mostly free SketchUp modeling plugins, like FredoScale and Curviloft, for scaling, curves and edge work.",
-      "presentationMetaDescriptionFr": "Fredo6 est une collection de plus de 40 plugins SketchUp, presque tous gratuits, comme FredoScale et Curviloft, pour l'échelle, les courbes et les arêtes.",
-      "prixTitleEn": "Are Fredo6 plugins free? Mostly, yes",
-      "prixTitleFr": "Les plugins Fredo6 sont-ils gratuits ? Presque tous",
-      "prixMetaDescriptionEn": "Fredo6 pricing: most of the 40+ SketchUp plugins are free, a couple are sold separately, and all need the shared LibFredo6 library first.",
-      "prixMetaDescriptionFr": "Prix de Fredo6 : la plupart des 40 plugins SketchUp sont gratuits, quelques-uns payants, et tous exigent d'abord la bibliothèque LibFredo6.",
-      "altTitleEn": "Fredo6 alternatives: SketchUp Pro, 1001bit",
-      "altTitleFr": "Alternatives à Fredo6 : SketchUp Pro, 1001bit",
-      "altMetaDescriptionEn": "Want one installer instead of 40 separate plugins? SketchUp Pro's built-in tools and 1001bit Tools compared with the Fredo6 collection.",
-      "altMetaDescriptionFr": "Envie d'un seul installateur plutôt que 40 plugins séparés ? Les outils intégrés de SketchUp Pro et 1001bit Tools comparés à Fredo6.",
-      "avisTitleEn": "Fredo6 review: free power-ups for SketchUp",
-      "avisTitleFr": "Avis Fredo6 : des renforts gratuits pour SketchUp",
-      "avisMetaDescriptionEn": "Fredo6 review, rated {rating}: free, focused SketchUp tools for scaling and curves; each plugin installs and updates on its own.",
-      "avisMetaDescriptionFr": "Avis Fredo6, noté {rating} : des outils SketchUp gratuits et ciblés pour l'échelle et les courbes ; chaque plugin s'installe et se met à jour à part."
+      "idealForFr": "Utilisateurs réguliers de SketchUp qui ont besoin de plusieurs extensions de modélisation spécialisées.",
+      "idealForEn": "Regular SketchUp users who need several focused modeling extensions.",
+      "presentationTitleEn": "Fredo6 Bundle for SketchUp: plugins, licenses & pricing",
+      "presentationTitleFr": "Fredo6 Bundle pour SketchUp : extensions, licences et prix",
+      "presentationMetaDescriptionEn": "Compare the eight perpetual SketchUp licenses in Fredo6 Bundle 2022. See what is included, the public price, trial options and when individual plugins make more sense.",
+      "presentationMetaDescriptionFr": "Découvrez les huit licences SketchUp du Fredo6 Bundle 2022, le prix public, les possibilités d'essai et quand préférer une extension seule.",
+      "prixTitleEn": "Fredo6 Bundle pricing: eight perpetual licenses",
+      "prixTitleFr": "Prix de Fredo6 Bundle : huit licences perpétuelles",
+      "prixMetaDescriptionEn": "The Fredo6 Bundle is a USD 50 one-time purchase for eight SketchUp plugins. Learn how individual trials and the conditional Premium discount work.",
+      "prixMetaDescriptionFr": "Le Fredo6 Bundle coûte 50 $ en paiement unique pour huit extensions SketchUp. Distinction entre prix public, essais individuels et remise Premium.",
+      "altTitleEn": "Fredo6 Bundle alternatives for SketchUp",
+      "altTitleFr": "Alternatives au Fredo6 Bundle pour SketchUp",
+      "altMetaDescriptionEn": "Compare native SketchUp tools and other modeling extensions before buying the eight-license Fredo6 Bundle. Choose by actual need.",
+      "altMetaDescriptionFr": "Comparez les outils natifs de SketchUp et les autres extensions de modélisation avant d'acheter les huit licences Fredo6.",
+      "avisTitleEn": "Fredo6 Bundle review: when the eight licenses pay off",
+      "avisTitleFr": "Avis Fredo6 Bundle : quand les huit licences sont utiles",
+      "avisMetaDescriptionEn": "ToolTrim verdict {rating}: a paid collection for recurring SketchUp modeling needs. Compare the bundle against buying only the plugins you use.",
+      "avisMetaDescriptionFr": "Verdict ToolTrim {rating} : un pack payant pour les besoins récurrents dans SketchUp. Comparez le pack aux seules extensions utiles."
     },
     "freeAlternative": null,
     "soloRelevance": "high",
     "teamRelevance": "low",
     "verdictEn": {
       "keepIf": [
-        "Keep it if you already model in SketchUp and want free, specialized tools for scaling, curves or edge work."
+        "Choose the pack if you work regularly in SketchUp and use several of these eight extensions."
       ],
       "avoidIf": [
-        "Avoid it if you want one installer and one changelog: each plugin is managed separately on SketchUcation."
+        "Skip the pack if native Push/Pull or just one extension meets your needs."
       ],
-      "threshold": "Most plugins cost nothing; only FredoPortrait and FredoSpline are paid, with prices not published, so budget zero for the core bundle and check the listing page before buying either of those two."
+      "threshold": "Compare the bundle with individual licenses: at four extensions priced individually at $15 each, the $50 bundle is cheaper. Premium pricing depends on your existing membership."
     },
     "prosEn": [
-      "Most of the 40+ plugins are free, covering a wide range of modeling needs (scaling, corners, curved surfaces).",
-      "Each plugin is narrowly focused, so it is easy to install only what a specific modeling task needs."
+      "Eight focused tools for rounding, extrusion, transformation, surfaces and terrain in SketchUp.",
+      "The bundle costs less than four individual $15 licenses at list price.",
+      "Perpetual licenses, with no mandatory bundle subscription."
     ],
     "consEn": [
-      "Not a unified product: each plugin installs and updates separately, with no single bundle purchase page.",
-      "Requires installing the shared LibFredo6 library first, an extra setup step before any plugin works."
+      "For desktop SketchUp, not a standalone application.",
+      "Requires plugin installation and LibFredo6; licensing tools need setup.",
+      "Does not include every plugin by this developer; Premium pricing is conditional."
     ],
     "useCases": [
       "Édition de formes : un utilisateur de SketchUp installe FredoScale pour redimensionner, étirer ou courber une partie du modèle sans le reconstruire.",
@@ -84700,41 +84703,43 @@
     "lifecycle": {
       "status": "active",
       "note": null,
-      "checkedOn": "2026-09-25"
+      "checkedOn": "2026-12-29"
     },
     "pricing_v5En": {
-      "compare_price_monthly_eur": 0,
-      "compare_plan_name": "Free plugins",
-      "compare_plan_kind": "account",
-      "price_reliability": "high",
-      "verification_status": "official_explicit",
-      "verified_on": "2026-09-25",
-      "official_source_url": "https://sketchucation.com/pluginstore?pauthor=fredo6",
+      "verified_on": "2026-12-29",
       "source_domain": "sketchucation.com",
+      "official_source_url": "https://sketchucation.com/shop/bundles/fredo6-bundle-2022",
+      "verification_status": "official_explicit",
+      "compare_plan_kind": "one_time",
+      "compare_plan_name": "Fredo6 Bundle 2022",
+      "price_reliability": "high",
+      "compare_price_monthly_eur": 0,
       "usage_sensitive": false,
       "cautions": [
-        "The 'bundle' is not a single purchase: it is a collection of 40+ individually distributed plugins, most free, a couple paid, requiring the shared LibFredo6 library."
+        "The wider Fredo6 catalogue is distinct from the 2022 pack of eight licenses.",
+        "Public bundle price USD 50; USD 30 is reserved for SketchUcation Premium members; VAT may be added for EU buyers.",
+        "Confirmed 30-day trials apply to FredoScale, Curviloft and Joint Push Pull individually, not a permanent free bundle plan."
       ],
       "plans": [
         {
-          "planKey": "free-plugins",
-          "displayName": "Free plugins",
-          "summary": null,
+          "planKey": "bundle-2022",
+          "displayName": "Fredo6 Bundle 2022",
+          "summary": "Eight perpetual licenses, one-time purchase.",
           "featureHighlights": [
-            "Most of the 40+ plugins in the bundle (FredoScale, FredoCorner, Curviloft, etc.) are free to download"
+            "RoundCorner, Joint Push Pull Interactive, Curviloft, FredoScale, TopoShaper, Curvizard, VisuHole, Tools On Surface"
           ],
-          "detailsSourceUrl": "https://sketchucation.com/pluginstore?pauthor=fredo6",
+          "detailsSourceUrl": "https://sketchucation.com/shop/bundles/fredo6-bundle-2022",
           "pricingUnit": "one_time",
-          "isFree": true,
+          "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 0,
+          "nativeAmount": 50,
           "nativeCurrency": "USD",
           "billingPeriod": null,
           "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": null,
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
@@ -84745,21 +84750,21 @@
       "puissance": 3,
       "reversibilite": 3,
       "evidence": {
-        "valeurAjoutee": "La plupart des 40+ extensions sont gratuites et comblent des manques réels de modélisation dans SketchUp, sans coût autre que le temps d'installation.",
-        "simplicite": "Chacune des 40+ extensions s'installe séparément et demande d'abord la bibliothèque partagée LibFredo6, ce qui ajoute des étapes avant un premier résultat.",
-        "utilisation": "Chaque extension remplit sa fonction précise, mais trouver et mettre à jour la bonne parmi plus de 40 téléchargements séparés n'est pas sans friction.",
+        "valeurAjoutee": "Les huit extensions couvrent des tâches de modélisation distinctes et coûtent 50 $ en pack contre 120 $ séparément au prix public. Le gain dépend du nombre réellement utile.",
+        "simplicite": "Les extensions s'installent séparément avec la bibliothèque LibFredo6 et les outils de licence requis pour plusieurs d'entre elles.",
+        "utilisation": "Les extensions répondent à des besoins précis ; le choix et la prise en main de chaque outil demandent du temps.",
         "puissance": "Chaque extension est ciblée sur une tâche précise plutôt que de former à elle seule une plateforme de modélisation complète.",
         "reversibilite": "Note neutre : la portabilité des données n'est pas un concept pertinent pour un pack d'extensions et ne figure pas dans les sources relevées."
       },
       "evidenceEn": {
-        "valeurAjoutee": "Most of the 40+ plugins are free and cover real modeling gaps in SketchUp, at no cost beyond the time to install them.",
-        "simplicite": "Each of the 40+ plugins installs separately and requires the shared LibFredo6 library first, adding setup steps before a first result.",
-        "utilisation": "Individual plugins perform their specific function, but finding and updating the right one across 40+ separate downloads is not frictionless.",
+        "valeurAjoutee": "The eight plugins cover distinct modeling tasks and cost $50 in the bundle versus $120 separately at list price. Value depends on how many are useful.",
+        "simplicite": "Plugins install individually with LibFredo6 and licensing tools required by several of them.",
+        "utilisation": "Each plugin addresses a specific task; choosing and learning individual tools takes time.",
         "puissance": "Each plugin is narrowly specialized rather than a comprehensive modeling platform on its own.",
         "reversibilite": "Neutral score: data portability is not a relevant concept for a plugin bundle and is not covered by the collected sources."
       },
       "lastActivityVerifiedOn": null,
-      "notedOn": "2026-09-25"
+      "notedOn": "2026-12-29"
     },
     "tagline": {
       "fr": "Extensions SketchUp",
@@ -84767,8 +84772,8 @@
     },
     "research": {
       "dossier": "research/dossiers/fredo6-bundle.json",
-      "researchedOn": "2026-09-25",
-      "sources": 1
+      "researchedOn": "2026-12-29",
+      "sources": 5
     }
   },
   {
@@ -112028,23 +112033,52 @@
     "shortDescription": "Extension payante pour SketchUp desktop qui extrude plusieurs faces avec des modes d'épaississement, tapering, moulage, découpe et trous. Elle dépend de LibFredo6 et de SketchUcation Tools.",
     "shortDescriptionEn": "Paid SketchUp desktop extension for extruding multiple faces through thickening, tapering, molding, trimming, and hole modes. It requires LibFredo6 and SketchUcation Tools.",
     "pricing": {
-      "free": "Essai complet de 30 jours dès la première utilisation, puis licence requise.",
-      "paid": "Licence perpétuelle, 3 postes: Montant affiché dans le panier officiel ; Fredo6Bundle2022, 8 extensions: Montant affiché dans le panier officiel"
+      "free": "Pas de plan gratuit permanent ; essai complet de 30 jours dès la première utilisation.",
+      "paid": "15 $ en licence perpétuelle pour 3 postes. L'extension fait aussi partie du Fredo6 Bundle 2022 à 50 $."
     },
     "defaultMonthlyPrice": 0,
-    "affiliateLink": "https://sketchucation.com/pluginstore",
-    "websiteUrl": "https://sketchucation.com/pluginstore",
+    "affiliateLink": "https://sketchucation.com/extensions/JointPushPull",
+    "websiteUrl": "https://sketchucation.com/extensions/JointPushPull",
     "logo": "",
     "category": "design-tools",
-    "description": "Extension payante pour SketchUp desktop qui extrude plusieurs faces avec des modes d'épaississement, tapering, moulage, découpe et trous. Elle dépend de LibFredo6 et de SketchUcation Tools.\n\nFonctions clés : Extrusion de faces bidirectionnelle ; Plusieurs modes d'extrusion (joints, arêtes, etc.) ; Contrôle fin de la direction et des angles ; Manipulation interactive directement dans le viewport ; Bien plus performant que l'outil Push/Pull natif ; Compatibilité SketchUp 2017+ ; Open source.\n\nAjoutez Joint Push Pull à SketchUp si vos extrusions multi-faces et épaississements dépassent régulièrement l'outil natif.",
-    "longDescription": "Extension payante pour SketchUp desktop qui extrude plusieurs faces avec des modes d'épaississement, tapering, moulage, découpe et trous. Elle dépend de LibFredo6 et de SketchUcation Tools.\n\nFonctions clés : Extrusion de faces bidirectionnelle ; Plusieurs modes d'extrusion (joints, arêtes, etc.) ; Contrôle fin de la direction et des angles ; Manipulation interactive directement dans le viewport ; Bien plus performant que l'outil Push/Pull natif ; Compatibilité SketchUp 2017+ ; Open source.\n\nAjoutez Joint Push Pull à SketchUp si vos extrusions multi-faces et épaississements dépassent régulièrement l'outil natif.",
+    "description": "Extension payante pour SketchUp desktop qui extrude plusieurs faces avec des modes d'épaississement, tapering, moulage, découpe et trous. Elle dépend de LibFredo6 et de SketchUcation Tools.\n\nFonctions clés : Extrusion de faces bidirectionnelle ; Plusieurs modes d'extrusion (joints, arêtes, etc.) ; Contrôle fin de la direction et des angles ; Manipulation interactive directement dans le viewport ; Bien plus performant que l'outil Push/Pull natif ; Compatibilité SketchUp 2017+.\n\nAjoutez Joint Push Pull à SketchUp si vos extrusions multi-faces et épaississements dépassent régulièrement l'outil natif.",
+    "longDescription": "Extension payante pour SketchUp desktop qui extrude plusieurs faces avec des modes d'épaississement, tapering, moulage, découpe et trous. Elle dépend de LibFredo6 et de SketchUcation Tools.\n\nFonctions clés : Extrusion de faces bidirectionnelle ; Plusieurs modes d'extrusion (joints, arêtes, etc.) ; Contrôle fin de la direction et des angles ; Manipulation interactive directement dans le viewport ; Bien plus performant que l'outil Push/Pull natif ; Compatibilité SketchUp 2017+.\n\nAjoutez Joint Push Pull à SketchUp si vos extrusions multi-faces et épaississements dépassent régulièrement l'outil natif.",
     "longDescriptionEn": "Paid SketchUp desktop extension for extruding multiple faces through thickening, tapering, molding, trimming, and hole modes. It requires LibFredo6 and SketchUcation Tools.\n\nKey strengths: Combines several extrusion methods in one consistent interface.; Much more powerful than native Push/Pull.; Intuitive and direct interface.; 1.44 million downloads (very popular).; Regularly updated..\n\nAdd Joint Push Pull to SketchUp when multi-face extrusions and thickening regularly exceed the native tool.",
     "pricing_v5": {
-      "verified_on": "2026-08-30",
+      "verified_on": "2026-12-29",
       "source_domain": "sketchucation.com",
-      "official_source_url": "https://sketchucation.com/plugin/715-joint",
+      "official_source_url": "https://sketchucation.com/extensions/JointPushPull",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 0
+      "compare_plan_kind": "one_time",
+      "compare_plan_name": "Joint Push Pull",
+      "price_reliability": "high",
+      "compare_price_monthly_eur": 0,
+      "usage_sensitive": false,
+      "cautions": [
+        "Essai 30 jours ; achat groupé possible dans Fredo6 Bundle 2022."
+      ],
+      "plans": [
+        {
+          "planKey": "perpetual",
+          "displayName": "Joint Push Pull",
+          "summary": "Licence perpétuelle pour 3 postes.",
+          "featureHighlights": [
+            "Extrusion multi-faces dans SketchUp"
+          ],
+          "detailsSourceUrl": "https://sketchucation.com/extensions/JointPushPull",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 15,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "taxInclusion": "unknown",
+          "observedMarket": null,
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        }
+      ]
     },
     "verticals": [
       "interior-design"
@@ -112085,14 +112119,14 @@
     "cons": [
       "Courbe d'apprentissage pour découvrir tous les modes.",
       "Nécessite SketchUp 2017+.",
-      "Le montant actuel n'est visible qu'au moment de l'achat."
+      "Licence payante après l'essai ; bibliothèque et outils SketchUcation requis."
     ],
     "articles": [],
     "alternatives": [],
     "ogImageUrl": "https://pluginrepo.sketchucation.com/image/JointPushPull/JointPushPull_Summary_of_Tools.png",
     "pricingEn": {
-      "free": "Essai complet de 30 jours dès la première utilisation, puis licence requise.",
-      "paid": "Licence perpétuelle, 3 postes: Montant affiché dans le panier officiel ; Fredo6Bundle2022, 8 extensions: Montant affiché dans le panier officiel"
+      "free": "No permanent free plan; full-feature trial for 30 days from first use.",
+      "paid": "USD 15 perpetual license for 3 seats. Also included in the USD 50 Fredo6 Bundle 2022."
     },
     "seo": {
       "presentationTitleEn": "Joint Push Pull: advanced extrusion in SketchUp",
@@ -112101,8 +112135,8 @@
       "presentationMetaDescriptionFr": "Joint Push Pull est une extension SketchUp de Fredo6 qui extrude plusieurs faces à la fois, en modes épaississement, dépouille, moulure, coupe et trou.",
       "prixTitleEn": "Joint Push Pull pricing: paid Fredo6 license",
       "prixTitleFr": "Prix de Joint Push Pull : licence Fredo6 payante",
-      "prixMetaDescriptionEn": "Joint Push Pull pricing: a paid license sold through SketchUcation, with LibFredo6 and SketchUcation Tools required, on SketchUp 2017 or later.",
-      "prixMetaDescriptionFr": "Prix de Joint Push Pull : une licence payante vendue via SketchUcation, avec LibFredo6 et SketchUcation Tools requis, sur SketchUp 2017 ou plus récent.",
+      "prixMetaDescriptionEn": "Joint Push Pull costs $15 for a perpetual three-seat license, with a 30-day trial. Requires SketchUp 2017+, LibFredo6 and SketchUcation Tools.",
+      "prixMetaDescriptionFr": "Joint Push Pull coûte 15 $ pour une licence perpétuelle de trois postes, avec essai de 30 jours. Nécessite SketchUp 2017+, LibFredo6 et les outils SketchUcation.",
       "altTitleEn": "Joint Push Pull alternatives for SketchUp",
       "altTitleFr": "Alternatives à Joint Push Pull pour SketchUp",
       "altMetaDescriptionEn": "Is SketchUp's native Push/Pull enough? What to compare in SketchUp modeling extensions, from Curviloft to FredoCorner, before Joint Push Pull.",
@@ -112138,7 +112172,7 @@
     "consEn": [
       "Learning curve to discover all modes.",
       "Requires SketchUp 2017+.",
-      "The current amount is only visible during purchase."
+      "Paid license after the trial; requires the shared library and SketchUcation tools."
     ],
     "useCases": [
       "Extruer des faces avec un contrôle fin.",
@@ -112169,7 +112203,43 @@
     "galleryImages": [
       "https://pluginrepo.sketchucation.com/image/JointPushPull/JPP_Toolbar2.png",
       "https://pluginrepo.sketchucation.com/image/JointPushPull/JointPushPull_Footprint.png"
-    ]
+    ],
+    "pricing_v5En": {
+      "verified_on": "2026-12-29",
+      "source_domain": "sketchucation.com",
+      "official_source_url": "https://sketchucation.com/extensions/JointPushPull",
+      "verification_status": "official_explicit",
+      "compare_plan_kind": "one_time",
+      "compare_plan_name": "Joint Push Pull",
+      "price_reliability": "high",
+      "compare_price_monthly_eur": 0,
+      "usage_sensitive": false,
+      "cautions": [
+        "30-day trial; also available via Fredo6 Bundle 2022."
+      ],
+      "plans": [
+        {
+          "planKey": "perpetual",
+          "displayName": "Joint Push Pull",
+          "summary": "Perpetual license for 3 seats.",
+          "featureHighlights": [
+            "Multi-face extrusion inside SketchUp"
+          ],
+          "detailsSourceUrl": "https://sketchucation.com/extensions/JointPushPull",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 15,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "taxInclusion": "unknown",
+          "observedMarket": null,
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        }
+      ]
+    }
   },
   {
     "id": "jotform",
