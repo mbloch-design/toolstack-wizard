@@ -22,6 +22,8 @@
     {"source": "/en/sign-in/callback", "headers": [{"key": "X-Robots-Tag", "value": "noindex, nofollow"}]},
     {"source": "/en/account/reset-password", "headers": [{"key": "X-Robots-Tag", "value": "noindex, nofollow"}]},
     {"source": "/en/account/settings", "headers": [{"key": "X-Robots-Tag", "value": "noindex, nofollow"}]},
+    {"source": "/mcp-catalogue.json", "headers": [{"key": "X-Robots-Tag", "value": "noindex"}]},
+    {"source": "/:lang(fr|en)/agents/connect.md", "headers": [{"key": "Content-Type", "value": "text/markdown; charset=utf-8"}, {"key": "Link", "value": "<https://tooltrim.com/:lang/agents/connect>; rel=\"canonical\""}]},
     {"source": "/:lang(fr|en)/tool/:slug([a-z0-9-]+)\\.md", "headers": [{"key": "Link", "value": "<https://tooltrim.com/:lang/tool/:slug>; rel=\"canonical\""}]},
     {
       "source": "/assets/(tool|stack)-catalog/(.*)",
@@ -390,6 +392,7 @@
     {"source": "/en/account/reset-password", "destination": "/client-only.html"},
     {"source": "/en/account/settings", "destination": "/client-only.html"},
     {"source": "/:lang(fr|en)/tool/:slug([a-z0-9-]+)\\.md", "destination": "/api/tool-md?lang=:lang&slug=:slug"},
+    {"source": "/api/mcp", "destination": "/api/tool-md?resource=mcp"},
     {"source": "/api/reviews", "destination": "/api/account-profile?resource=reviews"},
     {"source": "/:lang(fr|en)/:page(search|back-office)", "destination": "/client-only.html"},
     {"source": "/submit", "destination": "/client-only.html"},

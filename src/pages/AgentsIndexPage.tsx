@@ -207,6 +207,11 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
                   {p("La colonne Forfait dit si le serveur marche sur l'offre gratuite ou demande un abonnement. La dernière colonne cite les assistants qui le branchent sans configuration ; les autres passent par une adresse à coller ou une installation, détaillée sur chaque fiche.",
             "The Plan column says whether the server works on the free offer or needs a subscription. The last column names the assistants that plug it in with no setup; the others go through an address to paste or an install, explained on each sheet.")}
                 </Fold>
+                <Fold label={t("Puis-je interroger ToolTrim depuis mon assistant ?", "Can I ask ToolTrim from my assistant?")}>
+                  {p("Oui. Tu colles une adresse, et Claude ou ChatGPT cherche dans nos fiches pour te répondre. C'est gratuit et sans compte.",
+            "Yes. You paste one address, and Claude or ChatGPT searches our sheets to answer you. It is free, with no account.")}
+                  <p className={atoms.text}><Link to={`${prefix}/agents/connect`} className={linkClass()}>{t("Brancher ToolTrim à ton assistant", "Connect ToolTrim to your assistant")}<LinkArrow shown /></Link></p>
+                </Fold>
                 <Fold label={t("Par où commencer ?", "Where to start?")}>
           {p("Commence par un outil que tu ouvres tous les jours et par des demandes de lecture : résumer, retrouver, lister. Garde pour plus tard ce qui supprime, envoie ou paie, et regarde sur la fiche comment couper l'accès.",
             "Start with a tool you open every day and with reading requests: summarise, find, list. Keep what deletes, sends or pays for later, and check on the sheet how to cut access.")}

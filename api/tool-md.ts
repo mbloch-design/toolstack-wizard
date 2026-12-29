@@ -1,4 +1,5 @@
 import type { VercelRequest, VercelResponse } from "../types/vercel-http.js";
+import { mcpHandler } from "./_mcp.js";
 
 /**
  * /fr/tool/{slug}.md and /en/tool/{slug}.md (rewritten here by vercel.json):
@@ -54,6 +55,8 @@ export function toolMarkdown(record: ToolRecord, lang: "fr" | "en"): string {
 }
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
+  // /api/mcp (the ToolTrim MCP server) shares this function: Vercel Hobby allows 12 and the repository has 12.
+  if (req.query.resource === "mcp") return mcpHandler(req, res);
   if (req.method !== "GET" && req.method !== "HEAD") return res.status(405).send("Method not allowed");
   const lang = req.query.lang === "en" ? "en" : req.query.lang === "fr" ? "fr" : null;
   const slug = typeof req.query.slug === "string" && /^[a-z0-9-]{1,120}$/.test(req.query.slug) ? req.query.slug : null;

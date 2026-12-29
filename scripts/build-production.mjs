@@ -149,6 +149,7 @@ run("Compactage HTML avec contrôle d'équivalence", "node", ["scripts/compact-g
 run("Validation SEO du sitemap généré", "node", ["scripts/validate-generated-seo.mjs"]);
 run("Validation des routes générées et des fallbacks client", "node", ["scripts/validate-generated-routing.mjs"]);
 run("Fichiers llms canoniques", "node", ["scripts/gen-llms-files.mjs"]);
+run("Données du serveur MCP ToolTrim", "node", ["scripts/emit-mcp-catalogue.mjs"]);
 run("Audit SEO des pages Explorer", "node", ["scripts/audit-explorer-seo.mjs"]);
 run("Budget et doublons de l'artefact", "node", ["scripts/audit-build-output.mjs"]);
 

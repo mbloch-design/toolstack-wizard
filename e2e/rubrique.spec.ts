@@ -53,7 +53,7 @@ for (const lang of ["fr", "en"] as const) {
         await open(page);
         const group = page.locator("[data-shell-sidebar] nav ul[aria-label]");
         await expect(group.locator("li")).toHaveCount(4);
-        const expected = path === "/agents" ? "/agents" : path === "/agents/start" ? "/agents/start" : path.startsWith("/mcp") ? "/mcp" : "/skills";
+        const expected = path === "/agents" || path === "/agents/connect" ? "/agents" : path === "/agents/start" ? "/agents/start" : path.startsWith("/mcp") ? "/mcp" : "/skills";
         const current = group.locator("a[aria-current=page]");
         await expect(current).toHaveCount(1);
         await expect(current).toHaveAttribute("href", `/${lang}${expected}`);
