@@ -126,7 +126,7 @@ test('free badge notification outage and lost accepted reply preserve recovery',
  await page.getByLabel("J'ai ajouté le badge sur mon site").check();await page.getByLabel('URL de la page avec le badge').fill('https://example.com/badge');await page.getByRole('button',{name:'Valider et continuer →'}).click();await expect(page.getByText('Badge vérifié : revue standard')).toBeVisible();
  await page.getByLabel("Votre lien avec l'outil").selectOption('founder');await page.getByLabel('Votre nom').fill('Ada');await page.getByLabel('Ce que nous devons comprendre').fill('Complete free details');await page.getByRole('button',{name:'Envoyer pour revue →'}).click();await expect(page.getByRole('alert')).toBeVisible();
  const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('tt_submit_draft')!));expect(saved.message).toBe('Complete free details');
- await page.reload();await expect(page.getByRole('heading',{name:/est dans la file de revue standard\./})).toBeVisible();expect(badgeCallsAfterAcceptance).toBe(0);
+ await page.reload();await expect(page.getByRole('heading',{name:/fait la queue\./})).toBeVisible();expect(badgeCallsAfterAcceptance).toBe(0);
 });
 
 for (const lang of ['fr', 'en'] as const) {
