@@ -146,3 +146,15 @@ describe('authentication URL privacy with previously granted analytics consent',
     expect(JSON.stringify(commands)).not.toContain('fixture');
   });
 });
+
+describe('payment transport privacy', () => {
+  it('strips Creem return IDs and signatures before GA receives view or referrer, without stripping attribution', async () => {
+    const query = '?utm_source=public&paid=1&checkout_id=fixture-checkout&order_id=fixture-order&customer_id=fixture-customer&subscription_id=fixture-subscription&product_id=fixture-product&request_id=fixture-request&signature=fixture-signature';
+    window.history.replaceState({}, '', '/en/submit'+query);
+    Object.defineProperty(document, 'referrer', {configurable:true,value:'https://tooltrim.com/en/submit'+query});
+    window.localStorage.setItem('tooltrim-analytics-consent', JSON.stringify({version:1,choice:'accepted',decidedAt:Date.now(),expiresAt:Date.now()+86400000}));
+    await mount(window.location.pathname+window.location.search); loadTag();
+    expect(views()[0][2]).toMatchObject({page_path:'/en/submit?utm_source=public&paid=1',page_referrer:'https://tooltrim.com/en/submit?utm_source=public&paid=1'});
+    expect(JSON.stringify(commands)).not.toContain('fixture-');
+  });
+});

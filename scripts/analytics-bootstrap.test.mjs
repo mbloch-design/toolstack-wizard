@@ -86,3 +86,8 @@ it('keeps the private latch true if initial referrer inspection throws', async (
   expect(dom.window.document.querySelectorAll('script')).toHaveLength(0);
  } finally { dom.window.close(); }
 });
+it('suppresses raw analytics on checkout return URLs and leaves recovery transport intact', async () => {
+ const result=await boot('https://tooltrim.com/en/submit?paid=1&checkout_id=fixture-checkout&signature=fixture-signature');
+ expect(result.blocked).toBe(true);
+ expect(result.href).toContain('checkout_id=fixture-checkout');
+});
