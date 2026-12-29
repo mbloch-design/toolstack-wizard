@@ -285,6 +285,15 @@ const SubmitForm = () => {
     setPlan(next); setPaid(false); setStep(1); setStatus("idle"); setError(""); keepPromo(false);
     trackEvent("submit_plan_select", { plan: next, source, personalized: Boolean(inviteName) });
   };
+  // The form closes below the offers: without this, the visitor stays where it was and nothing seems to happen.
+  const backToOffers = () => {
+    setPlan(null);
+    window.requestAnimationFrame(() => {
+      const title = document.getElementById("submit-plans-title");
+      title?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+      title?.focus({ preventScroll: true });
+    });
+  };
   const upgradeToPaid = () => {
     const next = { ...submission, submissionId: submission.submissionId || crypto.randomUUID(), paymentReference: submission.paymentReference || crypto.randomUUID(), checkoutId: "" };
     try { saveDraft(next); }
@@ -473,7 +482,7 @@ const SubmitForm = () => {
 
     <div className="sp-page-body">
       {!paymentRecovery && <><section className="sp-overview" aria-labelledby="submit-plans-title"><div className="sp-overview-inner">
-        <div className="sp-overview-heading" data-reveal><h2 id="submit-plans-title">{lang === "fr" ? <>Choisissez votre chemin. <span className="tt-title-muted">Voici ce que vous obtenez.</span></> : <>Pick your path. <span className="tt-title-muted">Here’s what you get.</span></>}</h2></div>
+        <div className="sp-overview-heading" data-reveal><h2 id="submit-plans-title" tabIndex={-1}>{lang === "fr" ? <>Choisissez votre chemin. <span className="tt-title-muted">Voici ce que vous obtenez.</span></> : <>Pick your path. <span className="tt-title-muted">Here’s what you get.</span></>}</h2></div>
         <div data-reveal><Offers label={t("Les offres de soumission", "Submission offers")} plans={[
           { name: t("Revue standard", "Standard review"), price: t("0\u00a0$", "$0"),
             result: t("Faites découvrir votre outil.", "Get your tool discovered."),
@@ -549,7 +558,7 @@ const SubmitForm = () => {
             <div className="sp-form-grid"><div className="tt-form-field"><label className="tt-form-label" htmlFor="submit-tool-url">{t("Site officiel", "Official website")}</label><div className="sp-input-wrap"><Globe size={16} /><input className="tt-form-input" id="submit-tool-url" required type="text" inputMode="url" autoComplete="url" spellCheck={false} maxLength={300} value={submission.toolUrl} onChange={(event) => update("toolUrl", event.target.value)} onBlur={() => tidyUrlField("toolUrl")} placeholder={t("exemple.com", "example.com")} /></div></div><div className="tt-form-field"><label className="tt-form-label" htmlFor="submit-tool-name">{t("Nom de l'outil", "Tool name")}</label><div className="sp-input-wrap"><User size={16} /><input className="tt-form-input" id="submit-tool-name" required maxLength={100} value={submission.toolName} onChange={(event) => update("toolName", event.target.value)} placeholder="Acme" /></div></div></div>
             <div className="tt-form-field"><label className="tt-form-label" htmlFor="submit-email">Email</label><div className="sp-input-wrap"><Mail size={16} /><input className="tt-form-input" id="submit-email" required type="email" autoComplete="email" maxLength={200} value={submission.email} onChange={(event) => update("email", event.target.value)} placeholder="you@example.com" /></div></div>
             {error && <p className="tt-form-error" role="alert">{error}</p>}
-            <div className="sp-actions sp-actions--split"><button type="button" className="sp-button-secondary" onClick={() => setPlan(null)}>{t("← Revoir les offres", "← Review options")}</button><button type="submit" className="tt-button-primary" disabled={status === "saving"}>{status === "saving" ? t("Enregistrement…", "Saving…") : plan === "paid" ? t("Continuer vers le paiement →", "Continue to payment →") : t("Continuer vers le badge →", "Continue to the badge →")}</button></div>
+            <div className="sp-actions sp-actions--split"><button type="button" className="sp-button-secondary" onClick={backToOffers}>{t("← Revoir les offres", "← Review options")}</button><button type="submit" className="tt-button-primary" disabled={status === "saving"}>{status === "saving" ? t("Enregistrement…", "Saving…") : plan === "paid" ? t("Continuer vers le paiement →", "Continue to payment →") : t("Continuer vers le badge →", "Continue to the badge →")}</button></div>
           </form>}
 
           {step === 2 && plan === "paid" && <section className="sp-form">

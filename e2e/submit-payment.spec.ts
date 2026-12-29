@@ -206,3 +206,21 @@ for (const [lang, width] of [['fr', 1280], ['en', 1280], ['fr', 390], ['en', 390
   await expect(page.locator('.sp-selected-plan')).toContainText(t('29 $','$29'));
  });
 }
+
+for (const width of [1280, 390]) {
+  test(`back to the offers brings them into view and keeps what was typed (${width}px)`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto("/fr/submit");
+    const title = page.locator("#submit-plans-title");
+    for (const offer of ["Soumettre gratuitement", "Publier sans badge"]) {
+      await page.locator("[data-offers]").getByRole("button", { name: offer }).click();
+      const name = page.getByLabel("Nom de l'outil");
+      if (offer === "Soumettre gratuitement") await name.fill("Sample");
+      await expect(name).toHaveValue("Sample");
+      await page.getByRole("button", { name: "← Revoir les offres" }).click();
+      await expect(name).toHaveCount(0);
+      await expect(title).toBeFocused();
+      await expect.poll(async () => { const y = (await title.boundingBox())!.y; return y >= 0 && y < 400; }).toBe(true);
+    }
+  });
+}
