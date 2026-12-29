@@ -15547,14 +15547,14 @@
     "name": "Animation Composer 3",
     "slug": "ae-animation-composer",
     "category": "design-tools",
-    "shortDescription": "Animation Composer est un plugin Mister Horse pour After Effects et Premiere Pro qui fournit une bibliothèque d'animations prêtes à l'emploi, gratuite avec plus de 1 000 assets ou à 16,50 $/mois (annuel) pour plus de 6 000.",
-    "longDescription": "Animation Composer ajoute une bibliothèque d'animations prêtes à l'emploi et de composants réutilisables dans Adobe After Effects, et le même abonnement fonctionne dans Premiere Pro (où le produit a été renommé Premiere Composer de ce côté). Quatre outils dédiés qui font gagner du temps sont inclus dans les deux paliers, gratuit et payant.\n\nLe palier gratuit inclut plus de 1 000 assets. Le Mister Horse Subscription débloque plus de 6 000 assets sur les deux applications pour 19,90 $/mois, ou 16,50 $/mois facturé annuellement (198 $/an, soit 40 $ d'économie par rapport au paiement mensuel). Ajouter des membres à l'équipe entraîne des frais au prorata plutôt qu'un tarif d'équipe fixe, et les possesseurs d'anciennes licences perpétuelles peuvent voir un tarif de mise à niveau réduit, visible seulement après connexion.",
+    "shortDescription": "Animation Composer de Mister Horse est un plugin de presets et de composants animés pour After Effects et Premiere Pro, avec une bibliothèque gratuite et des packs payants.",
+    "longDescription": "Animation Composer aide à composer des animations sans reconstruire chaque mouvement. Pour une vidéo sociale, par exemple, applique une entrée de texte, ajoute une transition puis ajuste les réglages natifs dans After Effects. Premiere Composer a été renommé Animation Composer : les deux applications partagent le même nom et l’abonnement, mais les formats et contenus compatibles dépendent de l’hôte.\n\nLa formule gratuite propose plus de 1 000 ressources et quatre outils, dont Keyframe Wingman pour l’easing et Keyframe Actions. Dans After Effects, la bibliothèque personnelle permet d’ajouter jusqu’à 500 éléments ; ce plafond concerne tes propres fichiers, pas les ressources gratuites fournies. L’abonnement enlève cette limite et ouvre plus de 6 000 ressources. Les projets existants restent éditables avec les calques et effets natifs après résiliation.\n\nL’abonnement est affiché à 19,90 $ par mois ou 198 $ par an (16,50 $ par mois facturés annuellement). Commence par la version gratuite : si tu veux surtout des courbes personnalisées et les partager, Flow est une solution spécialisée. Si ce sont les packs et composants qui te manquent régulièrement, envisage l’abonnement.",
     "affiliateLink": "https://misterhorse.com/animation-composer",
-    "websiteUrl": "https://misterhorse.com/animation-composer",
+    "websiteUrl": "https://misterhorse.com/animation-composer-for-after-effects",
     "defaultMonthlyPrice": 14.17,
     "pricing": {
-      "free": "Plan gratuit : L'offre gratuite comprend plus de 1 000 assets et les 4 outils de gain de temps, contre plus de 6 000 assets sur l'abonnement payant ; le brief mentionne aussi une limite de bibliothèque allant jusqu'à 500 éléments sur l'offre gratuite selon les données sources.",
-      "paid": "Dès 16,50 $/mois, plan Mister Horse Subscription (annual)."
+      "free": "Plus de 1 000 ressources et quatre outils gratuits ; bibliothèque personnelle limitée à 500 éléments dans After Effects.",
+      "paid": "19,90 $/mois ou 198 $/an (16,50 $/mois facturés à l’année)."
     },
     "logo": "",
     "soloRelevance": "high",
@@ -15566,11 +15566,11 @@
       "avoidIf": [
         "Tu n'utilises ni After Effects ni Premiere Pro, car Animation Composer ne fonctionne qu'en plugin dans ces deux applications."
       ],
-      "threshold": "L'abonnement annuel à 16,50 $/mois (environ 198 $/an) vaut le coût dès que la bibliothèque plus large de 6 000+ assets et les 4 outils gain de temps font gagner plus de temps de montage que ce que couvre déjà le palier gratuit avec 1 000+ assets.",
+      "threshold": "Commence gratuitement. Paie seulement si les ressources supplémentaires ou la bibliothèque personnelle illimitée répondent à un besoin récurrent.",
       "billingTraps": [
         {
           "title": "Avant de payer",
-          "text": "Ajouter des membres d'équipe est facturé au prorata plutôt qu'à un tarif fixe par siège, et les anciens possesseurs de licence perpétuelle peuvent voir un tarif de mise à niveau différent, visible seulement après connexion, non affiché sur la page tarifs publique."
+          "text": "Chaque utilisateur est licencié ; ajout de nouveaux sièges au prorata du cycle de facturation. Une remise de mise à niveau peut être proposée aux anciens acheteurs après connexion."
         }
       ]
     },
@@ -15580,11 +15580,11 @@
     ],
     "cons": [
       "C'est un plugin, pas un outil autonome, donc il s'ajoute au coût d'un abonnement Adobe Creative Cloud existant plutôt que de le remplacer.",
-      "Ajouter un membre d'équipe est facturé au prorata plutôt qu'à un tarif fixe par siège, donc le coût d'équipe n'est pas un simple multiple du prix individuel."
+      "Les contenus et formats disponibles varient selon l’application ; chaque utilisateur de l’équipe doit être licencié."
     ],
     "useCases": [
       "Accélérer le motion design : glisser un preset d'animation depuis Animation Composer sur un calque dans After Effects plutôt que de faire les keyframes à la main.",
-      "Réutiliser des animations d'un projet à l'autre : enregistrer des animations personnalisées dans sa bibliothèque pour qu'elles soient disponibles dans Premiere Pro via le même abonnement."
+      "Organiser tes compositions et fichiers réutilisables dans la bibliothèque personnelle d’After Effects ; les contenus compatibles varient selon l’hôte."
     ],
     "covers": [
       "animation",
@@ -15598,28 +15598,29 @@
     ],
     "alternatives": [
       "motion-bro",
+      "aescripts-flow",
       "ae-red-giant"
     ],
     "seo": {
       "metaDescription": "Animation Composer en 2026 : plugin gratuit de presets pour After Effects, packs Pro et alternative Motion Bro. Le verdict ToolTrim.",
       "idealForFr": "Monteurs vidéo et motion designers qui travaillent déjà dans After Effects ou Premiere Pro et veulent des animations prêtes à l'emploi plutôt que de faire les keyframes courants à la main.",
       "idealForEn": "Video editors and motion designers who already work in After Effects or Premiere Pro and want ready-made animations instead of keyframing common motions from scratch.",
-      "presentationTitleEn": "Animation Composer 3: presets for After Effects",
-      "presentationTitleFr": "Animation Composer 3 : presets pour After Effects",
-      "presentationMetaDescriptionEn": "Animation Composer 3 adds a library of animation presets to After Effects and Premiere Pro: 1,000+ free, 6,000+ from {price}/mo billed yearly.",
-      "presentationMetaDescriptionFr": "Animation Composer 3 ajoute une bibliothèque de presets d'animation à After Effects et Premiere Pro : plus de 1 000 gratuits, 6 000 dès {price}/mois.",
-      "prixTitleEn": "Animation Composer pricing: free or {price}/mo",
-      "prixTitleFr": "Prix d'Animation Composer : gratuit ou {price}/mois",
-      "prixMetaDescriptionEn": "Animation Composer 3 pricing: free with 1,000+ assets, or {price}/mo billed yearly for 6,000+. Team members are added pro rata, not at a flat rate.",
-      "prixMetaDescriptionFr": "Prix d'Animation Composer 3 : gratuit avec plus de 1 000 éléments, ou {price}/mois à l'année pour 6 000. Les membres d'équipe sont facturés au prorata.",
-      "altTitleEn": "Animation Composer alternatives: Motion Bro, Red Giant",
-      "altTitleFr": "Alternatives à Animation Composer : Motion Bro, Red Giant",
-      "altMetaDescriptionEn": "Looking beyond Animation Composer 3's preset library? Motion Bro and Red Giant compared on price, licensing and After Effects coverage.",
-      "altMetaDescriptionFr": "Envie d'aller au-delà des presets d'Animation Composer 3 ? Motion Bro et Red Giant comparés sur le prix, la licence et l'intégration After Effects.",
-      "avisTitleEn": "Animation Composer 3 review: worth the upgrade?",
-      "avisTitleFr": "Avis Animation Composer 3 : faut-il passer au payant ?",
-      "avisMetaDescriptionEn": "Animation Composer 3 review, rated {rating}: saves hand keyframing in After Effects and Premiere Pro, and the free tier is enough to try it first.",
-      "avisMetaDescriptionFr": "Avis Animation Composer 3, noté {rating} : évite les keyframes à la main dans After Effects et Premiere Pro, et l'offre gratuite suffit pour tester."
+      "presentationTitleEn": "Animation Composer: free After Effects & Premiere plugin",
+      "presentationTitleFr": "Animation Composer : plugin gratuit After Effects et Premiere",
+      "presentationMetaDescriptionEn": "Mister Horse presets, titles and transitions for After Effects and Premiere. Compare free assets, library limits and the paid subscription.",
+      "presentationMetaDescriptionFr": "Presets, titres et transitions Mister Horse pour After Effects et Premiere : ressources gratuites, limite de bibliothèque et abonnement.",
+      "prixTitleEn": "Animation Composer pricing: free or paid subscription",
+      "prixTitleFr": "Prix Animation Composer : gratuit ou abonnement",
+      "prixMetaDescriptionEn": "Free library and four tools. Paid subscription is $19.90 monthly or $198 billed annually. Compare assets and personal library limits.",
+      "prixMetaDescriptionFr": "Bibliothèque et quatre outils gratuits. Abonnement à 19,90 $ par mois ou 198 $ facturés à l’année. Compare ressources et limites.",
+      "altTitleEn": "Animation Composer alternatives: Motion Bro and Flow",
+      "altTitleFr": "Alternatives à Animation Composer : Motion Bro et Flow",
+      "altMetaDescriptionEn": "Choose Motion Bro for presets, Flow for custom easing or Red Giant for effects. Compare their different roles in After Effects.",
+      "altMetaDescriptionFr": "Motion Bro pour les presets, Flow pour l’easing, Red Giant pour les effets : compare des usages distincts dans After Effects.",
+      "avisTitleEn": "Animation Composer review: when is paid worth it?",
+      "avisTitleFr": "Avis Animation Composer : quand passer au payant ?",
+      "avisMetaDescriptionEn": "Start with free presets and tools; consider paying for more assets or the unlimited personal library if you use them regularly.",
+      "avisMetaDescriptionFr": "Commence avec les presets gratuits et les outils inclus ; paie si les ressources supplémentaires ou la bibliothèque illimitée te servent régulièrement."
     },
     "articles": [],
     "timeGainedHoursPerMonth": 3,
@@ -15660,10 +15661,10 @@
     "substitution_cluster_v2": "plugin-after-effects",
     "pricing_v5": {
       "cautions": [
-        "Des frais au prorata s'appliquent lors de l'ajout de nouveaux membres à un compte abonnement, donc le coût d'équipe dépasse le prix indiqué pour un seul compte.",
+        "Licence par utilisateur, ajout de sièges au prorata.",
         "Les possesseurs d'anciennes licences perpétuelles peuvent voir un tarif de mise à niveau différent et réduit, visible seulement après connexion, non affiché sur la page tarifs publique."
       ],
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "source_domain": "misterhorse.com",
       "usage_sensitive": false,
       "compare_plan_kind": "account",
@@ -15674,7 +15675,7 @@
       "verification_status": "official_explicit",
       "compare_price_monthly_eur": 14.17,
       "cautionsEn": [
-        "Prorated charges apply when adding new team members to a subscription account, so team cost scales beyond the listed single-account price.",
+        "Per-user licensing; additional seats prorated.",
         "Owners of previous perpetual licenses may see different, discounted upgrade pricing only visible after logging in, not shown on the public pricing page."
       ],
       "plans": [
@@ -15683,7 +15684,7 @@
           "displayName": "Free",
           "summary": null,
           "featureHighlights": [
-            "Plus de 1 000 assets et 4 outils gain de temps inclus ; bibliothèque personnelle plafonnée (jusqu'à 500 éléments selon les données précédentes)."
+            "Plus de 1 000 ressources, quatre outils ; bibliothèque personnelle After Effects limitée à 500 éléments."
           ],
           "detailsSourceUrl": "https://misterhorse.com/pricing",
           "pricingUnit": "account",
@@ -15692,11 +15693,11 @@
           "nativeAmount": 0,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
+          "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "subscription-monthly",
@@ -15715,8 +15716,8 @@
           "billingCommitment": "monthly",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "subscription-annual",
@@ -15735,8 +15736,8 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
@@ -15748,19 +15749,19 @@
       "never_auto_cancel_reason": "Couche non substituable par défaut.",
       "requires_context_questions": true
     },
-    "shortDescriptionEn": "Animation Composer is a Mister Horse plugin for After Effects and Premiere Pro that provides a browsable library of animation presets, free with 1,000+ assets or $16.50/month (annual) for 6,000+.",
-    "longDescriptionEn": "Animation Composer adds a browsable library of pre-built animation presets and reusable components inside Adobe After Effects, and the same subscription works in Premiere Pro (where the product has been renamed Premiere Composer on that side). Four dedicated time-saving tools come with both the free and paid tiers.\n\nThe free tier includes over 1,000 assets. The Mister Horse Subscription unlocks over 6,000 assets across both apps for $19.90/month, or $16.50/month billed annually ($198/year, a $40 saving versus paying monthly). Adding team members incurs prorated charges rather than a flat team price, and owners of old perpetual licenses may see discounted upgrade pricing only visible after logging in.",
+    "shortDescriptionEn": "Mister Horse Animation Composer is a preset and animated-component plug-in for After Effects and Premiere Pro, with a free library and paid packs.",
+    "longDescriptionEn": "Animation Composer helps assemble animation without rebuilding every move. For a social video, for example, apply a text entrance, add a transition and adjust the native controls in After Effects. Premiere Composer was renamed Animation Composer: both apps share the name and subscription, but compatible formats and assets depend on the host.\n\nThe free tier includes over 1,000 assets and four tools, including Keyframe Wingman for easing and Keyframe Actions. In After Effects, your personal library can include up to 500 items; this limit concerns your own files, not the supplied free assets. A subscription removes the limit and unlocks over 6,000 assets. Existing projects remain editable using native layers and effects after cancellation.\n\nThe subscription is listed at $19.90 monthly or $198 annually ($16.50 per month billed annually). Start free: if your main need is custom easing curves and sharing them, Flow is a specialized choice. If you regularly need more packs and components, consider subscribing.",
     "prosEn": [
       "Works across both After Effects and Premiere Pro under one subscription instead of buying separate plugins for each.",
       "The free tier already includes over 1,000 assets, enough to try the workflow before paying."
     ],
     "consEn": [
       "It is a plugin, not a standalone tool, so it adds to an existing Adobe Creative Cloud subscription cost rather than replacing it.",
-      "Adding a team member is billed pro-rata rather than at a flat per-seat rate, so team cost is not a simple multiple of the individual price."
+      "Available assets and formats depend on the host app; each team member needs a license."
     ],
     "useCasesEn": [
       "Speed up motion graphics: drag a preset animation from Animation Composer onto a layer in After Effects instead of keyframing from scratch.",
-      "Reuse animations across projects: save custom animations to your personal library so they are available in Premiere Pro through the same subscription."
+      "Organize reusable compositions and files in the personal After Effects library; compatible assets vary by host."
     ],
     "verdictEn": {
       "keepIf": [
@@ -15769,29 +15770,29 @@
       "avoidIf": [
         "You do not use After Effects or Premiere Pro, since Animation Composer only works as a plugin inside those two apps."
       ],
-      "threshold": "Worth the $16.50/month annual subscription (about $198/year) once the larger 6,000+ asset library and the 4 time-saving tools save more editing time than the free tier's 1,000+ assets already cover.",
+      "threshold": "Start free. Pay only if extra assets or the unlimited personal library solve a recurring need.",
       "billingTraps": [
         {
           "title": "Before you pay",
-          "text": "Adding team members is prorated rather than billed at a flat per-seat fee, and prior perpetual-license owners may see different upgrade pricing only visible after logging in, not shown on the public pricing page."
+          "text": "Licensing is per user; new seats are prorated for the billing cycle. Prior perpetual-license customers may see upgrade discounts after signing in."
         }
       ]
     },
     "pricingEn": {
-      "free": "Free plan: Free plan includes over 1,000 assets and the 4 time-saving tools, versus 6,000+ assets on the paid subscription; brief also notes a library limit of up to 500 items on the free tier per the seed data.",
-      "paid": "From $16.50/mo, Mister Horse Subscription (annual) plan."
+      "free": "Over 1,000 assets and four free tools; personal library limited to 500 items in After Effects.",
+      "paid": "$19.90/month or $198/year ($16.50/month billed annually)."
     },
     "force_silence": false,
-    "description": "Plugin After Effects créé par Mister Horse permettant de composer et d'organiser les animations via des présets et des composants réutilisables. Autrefois vendu individuellement, il est maintenant inclus dans l'abonnement unified Mister Horse (qui couvre aussi Premiere Pro).\n\nFonctions clés : Bibliothèque de présets d'animations réutilisables ; Création et partage de composants personnalisés ; Intégration avec Premiere Pro et After Effects ; Accès à la suite complète Mister Horse (plusieurs outils motion design).\n\nAnimation Composer justifie l'abonnement Mister Horse surtout si vous utilisez aussi Premiere Pro et aimez travailler par présets réutilisables.",
+    "description": "Animation Composer aide à composer des animations sans reconstruire chaque mouvement. Pour une vidéo sociale, par exemple, applique une entrée de texte, ajoute une transition puis ajuste les réglages natifs dans After Effects. Premiere Composer a été renommé Animation Composer : les deux applications partagent le même nom et l’abonnement, mais les formats et contenus compatibles dépendent de l’hôte.\n\nLa formule gratuite propose plus de 1 000 ressources et quatre outils, dont Keyframe Wingman pour l’easing et Keyframe Actions. Dans After Effects, la bibliothèque personnelle permet d’ajouter jusqu’à 500 éléments ; ce plafond concerne tes propres fichiers, pas les ressources gratuites fournies. L’abonnement enlève cette limite et ouvre plus de 6 000 ressources. Les projets existants restent éditables avec les calques et effets natifs après résiliation.\n\nL’abonnement est affiché à 19,90 $ par mois ou 198 $ par an (16,50 $ par mois facturés annuellement). Commence par la version gratuite : si tu veux surtout des courbes personnalisées et les partager, Flow est une solution spécialisée. Si ce sont les packs et composants qui te manquent régulièrement, envisage l’abonnement.",
     "ogImageUrl": "https://d23mmnx9ld45h.cloudfront.net/misterhorse.com_web_v3/Products/Animation%20Composer/20260609/ac.png",
     "galleryImages": [
       "https://d23mmnx9ld45h.cloudfront.net/misterhorse.com_web_v3/Products/Animation%20Composer/20260609/pc.png",
       "https://d23mmnx9ld45h.cloudfront.net/misterhorse.com_web_v3/Products/Animation%20Composer/Main%20Page%20v2/pp-ac-link-preview-image.jpg"
     ],
     "lifecycle": {
-      "status": "renamed",
-      "note": "The site notes Animation Composer was renamed to 'Premiere Composer' for the Premiere Pro side of the product, while the After Effects plugin and the unified subscription still operate under the Mister Horse / Animation Composer branding.",
-      "checkedOn": "2026-09-25"
+      "status": "active",
+      "note": "Premiere Composer was renamed Animation Composer; After Effects and Premiere plugins share the brand.",
+      "checkedOn": "2026-12-29"
     },
     "pricing_v5En": {
       "compare_price_monthly_eur": 14.17,
@@ -15799,12 +15800,12 @@
       "compare_plan_kind": "account",
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "official_source_url": "https://misterhorse.com/pricing",
       "source_domain": "misterhorse.com",
       "usage_sensitive": false,
       "cautions": [
-        "Prorated charges apply when adding new team members to a subscription account, so team cost scales beyond the listed single-account price.",
+        "Per-user licensing; additional seats prorated.",
         "Owners of previous perpetual licenses may see different, discounted upgrade pricing only visible after logging in, not shown on the public pricing page."
       ],
       "plans": [
@@ -15813,7 +15814,7 @@
           "displayName": "Free",
           "summary": null,
           "featureHighlights": [
-            "Over 1,000 assets and 4 time-saving tools included; personal library capped (up to 500 items per prior seed data)."
+            "Over 1,000 assets, four tools; After Effects personal library limited to 500 items."
           ],
           "detailsSourceUrl": "https://misterhorse.com/pricing",
           "pricingUnit": "account",
@@ -15822,11 +15823,11 @@
           "nativeAmount": 0,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
+          "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "subscription-monthly",
@@ -15845,8 +15846,8 @@
           "billingCommitment": "monthly",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "subscription-annual",
@@ -15865,8 +15866,8 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
@@ -80756,13 +80757,13 @@
     "name": "Flow (aescripts)",
     "slug": "aescripts-flow",
     "category": "design-tools",
-    "shortDescription": "Flow est une extension After Effects qui remplace le Graph Editor natif par un éditeur de courbes d'easing moderne et une bibliothèque de presets réutilisables.",
-    "longDescription": "Flow cible un point de friction précis dans After Effects : façonner l'easing des images clés sans lutter contre le Graph Editor natif. Il est livré avec 25 courbes intégrées basées sur les fonctions d'easing de Robert Penner, un système de bibliothèque pour sauvegarder et réutiliser des presets personnalisés entre projets, et un export CSS cubic-bezier pour transmettre les valeurs de mouvement à un développeur web.\n\nIl est vendu en licence à vie mono-utilisateur à 35 $, confirmé directement sur aescripts.com, avec un essai gratuit disponible (durée non précisée) et une licence Floating Server plus chère pour un usage multi-postes. Il ne fonctionne que comme plugin à l'intérieur d'After Effects (versions 2020 à 2026), pas comme application autonome.",
+    "shortDescription": "Flow est un plugin d’easing pour After Effects : dessine une courbe d’accélération, applique-la aux images clés et conserve-la pour tes prochains projets.",
+    "longDescription": "Flow intervient sur le tempo entre deux images clés, pas sur la création de l’animation elle-même. Par exemple, anime la position d’un logo puis utilise Flow pour travailler son accélération et son ralentissement. L’éditeur de courbes normalisé permet de réutiliser le même easing sur différents projets.\n\nLes 25 courbes intégrées, les bibliothèques partageables et l’export des valeurs CSS cubic-bezier sont utiles pour établir un langage de mouvement commun. Flow prend aussi en charge les expressions, les dépassements de courbe et l’export vers KBar. Si tu as seulement besoin d’appliquer des animations de texte ou des transitions prêtes à l’emploi, Animation Composer est plus pertinent. Pour une animation ponctuelle, le Graph Editor natif suffit souvent.\n\nLa licence individuelle est affichée à 35 $ en achat unique chez aescripts. Un essai est disponible ; sa durée n’est pas précisée sur la page produit. After Effects est nécessaire.",
     "affiliateLink": "https://aescripts.com/flow/",
     "websiteUrl": "https://aescripts.com/flow/",
     "defaultMonthlyPrice": 0,
     "pricing": {
-      "free": "Pas de plan gratuit.",
+      "free": "Essai gratuit ; pas de plan gratuit permanent.",
       "paid": "Dès 35 $ (licence à vie), plan Flow (Single User License)."
     },
     "logo": "",
@@ -80806,18 +80807,18 @@
       "metaDescription": "Flow (aescripts) en 2026 : le plugin d'easing pour After Effects, prix (achat unique) et quand il vaut le coup. Le verdict ToolTrim.",
       "idealForFr": "Motion designers qui animent dans After Effects et veulent un contrôle plus rapide et plus précis des courbes d'interpolation que ne le permet le Graph Editor natif.",
       "idealForEn": "Motion designers who animate in After Effects and want faster, more precise control over easing curves than the native Graph Editor gives them.",
-      "presentationTitleEn": "Flow: easing curves for After Effects",
-      "presentationTitleFr": "Flow : courbes d'accélération pour After Effects",
-      "presentationMetaDescriptionEn": "Flow replaces After Effects' Graph Editor with a modern easing-curve editor, reusable presets and CSS cubic-bezier export. {price} one-time.",
-      "presentationMetaDescriptionFr": "Flow remplace l'éditeur de graphiques d'After Effects par un éditeur de courbes moderne, des presets réutilisables et l'export CSS. {price} en achat unique.",
+      "presentationTitleEn": "Flow plugin for After Effects: easing curves & price",
+      "presentationTitleFr": "Flow pour After Effects : plugin easing et prix",
+      "presentationMetaDescriptionEn": "Shape keyframe easing in After Effects, save reusable curves and export CSS values. $35 one-time purchase; free trial available.",
+      "presentationMetaDescriptionFr": "Crée et réutilise des courbes d’easing dans After Effects, exporte les valeurs CSS. Licence à 35 $ en achat unique, essai gratuit.",
       "prixTitleEn": "Flow price: {price} one-time license",
       "prixTitleFr": "Prix de Flow : {price} en achat unique",
       "prixMetaDescriptionEn": "Flow pricing: {price} once for a single user license, no subscription. A free trial exists but its length isn't stated, and you need After Effects.",
       "prixMetaDescriptionFr": "Prix de Flow : {price} une seule fois pour une licence mono-utilisateur, sans abonnement. Essai gratuit proposé, durée non précisée ; After Effects requis.",
       "altTitleEn": "Flow alternatives: Animation Composer, Motion Bro",
       "altTitleFr": "Alternatives à Flow : Animation Composer, Motion Bro",
-      "altMetaDescriptionEn": "Already have a preset bundle that covers easing? Animation Composer 3 and Motion Bro compared with Flow for faster animation in After Effects.",
-      "altMetaDescriptionFr": "Vous avez déjà un pack de presets qui gère l'easing ? Animation Composer 3 et Motion Bro comparés à Flow pour animer plus vite dans After Effects.",
+      "altMetaDescriptionEn": "Choose Flow for custom easing, Animation Composer or Motion Bro for preset-led workflows, or the native Graph Editor for occasional work.",
+      "altMetaDescriptionFr": "Flow pour les courbes personnalisées, Animation Composer ou Motion Bro pour les presets, Graph Editor natif pour un usage ponctuel.",
       "avisTitleEn": "Flow review: faster easing in After Effects",
       "avisTitleFr": "Avis Flow : un easing plus rapide dans After Effects",
       "avisMetaDescriptionEn": "Flow review, rated {rating}: a cheap one-time buy if the native Graph Editor slows your easing work; no use without After Effects.",
@@ -80860,7 +80861,7 @@
       "cautions": [
         "Un essai gratuit est proposé (bouton « FREE TRIAL » sur la page produit), mais sa durée n'est indiquée nulle part sur la page."
       ],
-      "verified_on": "2026-10-01",
+      "verified_on": "2026-12-29",
       "source_domain": "aescripts.com",
       "usage_sensitive": false,
       "compare_plan_kind": "one_time",
@@ -80879,7 +80880,7 @@
           "displayName": "Flow (Single User License)",
           "summary": "Licence à vie, paiement unique.",
           "featureHighlights": [
-            "Licence mono-utilisateur pour l'extension Flow d'After Effects ; prix confirmé en direct sur aescripts.com le 2026-10-01. Une licence Floating Server distincte, plus chère, existe aussi pour un usage multi-postes."
+            "Licence individuelle pour After Effects ; essai disponible."
           ],
           "detailsSourceUrl": "https://aescripts.com/flow/",
           "pricingUnit": "one_time",
@@ -80887,12 +80888,12 @@
           "isComparePlan": true,
           "nativeAmount": 35,
           "nativeCurrency": "USD",
-          "billingPeriod": null,
+          "billingPeriod": "one_time",
           "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-10-01",
-          "lastConfirmedOn": "2026-10-01"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
@@ -80904,8 +80905,8 @@
       "never_auto_cancel_reason": "Couche non substituable par défaut.",
       "requires_context_questions": true
     },
-    "shortDescriptionEn": "Flow is an After Effects extension that replaces the native Graph Editor with a modern easing-curve editor and a reusable preset library.",
-    "longDescriptionEn": "Flow targets one specific friction point in After Effects: shaping keyframe easing without fighting the native Graph Editor. It comes with 25 built-in curves based on Robert Penner's easing functions, a library system to save and reuse custom presets across projects, and a CSS cubic-bezier export for handing motion values to a web developer.\n\nIt is sold as a one-time Single User License at $35, confirmed directly on aescripts.com, with a free trial available (duration not stated) and a pricier Floating Server License for multi-seat use. It only works as a plugin inside After Effects (versions 2020-2026), not as a standalone app.",
+    "shortDescriptionEn": "Flow is an After Effects easing plug-in: shape a motion curve, apply it to keyframes and save it for your next project.",
+    "longDescriptionEn": "Flow controls the timing between keyframes rather than creating the animation itself. For instance, animate a logo’s position, then use Flow to shape its acceleration and deceleration. The normalized curve editor lets you reuse the same easing across projects.\n\nIts 25 built-in curves, shareable libraries and CSS cubic-bezier export are useful for a consistent motion language. Flow also supports expressions, overshoot and KBar export. If you mainly want ready-made text animations or transitions, Animation Composer is a better fit. For occasional motion work, the native Graph Editor may be enough.\n\nA single-user license is listed at $35 as a one-time purchase on aescripts. A trial is available; its duration is not stated on the product page. After Effects is required.",
     "prosEn": [
       "CSS cubic-bezier export bridges the gap between motion design and front-end development.",
       "A reusable, shareable preset library avoids rebuilding the same easing curve project after project."
@@ -80928,17 +80929,17 @@
       "threshold": "The Single User License is a $35 one-time cost, confirmed directly on aescripts.com; try the free trial first since its duration isn't stated."
     },
     "pricingEn": {
-      "free": "No free plan.",
+      "free": "Free trial; no permanent free plan.",
       "paid": "From $35 (lifetime license), Flow (Single User License) plan."
     },
     "force_silence": false,
-    "description": "Éditeur de courbes d'interpolation (easing) pour After Effects remplaçant le Graph Editor natif par une interface moderne et normalisée. Inclut une librairie de presets d'easing réutilisables et partageables.\n\nFonctions clés : Graph Editor moderne pour éditer les courbes d'interpolation ; Preset library pour sauvegarder et réutiliser les easing curves ; Interface normalisée et snappier que AE natif ; Collaboration de Zack Lovatt et renderTom ; Support de courbes d'easing personnalisées.\n\nFlow s'impose pour les animateurs qui affinent constamment les easing curves ; pour les débutants ou animation ponctuelle, l'outil natif d'AE peut suffire.",
+    "description": "Flow intervient sur le tempo entre deux images clés, pas sur la création de l’animation elle-même. Par exemple, anime la position d’un logo puis utilise Flow pour travailler son accélération et son ralentissement. L’éditeur de courbes normalisé permet de réutiliser le même easing sur différents projets.\n\nLes 25 courbes intégrées, les bibliothèques partageables et l’export des valeurs CSS cubic-bezier sont utiles pour établir un langage de mouvement commun. Flow prend aussi en charge les expressions, les dépassements de courbe et l’export vers KBar. Si tu as seulement besoin d’appliquer des animations de texte ou des transitions prêtes à l’emploi, Animation Composer est plus pertinent. Pour une animation ponctuelle, le Graph Editor natif suffit souvent.\n\nLa licence individuelle est affichée à 35 $ en achat unique chez aescripts. Un essai est disponible ; sa durée n’est pas précisée sur la page produit. After Effects est nécessaire.",
     "ogImageUrl": "/og-screenshots/aescripts-flow.jpg",
     "galleryImages": [],
     "lifecycle": {
       "status": "active",
-      "note": "aescripts.com returns HTTP 403 to simple automated fetches, but is reachable in a live browser; confirmed directly there on 2026-10-01.",
-      "checkedOn": "2026-09-25"
+      "note": "Official product page lists Flow with a free trial.",
+      "checkedOn": "2026-12-29"
     },
     "pricing_v5En": {
       "compare_price_monthly_eur": 0,
@@ -80946,7 +80947,7 @@
       "compare_plan_kind": "one_time",
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-10-01",
+      "verified_on": "2026-12-29",
       "official_source_url": "https://aescripts.com/flow/",
       "source_domain": "aescripts.com",
       "usage_sensitive": false,
@@ -80959,7 +80960,7 @@
           "displayName": "Flow (Single User License)",
           "summary": "Lifetime license, one-time payment.",
           "featureHighlights": [
-            "Single-user license for the Flow After Effects extension; price confirmed live on aescripts.com on 2026-10-01. A separate, pricier Floating Server License option also exists for multi-seat use."
+            "Individual license for After Effects; trial available."
           ],
           "detailsSourceUrl": "https://aescripts.com/flow/",
           "pricingUnit": "one_time",
@@ -80967,12 +80968,12 @@
           "isComparePlan": true,
           "nativeAmount": 35,
           "nativeCurrency": "USD",
-          "billingPeriod": null,
+          "billingPeriod": "one_time",
           "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-10-01",
-          "lastConfirmedOn": "2026-10-01"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
@@ -80983,7 +80984,7 @@
       "puissance": 3,
       "reversibilite": 3,
       "evidence": {
-        "valeurAjoutee": "Une licence à vie à 35 $ (confirmée en direct sur aescripts.com) pour un éditeur d'easing dédié et une bibliothèque de presets réutilisable est un coût faible, vite rentabilisé pour qui anime régulièrement dans After Effects, avec un essai gratuit pour vérifier que ça convient avant d'acheter.",
+        "valeurAjoutee": "Licence individuelle à 35 $ en achat unique pour les courbes d’easing réutilisables ; l’essai permet de vérifier si ce workflow est pertinent avant achat.",
         "simplicite": "Note neutre : le temps et la compétence nécessaires pour obtenir une première courbe d'animation utile ne figurent pas dans les sources relevées.",
         "utilisation": "Les fonctionnalités documentées (éditeur de courbes, 25 easings intégrés, bibliothèque de presets, export CSS) livrent le workflow d'easing plus rapide promis, sur la base d'un avis tiers plutôt que de la page officielle.",
         "puissance": "Note neutre : sa comparaison en plafond de capacité avec des outils d'easing concurrents comme Ease and Wizz ne figure pas dans les sources relevées.",
