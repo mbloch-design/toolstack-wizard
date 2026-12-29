@@ -1,3 +1,9 @@
+## 2026-12-29 · Agents · Le compte et Ma stack au centre de la connexion (branche `claude/assistant-compte`, fermé par défaut)
+
+- Michael : se connecter permet d'agir sur sa stack, et ToolTrim est là pour gagner de l'argent et apprendre. La fenêtre met « avec Ma stack » en avant dès que l'option est ouverte ; le catalogue sans compte devient un lien discret. Option éteinte : fenêtre inchangée. Publier des avis demande Ma stack et n'est jamais coché d'avance.
+- Mesures avec consentement, jusqu'à la stack connectée. Essai réel préparé sur un projet Supabase de test : `scripts/assistant-essai.mjs`. Étude des changements proposés par l'assistant, sans rien construire. Tout est dans `docs/ASSISTANT_STACK.md`.
+- Le script a tourné contre un faux Supabase local. Restent le vrai projet de test, Storybook et la construction complète.
+
 ## 2026-12-29 · Agents · Guides de connexion complétés (branche `claude/guide-assistant`)
 
 - Après lecture du texte de Toolfolio : l'assistant fait lui-même ce qu'il peut après l'accord, vérifie avec `claude mcp get`, active ToolTrim dans la conversation Claude, et sait quoi faire selon l'erreur. FR et EN, catalogue et Ma stack.

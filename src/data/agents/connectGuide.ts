@@ -22,17 +22,13 @@ export const CONNECT_STACK_LINE: Pair = {
   en: "Read https://tooltrim.com/en/agents/connect-stack.md and connect ToolTrim and my stack to my assistant, read-only.",
 };
 
-/** With « Publier des avis »: alone, then with the stack. Same address: what the assistant may do is chosen on the agreement page. */
+/** The same, with « Publier des avis ». Same address: what the assistant may do is chosen on the agreement page. */
 const CONNECT_REVIEWS_LINE: Pair = {
-  fr: "Lis https://tooltrim.com/fr/agents/connect-stack.md et branche ToolTrim à mon assistant. Je veux qu'il puisse publier des avis à ma place.",
-  en: "Read https://tooltrim.com/en/agents/connect-stack.md and connect ToolTrim to my assistant. I want it to be able to publish reviews for me.",
-};
-const CONNECT_BOTH_LINE: Pair = {
   fr: "Lis https://tooltrim.com/fr/agents/connect-stack.md et branche ToolTrim et ma stack à mon assistant. Je veux qu'il puisse lire ma stack et publier des avis à ma place.",
   en: "Read https://tooltrim.com/en/agents/connect-stack.md and connect ToolTrim and my stack to my assistant. I want it to be able to read my stack and publish reviews for me.",
 };
 export const connectLine = (lang: "fr" | "en", stack: boolean, reviews: boolean) =>
-  (reviews ? (stack ? CONNECT_BOTH_LINE : CONNECT_REVIEWS_LINE) : stack ? CONNECT_STACK_LINE : CONNECT_LINE)[lang];
+  (!stack ? CONNECT_LINE : reviews ? CONNECT_REVIEWS_LINE : CONNECT_STACK_LINE)[lang];
 
 type ConnectClient = "claude" | "chatgpt" | "claude-code" | "codex";
 export const CONNECT_HOWTO: Record<ConnectClient, { source: string; steps: Pair[]; address?: string; commands?: string[] }> = {

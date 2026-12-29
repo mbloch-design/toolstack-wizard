@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, Navigate, useLocation, useSearchParams } from "react-router-dom";
 import AccountPageFrame from "@/components/account/AccountPageFrame";
 import { useAccountExperience } from "@/components/account/AccountExperienceProvider";
@@ -6,6 +6,7 @@ import { ASSISTANT_REVIEWS_ENABLED, STACK_ASSISTANT_ENABLED } from "@/config/fea
 import { Checkbox } from "@/ds/Field/Field";
 import { useLang } from "@/hooks/useLang";
 import { useStackAccount } from "@/hooks/useStackAccount";
+import { trackEvent } from "@/lib/analytics";
 import { accountPath } from "@/lib/accountPaths";
 import { answerAssistantRequest, assistantDestination, leaveTo, readAssistantRequest, saveAssistantRights, type AssistantRequest } from "@/lib/assistantAccess";
 
@@ -30,13 +31,17 @@ export default function AssistantConsentPage() {
   const [readStack, setReadStack] = useState(true);
   // Publishing in someone's name is never ticked for them, even if they ticked it in the window.
   const [writeReviews, setWriteReviews] = useState(false);
+  // Made in the last hour: the connection is what brought the person to an account.
+  const newAccount = useRef(false);
+  newAccount.current = Date.now() - Date.parse(account.user?.created_at ?? "") < 60 * 60 * 1000;
   useEffect(() => {
     setRequest(null); setFailed(false); setReadStack(true); setWriteReviews(false);
     if (!STACK_ASSISTANT_ENABLED || !id || !userId) return;
     let mounted = true;
+    const isNew = newAccount.current;
     readAssistantRequest(id).then((found) => {
       if (!mounted) return;
-      if (found.kind === "leave") leaveTo(found.url); else setRequest(found);
+      if (found.kind === "leave") leaveTo(found.url); else { setRequest(found); trackEvent("assistant_consent_view", { new_account: isNew }); }
     }).catch(() => { if (mounted) setFailed(true); });
     return () => { mounted = false; };
   }, [id, userId]);
@@ -45,7 +50,10 @@ export default function AssistantConsentPage() {
     try {
       // The rights first: an assistant connected without them could do nothing, never too much.
       if (agree) await saveAssistantRights(request!.clientId, { readStack, writeReviews });
-      leaveTo(await answerAssistantRequest(id, agree));
+      const next = await answerAssistantRequest(id, agree);
+      // How many finish, and whether the account was made on the way. Never which assistant, nor anything of the exchange.
+      trackEvent(agree ? "assistant_stack_connected" : "assistant_consent_refused", { new_account: newAccount.current, ...(agree ? { stack: readStack, reviews: writeReviews } : {}) });
+      leaveTo(next);
     } catch { setFailed(true); setBusy(false); }
   }
   const frame = (content: React.ReactNode) => <AccountPageFrame narrow title={t("Connecter un assistant", "Connect an assistant")}>{content}</AccountPageFrame>;
