@@ -77,7 +77,7 @@
     "pilot:n8n-identity": "node scripts/n8n-identity-pilot.mjs",
     "summarize:phase4": "node scripts/summarize-phase4-wave.mjs",
     "assess:g4": "node scripts/assess-phase4-g4.mjs",
-    "verify:preprod": "npm test && npm run test:api && npm run test:accounts:runtime && npm run test:seo-contracts && npm run typecheck && npm run build",
+    "verify:preprod": "npm run typecheck && npm run build && npm test && npm run test:api && npm run test:accounts:runtime && npm run test:seo-contracts",
     "setup:preprod-secrets": "node scripts/setup-preprod-secrets.mjs",
     "deploy:preprod-supabase": "node scripts/deploy-preprod-supabase.mjs",
     "deploy:preprod-secrets": "node scripts/deploy-preprod-secrets.mjs",
