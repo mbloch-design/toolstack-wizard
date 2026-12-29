@@ -160,7 +160,7 @@ export default function StackToolSheet({ editCostRequest, openRenewal, tool, det
               const text = foot ? foot.map((fact) => fact.text).join(" · ")
                 : row.status === "none" ? (en ? "No official connection" : "Pas de branchement officiel")
                 : (en ? "Not checked yet" : "Pas encore vérifié");
-              return <SheetSection title={en ? "With your assistant" : "Avec votre assistant"}>
+              return <SheetSection title={en ? "With your assistant" : "Avec ton assistant"}>
                 <SheetNote>{text}</SheetNote>
                 {row.card && <Link className={linkClass()} to={`${prefix}/mcp/${row.card.slug}`} onClick={() => trackEvent("stack_assistant_plug", { tool_slug: slug, assistant })}>{en ? `Plug ${tool.name} in` : `Brancher ${tool.name}`}<LinkArrow shown /></Link>}
               </SheetSection>;
@@ -168,7 +168,7 @@ export default function StackToolSheet({ editCostRequest, openRenewal, tool, det
 
             <SheetSection title={en ? "Overlaps in my stack" : "Recoupements dans ma stack"}>
               {mine.length === 0
-                ? <SheetNote>{en ? "No overlap detected with the other tools in your stack." : "Aucun recoupement détecté avec les autres outils de votre stack."}</SheetNote>
+                ? <SheetNote>{en ? "No overlap detected with the other tools in your stack." : "Aucun recoupement détecté avec les autres outils de ta stack."}</SheetNote>
                 : <ToolRows>{mine.map((pair) => {
                   const other = pair.a.id === tool.id ? pair.b : pair.a;
                   return <ToolRow key={other.id} logo={<ToolLogo tool={other} size={32} />} name={other.name}

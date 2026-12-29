@@ -95,7 +95,7 @@ it("requires eight characters only for a new password and shows confirmation", a
   await act(async () => {
     fireEvent.click(screen.getByRole("button", { name: "Créer mon compte" }));
   });
-  expect(screen.getByText("Vérifiez votre e-mail")).toBeVisible();
+  expect(screen.getByText("Vérifie ton e-mail")).toBeVisible();
   expect(screen.queryByLabelText("Mot de passe")).not.toBeInTheDocument();
   expect(screen.getByRole("button", { name: /Renvoyer/ })).toBeDisabled();
 });
@@ -195,7 +195,7 @@ it("keeps a global draft decision after auth from a tool page and waits for sync
   account = { ...account, user, syncStatus: "connecting" };
   mounted.rerender(centralContent());
   expect(screen.getByRole("dialog")).toBeVisible();
-  expect(screen.getByText("Vous êtes connecté.")).toBeVisible();
+  expect(screen.getByText("Tu es connecté.")).toBeVisible();
   const draft = normalizePersonalStack(null);
   account = {
     ...account,
@@ -251,7 +251,7 @@ it("reopens a closed busy form on eventual success and retains draft decision", 
   mounted.rerender(centralContent());
   expect(screen.getByRole("dialog")).toBeVisible();
   expect(
-    screen.getByText("Vous avez déjà une stack enregistrée"),
+    screen.getByText("Tu as déjà une stack enregistrée"),
   ).toBeVisible();
 });
 it("keeps signed-in stack failure distinct and allows explicit continuation", () => {
@@ -259,7 +259,7 @@ it("keeps signed-in stack failure distinct and allows explicit continuation", ()
   fireEvent.click(screen.getByRole("button", { name: "Open auth" }));
   account = { ...account, user, syncStatus: "error" };
   mounted.rerender(centralContent());
-  expect(screen.getByText("Vous êtes connecté.")).toBeVisible();
+  expect(screen.getByText("Tu es connecté.")).toBeVisible();
   expect(screen.getByText("Sauvegarde indisponible")).toBeVisible();
   fireEvent.click(
     screen.getByRole("button", {
@@ -332,7 +332,7 @@ it("keeps cleanup warnings visible after the user signs out", () => {
   account = { ...account, privacyWarning: "ACCOUNT_LOCAL_CLEANUP_INCOMPLETE" };
   render(centralContent());
   expect(screen.getByRole("alert")).toHaveTextContent(
-    "réglages de votre navigateur",
+    "réglages de ton navigateur",
   );
 });
 it("keeps an unconfirmed deletion and local cleanup accessible globally", async () => {
@@ -406,7 +406,7 @@ it("keeps a failed farewell in the confirmation with retry and no home redirect"
   render(centralContent());
   fireEvent.click(screen.getByRole('button', { name: 'Sign out action' }));
   await act(async()=>fireEvent.click(screen.getByRole('button', { name: 'Me déconnecter' })));
-  expect(screen.getByRole('heading',{name:'Vous déconnecter ?'})).toBeVisible();
+  expect(screen.getByRole('heading',{name:'Te déconnecter ?'})).toBeVisible();
   expect(screen.getByRole('alert')).toBeVisible();
   expect(screen.getByRole('button',{name:'Me déconnecter'})).toBeEnabled();
   expect(screen.getByTestId('current-path')).toHaveTextContent('/fr/tool/notion');

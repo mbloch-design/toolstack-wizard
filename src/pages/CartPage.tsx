@@ -101,7 +101,7 @@ export default function CartPage() {
     replaceState(normalizeToolCartState({ pinnedToolSlugs: demo }));
     const next = new URLSearchParams(params); next.delete("demo"); setParams(next, { replace: true });
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
-  // From the hub's stack line (step 8, 18/11/2026): /ma-stack#assistant lands on the « Votre assistant IA » tile once
+  // From the hub's stack line (step 8, 18/11/2026): /ma-stack#assistant lands on the « Ton assistant IA » tile once
   // it is drawn (the findings render after the stack loads; a few frames at most).
   useEffect(() => {
     if (window.location.hash !== "#assistant") return;
@@ -246,12 +246,12 @@ export default function CartPage() {
   // the pairs, then the prices nobody has entered.
   const why = (shared: string[], explicit: boolean) => shared.length > 0
     ? t(`Usage commun : ${stackDisplayLabel(shared[0], lang).toLowerCase()}.`, `Shared use: ${shared[0].toLowerCase()}.`)
-    : explicit ? t("Ces outils peuvent se remplacer selon vos besoins.", "These tools can replace each other depending on your needs.") : t("Ils font peut-être le même travail.", "They may do the same job.");
+    : explicit ? t("Ces outils peuvent se remplacer selon tes besoins.", "These tools can replace each other depending on your needs.") : t("Ils font peut-être le même travail.", "They may do the same job.");
   const deckItems: Finding[] = [
     ...unreviewed.map((tool): Finding => ({
       key: `freemium:${tool.id}`, kind: "freemium", tools: [tool],
-      title: t(`Quelle formule de ${tool.name} avez-vous\u00a0?`, `Which ${tool.name} plan do you have?`),
-      detail: t("Gratuite ou payante, on ne juge pas. Ça complète juste votre budget.", "Free or paid, no judgement. It just completes your budget."),
+      title: t(`Quelle formule de ${tool.name} as-tu\u00a0?`, `Which ${tool.name} plan do you have?`),
+      detail: t("Gratuite ou payante, on ne juge pas. Ça complète juste ton budget.", "Free or paid, no judgement. It just completes your budget."),
       options: (() => { const paid = toolMonthlyCost(tool, () => true, lang); return paid.kind === "paid" ? [{ label: t("Version gratuite", "Free plan"), amount: 0 }, { label: t("Plan payant", "Paid plan"), amount: convertAmount(paid.monthly, paid.currency, currency) }] : undefined; })(),
       actions: [
         { label: t("Non, version gratuite", "No, free version"), onClick: () => { plans.choosePlan(toolKey(tool), null); trackEvent("stack_freemium_answer", { freemium: 1, paid: 0 }); } },
@@ -272,7 +272,7 @@ export default function CartPage() {
     })),
     ...unknownTools.map((tool): Finding => ({
       key: `price:${tool.id}`, kind: "price", tools: [tool],
-      title: t(`Quelle formule de ${tool.name} avez-vous\u00a0?`, `Which ${tool.name} plan do you have?`),
+      title: t(`Quelle formule de ${tool.name} as-tu\u00a0?`, `Which ${tool.name} plan do you have?`),
       detail: t("Ce prix manque : l’outil reste exclu du budget renseigné.", "This price is missing: the tool is excluded from the recorded budget."),
       savePrice: (amount, invoiceCurrency) => { plans.setChoice(toolKey(tool), { source: "custom", amount, currency: invoiceCurrency, period: "monthly" }); trackEvent("stack_price_saved", { tool_slug: toolKey(tool), source: "card" }); },
       actions: [{ label: t("Ajouter le prix", "Add the price"), primary: true, ariaLabel: t(`Ajouter le prix de ${tool.name}`, `Add the price of ${tool.name}`), onClick: () => { lastToolButton.current = document.activeElement instanceof HTMLButtonElement ? document.activeElement : null; selectTool(toolKey(tool), true); } }],
@@ -280,7 +280,7 @@ export default function CartPage() {
   ];
   const reviewingFinding = reviewKey ? deckItems.find(item => item.key === `pair:${reviewKey}`) : null;
   if (reviewingFinding) {
-    reviewingFinding.detail = t("Votre choix actuel : garder les deux. Il reste conservé tant que vous ne confirmez pas une autre réponse.", "Your current choice is to keep both. It stays saved until you confirm another answer.");
+    reviewingFinding.detail = t("Ton choix actuel : garder les deux. Il reste conservé tant que tu ne confirmes pas une autre réponse.", "Your current choice is to keep both. It stays saved until you confirm another answer.");
     reviewingFinding.actions = reviewingFinding.actions.map(action => ({ ...action, onClick: () => { action.onClick(); closePairReview(); } }));
     reviewingFinding.cancelReview = { label: t("Annuler la révision", "Cancel review"), onClick: closePairReview };
   }
@@ -321,7 +321,7 @@ export default function CartPage() {
     entries={keptBoth.flatMap(key => {
       const [a,b] = key.split("|").map(slug => lookup.get(slug));
       if (!a || !b) return [];
-      return [{ id: key, text: t(`${a.name} et ${b.name} : vous gardez les deux.`, `${a.name} and ${b.name}: you keep both.`),
+      return [{ id: key, text: t(`${a.name} et ${b.name} : tu gardes les deux.`, `${a.name} and ${b.name}: you keep both.`),
         action: <TextButton onClick={event => { pairReviewTrigger.current = event.currentTarget; setPairReview({scope:reviewScope,epoch:reviewEpoch,key}); requestAnimationFrame(() => {document.querySelector('[data-card="decision"]')?.scrollIntoView({block:"center"});document.querySelector<HTMLElement>('[data-card="decision"] h3')?.focus({preventScroll:true});}); }}>{t("Revoir ce choix", "Review this choice")}</TextButton> }];
     })} />;
   const empty = state.pinnedToolSlugs.length === 0;
@@ -342,7 +342,7 @@ export default function CartPage() {
   useEffect(() => {
     setSeoTags({
       title: t("Ma stack — ToolTrim", "My stack — ToolTrim"),
-      description: t("Composez et suivez votre stack d'outils SaaS avec ToolTrim.", "Build and track your SaaS tool stack with ToolTrim."),
+      description: t("Compose et suis ta stack d'outils SaaS avec ToolTrim.", "Build and track your SaaS tool stack with ToolTrim."),
       url: `${SEO_BASE}/${lang}/ma-stack`,
       locale: lang === "fr" ? "fr_FR" : "en_US",
     });
@@ -468,7 +468,7 @@ export default function CartPage() {
     results={query.trim() ? searchResults.map((tool) => {
       const present = existingIds.has(tool.id);
       return { id: tool.id, tool, present,
-        addLabel: present ? t(`${tool.name} est dans votre stack`, `${tool.name} is in your stack`) : t(`Ajouter ${tool.name}`, `Add ${tool.name}`),
+        addLabel: present ? t(`${tool.name} est dans ta stack`, `${tool.name} is in your stack`) : t(`Ajouter ${tool.name}`, `Add ${tool.name}`),
         renderLink: (className: string, content: ReactNode) => <Link className={className} to={`${prefix}/tool/${toolKey(tool)}`}>{content}</Link>,
         onAdd: (row: HTMLElement | null) => addToStack(toolKey(tool), tool.name, { origin: row }) };
     }) : undefined} />;
@@ -498,8 +498,8 @@ export default function CartPage() {
       }
     }} />
     <StackAccountPanel empty />
-    {persistenceStatus.state === "degraded" && <Notice name="storage" role="status"><NoticeText>{persistenceStatus.issue === "current-corrupt" || persistenceStatus.issue === "backup-corrupt" ? t("La sauvegarde locale est illisible. Vous pouvez constituer une nouvelle stack.", "The local snapshot cannot be read. You can build a new stack.") : t("Le navigateur ne permet pas l’enregistrement local. Votre stack reste disponible pour cette session.", "Your browser cannot save locally. Your stack remains available for this session.")}</NoticeText></Notice>}
-    {persistenceStatus.state === "recovered" && <Notice name="storage" role="status"><NoticeText>{t("Votre stack a été récupérée depuis la sauvegarde locale.", "Your stack was recovered from the local backup.")}</NoticeText></Notice>}
+    {persistenceStatus.state === "degraded" && <Notice name="storage" role="status"><NoticeText>{persistenceStatus.issue === "current-corrupt" || persistenceStatus.issue === "backup-corrupt" ? t("La sauvegarde locale est illisible. Tu peux constituer une nouvelle stack.", "The local snapshot cannot be read. You can build a new stack.") : t("Le navigateur ne permet pas l’enregistrement local. Ta stack reste disponible pour cette session.", "Your browser cannot save locally. Your stack remains available for this session.")}</NoticeText></Notice>}
+    {persistenceStatus.state === "recovered" && <Notice name="storage" role="status"><NoticeText>{t("Ta stack a été récupérée depuis la sauvegarde locale.", "Your stack was recovered from the local backup.")}</NoticeText></Notice>}
   </div>;
 
   return <Page>
@@ -511,9 +511,9 @@ export default function CartPage() {
         and the next decision beside it. On a phone the deck comes first. */}
     {/* En-tête de page du système (src/ds/PageHead) : salut, surtitre, grand titre, chiffres, une phrase, les faits ; l'action rare à droite. */}
     {persistenceStatus.state === "degraded" && <Notice name="storage" role="status"><NoticeText>{persistenceStatus.issue === "current-corrupt" || persistenceStatus.issue === "backup-corrupt"
-      ? t("La sauvegarde locale est illisible. Vous pouvez constituer une nouvelle stack.", "The local snapshot cannot be read. You can build a new stack.")
-      : t("Le navigateur ne permet pas l’enregistrement local. Votre stack reste disponible pour cette session.", "Your browser cannot save locally. Your stack remains available for this session.")}</NoticeText></Notice>}
-    {persistenceStatus.state === "recovered" && <Notice name="storage" role="status"><NoticeText>{t("Votre stack a été récupéré depuis la sauvegarde locale.", "Your stack was recovered from the local backup.")}</NoticeText></Notice>}
+      ? t("La sauvegarde locale est illisible. Tu peux constituer une nouvelle stack.", "The local snapshot cannot be read. You can build a new stack.")
+      : t("Le navigateur ne permet pas l’enregistrement local. Ta stack reste disponible pour cette session.", "Your browser cannot save locally. Your stack remains available for this session.")}</NoticeText></Notice>}
+    {persistenceStatus.state === "recovered" && <Notice name="storage" role="status"><NoticeText>{t("Ta stack a été récupérée depuis la sauvegarde locale.", "Your stack was recovered from the local backup.")}</NoticeText></Notice>}
 
 
 
@@ -603,12 +603,12 @@ export default function CartPage() {
                 overlaps: overlapScore.pairs.map((pair) => [pair.a.name, pair.b.name]),
                 tools: [...selectedTools].sort((x, y) => monthlyOf(y) - monthlyOf(x)).map((tool) => { const level = usage[toolKey(tool)]; return { tool, area: mapTerritories.find((territory) => territory.tools.some((member) => member.id === tool.id))?.label,
                   cost: toolMonthlyCost(tool, plans.isPaid, lang), usage: isUsageLevel(level) ? level : undefined }; }) })} /></>}>
-            <NoticeText>{t("Demandez-lui où économiser. Connectez-le à ToolTrim, ou copiez votre stack pour la coller dans la conversation. Le tarif journalier n'est pas copié.", "Ask it where to save money. Connect it to ToolTrim, or copy your stack to paste into the chat. The day rate is not copied.")}</NoticeText>
+            <NoticeText>{t("Demande-lui où économiser. Connecte-le à ToolTrim, ou copie ta stack pour la coller dans la conversation. Le tarif journalier n'est pas copié.", "Ask it where to save money. Connect it to ToolTrim, or copy your stack to paste into the chat. The day rate is not copied.")}</NoticeText>
           </Notice>
         </Section>
 
         <StackDiscovery key={`${reviewScope}:${reviewEpoch}`} candidates={recos} lang={lang} prefix={prefix}
-          note={recos[0]?.categoryLabel === t("Facturer", "Invoicing") ? t("Votre stack ne facture pas encore. Voici de quoi combler ce manque.", "Your stack doesn't invoice yet. Here's how to fill the gap.") : undefined}
+          note={recos[0]?.categoryLabel === t("Facturer", "Invoicing") ? t("Ta stack ne facture pas encore. Voici de quoi combler ce manque.", "Your stack doesn't invoice yet. Here's how to fill the gap.") : undefined}
           sourceIds={selectedTools.map(tool => tool.id)} selectedIds={selectedTools.map(tool => tool.id)} pendingSlug={flyingSlug}
           explorerSources={state.toolEntries.filter(entry => entry.intent === "stack").flatMap(entry => { const tool = lookup.get(entry.toolSlug); return tool ? [toolKey(tool)] : []; })}
           onAdd={(tool, origin) => addToStack(toolKey(tool), tool.name, { origin, onAdded: () => trackEvent("stack_reco_add", { tool: toolKey(tool) }) })} />
@@ -619,7 +619,7 @@ export default function CartPage() {
         onClose={closeInspector} onReturnFocus={() => { if (lastToolButton.current?.isConnected) lastToolButton.current.focus({ preventScroll: true }); }} onSelect={selectTool}
         onRemove={() => selected && removeTool(state.pinnedToolSlugs.find((slug) => lookup.get(slug)?.id === selected.id) || toolKey(selected), selected.name)} />
       {missing.length > 0 && <Notice name="unavailable" title={t("Outils indisponibles", "Unavailable tools")}>
-        <NoticeText>{t("Ces références ne sont plus disponibles dans le catalogue actuel. Votre sélection est conservée.", "These references are unavailable in the current catalogue. Your selection is retained.")}</NoticeText>
+        <NoticeText>{t("Ces références ne sont plus disponibles dans le catalogue actuel. Ta sélection est conservée.", "These references are unavailable in the current catalogue. Your selection is retained.")}</NoticeText>
         <NoticeRows rows={missing.map((slug) => ({ id: slug, label: slug, action: <TextButton tone="danger" onClick={() => removeTool(slug, slug)}>{t("Retirer de ma stack", "Remove from stack")}</TextButton> }))} />
         {loading && <StatusLine icon={null} live>{t("Actualisation du catalogue…", "Refreshing catalogue…")}</StatusLine>}
       </Notice>}

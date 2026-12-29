@@ -34,7 +34,7 @@ export function StatusMark({ icon, label, live = false, focusable = false }: { i
   </span>;
 }
 
-/** A quiet line with an icon (« Vos ajouts seront enregistrés automatiquement. »). */
+/** A quiet line with an icon (« Tes ajouts seront enregistrés automatiquement. »). */
 export function StatusLine({ icon, children, live = false }: { icon: ReactNode; children: ReactNode; live?: boolean }) {
   return <p className={styles.line} role={live ? "status" : undefined} data-status-line=""><span className={styles.icon} aria-hidden="true">{icon}</span>{children}</p>;
 }

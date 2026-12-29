@@ -42,9 +42,9 @@ export default function StackUpcoming({ lang, entries, spend, format, onOpen }: 
     <Tile span={12} card="upcoming" palette="plain" label={t("À venir", "Coming up")}
       statement={next ? <><Key tone={next.days <= REMINDER_DAYS ? "overlap" : "brand"}>{count(next.days)}</Key>{next.days > 1 ? t(` avant ${next.tool.name}`, ` until ${next.tool.name}`) : t(` : ${next.tool.name}`, `: ${next.tool.name}`)}</>
         : dated.length ? t("Une date est passée", "A date has passed") : t("Rien de noté", "Nothing noted")}
-      status={{ text: next ? (next.days <= REMINDER_DAYS ? t("C'est le moment de choisir : garder ou arrêter.", "Now is the time to choose: keep or stop.") : t("Mettez un rappel dans votre agenda, et n'y pensez plus.", "Put a reminder in your calendar, then forget about it."))
-        : dated.length ? t("Mettez-la à jour, ou effacez-la.", "Update it, or clear it.")
-        : t("Un abonnement annuel repart tout seul. Notez sa date et décidez avant de payer, pas après.", "A yearly plan comes back on its own. Write its date and decide before you pay, not after.") }}
+      status={{ text: next ? (next.days <= REMINDER_DAYS ? t("C'est le moment de choisir : garder ou arrêter.", "Now is the time to choose: keep or stop.") : t("Mets un rappel dans ton agenda, et n'y pense plus.", "Put a reminder in your calendar, then forget about it."))
+        : dated.length ? t("Mets-la à jour, ou efface-la.", "Update it, or clear it.")
+        : t("Un abonnement annuel repart tout seul. Note sa date et décide avant de payer, pas après.", "A yearly plan comes back on its own. Write its date and decide before you pay, not after.") }}
       footer={<div style={{ display: "grid", gap: "var(--tt-space-4)" }}>
         <ToolRows>
           {dated.slice(0, SHOWN).map((item) => <ToolRow key={item.tool.id} logo={<Logo tool={item.tool} size={32} />} name={item.tool.name} note={line(item)} renderMain={open(item.tool)}

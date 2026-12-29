@@ -28,7 +28,7 @@ const pick = (name: string) => { fireEvent.click(screen.getByRole("button", { na
 describe("usage card game", () => {
   it("asks one question at a time, the most expensive tool first", () => {
     render(<Harness />);
-    expect(topCard()).toContain("Notion, vous vous en servez…");
+    expect(topCard()).toContain("Notion, tu t'en sers…");
     expect(screen.getByText("Il reste 3 cartes")).toBeTruthy();
   });
 
@@ -90,6 +90,6 @@ describe("usage card game", () => {
 
   it("says so when the stack has no paid plan", () => {
     render(<StackUsagePlay rows={[]} lang="fr" format={(n) => `${n} €`} freeOnly onReviewTools={vi.fn()} />);
-    expect(screen.getByText("Votre stack, sans abonnement payant.")).toBeTruthy();
+    expect(screen.getByText("Ta stack, sans abonnement payant.")).toBeTruthy();
   });
 });

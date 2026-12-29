@@ -31,7 +31,7 @@ export default function ConnectedAssistants() {
   return (
     <div>
       <h3>{t("Assistants connectés", "Connected assistants")}</h3>
-      <p>{t("Vous choisissez ce que chacun peut faire. Aucun ne peut modifier votre stack ni votre compte.", "You choose what each one can do. None can change your stack or your account.")}</p>
+      <p>{t("Tu choisis ce que chacun peut faire. Aucun ne peut modifier ta stack ni ton compte.", "You choose what each one can do. None can change your stack or your account.")}</p>
       {!assistants && !failed && <p role="status">{t("Chargement…", "Loading…")}</p>}
       {assistants?.length === 0 && <p>{t("Aucun assistant n’est connecté.", "No assistant is connected.")}</p>}
       {!!assistants?.length && <ul className="ac-identities">
@@ -45,8 +45,8 @@ export default function ConnectedAssistants() {
       </ul>}
       {failed && <p className="ac-error" role="alert">{failed === "list"
         ? t("La liste des assistants est indisponible.", "The list of assistants is unavailable.")
-        : failed === "change" ? t("Le choix n’a pas été enregistré. Réessayez.", "Your choice was not saved. Try again.")
-        : t("L’accès n’a pas été retiré. Réessayez.", "Access was not removed. Try again.")}</p>}
+        : failed === "change" ? t("Le choix n’a pas été enregistré. Réessaye.", "Your choice was not saved. Try again.")
+        : t("L’accès n’a pas été retiré. Réessaye.", "Access was not removed. Try again.")}</p>}
       {failed === "list" && <button className="ac-button" onClick={() => void load()}>{t("Réessayer", "Retry")}</button>}
     </div>
   );

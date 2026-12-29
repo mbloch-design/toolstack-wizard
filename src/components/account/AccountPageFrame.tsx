@@ -32,7 +32,7 @@ export default function AccountPageFrame({
     setMeta(
       "description",
       t(
-        "Gérez votre compte et votre stack ToolTrim.",
+        "Gère ton compte et ta stack ToolTrim.",
         "Manage your ToolTrim account and stack.",
       ),
     );

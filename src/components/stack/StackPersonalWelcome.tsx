@@ -62,19 +62,19 @@ export function useStackWelcome({ empty, pending = 0, cards = 0 }: { empty: bool
   const s = pending > 1 ? "s" : "";
   // The verdict is the title, the humour its lead.
   const [title, lead] = empty
-    ? [t("Bienvenue chez vous.", "Make yourself at home."), t("Commençons par un outil que vous aimez utiliser.", "Start with a tool you enjoy using.")]
+    ? [t("Bienvenue chez toi.", "Make yourself at home."), t("Commençons par un outil que tu aimes utiliser.", "Start with a tool you enjoy using.")]
     : pending > 0 && isFreshFromOnboarding()
-      ? [t("Bienvenue chez vous.", "Welcome home."), t(`${pending} petite${s} décision${s}, une à la fois, et c’est plié.`, `${pending} small decision${s}, one at a time, and you’re done.`)]
+      ? [t("Bienvenue chez toi.", "Welcome home."), t(`${pending} petite${s} décision${s}, une à la fois, et c’est plié.`, `${pending} small decision${s}, one at a time, and you’re done.`)]
       : pending > 0
-        ? [t(`${pending} petite${s} décision${s} vous attend${pending > 1 ? "ent" : ""}.`, `${pending} small decision${s} waiting.`), t("Promis, aucune ne mord.", "None of them bite.")]
+        ? [t(`${pending} petite${s} décision${s} t'attend${pending > 1 ? "ent" : ""}.`, `${pending} small decision${s} waiting.`), t("Promis, aucune ne mord.", "None of them bite.")]
         : cards > 0
-          ? [t(`${cards} carte${cards > 1 ? "s" : ""} à jouer dans Vos usages.`, `${cards} card${cards > 1 ? "s" : ""} to play in Your use.`), t("Promis, aucune ne mord.", "None of them bite.")]
-          : [t("Votre stack est à jour.", "Your stack is up to date."), t("Rien à trancher. Profitez-en, ça ne dure jamais très longtemps.", "Nothing to decide. Enjoy it, it never lasts very long.")];
+          ? [t(`${cards} carte${cards > 1 ? "s" : ""} à jouer dans Tes usages.`, `${cards} card${cards > 1 ? "s" : ""} to play in Your use.`), t("Promis, aucune ne mord.", "None of them bite.")]
+          : [t("Ta stack est à jour.", "Your stack is up to date."), t("Rien à trancher. Profites-en, ça ne dure jamais très longtemps.", "Nothing to decide. Enjoy it, it never lasts very long.")];
   const rate = dailyRate ? convertAmount(dailyRate.amount, dailyRate.currency, currency) : null;
   const money = (amount: number) => formatAmount(Math.round(amount), currency, lang);
   const facts = [
     ...(trade ? [{ label: t(...TRADE_LABELS[trade]) }] : []),
-    ...(rate ? [{ label: t(`${money(rate)}/jour · votre heure ≈ ${money(rate / 7)}`, `${money(rate)}/day · your hour ≈ ${money(rate / 7)}`), title: t("Sur une journée de 7 heures", "On a 7-hour day") }] : []),
+    ...(rate ? [{ label: t(`${money(rate)}/jour · ton heure ≈ ${money(rate / 7)}`, `${money(rate)}/day · your hour ≈ ${money(rate / 7)}`), title: t("Sur une journée de 7 heures", "On a 7-hour day") }] : []),
   ];
   return { greeting: <>{hello} <span aria-hidden="true">👋</span></>, eyebrow: t("Ma stack", "My stack"), verdict: title, lead, facts,
     // The humour the stack's hero keeps under its cost (registre 11/11/2026): the whole verdict, or the rest line once nothing waits.

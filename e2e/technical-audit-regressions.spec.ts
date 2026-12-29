@@ -55,7 +55,7 @@ test("paid choices propagate between browser tabs without losing earlier choices
   await other.goto("/fr/ma-stack", { waitUntil: "domcontentloaded" });
   // Answering the deck in one tab moves the deck in the other.
   await answerPlan(page.locator("[data-card=decision]"), true);
-  await expect(other.locator("[data-card=decision] h3")).toHaveText("Quelle formule de Canva avez-vous\u00a0?");
+  await expect(other.locator("[data-card=decision] h3")).toHaveText("Quelle formule de Canva as-tu\u00a0?");
   await answerPlan(other.locator("[data-card=decision]"), true);
   await expect(page.locator("[data-card=decision] h3")).not.toHaveText(/Quelle formule/);
   expect(await page.evaluate(key => JSON.parse(localStorage.getItem(key) || "{}").billing?.paid ?? [], personalKey)).toEqual(expect.arrayContaining(["figma", "canva"]));
@@ -76,7 +76,7 @@ test("corrupt decisions do not hide valid decisions or crash my stack", async ({
   // Once both plans are answered, the kept pair is still kept and is not asked again.
   const top = page.locator("[data-card=decision] h3");
   await answerPlan(page.locator("[data-card=decision]"), true);
-  await expect(top).toHaveText("Quelle formule de Canva avez-vous\u00a0?");
+  await expect(top).toHaveText("Quelle formule de Canva as-tu\u00a0?");
   await answerPlan(page.locator("[data-card=decision]"), true);
   await expect(top.filter({ hasText: /Quelle formule/ })).toHaveCount(0);
   await expect(page.getByRole("button", { name: /^Garder (Figma|Canva|les deux)/ })).toHaveCount(0);

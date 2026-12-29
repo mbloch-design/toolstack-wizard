@@ -33,9 +33,9 @@ export default function InvoiceEntry({ currency, lang, onSave, onPreview }: {
       <Button type="submit" variant="primary" disabled={amount === null}>{en ? "Save" : "Enregistrer"}</Button>
     </div>
     <p className={styles.note} id={help}>{value.trim() !== "" && amount === null
-      ? (en ? "Enter a valid amount with at most two decimals." : "Saisissez un montant valide avec deux décimales maximum.")
+      ? (en ? "Enter a valid amount with at most two decimals." : "Saisis un montant valide avec deux décimales maximum.")
       : monthly !== null && invoiceCurrency !== currency
-        ? `${formatAmount(amount!, invoiceCurrency, lang)}${en ? "/mo" : "/mois"} ≈ ${formatAmount(monthly, currency, lang)}${en ? "/mo in your budget" : "/mois dans votre budget"}. ${en ? "Reference rate" : "Taux de référence"} ${CURRENCY_RATE_DATE} (${invoiceCurrency} → ${currency}).`
+        ? `${formatAmount(amount!, invoiceCurrency, lang)}${en ? "/mo" : "/mois"} ≈ ${formatAmount(monthly, currency, lang)}${en ? "/mo in your budget" : "/mois dans ton budget"}. ${en ? "Reference rate" : "Taux de référence"} ${CURRENCY_RATE_DATE} (${invoiceCurrency} → ${currency}).`
         : (en ? "Total billed each month, all users included." : "Total facturé chaque mois, tous les utilisateurs inclus.")}</p>
   </form>;
 }

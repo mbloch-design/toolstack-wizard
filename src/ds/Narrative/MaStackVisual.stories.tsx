@@ -42,24 +42,24 @@ function Starting({ lang }: { lang: Lang }) {
           <BentoRow>
             <Tile span={7} label={t(lang, "Ma stack", "My stack")} art={<MiniRing parts={coverage(["create"])} />}
               statement={lang === "fr" ? <>3 outils, <Key>1 métier</Key> sur 5</> : <>3 tools, <Key>1 trade</Key> of 5</>}
-              status={{ text: t(lang, "Vous créez très bien. Le reste du métier attend son tour.", "You create very well. The rest of the job is waiting its turn.") }}
+              status={{ text: t(lang, "Tu crées très bien. Le reste du métier attend son tour.", "You create very well. The rest of the job is waiting its turn.") }}
               footer={<span style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap" }}>
                 {logos(["Figma", "figma"], ["Milanote", "milanote"], ["Notion", "notion"])}
                 <Button variant="primary" icon={<Plus aria-hidden />}>{t(lang, "Ajouter un outil", "Add a tool")}</Button></span>} />
             <Tile span={5} label={t(lang, "Doublon possible", "Possible overlap")} tone="question"
               art={<Meet play={false} kept="left" badge={t(lang, "Doublon", "Overlap")} left={<Logo tool={tool("Figma", "figma")} size={32} localOnly />} right={<Logo tool={tool("Milanote", "milanote")} size={32} localOnly />} />}
               statement={t(lang, "Figma ou Milanote ?", "Figma or Milanote?")}
-              status={{ text: t(lang, "Les deux rangent vos idées visuelles. Un des deux fait peut-être du zèle.", "Both hold your visual ideas. One of them may be overdoing it.") }}
+              status={{ text: t(lang, "Les deux rangent tes idées visuelles. Un des deux fait peut-être du zèle.", "Both hold your visual ideas. One of them may be overdoing it.") }}
               footer={<Button variant="secondary" arrow>{t(lang, "Départager", "Settle it")}</Button>} />
           </BentoRow>
           <BentoRow>
             <Tile span={5} label={t(lang, "Budget", "Budget")} art={<MiniRing parts={[{ color: "var(--tt-line)", share: 1 }]} />}
               statement={lang === "fr" ? <><Key>0</Key> prix sur 3</> : <><Key>0</Key> of 3 prices</>}
-              status={{ text: t(lang, "Votre comptable soupire en silence. Trois clics et il respire.", "Your accountant sighs quietly. Three clicks and they breathe again.") }}
+              status={{ text: t(lang, "Ton comptable soupire en silence. Trois clics et il respire.", "Your accountant sighs quietly. Three clicks and they breathe again.") }}
               footer={<Button variant="secondary" arrow>{t(lang, "Renseigner mes prix · 2 min", "Add my prices · 2 min")}</Button>} />
             <Tile span={7} label={t(lang, "Ce qui manque", "What's missing")} art={<MiniRing parts={coverage(["create"]).map((part, index) => index === 3 ? { ...part, color: "var(--tt-overlap)" } : part)} />}
               statement={lang === "fr" ? <>Rien pour <Key tone="overlap">facturer</Key></> : <>Nothing to <Key tone="overlap">invoice</Key></>}
-              status={{ text: t(lang, "Vos clients adorent. Votre banquier, moins.", "Your clients love it. Your banker, less so.") }}
+              status={{ text: t(lang, "Tes clients adorent. Ton banquier, moins.", "Your clients love it. Your banker, less so.") }}
               footer={<Button variant="secondary" arrow>{t(lang, "Voir 3 outils pour facturer", "See 3 tools to invoice")}</Button>} />
           </BentoRow>
         </Bento>
@@ -88,10 +88,10 @@ function Complete({ lang }: { lang: Lang }) {
               art={<MiniRing parts={areas.map((area) => ({ color: area.color, share: area.amount / total }))} />}
               statement={<Key>{`${Math.round((areas[0].amount / total) * 100)} %`}</Key>}
               status={{ text: t(lang, "pour s'organiser. Le rangement, ça n'a pas de prix… sauf ici.", "on getting organised. Tidiness is priceless… except here.") }} />
-            <Tile span={5} label={t(lang, "Ce que vous pourriez garder", "What you could keep")}
+            <Tile span={5} label={t(lang, "Ce que tu pourrais garder", "What you could keep")}
               art={<Meet play={false} kept="left" badge={t(lang, "Doublon", "Overlap")} left={<Logo tool={tool("Notion", "notion")} size={32} localOnly />} right={<Logo tool={tool("Airtable", "airtable")} size={32} localOnly />} />}
               statement={<Amount size="figure" tone="gain" value={`−${money(lang, 26)}`} unit={t(lang, "/mois", "/mo")} />}
-              status={{ text: t(lang, "si chacun de vos deux duos se choisit un chef.", "if each of your two duos picks a leader.") }} />
+              status={{ text: t(lang, "si chacun de tes deux duos se choisit un chef.", "if each of your two duos picks a leader.") }} />
           </BentoRow>
         </Bento>
       </Page>

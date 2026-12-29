@@ -3,7 +3,7 @@ import { useState } from "react";
 import { formatAmount } from "@/lib/currencyRates";
 import UsagePlay, { type UsageRow } from "./UsagePlay";
 
-const meta: Meta = { title: "Ma stack/Vos usages", tags: ["a-valider"], decorators: [(Story) => <div style={{ maxWidth: 460 }}><Story /></div>] };
+const meta: Meta = { title: "Ma stack/Tes usages", tags: ["a-valider"], decorators: [(Story) => <div style={{ maxWidth: 460 }}><Story /></div>] };
 export default meta;
 type Story = StoryObj;
 

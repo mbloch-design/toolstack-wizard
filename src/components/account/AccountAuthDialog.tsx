@@ -45,7 +45,7 @@ export function AccountAuthJourney({
   return (
     <div className="ac-auth">
       {!transition && <p className="ac-notice">
-        {t("Vous êtes connecté.", "You are signed in.")}
+        {t("Tu es connecté.", "You are signed in.")}
       </p>}
       {(!transition || !["connecting", "syncing", "synced"].includes(account.syncStatus) || account.pendingDraftChoice || account.conflict) && <AccountStackStatus />}
       {["error", "unsaved"].includes(account.syncStatus) && (
@@ -102,20 +102,20 @@ export default function AccountAuthDialog({
         >
           {mode === "signup" && <AccountWelcome />}
           <div className="ac-auth-pane">
-          <span className="ac-eyebrow">{mode === "signup" ? t("Votre espace personnel", "Your personal space") : t("Content de vous revoir", "Good to see you again")}</span>
+          <span className="ac-eyebrow">{mode === "signup" ? t("Ton espace personnel", "Your personal space") : t("Content de te revoir", "Good to see you again")}</span>
           <Dialog.Title className="ac-title">
             {account.user && account.syncStatus !== "session-expired"
-              ? t("Retrouvez votre stack", "Your stack is waiting")
+              ? t("Retrouve ta stack", "Your stack is waiting")
               : mode === "signup"
                 ? t(
-                    "Créez votre compte ToolTrim",
+                    "Crée ton compte ToolTrim",
                     "Create your ToolTrim account",
                   )
                 : t("Bienvenue sur ToolTrim", "Welcome to ToolTrim")}
           </Dialog.Title>
           <Dialog.Description className="ac-intro">
             {t(
-              "Retrouvez vos outils et gérez votre stack, sur tous vos appareils.",
+              "Retrouve tes outils et gère ta stack, sur tous tes appareils.",
               "Keep your tools and manage your stack across your devices.",
             )}
           </Dialog.Description>

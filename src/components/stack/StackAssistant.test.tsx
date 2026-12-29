@@ -39,9 +39,9 @@ it("says the hub's verdict for the same stack once an assistant is known", () =>
 
 it("asks which assistant until answered, then the question leaves and the verdict follows the answer", () => {
   view();
-  expect(screen.getByText("Quel assistant utilisez-vous ?")).toBeVisible();
+  expect(screen.getByText("Quel assistant utilises-tu ?")).toBeVisible();
   fireEvent.click(screen.getByRole("button", { name: "ChatGPT" }));
-  expect(screen.queryByText("Quel assistant utilisez-vous ?")).not.toBeInTheDocument();
+  expect(screen.queryByText("Quel assistant utilises-tu ?")).not.toBeInTheDocument();
   expect(tile().textContent).toContain(reportVerdict(reportRows(SLUGS, "chatgpt"), "chatgpt", "fr", nameOf));
   expect(window.localStorage.getItem("tooltrim.agents.client")).toBe("chatgpt");
 });
@@ -71,11 +71,11 @@ it("changes the assistant from the tile's menu, the tile staying in place", asyn
   window.localStorage.setItem("tooltrim.agents.client", "claude");
   view();
   const before = tile();
-  fireEvent.click(screen.getByRole("button", { name: /Votre assistant : Claude/ }));
+  fireEvent.click(screen.getByRole("button", { name: /Ton assistant : Claude/ }));
   fireEvent.click(await screen.findByRole("menuitemradio", { name: "ChatGPT" }));
   expect(tile()).toBe(before);
   expect(tile().textContent).toContain(reportVerdict(reportRows(SLUGS, "chatgpt"), "chatgpt", "fr", nameOf));
-  expect(screen.queryByText("Quel assistant utilisez-vous ?")).toBeNull();
+  expect(screen.queryByText("Quel assistant utilises-tu ?")).toBeNull();
   expect(screen.queryByRole("button", { name: "Changer d'assistant" })).toBeNull();
   expect(window.localStorage.getItem("tooltrim.agents.client")).toBe("chatgpt");
 });

@@ -1,3 +1,10 @@
+## 2026-12-29 · Ma stack et comptes · Passage au « tu » (branche `claude/project-thread-pb6o88`, local)
+
+- La charte (`docs/tooltrim-strategy/08-editorial-guidelines.md`) demande « tu ». Ma stack, échéances, e-mail d'alerte et sa page d'arrêt, écrans de compte, accord donné à un assistant et titre des pistes tirées de Ma stack la suivent. L'anglais ne change pas.
+- Restent au « vous » : textes légaux, consentement, formulaires Soumettre et Contact, accueil, autres pages du site, et les modèles d'e-mails Supabase (`supabase/templates/account`), à changer avec le tableau de bord. « Vous êtes combien à l'utiliser ? » est un vrai pluriel.
+- Un seul commit de textes, sans changement de logique : `git revert` suffit pour revenir en arrière.
+- Vérifié : `typecheck`, `npx vitest run` (1 289), `test:api`, `test:ma-stack` (238), `lint:ds`, e2e comptes et Ma stack. 16 essais anciens (`ma-stack`, `pricing-audit-regressions`, `stack-budget`, `stack-usage`) échouent aussi sans ce commit. Construction complète non relancée.
+
 ## 2026-12-29 · Soumission · Coupe-file à 9 $ pour l'offre gratuite (branche `claude/project-thread-gmdt7o`, local, éteint)
 
 - Décision de Michael : 9 $, réponse en 10 jours ouvrés, remboursé si l'outil est refusé. Le coupe-file vend la vitesse seulement ; la fiche à 29 $ reste la recommandée.

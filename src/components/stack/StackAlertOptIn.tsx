@@ -45,6 +45,6 @@ export default function StackAlertOptIn({ placement }: { placement: "tile" | "se
     <Checkbox checked={enabled ?? false} disabled={enabled === null || state === "busy"} onChange={(event) => void change(event.target.checked)}
       label={t("Me prévenir par e-mail", "Tell me by e-mail")}
       note={t("Une semaine avant chaque date, et quand un éditeur annonce un nouveau prix. Rien d'autre.", "A week before each date, and when a publisher announces a new price. Nothing else.")} />
-    <div role="status">{state === "save-error" && <NoticeText>{t("Le choix n'a pas été enregistré. Réessayez.", "Your choice was not saved. Try again.")}</NoticeText>}</div>
+    <div role="status">{state === "save-error" && <NoticeText>{t("Le choix n'a pas été enregistré. Réessaye.", "Your choice was not saved. Try again.")}</NoticeText>}</div>
   </div>;
 }

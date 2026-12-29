@@ -84,7 +84,7 @@ async function openNeedsManager(page: Page) {
 test.describe("Ma stack — parcours essentiels MVP", () => {
   test("1. stack vide → ajout global → classement automatique → vue d'ensemble", async ({ page }) => {
     await openStack(page);
-    await expect(page.getByText("Votre vue d'ensemble est vide", { exact: true })).toBeVisible();
+    await expect(page.getByText("Ta vue d'ensemble est vide", { exact: true })).toBeVisible();
 
     await page.getByRole("button", { name: "Ajouter un premier outil", exact: true }).click();
     const picker = page.getByRole("dialog", { name: "Ajouter à Ma stack" });
@@ -198,7 +198,7 @@ test.describe("Ma stack — parcours essentiels MVP", () => {
     await dialog.locator('summary[aria-label="Plus d’options"]').click();
     await dialog.getByRole("button", { name: "Supprimer de Ma stack", exact: true }).click();
 
-    await expect(page.getByText("Votre vue d'ensemble est vide", { exact: true })).toBeVisible();
+    await expect(page.getByText("Ta vue d'ensemble est vide", { exact: true })).toBeVisible();
     const persisted = await storedStack(page);
     expect(persisted.pinnedToolSlugs).toEqual([]);
     expect(persisted.toolEntries).toEqual([]);

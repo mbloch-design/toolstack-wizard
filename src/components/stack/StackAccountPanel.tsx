@@ -22,7 +22,7 @@ export default function StackAccountPanel({ empty = false, placement = "all" }: 
       : <StatusMark icon={<Cloud />} label={label} live />;
   }
   if (empty && !needsAuth && account.syncStatus === "synced" && !account.pendingDraftChoice && !account.conflict && !account.error && !account.privacyWarning && !account.deletionConfirmed) {
-    return <StatusLine icon={<Cloud />}>{t("Vos ajouts seront enregistrés automatiquement.", "Your additions will be saved automatically.")}</StatusLine>;
+    return <StatusLine icon={<Cloud />}>{t("Tes ajouts seront enregistrés automatiquement.", "Your additions will be saved automatically.")}</StatusLine>;
   }
   if (!empty && !needsAuth && account.syncStatus === "synced" && !account.pendingDraftChoice && !account.conflict && !account.error && !account.privacyWarning && !account.deletionConfirmed) {
     if (placement === "notice") return null;
@@ -31,7 +31,7 @@ export default function StackAccountPanel({ empty = false, placement = "all" }: 
   if (placement === "inline") return null;
   return (
     <Notice name="account" tone={needsAuth ? "tile" : "line"} icon={<Cloud />} label={t("Enregistrement de ma stack", "My stack saving")}
-      title={needsAuth ? t("Retrouvez votre stack partout", "Take your stack everywhere") : t("Enregistrement de la stack", "Stack saving")}
+      title={needsAuth ? t("Retrouve ta stack partout", "Take your stack everywhere") : t("Enregistrement de la stack", "Stack saving")}
       actions={needsAuth ? <>
         <Button variant={account.syncStatus === "session-expired" ? "primary" : "secondary"}
           onClick={() => experience.openAuth(account.syncStatus === "session-expired" ? "signin" : "signup")}>
@@ -43,9 +43,9 @@ export default function StackAccountPanel({ empty = false, placement = "all" }: 
       </> : undefined}>
       {needsAuth && <NoticeText>
         {account.syncStatus === "session-expired"
-          ? t("Votre session a expiré. Reconnectez-vous pour enregistrer vos modifications.", "Your session expired. Sign in again to save your changes.")
+          ? t("Ta session a expiré. Reconnecte-toi pour enregistrer tes modifications.", "Your session expired. Sign in again to save your changes.")
           : t(
-              empty ? "Un compte vous permettra d’enregistrer votre sélection et de la retrouver sur vos autres appareils." : "Créez un compte gratuit pour enregistrer vos outils et retrouver votre stack sur tous vos appareils.",
+              empty ? "Un compte te permettra d’enregistrer ta sélection et de la retrouver sur tes autres appareils." : "Crée un compte gratuit pour enregistrer tes outils et retrouver ta stack sur tous tes appareils.",
               empty ? "An account lets you save your selection and access it across your devices." : "Create a free account to save your tools and access your stack across your devices.",
             )}
       </NoticeText>}

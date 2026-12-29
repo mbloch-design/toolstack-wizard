@@ -48,7 +48,7 @@ export default function StackRenewal({ slug, name, lang, startOpen = false }: { 
   };
   const next = saved ? nextRenewalDate(saved, today) : null;
   const past = !!next && next < today;
-  const note = !saved || !next ? t("Notez la date pour décider à temps", "Write the date to decide in time")
+  const note = !saved || !next ? t("Note la date pour décider à temps", "Write the date to decide in time")
     : past ? t(`Terminé le ${renewalDay(next, lang)}`, `Ended on ${renewalDay(next, lang)}`)
     : saved.repeat === "yearly" ? t(`Se renouvelle le ${renewalDay(next, lang)}`, `Renews on ${renewalDay(next, lang)}`)
     : t(`Se termine le ${renewalDay(next, lang)}`, `Ends on ${renewalDay(next, lang)}`);
@@ -62,11 +62,11 @@ export default function StackRenewal({ slug, name, lang, startOpen = false }: { 
               options={[{ value: "yearly", label: t("Revient chaque année", "Comes back yearly") }, { value: "once", label: t("Une seule fois", "Only once") }]} />
           </EditorBlock>
           <Field type="date" label={repeat === "yearly" ? t("Prochain renouvellement", "Next renewal") : t("Fin de l'essai ou de l'engagement", "End of the trial or commitment")} value={date}
-            onChange={(event) => save(event.target.value, repeat)} help={t("Elle est sur votre facture ou dans votre compte chez l'éditeur.", "It is on your invoice or in your account with the vendor.")} />
+            onChange={(event) => save(event.target.value, repeat)} help={t("Elle est sur ta facture ou dans ton compte chez l'éditeur.", "It is on your invoice or in your account with the vendor.")} />
         </>}
-        previewLabel={t("Votre rappel", "Your reminder")}
+        previewLabel={t("Ton rappel", "Your reminder")}
         preview={next && !past ? renewalDay(reminderDate(next, today), lang) : t("Pas de date", "No date")}
-        previewNote={next && !past ? t("Une semaine avant, dans votre agenda. Aucun e-mail.", "A week before, in your calendar. No e-mail.") : undefined}
+        previewNote={next && !past ? t("Une semaine avant, dans ton agenda. Aucun e-mail.", "A week before, in your calendar. No e-mail.") : undefined}
         actions={<>
           {saved && <Button variant="quiet" onClick={() => { setRenewal(slug, null); setDate(""); }}>{t("Effacer", "Clear")}</Button>}
           <Button variant="primary" disabled={!saved || past} onClick={() => saved && downloadRenewal({ slug, name }, saved, lang, "sheet")}>{t("Ajouter à l'agenda", "Add to calendar")}</Button>

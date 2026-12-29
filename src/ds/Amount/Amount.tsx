@@ -10,7 +10,7 @@ export type AmountProps = Omit<HTMLAttributes<HTMLSpanElement>, "className" | "c
   unit?: string;
   /** hero: the one figure of a page. figure: the total of a card. amount: a line of a list. */
   size?: "hero" | "figure" | "amount";
-  /** overlap: money that gathers dust (Vos usages). */
+  /** overlap: money that gathers dust (Tes usages). */
   tone?: "ink" | "overlap" | "gain";
   /** Save (planche, « Huit gestes »): when the value changes, it rolls digit by digit like a counter. */
   roll?: boolean;

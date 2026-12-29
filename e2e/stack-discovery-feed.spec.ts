@@ -15,7 +15,7 @@ for(const lang of ['fr','en'])for(const width of [390,1440]){
   await page.goto(`/${lang}/ma-stack`);
   const entry=page.getByRole('link',{name:lang==='fr'?'Explorer autour de ma stack':'Explore around my stack',exact:true});
   await expect(entry).toBeVisible();await entry.click();
-  await expect(page.locator('#explorer-title')).toContainText(lang==='fr'?'votre stack':'your stack');
+  await expect(page.locator('#explorer-title')).toContainText(lang==='fr'?'ta stack':'your stack');
   await expect(page.locator('[data-tool-slug]').first()).toBeVisible();
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content',/noindex/);
   await page.screenshot({path:test.info().outputPath(`stack-discovery-feed-${lang}-${width}.png`)});
@@ -50,6 +50,6 @@ test('empty: no misleading whole-stack entry', async ({page})=>{
  await page.addInitScript(({key})=>localStorage.setItem(key,JSON.stringify({version:3,needs:[],pinnedToolSlugs:[],toolEntries:[]})),{key});
  await page.goto('/fr/ma-stack');await expect(page.getByRole('link',{name:'Explorer autour de ma stack',exact:true})).toHaveCount(0);
  await page.goto('/fr/explorer?type=stack&source=ma-stack');
- await expect(page.getByRole('heading',{name:'Ajoutez un outil pour explorer',exact:true})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'Ajoute un outil pour explorer',exact:true})).toBeVisible();
  await page.locator('main').getByRole('link',{name:'Ma stack',exact:true}).click();await expect(page).toHaveURL(/\/fr\/ma-stack$/);
 });

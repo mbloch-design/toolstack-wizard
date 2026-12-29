@@ -38,7 +38,7 @@ for(const lang of ['fr','en'] as const) for(const width of [320,1440]) test(`dis
  await expect(addCard.getByRole('button')).toBeDisabled();await expect(addCard).toHaveAttribute('data-discovery-tool',addedSlug!);
  expect((await snapshot(page)).selection.pinnedToolSlugs).toContain(addedSlug);
  await section.getByRole('link',{name:fr?'Explorer les pistes':'Explore more ideas',exact:true}).click();
- await expect(page.locator('#explorer-title')).toContainText(fr?'votre stack':'your stack');
+ await expect(page.locator('#explorer-title')).toContainText(fr?'ta stack':'your stack');
  await page.getByRole('button',{name:fr?'Retour à Ma stack':'Back to My stack',exact:true}).click();
  await page.reload();await saved(page,lang);expect((await snapshot(page)).selection.pinnedToolSlugs).toContain(addedSlug);
 });

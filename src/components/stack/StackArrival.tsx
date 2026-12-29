@@ -17,8 +17,8 @@ export default function StackArrival({ pending = true, children }: { pending?: b
   return <Page>
     <Breadcrumb items={[{ label: t("Ma stack", "My stack") }]} includeSchema={false} />
     <PageLoading pending={pending} title={t("Ma stack", "My stack")} mark={<img src={picto} alt="" width={40} height={40} />}
-      message={t("On retrouve vos outils…", "Finding your tools…")}
-      note={slow ? t("Ça prend un peu plus de temps que prévu.", "This is taking a little longer than expected.") : t("Votre espace se prépare.", "Making room for your stack.")}>
+      message={t("On retrouve tes outils…", "Finding your tools…")}
+      note={slow ? t("Ça prend un peu plus de temps que prévu.", "This is taking a little longer than expected.") : t("Ton espace se prépare.", "Making room for your stack.")}>
       {children}
     </PageLoading>
   </Page>;
