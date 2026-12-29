@@ -155661,64 +155661,64 @@
     "slug": "octane-render",
     "name": "Octane Render",
     "categoryId": "creation",
-    "shortDescription": "OctaneRender est un moteur de rendu GPU spectral avec support RTX, en abonnement Studio+ dès 23,95 €/mois, essai de 30 jours, sans plan gratuit.",
-    "shortDescriptionEn": "OctaneRender is a GPU-accelerated spectral renderer with RTX support, sold as one Studio+ subscription from €23.95/month, with a 30-day trial and no free plan.",
+    "shortDescription": "OctaneRender est un moteur de rendu GPU spectral. Studio+ coûte 19,99 €/mois en équivalent annuel ou 23,95 €/mois en facturation mensuelle.",
+    "shortDescriptionEn": "OctaneRender is a spectral GPU renderer. Studio+ costs €19.99/month billed annually or €23.95/month billed monthly.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 19,99 €/mois, plan Octane Studio+."
+      "free": "Prime : licence gratuite à renouvellement automatique, un GPU, certains plugins uniquement, sans rendu réseau ni Standalone CUDA.",
+      "paid": "Studio+ : 19,99 €/mois facturés à l’année, ou 23,95 €/mois facturés au mois."
     },
     "pricingEn": {
-      "free": "No permanent free plan, 30-day trial.",
-      "paid": "From €19.99/mo, Octane Studio+ plan."
+      "free": "Prime: free auto-renewing licence, one GPU, limited plug-ins, no network rendering or CUDA Standalone.",
+      "paid": "Studio+: €19.99/month billed annually, or €23.95/month billed monthly."
     },
     "defaultMonthlyPrice": 19.99,
     "affiliateLink": "",
     "websiteUrl": "https://home.otoy.com/render/octane-render/",
     "logo": "",
     "category": "creation",
-    "longDescription": "OctaneRender est le moteur de rendu GPU spectral et physiquement correct d'OTOY, avec une accélération RTX offrant un gain de 2 à 5x sur les GPU NVIDIA à ray tracing. Il gère les matériaux en couches, les cheveux spectraux et la diffusion sous-surface en marche aléatoire, plus un débruiteur IA, un système AI Light, et une génération procédurale via les modules VECTRON et SPECTRON.\n\nIl est vendu en un seul abonnement Studio+ à 23,95 €/mois (19,99 €/mois en engagement annuel), avec un essai de 30 jours et sans plan gratuit. Il convient à un artiste solo ou un petit studio équipé en GPU NVIDIA qui veut du rendu réseau illimité sur 10+ nœuds en un seul abonnement.",
-    "longDescriptionEn": "OctaneRender is OTOY's GPU-accelerated, physically correct spectral renderer, with RTX acceleration giving a 2-5x speedup on NVIDIA raytracing GPUs. It supports layered materials, spectral hair and random-walk subsurface scattering, plus an AI denoiser, an AI Light system, and procedural content generation through the VECTRON and SPECTRON modules.\n\nIt is sold as a single Studio+ subscription at €23.95/month (€19.99/month billed annually), with a 30-day trial and no permanent free plan. It suits a solo artist or small studio already working with NVIDIA GPUs who wants unlimited network rendering across 10+ nodes in one subscription.",
+    "longDescription": "OctaneRender est le moteur de rendu spectral sur GPU d’OTOY. Il exploite l’accélération RTX sur les cartes NVIDIA compatibles et propose Octane X pour Apple Silicon. Il gère les matériaux spectraux, le débruitage IA et l’échantillonnage des lumières AI Light.\n\nOctaneRender est un moteur de rendu GPU spectral. Studio+ coûte 19,99 €/mois en équivalent annuel ou 23,95 €/mois en facturation mensuelle. Studio+ inclut dix nœuds de rendu réseau natif par défaut, sans limite de GPU par machine ; au-delà, contacter OTOY. Deadline et Team Render nécessitent une licence Studio+ par nœud. Vérifie la compatibilité avec la version de ton logiciel 3D. Prime : licence gratuite à renouvellement automatique, un GPU, certains plugins uniquement, sans rendu réseau ni Standalone CUDA.",
+    "longDescriptionEn": "OctaneRender is OTOY’s spectral GPU renderer, with RTX acceleration on supported NVIDIA graphics cards and Octane X for Apple Silicon. It handles spectral materials, AI denoising and AI Light sampling.\n\nOctaneRender is a spectral GPU renderer. Studio+ costs €19.99/month billed annually or €23.95/month billed monthly. Studio+ includes ten native network render nodes by default, with no GPU limit per machine; contact OTOY for more. Deadline and Team Render require a Studio+ licence per node. Check compatibility with your 3D software version. Prime: free auto-renewing licence, one GPU, limited plug-ins, no network rendering or CUDA Standalone.",
     "verdict": {
       "keepIf": [
-        "Tu rends déjà sur des GPU NVIDIA et tu veux un seul abonnement couvrant le rendu spectral, le débruitage par IA et le rendu réseau illimité."
+        "Tu disposes d’un GPU compatible et veux du rendu spectral avec débruitage IA et jusqu’à dix nœuds de rendu réseau natif par défaut."
       ],
       "avoidIf": [
-        "Tu rends principalement sur du matériel non NVIDIA, car les gains d'accélération RTX ne s'appliqueront pas."
+        "Ton poste ne répond pas aux exigences matérielles d’Octane ou tu recherches une licence perpétuelle."
       ],
-      "threshold": "Rentable dès que les 23,95 €/mois (ou 19,99 €/mois en facturation annuelle) remplacent une licence de rendu par nœud pour un studio avec 10 nœuds de rendu ou plus."
+      "threshold": "Pour plusieurs machines, compare les nœuds natifs inclus au coût de tes autres licences. Pour un gestionnaire de ferme tiers, compte une licence Studio+ par nœud."
     },
     "verdictEn": {
       "keepIf": [
-        "You already render on NVIDIA GPUs and want one subscription covering spectral rendering, AI denoising and unlimited network rendering."
+        "You have a compatible GPU and want spectral rendering with AI denoising and up to ten native network render nodes by default."
       ],
       "avoidIf": [
-        "You render mainly on non-NVIDIA hardware, since the RTX-accelerated speedups will not apply."
+        "Your workstation does not meet Octane’s hardware requirements or you need a perpetual licence."
       ],
-      "threshold": "Worth it once the €23.95/month (or €19.99/month billed annually) replaces a per-node rendering license for a studio with 10 or more render nodes."
+      "threshold": "Compare included native nodes with your other licences. For a third-party render manager, budget one Studio+ licence per node."
     },
     "pros": [
-      "L'accélération RTX offre un gain mesuré de 2 à 5x sur les GPU NVIDIA, plutôt qu'une promesse de performance vague.",
-      "Un seul abonnement Studio+ inclut le rendu réseau illimité sur 10+ nœuds, au lieu d'une licence par nœud."
+      "Accélération GPU avec RTX sur les cartes NVIDIA compatibles ; Octane X sur Apple Silicon.",
+      "Studio+ inclut dix nœuds de rendu réseau natif par défaut, sans limite de GPU par machine ; au-delà, contacter OTOY."
     ],
     "prosEn": [
-      "RTX acceleration gives a measured 2-5x speedup on NVIDIA GPUs instead of a vague performance claim.",
-      "One Studio+ subscription includes unlimited network rendering across 10+ nodes instead of per-node licensing."
+      "GPU acceleration with RTX on supported NVIDIA cards; Octane X on Apple Silicon.",
+      "Studio+ includes ten native network render nodes by default, with no GPU limit per machine; contact OTOY for more."
     ],
     "cons": [
-      "Les gains de vitesse RTX dépendent de posséder des GPU NVIDIA ; le moteur est moins avantageux sur un autre matériel.",
-      "Les pages marketing ne détaillent pas les applications hôtes prises en charge (3ds Max, Cinema 4D, Blender), donc la compatibilité des plugins doit être vérifiée séparément."
+      "Sous Windows et Linux, le rendu exige une carte NVIDIA compatible CUDA ; Octane X a ses propres exigences matérielles.",
+      "Deadline et Team Render nécessitent une licence Studio+ par nœud. Vérifie la compatibilité avec la version de ton logiciel 3D."
     ],
     "consEn": [
-      "RTX speed gains depend on owning NVIDIA GPUs; the renderer is less advantageous on other hardware.",
-      "The marketing pages do not detail which host applications (3ds Max, Cinema 4D, Blender) are supported, so plugin compatibility needs checking separately."
+      "On Windows and Linux, rendering requires a compatible NVIDIA CUDA card; Octane X has separate hardware requirements.",
+      "Deadline and Team Render require a Studio+ licence per node. Check compatibility with your 3D software version."
     ],
     "useCases": [
       "Rendu de production GPU : rendre des scènes avec le ray tracing accéléré RTX et des matériaux spectraux pour de la visualisation ou du VFX.",
-      "Rendu en réseau : répartir un rendu sur 10+ nœuds inclus dans l'abonnement Studio+ pour accélérer la livraison."
+      "Rendu en réseau natif : répartir un rendu sur un maximum de dix nœuds inclus par défaut avec Studio+."
     ],
     "useCasesEn": [
       "GPU production rendering: render scenes with RTX-accelerated ray tracing and spectral materials for visualization or VFX work.",
-      "Network rendering: distribute a render across 10+ nodes included in the Studio+ subscription to speed up delivery."
+      "Native network rendering: distribute a render across up to ten nodes included by default with Studio+."
     ],
     "covers": [
       "rendu-3d"
@@ -155770,20 +155770,20 @@
       "idealForEn": "Freelance 3D artists and small visualization studios with NVIDIA GPUs who need GPU-accelerated, physically correct rendering in one subscription.",
       "presentationTitleEn": "Octane Render: GPU spectral rendering",
       "presentationTitleFr": "Octane Render : rendu spectral sur GPU",
-      "presentationMetaDescriptionEn": "Octane Render is a GPU spectral renderer with RTX acceleration, AI denoising and unlimited network rendering in one Studio+ plan from {price}/mo.",
-      "presentationMetaDescriptionFr": "Octane Render est un moteur de rendu spectral sur GPU, avec accélération RTX, débruitage IA et rendu réseau illimité dans l'offre Studio+ dès {price}/mois.",
-      "prixTitleEn": "Octane Render pricing: Studio+ from {price}/mo",
-      "prixTitleFr": "Prix d'Octane Render : Studio+ dès {price}/mois",
-      "prixMetaDescriptionEn": "Octane Render pricing: one Studio+ subscription from {price}/mo after a 30-day trial, with no free plan. Older Studio and Enterprise tiers are gone.",
-      "prixMetaDescriptionFr": "Prix d'Octane Render : un abonnement Studio+ dès {price}/mois après 30 jours d'essai, pas d'offre gratuite. Les anciennes offres ont disparu.",
+      "presentationMetaDescriptionEn": "Octane Render: spectral GPU rendering and AI denoising. Studio+ from {price}/mo billed annually; ten native network nodes included by default.",
+      "presentationMetaDescriptionFr": "Octane Render : rendu spectral GPU et débruitage IA. Studio+ dès {price}/mois facturé à l’année, dix nœuds réseau natif par défaut.",
+      "prixTitleEn": "Octane Render pricing: Studio+ from {price}/mo annually",
+      "prixTitleFr": "Prix d’Octane Render : Studio+ dès {price}/mois à l’année",
+      "prixMetaDescriptionEn": "Octane Render pricing: Studio+ from {price}/mo billed annually or €23.95 billed monthly. Prime is free with one GPU and limited plug-ins.",
+      "prixMetaDescriptionFr": "Prix d’Octane Render : Studio+ dès {price}/mois facturé à l’année ou 23,95 €/mois payé au mois. Prime gratuit, un GPU et plugins limités.",
       "altTitleEn": "Octane alternatives: Redshift, V-Ray, Corona",
       "altTitleFr": "Alternatives à Octane : Redshift, V-Ray, Corona",
-      "altMetaDescriptionEn": "Rendering mainly on non-NVIDIA hardware, where Octane's RTX gains don't apply? Redshift, V-Ray and Corona Renderer compared on speed and price.",
-      "altMetaDescriptionFr": "Vous rendez surtout sans carte NVIDIA, où l'accélération RTX d'Octane ne sert pas ? Redshift, V-Ray et Corona Renderer comparés sur la vitesse.",
+      "altMetaDescriptionEn": "Compare Octane alternatives Redshift, V-Ray and Corona Renderer for your hardware and 3D software.",
+      "altMetaDescriptionFr": "Quel moteur convient à ton matériel et ton logiciel 3D ? Compare les alternatives à Octane : Redshift, V-Ray et Corona Renderer.",
       "avisTitleEn": "Octane Render review: fast on NVIDIA GPUs",
       "avisTitleFr": "Avis Octane Render : rapide sur cartes NVIDIA",
-      "avisMetaDescriptionEn": "Octane Render review, rated {rating}: strong spectral rendering with unlimited network nodes for NVIDIA users; check host-app support before buying.",
-      "avisMetaDescriptionFr": "Avis Octane Render, noté {rating} : un rendu spectral solide avec nœuds réseau illimités sur NVIDIA ; vérifiez la compatibilité avec votre logiciel."
+      "avisMetaDescriptionEn": "Octane Render review, rated {rating}: spectral GPU rendering, ten native network nodes by default and limited free Prime edition.",
+      "avisMetaDescriptionFr": "Avis Octane Render, noté {rating} : rendu spectral GPU, dix nœuds de rendu réseau natif par défaut et édition Prime gratuite limitée."
     },
     "prescription_quality": "oui",
     "prescription_output": null,
@@ -155791,28 +155791,29 @@
     "prescription_context_questions": [],
     "pricing_v5": {
       "cautions": [
-        "OTOY a regroupé les anciens paliers Studio/Enterprise/Enterprise+ en un seul abonnement Studio+ ; les anciens noms de palier encore cités sur certains sites tiers ne reflètent plus les prix actuels."
+        "Deadline et Team Render nécessitent une licence Studio+ par nœud. Vérifie la compatibilité avec la version de ton logiciel 3D."
       ],
-      "verified_on": "2026-10-02",
+      "verified_on": "2026-12-29",
       "source_domain": "home.otoy.com",
       "usage_sensitive": false,
       "compare_plan_kind": "account",
-      "compare_plan_name": "Octane Studio+",
+      "compare_plan_name": "Octane Studio+ (annuel)",
       "price_reliability": "high",
       "location_sensitive": false,
       "official_source_url": "https://home.otoy.com/render/octane-render/purchase/",
       "verification_status": "official_explicit",
       "compare_price_monthly_eur": 19.99,
       "cautionsEn": [
-        "OTOY has consolidated the older Studio/Enterprise/Enterprise+ tiers into a single Studio+ subscription; older plan names still referenced in some third-party listings no longer reflect current pricing."
+        "Deadline and Team Render require a Studio+ licence per node. Check compatibility with your 3D software version."
       ],
       "plans": [
         {
           "planKey": "studio-plus",
-          "displayName": "Octane Studio+",
-          "summary": "23,95 €/mois sans engagement.",
+          "displayName": "Octane Studio+ (annual)",
+          "summary": "19,99 €/mois facturés à l’année.",
           "featureHighlights": [
-            "Rendu réseau illimité sur 10+ nœuds, accès complet à l'écosystème OTOY"
+            "Studio+ inclut dix nœuds de rendu réseau natif par défaut, sans limite de GPU par machine ; au-delà, contacter OTOY.",
+            "Deadline et Team Render nécessitent une licence Studio+ par nœud. Vérifie la compatibilité avec la version de ton logiciel 3D."
           ],
           "detailsSourceUrl": "https://home.otoy.com/render/octane-render/purchase/",
           "pricingUnit": "account",
@@ -155824,14 +155825,55 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "EU",
-          "observedOn": "2026-10-02",
-          "lastConfirmedOn": "2026-10-02"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "studio-plus-monthly",
+          "displayName": "Octane Studio+ (monthly)",
+          "summary": "23,95 €/mois facturés au mois.",
+          "featureHighlights": [
+            "Studio+ inclut dix nœuds de rendu réseau natif par défaut, sans limite de GPU par machine ; au-delà, contacter OTOY.",
+            "Deadline et Team Render nécessitent une licence Studio+ par nœud. Vérifie la compatibilité avec la version de ton logiciel 3D."
+          ],
+          "detailsSourceUrl": "https://home.otoy.com/render/octane-render/purchase/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 23.95,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "EU",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "prime",
+          "displayName": "OctaneRender Prime",
+          "summary": "Prime : licence gratuite à renouvellement automatique, un GPU, certains plugins uniquement, sans rendu réseau ni Standalone CUDA.",
+          "featureHighlights": [
+            "Prime : licence gratuite à renouvellement automatique, un GPU, certains plugins uniquement, sans rendu réseau ni Standalone CUDA."
+          ],
+          "detailsSourceUrl": "https://www.otoy.com/render/octane-render/demo/",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "EU",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
     "substitution_cluster_v2": "render-engine",
     "ogImageUrl": "https://home.otoy.com/wp-content/uploads/2025/11/BF26SocialHerocard.png",
-    "description": "Octane Render, c'est le moteur de rendu GPU d'OTOY, et sa réputation s'est bâtie sur deux choses : la vitesse et la beauté du rendu. C'est un moteur non biaisé (unbiased) qui exploite à fond la carte graphique et calcule la lumière de façon spectrale, ce qui donne des images souvent superbes, surtout en motion design. Beaucoup de motion designers l'ont adopté avec Cinema 4D pour son look et sa rapidité.\n\nIl s'intègre à de nombreux logiciels (Cinema 4D, Blender, Maya, Houdini, Unreal). Côté prix, OTOY est passé en abonnement : Octane Studio+ tourne autour de 16,65€/mois en annuel (jusqu'à 23,95€/mois), et les éditions 2026 incluent même des bundles d'assets (Greyscalegorilla, KitBash3D). C'est un tarif raisonnable pour un moteur de cette qualité.\n\nLe vrai arbitrage se joue face aux autres moteurs GPU. Redshift (Maxon) joue dans la même cour sur la vitesse et est inclus avec Cinema 4D. Cycles (gratuit dans Blender) est devenu très bon. V-Ray et Corona visent plutôt l'archviz. Octane se justifie surtout pour son rendu spectral et son look apprécié en motion design, à un prix d'abonnement contenu.",
+    "description": "OctaneRender est un moteur de rendu GPU spectral. Studio+ coûte 19,99 €/mois en équivalent annuel ou 23,95 €/mois en facturation mensuelle. Studio+ inclut dix nœuds de rendu réseau natif par défaut, sans limite de GPU par machine ; au-delà, contacter OTOY. Deadline et Team Render nécessitent une licence Studio+ par nœud. Vérifie la compatibilité avec la version de ton logiciel 3D. Prime : licence gratuite à renouvellement automatique, un GPU, certains plugins uniquement, sans rendu réseau ni Standalone CUDA.",
     "decision_policy_v3": null,
     "force_silence": false,
     "lifecycle": {
@@ -155841,24 +155883,25 @@
     },
     "pricing_v5En": {
       "compare_price_monthly_eur": 19.99,
-      "compare_plan_name": "Octane Studio+",
+      "compare_plan_name": "Octane Studio+ (annual)",
       "compare_plan_kind": "account",
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-10-02",
+      "verified_on": "2026-12-29",
       "official_source_url": "https://home.otoy.com/render/octane-render/purchase/",
       "source_domain": "home.otoy.com",
       "usage_sensitive": false,
       "cautions": [
-        "OTOY has consolidated the older Studio/Enterprise/Enterprise+ tiers into a single Studio+ subscription; older plan names still referenced in some third-party listings no longer reflect current pricing."
+        "Deadline and Team Render require a Studio+ licence per node. Check compatibility with your 3D software version."
       ],
       "plans": [
         {
           "planKey": "studio-plus",
-          "displayName": "Octane Studio+",
-          "summary": "€23.95/mo billed monthly.",
+          "displayName": "Octane Studio+ (annual)",
+          "summary": "€19.99/month billed annually.",
           "featureHighlights": [
-            "Unlimited network rendering across 10+ nodes, full access to the OTOY ecosystem"
+            "Studio+ includes ten native network render nodes by default, with no GPU limit per machine; contact OTOY for more.",
+            "Deadline and Team Render require a Studio+ licence per node. Check compatibility with your 3D software version."
           ],
           "detailsSourceUrl": "https://home.otoy.com/render/octane-render/purchase/",
           "pricingUnit": "account",
@@ -155870,8 +155913,49 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "EU",
-          "observedOn": "2026-10-02",
-          "lastConfirmedOn": "2026-10-02"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "studio-plus-monthly",
+          "displayName": "Octane Studio+ (monthly)",
+          "summary": "€23.95/month billed monthly.",
+          "featureHighlights": [
+            "Studio+ includes ten native network render nodes by default, with no GPU limit per machine; contact OTOY for more.",
+            "Deadline and Team Render require a Studio+ licence per node. Check compatibility with your 3D software version."
+          ],
+          "detailsSourceUrl": "https://home.otoy.com/render/octane-render/purchase/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 23.95,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "EU",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "prime",
+          "displayName": "OctaneRender Prime",
+          "summary": "Prime: free auto-renewing licence, one GPU, limited plug-ins, no network rendering or CUDA Standalone.",
+          "featureHighlights": [
+            "Prime: free auto-renewing licence, one GPU, limited plug-ins, no network rendering or CUDA Standalone."
+          ],
+          "detailsSourceUrl": "https://www.otoy.com/render/octane-render/demo/",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "EU",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
@@ -155882,17 +155966,17 @@
       "puissance": 4,
       "reversibilite": 3,
       "evidence": {
-        "valeurAjoutee": "Un seul abonnement Studio+ regroupe le rendu GPU, le débruitage par IA et le rendu réseau illimité sur 10+ nœuds, mais la source ne fournit pas de données de comparaison de coût avec des alternatives.",
+        "valeurAjoutee": "Studio+ inclut dix nœuds de rendu réseau natif par défaut, sans limite de GPU par machine ; au-delà, contacter OTOY. Aucun comparatif de coût indépendant n’est fourni.",
         "simplicite": "Note neutre : aucun temps de mise en place ni effort pour un premier rendu n'est précisé dans les sources relevées.",
         "utilisation": "L'accélération RTX, le débruiteur IA, AI Light et le rendu réseau sont tous livrés nativement selon la source, sans contournement tiers mentionné.",
-        "puissance": "La source indique un gain RTX mesuré de 2 à 5x, avec matériaux spectraux, diffusion sous-surface en marche aléatoire et modules de génération procédurale, un ensemble de fonctions dans le haut de la catégorie des moteurs de rendu GPU.",
+        "puissance": "Accélération RTX sur matériel compatible, rendu spectral, diffusion sous-surface et génération procédurale. Les performances dépendent de la scène et du matériel.",
         "reversibilite": "Note neutre : l'export des données et la portabilité des scènes ne figurent pas dans les sources relevées."
       },
       "evidenceEn": {
-        "valeurAjoutee": "One Studio+ subscription bundles GPU rendering, AI denoising and unlimited network rendering across 10+ nodes, but the source gives no cost-comparison data against alternatives.",
+        "valeurAjoutee": "Studio+ includes ten native network render nodes by default, with no GPU limit per machine; contact OTOY for more. No independent cost comparison is provided.",
         "simplicite": "Neutral score: no setup time or first-render effort is stated in the collected sources.",
         "utilisation": "RTX acceleration, the AI denoiser, AI Light and network rendering are all delivered natively per the source, with no third-party workaround mentioned.",
-        "puissance": "The source states a measured 2-5x RTX speedup plus spectral materials, random-walk subsurface scattering and procedural generation modules, a feature set at the higher end of the GPU-renderer category.",
+        "puissance": "Supported RTX acceleration, spectral rendering, subsurface scattering and procedural generation. Performance depends on scene and hardware.",
         "reversibilite": "Neutral score: data export and scene portability are not covered by the collected sources."
       },
       "lastActivityVerifiedOn": null,
@@ -188375,41 +188459,41 @@
     "websiteUrl": "https://www.maxon.net/en/redshift",
     "logo": "https://mxwebnuxtprod01.blob.core.windows.net/media/images/Products/Redshift/Redshift_icon.svg",
     "category": "creation",
-    "longDescription": "Redshift est un moteur de rendu biaisé accéléré par GPU utilisé en motion design, VFX et archviz pour un rendu photoréaliste rapide. Plutôt qu'un outil de création de contenu autonome, il se connecte à des applications 3D hôtes : Cinema 4D, Houdini, Maya, 3ds Max, Blender et Katana.\n\nUn abonnement autonome tourne autour de 49 $ par mois, mais il est déjà inclus gratuitement avec tout abonnement Cinema 4D et avec Maxon One. L'acheter séparément n'a de sens que pour les utilisateurs d'autres applications 3D qui n'ont besoin que du moteur de rendu, pas du reste de Cinema 4D.",
-    "longDescriptionEn": "Redshift is a GPU-accelerated biased renderer used across motion design, VFX and archviz for fast photorealistic output. Rather than being a standalone content-creation tool, it plugs into host 3D applications: Cinema 4D, Houdini, Maya, 3ds Max, Blender and Katana.\n\nA standalone subscription runs around $49 a month, but it is already bundled free with every Cinema 4D subscription and with Maxon One. Buying it separately only makes sense for users of other 3D applications who just need the renderer, not the rest of Cinema 4D.",
+    "longDescription": "Redshift est un moteur de rendu accéléré par GPU utilisé en motion design, VFX et visualisation architecturale. Il peut aussi rendre sur le CPU et s’intègre à des logiciels 3D compatibles, notamment Cinema 4D, Houdini, Maya, 3ds Max et Blender.\n\nRedshift GPU est inclus avec Cinema 4D et Maxon One sur le poste licencié. Une licence couvre plusieurs cartes compatibles sur ce poste, mais chaque nœud GPU supplémentaire nécessite sa propre licence. Le rendu CPU sur les nœuds Team Render est disponible sans licence GPU supplémentaire.",
+    "longDescriptionEn": "Redshift is a GPU-accelerated renderer used for motion design, VFX and architectural visualisation. It can also render on the CPU and integrates with compatible host applications including Cinema 4D, Houdini, Maya, 3ds Max and Blender.\n\nRedshift GPU is included with Cinema 4D and Maxon One on the licensed workstation. One licence covers multiple compatible graphics cards on that machine, but each additional GPU node needs its own licence. CPU rendering on Team Render nodes requires no additional GPU licence.",
     "verdict": {
       "keepIf": [
         "Tu utilises déjà Houdini, Maya, 3ds Max ou Blender et as besoin d'un rendu GPU rapide sans passer à Cinema 4D."
       ],
       "avoidIf": [
-        "Tu as déjà un abonnement Cinema 4D ou Maxon One, puisque Redshift est déjà inclus sans coût supplémentaire."
+        "Tu as déjà Cinema 4D ou Maxon One et ne rends que sur ton poste principal : un abonnement Redshift séparé n’est pas nécessaire."
       ],
-      "threshold": "Prévois environ 49 $/mois en autonome (environ 24 $/mois sur un plan annuel selon un revendeur) avant de l'acheter hors d'un pack Maxon."
+      "threshold": "Pour étendre une ferme GPU, compte une licence par machine de rendu supplémentaire, et non une licence par carte graphique."
     },
     "verdictEn": {
       "keepIf": [
         "You already use Houdini, Maya, 3ds Max or Blender and need fast GPU rendering without switching to Cinema 4D."
       ],
       "avoidIf": [
-        "You already have a Cinema 4D or Maxon One subscription, since Redshift is already included at no extra cost."
+        "You already subscribe to Cinema 4D or Maxon One and render only on your primary workstation: no separate Redshift subscription is needed."
       ],
-      "threshold": "Budget around $49/month standalone (about $24/month on an annual plan per a reseller listing) before buying it outside a Maxon bundle."
+      "threshold": "To extend a GPU render farm, budget for one licence per additional render machine, not per graphics card."
     },
     "pros": [
       "Se connecte à la plupart des grandes applications 3D (Houdini, Maya, 3ds Max, Blender), donc un studio n'a pas besoin de changer de logiciel principal pour obtenir le rendu GPU.",
-      "Déjà inclus gratuitement avec Cinema 4D et Maxon One, donc les clients Maxon existants l'obtiennent sans abonnement supplémentaire."
+      "Redshift GPU est inclus avec Cinema 4D et Maxon One sur le poste licencié."
     ],
     "prosEn": [
       "Plugs into most major 3D applications (Houdini, Maya, 3ds Max, Blender), so a studio does not need to switch its main software to get GPU rendering.",
-      "Already included free with Cinema 4D and Maxon One, so existing Maxon customers get it without an extra subscription."
+      "Redshift GPU is included with Cinema 4D and Maxon One on the licensed workstation."
     ],
     "cons": [
       "Aucun palier gratuit pour une utilisation autonome, contrairement à certaines alternatives open source.",
-      "Seul, il ne sert à rien sans une application 3D hôte compatible et un GPU, donc il s'ajoute à une facture logicielle existante plutôt que d'en remplacer une."
+      "Nécessite un hôte 3D compatible ; peut utiliser le CPU ou un GPU compatible. Les nœuds de rendu GPU supplémentaires nécessitent leur propre licence."
     ],
     "consEn": [
       "No free tier at all for standalone use, unlike some open-source alternatives.",
-      "On its own it does nothing without a compatible host 3D application and a GPU, so it adds to an existing software bill rather than replacing one."
+      "Requires a compatible 3D host; can render using the CPU or a supported GPU. Additional GPU render nodes need their own licence."
     ],
     "useCases": [
       "Délai raccourci : bascule le moteur de rendu d'une scène Maya ou Blender vers Redshift pour réduire les temps de rendu sur un délai client serré.",
@@ -188437,22 +188521,22 @@
       "metaDescriptionEn": "Redshift: uses, licensing, limitations and ToolTrim review. A 3D renderer for lighting and finishing scenes in compatible applications.",
       "idealForFr": "Un ou une artiste 3D ou motion designer travaillant sous Houdini, Maya, 3ds Max ou Blender qui a besoin d'un rendu GPU rapide sans passer à Cinema 4D pour l'obtenir.",
       "idealForEn": "A 3D artist or motion designer working in Houdini, Maya, 3ds Max or Blender who needs fast GPU rendering without switching to Cinema 4D for it.",
-      "presentationTitleEn": "Redshift: GPU rendering for any 3D app",
+      "presentationTitleEn": "Redshift: GPU rendering for compatible 3D apps",
       "presentationTitleFr": "Redshift : rendu GPU pour vos logiciels 3D",
-      "presentationMetaDescriptionEn": "Redshift is a fast GPU renderer that plugs into Houdini, Maya, 3ds Max and Blender, and is included with Cinema 4D. Standalone from {price}/mo yearly.",
-      "presentationMetaDescriptionFr": "Redshift est un moteur de rendu GPU rapide pour Houdini, Maya, 3ds Max et Blender, inclus avec Cinema 4D. Seul dès {price}/mois facturé à l'année.",
+      "presentationMetaDescriptionEn": "Redshift: CPU/GPU rendering for compatible 3D applications. Included on the licensed Cinema 4D workstation; standalone from {price}/mo yearly.",
+      "presentationMetaDescriptionFr": "Redshift : moteur de rendu CPU/GPU pour logiciels 3D compatibles. Inclus sur le poste Cinema 4D ; autonome dès {price}/mois à l’année.",
       "prixTitleEn": "Redshift pricing: standalone {price}/mo",
       "prixTitleFr": "Prix de Redshift : seul à {price}/mois",
-      "prixMetaDescriptionEn": "Redshift pricing: standalone from {price}/mo billed yearly for Houdini, Maya, 3ds Max or Blender users; it's already included with Cinema 4D and Maxon One.",
-      "prixMetaDescriptionFr": "Prix de Redshift : seul dès {price}/mois à l'année pour Houdini, Maya, 3ds Max ou Blender ; il est déjà inclus avec Cinema 4D et Maxon One.",
+      "prixMetaDescriptionEn": "Redshift pricing: standalone from {price}/mo billed yearly. GPU included on the Cinema 4D workstation; additional GPU nodes need their own licences.",
+      "prixMetaDescriptionFr": "Prix de Redshift : autonome dès {price}/mois à l’année. GPU inclus sur le poste Cinema 4D ; licence par nœud GPU supplémentaire.",
       "altTitleEn": "Redshift alternatives: Octane, V-Ray, Corona",
       "altTitleFr": "Alternatives à Redshift : Octane, V-Ray, Corona",
-      "altMetaDescriptionEn": "Want an open source renderer, or CPU rendering instead? Octane Render, V-Ray and Corona Renderer compared with Redshift on speed and price.",
-      "altMetaDescriptionFr": "Envie d'un moteur open source, ou d'un rendu CPU ? Octane Render, V-Ray et Corona Renderer comparés à Redshift sur la vitesse et le prix.",
+      "altMetaDescriptionEn": "Compare Redshift, Octane, V-Ray and Corona for your 3D software, hardware and licence needs.",
+      "altMetaDescriptionFr": "Compare Redshift, Octane, V-Ray et Corona selon ton logiciel 3D, ton matériel et tes licences.",
       "avisTitleEn": "Redshift review: fast GPU renders",
       "avisTitleFr": "Avis Redshift : des rendus GPU rapides",
-      "avisMetaDescriptionEn": "Redshift review, rated {rating}: fast GPU rendering without switching your main 3D app; Cinema 4D and Maxon One users already have it.",
-      "avisMetaDescriptionFr": "Avis Redshift, noté {rating} : un rendu GPU rapide sans changer de logiciel 3D ; les abonnés Cinema 4D et Maxon One l'ont déjà."
+      "avisMetaDescriptionEn": "Redshift review, rated {rating}: CPU/GPU rendering included on the licensed Cinema 4D and Maxon One workstation.",
+      "avisMetaDescriptionFr": "Avis Redshift, noté {rating} : rendu CPU/GPU inclus sur le poste licencié Cinema 4D et Maxon One."
     },
     "alternatives": [
       "octane-render",
@@ -188492,13 +188576,14 @@
       "price_reliability": "high",
       "verification_status": "official_explicit",
       "cautions": [
-        "Redshift est aussi inclus sans coût supplémentaire avec tout abonnement Cinema 4D et avec Maxon One, donc l'acheter seul n'a de sens que pour les utilisateurs d'autres applications 3D (Houdini, Maya, 3ds Max, Blender) qui n'ont besoin que du moteur de rendu."
+        "Redshift GPU est inclus avec Cinema 4D et Maxon One sur le poste licencié.",
+        "Nécessite un hôte 3D compatible ; peut utiliser le CPU ou un GPU compatible. Les nœuds de rendu GPU supplémentaires nécessitent leur propre licence."
       ],
       "plans": [
         {
           "planKey": "redshift-annual",
           "displayName": "Redshift standalone (annual billing)",
-          "summary": "49 $/mois sans engagement. Par utilisateur.",
+          "summary": "49 $/mois facturés au mois ; une licence par machine de rendu GPU.",
           "featureHighlights": [
             "289 $ facturés à l'année (équivalent 24,08 $/mois) ou 49 $ facturés au mois, confirmé sur la page d'achat officielle Maxon."
           ],
@@ -188517,7 +188602,8 @@
         }
       ],
       "cautionsEn": [
-        "Redshift is also included at no extra cost with every Cinema 4D subscription and with Maxon One, so buying it standalone only makes sense for users of other 3D applications (Houdini, Maya, 3ds Max, Blender) needing just the renderer."
+        "Redshift GPU is included with Cinema 4D and Maxon One on the licensed workstation.",
+        "Requires a compatible 3D host; can render using the CPU or a supported GPU. Additional GPU render nodes need their own licence."
       ]
     },
     "substitution_cluster_v2": "render-engine",
@@ -188544,13 +188630,14 @@
       "price_reliability": "high",
       "verification_status": "official_explicit",
       "cautions": [
-        "Redshift is also included at no extra cost with every Cinema 4D subscription and with Maxon One, so buying it standalone only makes sense for users of other 3D applications (Houdini, Maya, 3ds Max, Blender) needing just the renderer."
+        "Redshift GPU is included with Cinema 4D and Maxon One on the licensed workstation.",
+        "Requires a compatible 3D host; can render using the CPU or a supported GPU. Additional GPU render nodes need their own licence."
       ],
       "plans": [
         {
           "planKey": "redshift-annual",
           "displayName": "Redshift standalone (annual billing)",
-          "summary": "$49/mo billed monthly. Per user.",
+          "summary": "$49/month billed monthly; one licence per GPU render machine.",
           "featureHighlights": [
             "$289 billed annually ($24.08/month equivalent) or $49 billed monthly, confirmed on the official Maxon buy page."
           ],
