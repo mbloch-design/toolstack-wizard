@@ -24,8 +24,8 @@ type Rpc = (name: string, args: Record<string, unknown>) => PromiseLike<{ data: 
 const rpc = (): Rpc => { const client = getAccountServiceClient(); return client.rpc.bind(client) as unknown as Rpc; };
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 const unavailable = () => new AccountApiError(503, "ALERTS_UNAVAILABLE");
-/** L'offre gratuite de Resend s'arrête à 100 messages par jour, partagés avec les autres e-mails du site. Le reste part le lendemain. */
-export const DAILY_LIMIT = 80;
+/** L'offre gratuite de Resend s'arrête à 100 messages par jour, partagés avec les inscriptions, les mots de passe et les soumissions : 40 leur restent réservés. Le surplus d'alertes part le lendemain. */
+export const DAILY_LIMIT = 60;
 const PAGE = 100;
 
 function parisToday(now: Date): string {
