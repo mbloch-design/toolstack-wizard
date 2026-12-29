@@ -3,6 +3,7 @@
 - Décision de Michael : 9 $, réponse en 10 jours ouvrés, remboursé si l'outil est refusé. Le coupe-file vend la vitesse seulement ; la fiche à 29 $ reste la recommandée.
 - Proposé une fois la demande gratuite enregistrée, et en une ligne sous l'offre gratuite. L'ignorer ne change rien.
 - Paiement relu chez Creem par le serveur (`api/_fast-track.ts`, servi par `verify-payment` : toujours 12 fonctions). Back-office : section « Coupe-file », la plus urgente en premier.
+- Page fermée après le paiement : Creem prévient aussi le serveur (`/api/creem-webhook`, signature vérifiée, paiement relu). Secret à poser par Michael.
 - Éteint tant que le produit Creem n'existe pas. Activation : `docs/EXPLOITATION_SOUMISSIONS.md`.
 - Vérifié : `typecheck`, `lint:ds`, tests API avec un vrai Redis local, tests de la page et du back-office, parcours FR et EN avec Creem simulé. Non lancés : construction complète, Storybook, e2e.
 

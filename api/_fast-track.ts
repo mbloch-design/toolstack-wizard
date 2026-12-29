@@ -1,3 +1,4 @@
+import { createHmac, timingSafeEqual } from "node:crypto";
 import { Resend } from "resend";
 import type { VercelRequest, VercelResponse } from "../types/vercel-http.js";
 import { AccountApiError, requireAccountsEnabled } from "./_account-auth.js";
@@ -136,6 +137,56 @@ export async function confirmFastTrack(checkoutId: unknown): Promise<FastTrackCo
     else await notify(entry);
   } catch { /* Recorded: the back-office shows the request even when an email fails. */ }
   return { verified: true, toolName: entry.toolName, dueOn: entry.dueOn, lang: entry.lang, duplicate };
+}
+
+async function rawBody(req: VercelRequest, maxBytes: number): Promise<Buffer | null> {
+  const chunks: Buffer[] = [];
+  let bytes = 0;
+  for await (const chunk of req) {
+    const buffer = Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk);
+    bytes += buffer.byteLength;
+    if (bytes > maxBytes) return null;
+    chunks.push(buffer);
+  }
+  return Buffer.concat(chunks);
+}
+function signed(raw: Buffer, signature: unknown, secret: string): boolean {
+  const expected = Buffer.from(createHmac("sha256", secret).update(raw).digest("hex"));
+  const actual = Buffer.from(typeof signature === "string" ? signature : "");
+  return actual.length === expected.length && timingSafeEqual(actual, expected);
+}
+
+/**
+ * Creem tells the server directly (POST /api/creem-webhook), so a buyer who closes the page is still followed.
+ * The signature proves the sender; the payment itself is read again from Creem, exactly as on the return page.
+ * Creem retries anything but a 2xx: 503 means « later », 200 means recorded or not ours (the 29 $ review).
+ */
+export async function creemWebhookHandler(req: VercelRequest, res: VercelResponse): Promise<void> {
+  res.setHeader("Cache-Control", "no-store");
+  if (req.method !== "POST") { res.setHeader("Allow", "POST"); res.status(405).json({ error: "method_not_allowed" }); return; }
+  const secret = process.env.CREEM_WEBHOOK_SECRET;
+  if (!secret) { res.status(503).json({ error: "webhook_unavailable" }); return; }
+  const raw = await rawBody(req, 256 * 1024);
+  if (!raw) { res.status(413).json({ error: "payload_too_large" }); return; }
+  if (!signed(raw, req.headers["creem-signature"], secret)) { res.status(401).json({ error: "invalid_signature" }); return; }
+  let event: { eventType?: unknown; object?: { id?: unknown; product?: { id?: unknown } | string } } | null;
+  try { event = JSON.parse(raw.toString("utf8")); } catch { res.status(400).json({ error: "invalid_event" }); return; }
+  const product = event?.object?.product;
+  if (!FAST_TRACK_PRODUCT_ID || event?.eventType !== "checkout.completed" || (typeof product === "string" ? product : product?.id) !== FAST_TRACK_PRODUCT_ID) {
+    res.status(200).json({ received: true }); return;
+  }
+  const checkoutId = event.object?.id;
+  try {
+    await confirmFastTrack(checkoutId);
+    res.status(200).json({ received: true });
+  } catch (error) {
+    // Paid, but for no request we know: retrying cannot help, a person has to look.
+    const told = error instanceof FastTrackError && await send({
+      from: FROM, to: TEAM, subject: "[COUPE-FILE] Paiement sans demande retrouvée",
+      html: `<p>Un coupe-file a été payé, mais aucune demande gratuite ne correspond. Retrouve la commande dans Creem, puis contacte la personne ou rembourse-la : checkout ${escapeHtml(checkoutId)}.</p>`,
+    }, `tt-fast-track/v1/${checkoutId}/unmatched`);
+    res.status(told ? 200 : 503).json(told ? { received: true } : { error: "retry_later" });
+  }
 }
 
 const view = (e: Entry): FastTrackRequest => ({

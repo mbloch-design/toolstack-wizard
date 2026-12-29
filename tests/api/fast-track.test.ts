@@ -1,3 +1,4 @@
+import { createHmac } from "node:crypto";
 import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { receiptFixture, startRedis } from "./redis-fixture";
 import { httpFixture } from "./http";
@@ -8,6 +9,7 @@ vi.mock("resend", () => ({ Resend: class { emails = { send: mocks.send }; } }));
 vi.mock("../../src/lib/fastTrack.js", async (original) => ({ ...await original<object>(), FAST_TRACK_PRODUCT_ID: "prod_fast" }));
 vi.mock("../../api/_reviews.js", () => ({ requireModerator: mocks.moderator, reviewsHandler: vi.fn() }));
 import verifyPayment from "../../api/verify-payment";
+import accountProfile from "../../api/account-profile";
 import { fastTrackAdminHandler } from "../../api/_fast-track";
 import { AccountApiError } from "../../api/_account-auth";
 import { fastTrackDueOn } from "../../src/lib/fastTrack";
@@ -71,6 +73,33 @@ suite("fast track against real Redis", () => {
     expect((await confirm()).status).toBe(200); expect((await admin("GET")).body.requests[0].notified).toBe(false);
     mocks.send.mockResolvedValue({ data: { id: "mail" }, error: null }); await confirm();
     expect((await admin("GET")).body.requests[0].notified).toBe(true);
+  });
+  const webhook = async (event: unknown, signature?: string) => {
+    const raw = JSON.stringify(event), h = httpFixture(undefined);
+    delete (h.req as { body?: unknown }).body; h.req.query = { resource: "creem-webhook" };
+    h.req.headers["creem-signature"] = signature ?? createHmac("sha256", "hook").update(raw).digest("hex");
+    h.req.push(raw); h.req.push(null);
+    await accountProfile(h.req, h.res); return h.res.statusCode;
+  };
+  const completed = { id: "evt_1", eventType: "checkout.completed", object: { id: "ch_fast", product: { id: "prod_fast" } } };
+  it("records a payment whose page was closed, and the later return adds nothing", async () => {
+    vi.stubEnv("CREEM_WEBHOOK_SECRET", "hook"); await reserveSubmission(free);
+    expect(await webhook(completed)).toBe(200); expect(await webhook(completed)).toBe(200);
+    expect((await confirm()).body).toMatchObject({ duplicate: false });
+    expect((await admin("GET")).body.requests).toHaveLength(1); expect(mocks.send).toHaveBeenCalledTimes(2);
+  });
+  it("rejects a forged notification and never trusts its content", async () => {
+    vi.stubEnv("CREEM_WEBHOOK_SECRET", "hook"); await reserveSubmission(free);
+    expect(await webhook(completed, "0".repeat(64))).toBe(401); expect(await webhook(completed, "")).toBe(401);
+    checkout.order = { status: "pending" }; expect(await webhook(completed)).toBe(503);
+    vi.stubEnv("CREEM_WEBHOOK_SECRET", ""); expect(await webhook(completed)).toBe(503);
+    expect((await admin("GET")).body.requests).toEqual([]);
+  });
+  it("ignores the other product and warns once about a payment without a request", async () => {
+    vi.stubEnv("CREEM_WEBHOOK_SECRET", "hook");
+    expect(await webhook({ ...completed, object: { id: "ch_fast", product: { id: "prod_2LMoN4zyRhNAb53r3rWpwX" } } })).toBe(200); expect(mocks.send).not.toHaveBeenCalled();
+    expect(await webhook(completed)).toBe(200); expect(mocks.send).toHaveBeenCalledTimes(1);
+    mocks.send.mockResolvedValue({ data: null, error: { message: "down" } }); expect(await webhook(completed)).toBe(503);
   });
   it("marks a request answered and reopens it, for administrators only", async () => {
     await reserveSubmission(free); await confirm();
