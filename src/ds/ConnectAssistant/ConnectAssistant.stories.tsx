@@ -27,8 +27,13 @@ export const AvecMaStack: Story = {
     const writeText = fn(async (_value: string) => {});
     Object.defineProperty(navigator, "clipboard", { value: { writeText }, configurable: true });
     await userEvent.click(canvas.getByRole("checkbox"));
-    await expect(canvas.getByText(lang === "en" ? "Sign in to ToolTrim" : /Connecte-toi à ToolTrim/)).toBeVisible();
-    await userEvent.click(canvas.getByRole("button", { name: lang === "en" ? "Copy for my assistant" : "Copier pour mon assistant" }));
+    // The panel fades in as it opens: wait for the step to be seen.
+    await waitFor(() => expect(canvas.getByText(lang === "en" ? "Sign in to ToolTrim" : /Connecte-toi à ToolTrim/)).toBeVisible());
+    const copy = canvas.getByRole("button", { name: lang === "en" ? "Copy for my assistant" : "Copier pour mon assistant" });
+    await userEvent.click(copy);
     await waitFor(() => expect(writeText).toHaveBeenCalledWith(CONNECT_STACK_LINE[lang]));
+    // The main button leans towards the pointer: leave it, so that the layout is measured at rest.
+    await userEvent.unhover(copy);
+    await waitFor(() => expect(["none", "0px"]).toContain(getComputedStyle(copy).translate));
   },
 };

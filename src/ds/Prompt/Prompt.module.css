@@ -30,6 +30,8 @@
 
 .words {
   composes: text from "../atoms.module.css";
+  /* A pasted address is one long word: without this the row grows past a phone's screen. */
+  min-width: 0;
   max-width: 62ch;
   color: var(--tt-ink);
   font-size: var(--tt-lead-size);
