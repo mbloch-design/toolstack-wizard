@@ -98,5 +98,7 @@ const summaries = tools.map((tool, index) => {
   };
 });
 
-await writeFile(outputPath, `${JSON.stringify(summaries, null, 2)}\n`);
+// Rewritten only when it changed: a dev server watching this file reloads its open pages at every write.
+const output = `${JSON.stringify(summaries, null, 2)}\n`;
+if (await readFile(outputPath, "utf8").catch(() => null) !== output) await writeFile(outputPath, output);
 console.log(`${outputPath} écrit : ${summaries.length} outils, 0 slug dupliqué`);
