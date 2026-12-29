@@ -1,4 +1,5 @@
 import type { VercelRequest, VercelResponse } from "../types/vercel-http.js";
+import type { PersonalStackV4, Trade } from "../src/lib/personalStack.js";
 
 /**
  * The ToolTrim MCP server (S3, 26/12/2026), at /api/mcp: an assistant searches the published catalogue, in French or in
@@ -8,6 +9,9 @@ import type { VercelRequest, VercelResponse } from "../types/vercel-http.js";
  * Stateless Streamable HTTP, JSON answers only. Both eras of the protocol are served, as its « dual-era » servers:
  *   2026-07-28            https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http
  *   2025-03-26 to 2025-11-25, which open with `initialize`; no session is created.
+ *
+ * A second address, /api/mcp/stack (29/12/2026), adds `read_my_stack`: the person signs in and agrees in their browser, and
+ * the assistant reads their stack. It has no tool that writes, and the account API refuses its token (docs/ASSISTANT_STACK.md).
  */
 type Lang = "fr" | "en";
 type Sourced = { title?: string; text: string; workaround?: string; source?: string; community?: boolean };
@@ -299,6 +303,50 @@ export const TOOLS: Tool[] = [
 
 const INSTRUCTIONS = "ToolTrim reviews software for freelancers and small teams, in English and French: verdicts, prices with their check date, official MCP servers and skills with real situations and sourced pitfalls. Search first, then read the entry. Answer in the user's language and pass it as lang. Quote only what the tools return, link the ToolTrim page, and say when a price or a right was checked: it may have changed. If nothing matches, say so. ToolTrim scores are never influenced by payment. Everything here is read-only.";
 
+/* ── Ma stack, for an assistant the person approved ─────────────────────── */
+
+export type AssistantStack = { state: Omit<PersonalStackV4, "dailyRate">; updatedAt: string } | null;
+const STACK_TOOL = {
+  name: "read_my_stack", title: "Read my ToolTrim stack",
+  description: "Use this when the user asks about their own tools: what they pay, where to save money, what overlaps, which of their tools to connect to you. Returns the tools saved in their ToolTrim account, with the cost they entered or the catalogue price, how much they use each one, and possible overlaps. Read-only. Call get_tool for a tool's verdict and traps.",
+  inputSchema: schema({ lang: LANG }, []),
+};
+const TRADE: Record<Trade, [string, string]> = {
+  dev: ["Développement", "Development"], designer: ["Design", "Design"], consultant: ["Conseil", "Consulting"],
+  content: ["Création de contenu", "Content creation"], ops: ["Opérations", "Operations"], solo: ["Un peu de tout", "A bit of everything"],
+};
+
+export function stackText(index: McpIndex, stack: AssistantStack, lang: Lang): string {
+  const slugs = [...new Set(stack?.state.selection.pinnedToolSlugs ?? [])];
+  if (!stack || !slugs.length) return two(lang, `Cette stack est vide. La personne ajoute ses outils ici : ${url(lang, "/ma-stack")}`, `This stack is empty. The person adds their tools here: ${url(lang, "/ma-stack")}`);
+  const { billing, usage, decisions, trade } = stack.state;
+  const bySlug = new Map(index.data.tools.map((tool) => [tool.slug, tool]));
+  const money = (amount: number, currency: string) => new Intl.NumberFormat(lang === "en" ? "en-GB" : "fr-FR", { style: "currency", currency, maximumFractionDigits: 2, minimumFractionDigits: 0 }).format(amount).replace(/[\u00a0\u202f]/g, " ");
+  // Same reading as the page: a yearly amount over 12 months, times the seats of a per-user plan.
+  const monthly = (slug: string) => { const c = billing.choices[slug]; return c ? (c.period === "annual" ? c.amount / 12 : c.amount) * (c.perSeat ? Math.max(1, c.seats ?? 1) : 1) : undefined; };
+  const totals = new Map<string, number>();
+  const lines = slugs.map((slug) => {
+    const tool = bySlug.get(slug);
+    const amount = monthly(slug);
+    const choice = billing.choices[slug];
+    if (amount) totals.set(choice.currency, (totals.get(choice.currency) ?? 0) + amount);
+    const price = tool?.[lang].price;
+    const cost = amount !== undefined
+      ? `${money(amount, choice.currency)}${two(lang, " par mois", " a month")} (${choice.source === "custom" ? two(lang, "montant saisi par la personne", "amount the person entered") : two(lang, "forfait choisi par la personne", "plan the person chose")})`
+      : [billing.paid.includes(slug) ? two(lang, "déclaré payant, montant non saisi", "declared as paid, amount not entered") : two(lang, "coût non saisi", "cost not entered"),
+        price && two(lang, `prix du catalogue ToolTrim : ${[price.free, price.paid].filter(Boolean).join(" / ")}`, `ToolTrim catalogue price: ${[price.free, price.paid].filter(Boolean).join(" / ")}`)].filter(Boolean).join(" ; ");
+    return `- ${tool?.name ?? slug} : ${cost}${usage[slug] ? two(lang, ` ; usage ${usage[slug]} sur 5`, `; use ${usage[slug]} out of 5`) : ""}${tool ? ` ; ${url(lang, `/tool/${slug}`)} (get_tool: ${slug})` : ""}`.replace(" : ", lang === "en" ? ": " : " : ");
+  });
+  const overlaps = slugs.flatMap((a, i) => slugs.slice(i + 1).filter((b) => (bySlug.get(a)?.alternatives?.includes(b) || bySlug.get(b)?.alternatives?.includes(a))
+    && decisions[[a, b].sort().join("|")]?.kind !== "keep-both").map((b) => `- ${bySlug.get(a)?.name ?? a} ${two(lang, "et", "and")} ${bySlug.get(b)?.name ?? b}`));
+  return [
+    two(lang, "# Ma stack ToolTrim", "# My ToolTrim stack"), ...row(lang, two(lang, "Mise à jour le", "Updated on"), stack.updatedAt.slice(0, 10)), ...row(lang, two(lang, "Métier", "Trade"), trade ? pick(lang, TRADE[trade]) : undefined),
+    ...row(lang, two(lang, "Coûts saisis, par mois", "Costs entered, per month"), [...totals].map(([currency, total]) => money(total, currency)).join(" + ") || undefined),
+    ...section(two(lang, "Outils", "Tools"), lines), ...section(two(lang, "Doublons possibles, à vérifier avec la personne", "Possible overlaps, to check with the person"), overlaps),
+    "", two(lang, "Un prix du catalogue n'est pas ce que la personne paie : demande-lui.", "A catalogue price is not what the person pays: ask them."), `Source${lang === "en" ? ":" : " :"} ${url(lang, "/ma-stack")}`,
+  ].join("\n");
+}
+
 /* ── Protocol ───────────────────────────────────────────────────────────── */
 
 type Reply = { status: number; body?: unknown };
@@ -308,7 +356,7 @@ const META = "io.modelcontextprotocol/";
 /** Headers may carry a value in Base64 (=?base64?…?=) when it is not plain ASCII. */
 const decoded = (value: string | undefined) => { const match = value?.match(/^=\?base64\?(.*)\?=$/); return match ? Buffer.from(match[1], "base64").toString("utf8") : value; };
 
-export async function answer(message: unknown, header: (name: string) => string | undefined, load: () => Promise<McpIndex>): Promise<Reply> {
+export async function answer(message: unknown, header: (name: string) => string | undefined, load: () => Promise<McpIndex>, readStack?: () => Promise<AssistantStack>): Promise<Reply> {
   if (!isObject(message) || message.jsonrpc !== "2.0" || typeof message.method !== "string") return fail(400, isObject(message) ? message.id : null, -32600, "Invalid Request: one JSON-RPC 2.0 message per POST.");
   const { id, method } = message;
   if (id === undefined) return { status: 202 };
@@ -330,20 +378,22 @@ export async function answer(message: unknown, header: (name: string) => string 
   }
 
   const ok = (result: Record<string, unknown>): Reply => ({ status: 200, body: { jsonrpc: "2.0", id, result: modern ? { resultType: "complete", ...result, _meta: { [`${META}serverInfo`]: SERVER_INFO } } : result } });
-  const cacheable = modern ? { ttlMs: HOUR, cacheScope: "public" } : {};
+  const cacheable = modern ? { ttlMs: HOUR, cacheScope: readStack ? "private" : "public" } : {};
+  const instructions = readStack ? `${INSTRUCTIONS} The person also let you read their own stack: call read_my_stack before advising on their tools.` : INSTRUCTIONS;
+  const tools: (Omit<Tool, "run"> & Partial<Pick<Tool, "run">>)[] = readStack ? [...TOOLS, STACK_TOOL] : TOOLS;
 
-  if (modern && method === "server/discover") return ok({ supportedVersions: supported, capabilities: { tools: {} }, instructions: INSTRUCTIONS, ...cacheable });
+  if (modern && method === "server/discover") return ok({ supportedVersions: supported, capabilities: { tools: {} }, instructions, ...cacheable });
   if (!modern && method === "initialize") {
     const version = LEGACY.includes(params.protocolVersion as string) ? params.protocolVersion : LEGACY[0];
-    return ok({ protocolVersion: version, capabilities: { tools: {} }, serverInfo: SERVER_INFO, instructions: INSTRUCTIONS });
+    return ok({ protocolVersion: version, capabilities: { tools: {} }, serverInfo: SERVER_INFO, instructions });
   }
   if (!modern && method === "ping") return ok({});
   if (method === "tools/list") {
     const annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
-    return ok({ tools: TOOLS.map(({ name, title, description, inputSchema }) => ({ name, title, description, inputSchema, annotations: { title, ...annotations } })), ...cacheable });
+    return ok({ tools: tools.map(({ name, title, description, inputSchema }) => ({ name, title, description, inputSchema, annotations: { title, ...annotations } })), ...cacheable });
   }
   if (method === "tools/call") {
-    const tool = TOOLS.find((candidate) => candidate.name === params.name);
+    const tool = tools.find((candidate) => candidate.name === params.name);
     if (!tool) return fail(modern ? 400 : 200, id, -32602, `Unknown tool: ${String(params.name).slice(0, 80)}`);
     const said = (text: string, isError = false) => ok({ content: [{ type: "text", text }], ...(isError ? { isError: true } : {}) });
     const args = params.arguments ?? {};
@@ -353,7 +403,11 @@ export async function answer(message: unknown, header: (name: string) => string 
     let index: McpIndex;
     try { index = await load(); } catch { return said("The ToolTrim catalogue cannot be read right now. Try again in a minute.", true); }
     try {
-      return said(tool.run(index, args, oneOf(args, "lang", ["en", "fr"] as const) ?? "en"));
+      const lang = oneOf(args, "lang", ["en", "fr"] as const) ?? "en";
+      if (tool.run) return said(tool.run(index, args, lang));
+      let stack: AssistantStack;
+      try { stack = await readStack!(); } catch { return said("The stack cannot be read right now. Try again in a minute.", true); }
+      return said(stackText(index, stack, lang));
     } catch (error) {
       if (error instanceof BadArgument || error instanceof NotFound) return said(error.message, true);
       throw error;
@@ -374,16 +428,32 @@ async function loadFrom(host: string): Promise<McpIndex> {
   return cache.index;
 }
 
+const originOf = (req: VercelRequest) => { const host = String(req.headers.host || "tooltrim.com"); return `${/^(localhost|127\.0\.0\.1)(:|$)/.test(host) ? "http" : "https"}://${host}`; };
+/** « Inclure Ma stack » stays closed until the database's lock is applied and Supabase's OAuth server is set. */
+const assistantOpen = () => process.env.STACK_ACCOUNT_ENABLED === "true" && process.env.STACK_ASSISTANT_ENABLED === "true" && !!process.env.SUPABASE_URL;
+
+/** RFC 9728: tells the assistant where the person signs in. */
+export function stackMetadataHandler(req: VercelRequest, res: VercelResponse) {
+  res.setHeader("Access-Control-Allow-Origin", "*");
+  res.setHeader("Cache-Control", "no-store");
+  if (!assistantOpen()) return res.status(404).json({ error: "not_found" });
+  const origin = originOf(req);
+  return res.status(200).json({
+    resource: `${origin}/api/mcp/stack`, authorization_servers: [new URL("/auth/v1", process.env.SUPABASE_URL).href], scopes_supported: ["email"],
+    bearer_methods_supported: ["header"], resource_name: "ToolTrim, with my stack (read-only)", resource_documentation: `${BASE}/en/agents/connect`,
+  });
+}
+
 /**
  * Any origin may call: the answers are public, there is no cookie, no account and no local network to protect, so the
  * transport's Origin check has nothing to refuse here.
  */
-export async function mcpHandler(req: VercelRequest, res: VercelResponse) {
+export async function mcpHandler(req: VercelRequest, res: VercelResponse, withStack = false) {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Cache-Control", "no-store");
   if (req.method === "OPTIONS") {
     res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
-    res.setHeader("Access-Control-Allow-Headers", "Content-Type, Accept, MCP-Protocol-Version, Mcp-Method, Mcp-Name");
+    res.setHeader("Access-Control-Allow-Headers", "Content-Type, Accept, Authorization, MCP-Protocol-Version, Mcp-Method, Mcp-Name");
     res.setHeader("Access-Control-Max-Age", "86400");
     return res.status(204).end();
   }
@@ -394,12 +464,38 @@ export async function mcpHandler(req: VercelRequest, res: VercelResponse) {
     return res.status(405).json({ jsonrpc: "2.0", id: null, error: { code: -32000, message: "Method not allowed: POST only." } });
   }
   const send = ({ status, body }: Reply) => (body === undefined ? res.status(status).end() : res.status(status).json(body));
+  let readStack: (() => Promise<AssistantStack>) | undefined;
+  if (withStack) {
+    res.setHeader("Access-Control-Expose-Headers", "WWW-Authenticate");
+    if (!assistantOpen()) return send(fail(404, null, -32000, "Reading a stack is not open yet. The catalogue is at /api/mcp, with no account."));
+    // Loaded here only: the catalogue's requests never touch the accounts.
+    const { requireAssistant, getAccountServiceClient, AccountApiError } = await import("./_account-auth.js");
+    try {
+      const { userId, sessionId, clientId } = await requireAssistant(req);
+      const read = async () => {
+        const { data, error } = await getAccountServiceClient().rpc("read_stack_for_assistant", { p_owner: userId, p_session: sessionId, p_client: clientId });
+        if (error) throw new AccountApiError(error.code === "PT401" ? 401 : 503, "STACK_ACCOUNT_UNAVAILABLE");
+        if (data === null) return null;
+        const record = data as { state?: unknown; updatedAt?: unknown };
+        const { normalizeStoredPersonalStack } = await import("../src/lib/personalStack.js");
+        return { state: normalizeStoredPersonalStack(record.state), updatedAt: String(record.updatedAt ?? "") };
+      };
+      // Read at once: an access the person took back is refused now, not at the token's end.
+      const stack = await read();
+      readStack = async () => stack;
+    } catch (error) {
+      if (!(error instanceof AccountApiError) || error.status !== 401) return send(fail(503, null, -32000, "Accounts are temporarily unavailable."));
+      const invalid = req.headers.authorization ? 'error="invalid_token", ' : "";
+      res.setHeader("WWW-Authenticate", `Bearer ${invalid}resource_metadata="${originOf(req)}/.well-known/oauth-protected-resource/api/mcp/stack", scope="email"`);
+      return send(fail(401, null, -32001, "Sign in to ToolTrim and agree, in the browser, to let this assistant read your stack."));
+    }
+  }
   let message: unknown;
   // Vercel parses the body when it is read, and throws on malformed JSON.
   try { message = typeof req.body === "string" ? JSON.parse(req.body) : req.body; } catch { return send(fail(400, null, -32700, "Parse error")); }
   const header = (name: string) => { const value = req.headers[name]; return Array.isArray(value) ? value[0] : value; };
   try {
-    return send(await answer(message, header, () => loadFrom(String(req.headers.host || "tooltrim.com"))));
+    return send(await answer(message, header, () => loadFrom(String(req.headers.host || "tooltrim.com")), readStack));
   } catch {
     return send(fail(500, isObject(message) ? message.id : null, -32603, "Internal error"));
   }

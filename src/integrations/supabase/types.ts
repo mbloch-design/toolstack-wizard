@@ -634,6 +634,11 @@ export type Database = {
         Args: { p_owner: string; p_session: string; p_display_name: string | null }
         Returns: Json
       }
+      // Manually maintained from 20261229150000_assistant_stack_read.sql.
+      read_stack_for_assistant: {
+        Args: { p_owner: string; p_session: string; p_client: string }
+        Returns: Json
+      }
       read_personal_stack: {
         Args: { p_owner: string; p_session: string }
         Returns: Json
