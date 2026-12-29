@@ -18,6 +18,7 @@ export function parseRecord(raw:unknown):SubmissionRecord{
   if(typeof raw!=='string'||Buffer.byteLength(raw)>128*1024)throw new Error();const r=JSON.parse(raw);
   if(r.version!==1||!validSubmissionId(r.submissionId)||typeof r.fingerprint!=='string'||! /^[a-f0-9]{64}$/.test(r.fingerprint)||!['accepted','suspended'].includes(r.state)||!Number.isFinite(r.acceptedAt)||r.acceptedAt<0||!r.jobs?.internal||!r.jobs?.confirmation||Object.keys(r.jobs).length!==2)throw new Error();
   if(r.checkoutId!=null&&(typeof r.checkoutId!=='string'||!/^(?:ch|chk)_[A-Za-z0-9_-]{1,128}$/.test(r.checkoutId)))throw new Error();
+  if(r.tool!=null&&(typeof r.tool.name!=='string'||typeof r.tool.url!=='string'||!['fr','en'].includes(r.tool.lang)))throw new Error();
   for(const j of Object.values(r.jobs) as MailJob[]){
    if(!['pending','sending','sent','reconcile'].includes(j.state)||typeof j.key!=='string'||!j.key||j.key.length>256)throw new Error();
    for(const value of [j.firstAttemptAt,j.leaseUntil,j.sentAt])if(value!=null&&(!Number.isFinite(value)||value<0))throw new Error();

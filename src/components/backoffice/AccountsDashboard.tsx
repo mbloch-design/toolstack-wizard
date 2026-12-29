@@ -14,6 +14,7 @@ import {
 import {
   Activity,
   ArrowRight,
+  Clock,
   Database,
   ExternalLink,
   FileText,
@@ -27,6 +28,7 @@ import { CatalogDraftSession } from "./catalogDraftSession";
 import { CatalogEditor } from "./CatalogEditor";
 import { AccountDetailPanel } from "./AccountDetailPanel";
 import { ReviewsModeration } from "./ReviewsModeration";
+import { FastTrackQueue } from "./FastTrackQueue";
 import {
   BackofficeOverview,
   OverviewMetrics,
@@ -34,7 +36,7 @@ import {
 } from "./BackofficeOverview";
 import { accessDenied, date, tradeLabel } from "./backofficeDisplay";
 
-type View = "overview" | "users" | "stacks" | "reviews" | "usage" | "sources" | "catalog";
+type View = "overview" | "users" | "stacks" | "fast-track" | "reviews" | "usage" | "sources" | "catalog";
 export function AccountsDashboard({
   initialView = "users",
   catalogSession: suppliedSession,
@@ -239,6 +241,7 @@ export function AccountsDashboard({
       icon: Layers3,
     },
     { id: "catalog" as const, label: t("Fiches", "Records"), icon: FileText },
+    { id: "fast-track" as const, label: t("Coupe-file", "Fast track"), icon: Clock },
     { id: "reviews" as const, label: t("Avis des membres", "Member reviews"), icon: MessageSquare },
     {
       id: "usage" as const,
@@ -258,9 +261,11 @@ export function AccountsDashboard({
     usage: t("Usage du site", "Site usage"),
     sources: t("Données disponibles", "Available data"),
     catalog: t("Fiches du catalogue", "Catalogue records"),
+    "fast-track": t("Coupe-file", "Fast track"),
     reviews: t("Avis des membres", "Member reviews"),
   }[view];
   const description = {
+    "fast-track": t("Les demandes gratuites qui ont payé pour passer devant, la plus urgente en premier.", "Free requests that paid to move ahead, most urgent first."),
     reviews: t("Les derniers avis laissés sur les fiches. Masquer un avis le retire de la fiche et de la moyenne.", "The latest reviews left on the sheets. Hiding one removes it from the sheet and the average."),
     catalog: t("Modifiez les fiches et publiez toutes vos modifications ensemble.", "Edit records and publish all your changes together."),
     overview: t(
@@ -335,8 +340,9 @@ export function AccountsDashboard({
       </nav>}
       <div className="bo-content">
         {navigationError && <p role="alert">{t("Enregistrez ou abandonnez les modifications de la fiche avant de quitter cet écran.", "Save or discard your record edits before leaving this screen.")}</p>}
-        {view !== "catalog" && <BackofficePageHeading title={title} description={description} action={view === "usage" || view === "sources" || view === "reviews" ? undefined : <Button icon={<RefreshCw size={16} />} onClick={() => { setOverview(null); setReload((value) => value + 1); }} disabled={loading}>{t("Actualiser", "Refresh")}</Button>} />}
+        {view !== "catalog" && <BackofficePageHeading title={title} description={description} action={view === "usage" || view === "sources" || view === "reviews" || view === "fast-track" ? undefined : <Button icon={<RefreshCw size={16} />} onClick={() => { setOverview(null); setReload((value) => value + 1); }} disabled={loading}>{t("Actualiser", "Refresh")}</Button>} />}
         {view === "reviews" && <ReviewsModeration />}
+        {view === "fast-track" && <FastTrackQueue />}
         {view === "catalog" && <CatalogEditor onReauthenticate={onCatalogReauthenticate} session={catalogSession} onDirtyChange={setCatalogDirty} />}
         {(view === "overview" || view === "stacks") &&
           (overviewError ? (

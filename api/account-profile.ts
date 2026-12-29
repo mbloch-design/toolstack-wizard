@@ -5,6 +5,7 @@ import { readAccountBody } from "./_account-body.js";
 import { reviewsHandler } from "./_reviews.js";
 import { stackAlertsHandler } from "./_stack-alerts.js";
 import { assistantsHandler } from "./_assistants.js";
+import { creemWebhookHandler, fastTrackAdminHandler } from "./_fast-track.js";
 import { AccountProfileValidationError, normalizeDisplayName, parseAccountProfile } from "../src/lib/accountProfile.js";
 
 export const config = { api: { bodyParser: false } };
@@ -13,6 +14,9 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
   if (req.query?.resource === "reviews") return reviewsHandler(req, res);
   if (req.query?.resource === "stack-alerts") return stackAlertsHandler(req, res);
   if (req.query?.resource === "assistants") return assistantsHandler(req, res);
+  if (req.query?.resource === "fast-track") return fastTrackAdminHandler(req, res);
+  // Here and not in verify-payment: the signature needs the untouched body (bodyParser: false).
+  if (req.query?.resource === "creem-webhook") return creemWebhookHandler(req, res);
   res.setHeader("Cache-Control", "no-store");
   try {
     requireAccountsEnabled();

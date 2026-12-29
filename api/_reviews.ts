@@ -45,7 +45,7 @@ function reviewError(error: { code?: string; message?: string }): AccountApiErro
   return new AccountApiError(503, "REVIEWS_UNAVAILABLE");
 }
 /** Same server-held authority as the rest of the back-office: a confirmed email on BACKOFFICE_ADMIN_EMAILS. */
-async function requireModerator(req: VercelRequest) {
+export async function requireModerator(req: VercelRequest) {
   const account = await requireAccount(req);
   const allowed = new Set((process.env.BACKOFFICE_ADMIN_EMAILS ?? "").split(",").map((email) => email.trim().toLowerCase()).filter(Boolean));
   if (!allowed.size) throw new AccountApiError(503, "BACKOFFICE_UNAVAILABLE");

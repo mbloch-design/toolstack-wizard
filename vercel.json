@@ -403,6 +403,8 @@
     {"source": "/fr/compte/assistant", "destination": "/client-only.html"},
     {"source": "/en/account/assistant", "destination": "/client-only.html"},
     {"source": "/api/reviews", "destination": "/api/account-profile?resource=reviews"},
+    {"source": "/api/creem-webhook", "destination": "/api/account-profile?resource=creem-webhook"},
+    {"source": "/api/fast-track", "destination": "/api/account-profile?resource=fast-track"},
     {"source": "/api/stack-alerts", "destination": "/api/account-profile?resource=stack-alerts"},
     {"source": "/api/assistants", "destination": "/api/account-profile?resource=assistants"},
     {"source": "/:lang(fr|en)/:page(search|back-office)", "destination": "/client-only.html"},

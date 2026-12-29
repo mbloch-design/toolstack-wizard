@@ -1,0 +1,40 @@
+/**
+ * Coupe-file (29/12/2026) : 9 $, une fois, pour qu'une demande gratuite passe devant les autres.
+ * Il achète la vitesse seulement : badge toujours demandé, lien nofollow, publication et note inchangées.
+ * Partagé par l'API (api/_fast-track.ts) et le site : un seul produit, un seul délai, un seul prix affiché.
+ *
+ * Vide = éteint partout (page, API, conditions). Y mettre l'identifiant du produit Creem (« prod_… ») l'allume.
+ */
+export const FAST_TRACK_PRODUCT_ID: string = "";
+export const FAST_TRACK_PRICE = 9;
+export const FAST_TRACK_DAYS = 10;
+
+/**
+ * Le dernier jour pour répondre (AAAA-MM-JJ, heure de Paris) : 10 jours ouvrés après le jour du paiement.
+ * Samedis et dimanches seulement : un jour férié compté comme ouvré avance la date, jamais l'inverse.
+ */
+export function fastTrackDueOn(paidAt: number): string {
+  const day = new Date(`${parisDay(paidAt)}T00:00:00Z`);
+  for (let left = FAST_TRACK_DAYS; left > 0;) {
+    day.setUTCDate(day.getUTCDate() + 1);
+    if (day.getUTCDay() !== 0 && day.getUTCDay() !== 6) left -= 1;
+  }
+  return day.toISOString().slice(0, 10);
+}
+
+export function parisDay(at: number): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit" }).format(at);
+}
+
+export const isDay = (value: unknown): value is string => typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value));
+
+/** « 12 janvier 2027 » / “12 January 2027”. */
+export function formatDay(day: string, lang: string): string {
+  return new Intl.DateTimeFormat(lang === "en" ? "en-GB" : "fr-FR", { dateStyle: "long", timeZone: "UTC" }).format(new Date(`${day}T00:00:00Z`));
+}
+
+/** Ce que le back-office montre d'une demande coupe-file payée. */
+export type FastTrackRequest = {
+  submissionId: string; toolName: string; toolUrl: string; email: string | null;
+  paidAt: number; dueOn: string; handledAt: number | null; notified: boolean;
+};
