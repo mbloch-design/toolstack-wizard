@@ -8,7 +8,12 @@
 export const FAST_TRACK_PRODUCT_ID: string = "prod_6Yb9oo1gHOY72T3fW8dfkS";
 export const FAST_TRACK_PRICE = 9;
 export const FAST_TRACK_DAYS = 10;
+/** Le délai annoncé partout pour la file gratuite : 4 à 6 semaines environ. */
+export const FREE_QUEUE_WEEKS = [4, 6] as const;
 /** La langue de la personne au moment de payer : l'adresse de retour de Creem n'en porte pas. */
+/** La demande partie payer, puis celle dont le serveur a confirmé le paiement : on ne lui propose plus de payer. */
+export const FAST_TRACK_PENDING_KEY = "tooltrim:fast-track:pending";
+export const FAST_TRACK_PAID_KEY = "tooltrim:fast-track:paid";
 export const FAST_TRACK_LANG_KEY = "tt_fast_track_lang";
 
 /**
@@ -33,6 +38,18 @@ export const isDay = (value: unknown): value is string => typeof value === "stri
 /** « 12 janvier 2027 » / “12 January 2027”. */
 export function formatDay(day: string, lang: string): string {
   return new Intl.DateTimeFormat(lang === "en" ? "en-GB" : "fr-FR", { dateStyle: "long", timeZone: "UTC" }).format(new Date(`${day}T00:00:00Z`));
+}
+
+const DAY = 86_400_000;
+/** Si la personne paie maintenant : la date promise. Sinon : la fin haute de l'attente estimée. */
+export function waits(now: number) {
+  const freeUntil = new Date(Date.parse(parisDay(now)) + FREE_QUEUE_WEEKS[1] * 7 * DAY).toISOString().slice(0, 10);
+  return { dueOn: fastTrackDueOn(now), freeUntil };
+}
+
+/** « 12 janvier » / “12 January”, sans l'année : une date proche. */
+export function formatNearDay(day: string, lang: string): string {
+  return new Intl.DateTimeFormat(lang === "en" ? "en-GB" : "fr-FR", { day: "numeric", month: "long", timeZone: "UTC" }).format(new Date(`${day}T00:00:00Z`));
 }
 
 /** Ce que le back-office montre d'une demande coupe-file payée. */

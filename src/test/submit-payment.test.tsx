@@ -196,7 +196,7 @@ it('lost_accepted_free_reply_recovers_without_rechecking_an_unavailable_badge_pa
  window.localStorage.clear();request.mockImplementation(async url=>{if(String(url).endsWith('/contact'))throw new TypeError('lost reply');return new Response(JSON.stringify(String(url).endsWith('/verify-badge')?{token:'badge-proof'}:{success:true}));});
  const view=mount('/fr/submit');await completeFreeBadge();await screen.findByText('Badge vérifié : revue standard');fireEvent.change(screen.getByLabelText("Votre lien avec l'outil"),{target:{value:'founder'}});fireEvent.change(screen.getByLabelText('Votre nom'),{target:{value:'Ada'}});fireEvent.change(screen.getByLabelText('Ce que nous devons comprendre'),{target:{value:'Full free details'}});fireEvent.click(screen.getByRole('button',{name:'Envoyer pour revue →'}));await screen.findByRole('alert');view.unmount();
  request.mockClear();request.mockImplementation(async url=>new Response(JSON.stringify(String(url).endsWith('/contact')?{success:true}:{error:'page_unreachable'}),{status:String(url).endsWith('/contact')?200:503}));
- mount('/fr/submit');await screen.findByText(/est dans la file de revue standard\./);expect(JSON.parse(String(request.mock.calls[0][1]?.body)).replayOnly).toBe(true);expect(request.mock.calls.some(([url])=>String(url).endsWith('/verify-badge'))).toBe(false);
+ mount('/fr/submit');await screen.findByText(/fait la queue\./);expect(JSON.parse(String(request.mock.calls[0][1]?.body)).replayOnly).toBe(true);expect(request.mock.calls.some(([url])=>String(url).endsWith('/verify-badge'))).toBe(false);
 });
 
 it.each(['<!doctype html><title>Vite</title>', '{}', '{"token":""}', '{"token":7}'])('missing local badge API never confirms a badge: %s', async body => {

@@ -4,7 +4,7 @@ import { useSearchParams } from "react-router-dom";
 import { Link } from "@/lib/routerLinks";
 import Breadcrumb from "@/components/Breadcrumb";
 import ToolLogo from "@/components/ToolLogo";
-import { FastTrackHint, FastTrackOffer, FastTrackReturn } from "@/components/FastTrack";
+import { FastTrackHint, FastTrackReturn, FreeRequestSent } from "@/components/FastTrack";
 import { fastTrackOpen, isFastTrackReturn } from "@/lib/fastTrackSite";
 import { useLang } from "@/hooks/useLang";
 import { ArrowRight, ArrowUpRight, Check, Clock, Copy, CreditCard, FileText, Gauge, Globe, Link2, Mail, Minus, PenLine, Scale, ShieldCheck, StarSolid, User } from "@/lib/icons";
@@ -387,22 +387,13 @@ const SubmitForm = () => {
 
   if (status === "success") return (
     <div className="stp-page"><section className="sp-success">
-      <span className="tt-page-hero-eyebrow">{t("Demande reçue", "Request received")}</span>
-      <h1>{paid ? t("Votre fiche prioritaire est lancée.", "Your priority review is underway.") : t(`${submission.toolName || "Votre outil"} est dans la file de revue standard.`, `${submission.toolName || "Your tool"} is in the standard review queue.`)}</h1>
-      <p>{paid
-        ? t("Votre outil sera publié sous cinq jours ouvrés, sans badge requis. Le paiement n'influence ni le verdict ni le classement.", "Your tool will be published within five business days, with no badge required. Payment does not influence the verdict or ranking.")
-        : t("Comptez environ 4 à 6 semaines : nous évaluons les outils dans l’ordre et ne publions que ceux que nous retenons. Gardez le badge sur votre site tant que votre demande est en attente.", "Allow about 4 to 6 weeks: we review tools in order and publish only the ones we select. Keep the badge on your site while your request is pending.")}</p>
-      {!paid && fastTrackOpen && <div style={{ marginTop: "var(--space-xl)" }}><FastTrackOffer submissionId={submission.submissionId} toolUrl={submission.toolUrl} /></div>}
-      {!paid && <aside className="sp-success-upsell" aria-labelledby="submit-success-upsell">
-        <h2 id="submit-success-upsell">{t("Vous voulez être en ligne sous 5 jours ouvrés ?", "Want it live within 5 business days?")}</h2>
-        <ul>
-          <li><Link2 size={16} /><strong>{t("Lien dofollow depuis un site DR 43", "Dofollow link from a DR 43 site")}</strong></li>
-          <li><Check size={16} />{t("Publication garantie, sans attente", "Publication guaranteed, no queue")}</li>
-          <li><Check size={16} />{t("Vous vérifiez les faits avant publication", "You check the facts before it goes live")}</li>
-        </ul>
-        <button type="button" className="tt-button-primary" onClick={() => { setSubmission((current) => ({ ...current, submissionId: "", paymentReference: "", checkoutId: "", attemptPayload: "", verificationToken: "", badgeUrl: "" })); submissionAcceptedRef.current = false; setStatus("idle"); choosePlan("paid", "success_upsell"); }}>{t(`Passer à la fiche prioritaire · ${price}`, `Switch to the priority review · ${price}`)}<ArrowRight size={16} /></button>
-      </aside>}
-      <Link to={`${prefix}/tool/commutebar`} className="sp-success-link">{t("Voir une fiche publiée", "See a published review")}<ArrowRight size={15} /></Link>
+      {paid ? <>
+        <span className="tt-page-hero-eyebrow">{t("Demande reçue", "Request received")}</span>
+        <h1>{t("Votre fiche prioritaire est lancée.", "Your priority review is underway.")}</h1>
+        <p>{t("Votre outil sera publié sous cinq jours ouvrés, sans badge requis. Le paiement n'influence ni le verdict ni le classement.", "Your tool will be published within five business days, with no badge required. Payment does not influence the verdict or ranking.")}</p>
+        <Link to={`${prefix}/tool/commutebar`} className="sp-success-link">{t("Voir une fiche publiée", "See a published review")}<ArrowRight size={15} /></Link>
+      </> : <FreeRequestSent submissionId={submission.submissionId} toolName={submission.toolName} toolUrl={submission.toolUrl} priorityPrice={price}
+        onPriority={() => { setSubmission((current) => ({ ...current, submissionId: "", paymentReference: "", checkoutId: "", attemptPayload: "", verificationToken: "", badgeUrl: "" })); submissionAcceptedRef.current = false; setStatus("idle"); choosePlan("paid", "success_upsell"); }} />}
     </section></div>
   );
 
@@ -517,7 +508,7 @@ const SubmitForm = () => {
             <p>{t("Chacun appuyé sur des faits sourcés. Les acheteurs font confiance à une note qu’ils peuvent vérifier.", "Each backed by sourced facts. Buyers trust a score they can check.")}</p>
             <figure className="sp-score-evidence">
               <figcaption>{t("Pourquoi Puissance obtient 3/5", "Why Performance gets 3/5")}</figcaption>
-              <blockquote>{t("« Outil spécialisé couvrant horaires, alertes, itinéraires et trois modes de transport, mais sans navigation détaillée ni plateforme mobile. »", "“A focused utility covering schedules, alerts, routes, and three travel modes, but no turn-by-turn navigation or mobile platform.”")}</blockquote>
+              <blockquote>{t("«\u00a0Outil spécialisé couvrant horaires, alertes, itinéraires et trois modes de transport, mais sans navigation détaillée ni plateforme mobile.\u00a0»", "“A focused utility covering schedules, alerts, routes, and three travel modes, but no turn-by-turn navigation or mobile platform.”")}</blockquote>
               <cite>{t("Sources : commute.bar et conditions, consultées le 7 sept. 2026", "Sources: commute.bar and terms, checked Sept. 7, 2026")}</cite>
             </figure>
           </div>
@@ -525,14 +516,14 @@ const SubmitForm = () => {
             <div className="sp-score-head">
               <ToolLogo tool={{ name: "CommuteBar", slug: "commutebar", websiteUrl: "https://commute.bar/" }} size={44} />
               <div><span>{t("Exemple publié", "Published example")}</span><strong>CommuteBar</strong></div>
-              <div className="sp-score-total"><strong>3.8</strong><span>/5 · {t("Très bon", "Great")}</span></div>
+              <div className="sp-score-total"><strong>{t("3,8", "3.8")}</strong><span>/5 · {t("Très bon", "Great")}</span></div>
             </div>
             <ul className="sp-score-criteria">
               {([["Valeur ajoutée", "Added value", 4], ["Simplicité", "Simplicity", 4], ["Utilisation", "Fit for purpose", 4], ["Puissance", "Performance", 3], ["Réversibilité", "Reversibility", 4]] as const).map(([fr, en, value]) => (
                 <li key={en}><span>{t(fr, en)}</span><i style={{ "--sp-score": value / 5 } as React.CSSProperties} aria-hidden="true" /><strong>{value}</strong></li>
               ))}
             </ul>
-            <p className="sp-score-verdict">{t("Utile et simple pour les indépendants qui veulent rester concentrés pendant leurs appels. Sa note reste mesurée, car l’outil est spécialisé et réservé au Mac.", "Useful and simple for independent professionals who want to stay focused during calls. Its score stays measured because the product is specialized and Mac-only.")}</p>
+            <p className="sp-score-verdict">{t("Utile et simple si vous travaillez sur Mac avant un trajet régulier. Sa note reste mesurée, car l’outil est spécialisé et réservé au Mac.", "Useful and simple if you work on a Mac before a regular commute. Its score stays measured because the product is specialized and Mac-only.")}</p>
             <Link className="sp-score-link" to={`${prefix}/tool/commutebar`} target="_blank" rel="noopener" aria-label={t("Voir la fiche complète de CommuteBar (nouvel onglet)", "See CommuteBar’s full review (opens in a new tab)")}>{t("Voir la fiche complète", "See the full review")}<ArrowUpRight size={15} /></Link>
           </div>
         </aside>

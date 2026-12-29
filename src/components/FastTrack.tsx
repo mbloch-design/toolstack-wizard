@@ -1,45 +1,91 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Navigate, useLocation, useSearchParams } from "react-router-dom";
 import { Link } from "@/lib/routerLinks";
 import Button, { buttonAttrs } from "@/ds/Button/Button";
-import { Notice, NoticeText, StatusLine } from "@/ds/Notice/Notice";
+import HeadStart from "@/ds/HeadStart/HeadStart";
+import { Notice, StatusLine } from "@/ds/Notice/Notice";
 import { useLang } from "@/hooks/useLang";
 import { ArrowRight, Clock } from "@/lib/icons";
 import { trackEvent } from "@/lib/analytics";
-import { FAST_TRACK_DAYS, FAST_TRACK_LANG_KEY, FAST_TRACK_PRICE, FAST_TRACK_PRODUCT_ID, formatDay, isDay } from "@/lib/fastTrack";
+import { FAST_TRACK_DAYS, FAST_TRACK_LANG_KEY, FAST_TRACK_PAID_KEY, FAST_TRACK_PENDING_KEY, FAST_TRACK_PRICE, FAST_TRACK_PRODUCT_ID, formatDay, formatNearDay, isDay, waits } from "@/lib/fastTrack";
 import { fastTrackCheckoutUrl, fastTrackOpen } from "@/lib/fastTrackSite";
 
-const usePrice = () => { const { t } = useLang(); return t(`${FAST_TRACK_PRICE} $`, `$${FAST_TRACK_PRICE}`); };
+const usePrice = () => { const { t } = useLang(); return t(`${FAST_TRACK_PRICE}\u00a0$`, `$${FAST_TRACK_PRICE}`); };
 
 /** Under the free offer: one quiet line. It is bought after the request is sent, never before. */
 export function FastTrackHint() {
   const { t } = useLang();
   const price = usePrice();
   if (!fastTrackOpen) return null;
-  return <StatusLine icon={<Clock />}>{t(`Option après l’envoi : réponse en ${FAST_TRACK_DAYS} jours ouvrés pour ${price}.`, `Optional once sent: an answer within ${FAST_TRACK_DAYS} business days for ${price}.`)}</StatusLine>;
+  return <StatusLine icon={<Clock />}>{t(`Option après l’envoi : réponse en ${FAST_TRACK_DAYS}\u00a0jours ouvrés pour ${price}.`, `Optional once sent: an answer within ${FAST_TRACK_DAYS} business days for ${price}.`)}</StatusLine>;
 }
 
-/** After a free request is recorded. Ignoring it changes nothing. */
-export function FastTrackOffer({ submissionId, toolUrl }: { submissionId: string; toolUrl: string }) {
-  const { t, lang } = useLang();
+const hasPaid = (submissionId: string) => {
+  try { return submissionId !== "" && window.localStorage.getItem(FAST_TRACK_PAID_KEY) === submissionId; } catch { return false; }
+};
+
+/**
+ * The page after a free request is recorded: one image, the line, and two ways to wait with their dates. Both are computed from the announced
+ * delays: no countdown, no seats left, no invented number of people ahead. The free line stays one click away.
+ */
+export function FreeRequestSent({ submissionId, toolName, toolUrl, priorityPrice, onPriority }: { submissionId: string; toolName: string; toolUrl: string; priorityPrice: string; onPriority: () => void }) {
+  const { t, lang, prefix } = useLang();
   const price = usePrice();
-  if (!fastTrackOpen || !submissionId) return null;
-  const leave = () => {
-    try { window.localStorage.setItem(FAST_TRACK_LANG_KEY, lang); } catch { /* The browser's language is used on return. */ }
-    trackEvent("submit_fast_track_checkout", { price: FAST_TRACK_PRICE, currency: "USD" });
-  };
+  const [staying, setStaying] = useState(false);
+  const [now] = useState(() => Date.now());
+  const [paid, setPaid] = useState(() => hasPaid(submissionId));
+  // Back from the payment page, the browser may restore this page as it was.
+  useEffect(() => {
+    const check = () => setPaid(hasPaid(submissionId));
+    window.addEventListener("pageshow", check); window.addEventListener("focus", check);
+    return () => { window.removeEventListener("pageshow", check); window.removeEventListener("focus", check); };
+  }, [submissionId]);
+  const heading = useRef<HTMLHeadingElement>(null);
+  const moved = useRef(false);
+  useEffect(() => { if (moved.current) heading.current?.focus(); }, [staying]);
+  const show = (stay: boolean) => { moved.current = true; setStaying(stay); };
+  const name = toolName || t("Votre outil", "Your tool");
+  const offer = fastTrackOpen && Boolean(submissionId);
+  const priority = <Button variant="quiet" onClick={onPriority}>{t(`Publication garantie en 5 jours ouvrés · ${priorityPrice}`, `Guaranteed live in 5 business days · ${priorityPrice}`)}</Button>;
+
+  if (paid) return <>
+    <span className="tt-page-hero-eyebrow">{t("Coupe-file", "Fast track")}</span>
+    <h1>{t("Votre demande passe devant.", "Your request moves to the front.")}</h1>
+    <p>{t("Votre paiement est confirmé. La date de réponse est dans votre email de confirmation. Gardez le badge sur votre site d’ici là.", "Your payment is confirmed. The answer date is in your confirmation email. Keep the badge on your site until then.")}</p>
+  </>;
+
+  if (!offer || staying) return <>
+    <span className="tt-page-hero-eyebrow">{t("Demande reçue", "Request received")}</span>
+    <h1 ref={heading} tabIndex={-1}>{t(`${name} garde sa place.`, `${name} keeps its place in line.`)}</h1>
+    <p>{t("Comptez environ 4 à 6 semaines : nous évaluons les outils dans l’ordre et ne publions que ceux que nous retenons. Gardez le badge sur votre site tant que votre demande est en attente.", "Allow about 4 to 6 weeks: we review tools in order and publish only the ones we select. Keep the badge on your site while your request is pending.")}</p>
+    <div style={{ display: "flex", flexWrap: "wrap", gap: "var(--space-sm) var(--space-lg)", marginTop: "var(--space-lg)" }}>
+      {offer && <Button variant="quiet" onClick={() => show(false)}>{t(`Revoir le coupe-file · ${price}`, `See the fast track again · ${price}`)}</Button>}
+      {priority}
+    </div>
+    <Link to={`${prefix}/tool/commutebar`} className="sp-success-link">{t("Voir une fiche publiée", "See a published review")}<ArrowRight size={15} /></Link>
+  </>;
+
+  const { dueOn, freeUntil } = waits(now);
+  const near = (day: string) => formatNearDay(day, lang).replace(" ", "\u00a0");
   const href = fastTrackCheckoutUrl(submissionId, toolUrl);
   const creem = FAST_TRACK_PRODUCT_ID ? { "data-creem-checkout": "", "data-creem-url": href } : {};
-  return (
-    <Notice name="fast-track" icon={<Clock />} label={t("Coupe-file", "Fast track")}
-      title={t(`Une réponse en ${FAST_TRACK_DAYS} jours ouvrés ?`, `An answer within ${FAST_TRACK_DAYS} business days?`)}
-      actions={<a {...buttonAttrs("raised")} {...creem} href={href} onClick={leave}>{t(`Passer devant · ${price}`, `Skip the line · ${price}`)}</a>}>
-      <NoticeText>{t(
-        "Le coupe-file fait passer votre demande devant les autres. Remboursé si nous ne retenons pas votre outil. Le badge, le lien nofollow et notre décision ne changent pas.",
-        "The fast track moves your request ahead of the others. Refunded if we do not select your tool. The badge, the nofollow link and our decision stay the same.",
-      )}</NoticeText>
-    </Notice>
-  );
+  const leave = () => {
+    try { window.localStorage.setItem(FAST_TRACK_LANG_KEY, lang); window.localStorage.setItem(FAST_TRACK_PENDING_KEY, submissionId); } catch { /* The browser's language is used on return. */ }
+    trackEvent("submit_fast_track_checkout", { price: FAST_TRACK_PRICE, currency: "USD" });
+  };
+  return <>
+    <span className="tt-page-hero-eyebrow">{t("Votre demande est bien reçue", "Your request is in")}</span>
+    <h1 ref={heading} tabIndex={-1}>{t(`${name} fait la queue.`, `${name} is standing in line.`)}</h1>
+    <div style={{ marginTop: "var(--space-lg)" }}>
+      <HeadStart name="fast-track" label={t("Coupe-file", "Fast track")}
+        slow={{ label: t("File gratuite", "Free line"), when: t(`Réponse d’ici au ${near(freeUntil)} environ`, `Answer by about ${near(freeUntil)}`), text: t("Premier arrivé, premier servi. Sauf si quelqu’un vous passe devant.", "First come, first served. Unless someone skips ahead.") }}
+        fast={{ label: t("Coupe-file", "Fast track"), when: t(`Réponse le ${near(dueOn)} au plus tard`, `Answer by ${near(dueOn)}`), text: t("Ce quelqu’un, ça peut être vous.", "That someone could be you.") }}
+        action={<a {...buttonAttrs("primary", "lg")} {...creem} href={href} onClick={leave}>{t(`Passer devant · ${price}`, `Skip the line · ${price}`)}</a>}
+        promise={t("Remboursé si nous ne retenons pas votre outil.", "Refunded if we do not select your tool.")}
+        terms={t(`Réponse sous ${FAST_TRACK_DAYS} jours ouvrés après paiement. Badge toujours demandé, lien nofollow, publication non garantie.`, `Answer within ${FAST_TRACK_DAYS} business days of payment. Badge still required, nofollow link, publication not guaranteed.`)}
+        exit={<Button variant="quiet" onClick={() => show(true)}>{t("Rester dans la file gratuite", "Stay in the free line")}</Button>} />
+    </div>
+  </>;
 }
 
 type Result = { toolName: string; dueOn: string; lang: "fr" | "en"; duplicate: boolean };
@@ -64,6 +110,10 @@ export function FastTrackReturn() {
         const body = await response.json().catch(() => ({}));
         if (controller.signal.aborted) return;
         if (response.ok && body.verified === true && typeof body.toolName === "string" && isDay(body.dueOn)) {
+          try {
+            const pending = window.localStorage.getItem(FAST_TRACK_PENDING_KEY);
+            if (pending) window.localStorage.setItem(FAST_TRACK_PAID_KEY, pending);
+          } catch { /* The server still recognises a second payment. */ }
           setState({ step: "done", result: { toolName: body.toolName, dueOn: body.dueOn, lang: body.lang === "en" ? "en" : "fr", duplicate: body.duplicate === true } });
         } else setState({ step: "failed", unmatched: response.status === 409 });
       } catch { if (!controller.signal.aborted) setState({ step: "failed", unmatched: false }); }

@@ -1,3 +1,15 @@
+## 2026-12-29 · Soumettre · « 5 critères » sans bande bleue (branche `claude/project-thread-gmdt7o`, local)
+
+- Michael : « bug de couleur de fond ». La bande bleu pâle, reste d'une ancienne version et présente aussi sur tooltrim.com, est retirée : la section est posée sur la feuille blanche.
+- « 3,8 » en français. Le texte de CommuteBar parlait d'appels ; il suit maintenant la fiche (travail sur Mac avant un trajet régulier).
+
+## 2026-12-29 · Soumettre · La page après l'envoi gratuit vend le coupe-file (branche `claude/project-thread-gmdt7o`, local)
+
+- « {outil} fait la queue. » : deux cartes, file gratuite et coupe-file, avec leurs dates calculées, puis « Passer devant · 9 $ ». Remboursement, badge, nofollow et publication non garantie sont lisibles avant de payer. FR et EN.
+- L'offre à 29 $ ne concurrence plus le coupe-file : elle apparaît une fois que la personne choisit de rester dans la file gratuite.
+- Quand le paiement est confirmé dans ce navigateur, la page ne propose plus de payer pour la même demande.
+- Le nombre de demandes devant n'est pas affiché : les demandes gratuites traitées ne sont marquées nulle part.
+
 ## 2026-12-29 · Accueil · Emplacement « Sponsorisé », invisible sans client (branche `claude/project-thread-pb6o88`, local)
 
 - La page Soumettre vend une mise en avant sur l'accueil (« à partir de 99 $ », par le formulaire Contact, sans paiement en ligne), mais l'accueil n'avait pas d'emplacement. Il vient de `catalogPlacements.ts`, comme Outils et les catégories : `{ placement: "home", slug, sponsored: true, until }`, trois au plus.
