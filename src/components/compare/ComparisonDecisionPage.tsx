@@ -7,7 +7,7 @@ import ToolLogo from '@/components/ToolLogo';
 import ToolCardEditorial from '@/components/ToolCardEditorial';
 import Breadcrumb from '@/components/Breadcrumb';
 import { ArrowRight, ChevronDown, CheckCircle2, RefreshCw } from '@/lib/icons';
-import { relExterne } from '@/lib/externalLink';
+import { mentionCommission, relExterne } from '@/lib/externalLink';
 import type { Tool } from '@/data/types';
 import type { CompareEditorialContent } from '@/pages/ComparePage';
 import { activeCampaignKlaviyoGuides, chatgptClaudeGuides, type ComparisonDecisionGuide } from '@/data/comparisonDecisionGuides';
@@ -140,12 +140,14 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
             <a className="cp-guide-outbound-button" href="https://www.klaviyo.com/pricing/" target="_blank" rel={relExterne('source')}>{t('Voir les offres Klaviyo', 'View Klaviyo plans')}<ArrowRight aria-hidden="true" /></a>
           </div>
         </div>
+        <p className="cp-guide-source-note">ActiveCampaign. {mentionCommission(lang, 'avis')}</p>
       </aside>}
       {offers && <aside className="cp-guide-outbound" aria-label={t('Accéder aux offres', 'Explore the plans')}>
         <h2>{t('Passez au test sur votre propre projet.', 'Try it on your own project.')}</h2>
         <div className="cp-guide-outbound-grid">{offers.map(offer => <div className="cp-guide-outbound-item" key={offer.name}>
           <a className="cp-guide-outbound-button cp-guide-outbound-button--primary" href={offer.url} target="_blank" rel={relExterne(offer.affiliated ? 'affilie' : 'source')}>{t(`Découvrir ${offer.name}`, `Explore ${offer.name}`)}<ArrowRight aria-hidden="true" /></a>
         </div>)}</div>
+        {offers.some(offer => offer.affiliated) && <p className="cp-guide-source-note">{offers.filter(offer => offer.affiliated).map(offer => offer.name).join(', ')}. {mentionCommission(lang, 'avis')}</p>}
       </aside>}
       {/* Spec sheet, Apple "Compare" style: criteria down the left, the two
           tools in aligned columns, so a row reads in one sweep. */}
@@ -289,7 +291,7 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
             const offer = offers?.[index];
             return <li key={source.url}>{offer ? <>
               <span>{source.label}</span><span className="cp-guide-source-url">{source.url}</span>
-              <a href={offer.url} target="_blank" rel={relExterne(offer.affiliated ? 'affilie' : 'source')}>{t(`Accéder à ${offer.name}`, `Visit ${offer.name}`)}<ArrowRight aria-hidden="true" /></a>
+              <a href={offer.url} target="_blank" rel={relExterne(offer.affiliated ? 'affilie' : 'source')}>{t(`Accéder à ${offer.name}`, `Visit ${offer.name}`)}{offer.affiliated && t(' (lien affilié)', ' (affiliate link)')}<ArrowRight aria-hidden="true" /></a>
             </> : <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}<ArrowRight aria-hidden="true" /></a>}</li>;
           })}</ol></>}
           <Link to={`${prefix}/transparency`}>{t('Lire la méthode ToolTrim', 'Read the ToolTrim methodology')} →</Link>

@@ -164,6 +164,13 @@ export function lienAvecCommission(url: string | null | undefined): boolean {
   }
 }
 
+/** La mention visible, la même partout. `suite` dit ce que la commission ne change pas à cet endroit. */
+export function mentionCommission(lang: string, suite: "note" | "avis" = "note"): string {
+  return lang === "en"
+    ? `Affiliate link: we earn a commission if you subscribe, at no extra cost to you. It doesn't affect ${suite === "note" ? "the score" : "our advice"}.`
+    : `Lien affilié : on touche une commission si tu t’abonnes, sans surcoût pour toi. ${suite === "note" ? "La note" : "Notre avis"} n’en dépend pas.`;
+}
+
 /**
  * Cas des fiches outil : le CTA émet `affiliate_link` quand il existe, sinon
  * l'URL officielle. Le lien est rémunéré si l'URL émise est le lien affilié
@@ -178,7 +185,7 @@ export function relPourLienOutil(
   const affilie = (affiliateLink || "").trim();
   const officiel = (websiteUrl || "").trim();
   const declareAffilie = !!href && !!affilie && href === affilie && affilie !== officiel;
-  const remunere = declareAffilie || estLienRemunere(href);
+  const remunere = declareAffilie || lienAvecCommission(href);
   if (!remunere && estLienEditorialDofollow(href)) return BASE;
   return relExterne(remunere ? "affilie" : "source");
 }

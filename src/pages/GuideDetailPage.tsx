@@ -76,16 +76,17 @@ const GuideDetailPage = () => {
     post
       ? renderGuideMarkdown(post.content, toc, post.title, {
           isStory,
+          lang,
           storyHero: post.thumbnail,
         })
       : ""
-  ), [isStory, post, toc]);
+  ), [isStory, lang, post, toc]);
 
   useEffect(() => {
     if (!post) return;
     const fallbackDescription = lang === "fr"
-      ? `Guide ToolTrim — ${post.title}. Prix vérifiés, outils testés, sans affiliation.`
-      : `ToolTrim guide — ${post.title}. Verified pricing, tested tools, no affiliate bias.`;
+      ? `Guide ToolTrim — ${post.title}. Des repères et des prix pour choisir tes outils.`
+      : `ToolTrim guide — ${post.title}. Facts and prices to help you choose your tools.`;
     const title = post.seo?.metaTitle || fitBrandedTitle(`${post.title}`);
     const rawDescription = post.seo?.metaDescription || post.excerpt || fallbackDescription;
     const description = rawDescription.length > 155

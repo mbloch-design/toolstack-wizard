@@ -185,3 +185,9 @@
   gap: var(--tt-space-2);
   width: 100%;
 }
+
+/* What the buttons declare (a link that earns a commission): said once, quietly, under them. */
+.footNote {
+  composes: note from "../atoms.module.css";
+  text-align: center;
+}

@@ -10,7 +10,7 @@ import { CardPanel, CostCard, CostFigure, DisclosureRow, SettingRow, SheetFoot, 
 import type { PlanChoice } from "@/hooks/useStackPaidPlans";
 import { Link } from "@/lib/routerLinks";
 import { ArrowRight, ArrowUpRight, Compass } from "@/lib/icons";
-import { relPourLienOutil, safeExternalUrl } from "@/lib/externalLink";
+import { lienAvecCommission, mentionCommission, relPourLienOutil, safeExternalUrl } from "@/lib/externalLink";
 import ToolLogo from "@/components/ToolLogo";
 import type { Category, Tool } from "@/data/types";
 import type { ToolSummary } from "@/hooks/useSupabaseData";
@@ -214,6 +214,7 @@ export default function StackToolSheet({ editCostRequest, openRenewal, tool, det
             {(() => {
               const href = safeExternalUrl(tool.affiliateLink || tool.websiteUrl);
               return <SheetFoot remove={<TextButton tone="danger" onClick={onRemove}>{en ? "Remove from my stack" : "Retirer de ma stack"}</TextButton>}
+                note={lienAvecCommission(href) ? mentionCommission(lang) : undefined}
                 actions={<>
                   {href && <a {...buttonAttrs("primary", "lg")} href={href} target="_blank" rel={relPourLienOutil(href, tool.affiliateLink, tool.websiteUrl)}
                     onClick={() => trackEvent("stack_visit_click", { tool_slug: slug })}>{en ? `Open ${tool.name}` : `Ouvrir ${tool.name}`}<ArrowUpRight aria-hidden /><span className="sr-only">{en ? " (opens in a new tab)" : " (nouvel onglet)"}</span></a>}

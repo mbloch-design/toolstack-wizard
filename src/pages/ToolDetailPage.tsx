@@ -61,7 +61,7 @@ import ToolExplorePanel from "@/components/tool/ToolExplorePanel";
 import ToolStackOverlapNote from "@/components/tool/ToolStackOverlapNote";
 import toolAccents from "@/data/toolAccents.json";
 import TapstitchDecision from "@/components/tool/TapstitchDecision";
-import { lienAvecCommission, relPourLienOutil, safeExternalUrl } from "@/lib/externalLink";
+import { lienAvecCommission, mentionCommission, relPourLienOutil, safeExternalUrl } from "@/lib/externalLink";
 import { splitRatingEvidence, collectRatingSources } from "@/lib/ratingEvidence";
 import { hasEditorialSubstance } from "@/lib/editorialSubstance";
 import { toolPageHeadingSuffix, toolSeoDescription, toolSeoTitle, type ToolSeoPage } from "@/lib/toolSeo";
@@ -705,7 +705,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                         </a>}
                         {!privateMode && <PinToolButton slug={tool.slug || tool.id} label={tool.name} t={t} labelMode="full" flyFrom=".td-hero-logo" />}
                         </div>
-                        {!authorMode && lienAvecCommission(primaryCtaUrl) && <div className="td-hero-actions"><small>{t("Lien affilié : on touche une commission si tu t’abonnes, sans surcoût pour toi. La note n’en dépend pas.", "Affiliate link: we earn a commission if you subscribe, at no extra cost to you. It doesn't affect the score.")}</small></div>}
+                        {!authorMode && lienAvecCommission(primaryCtaUrl) && <div className="td-hero-actions"><small>{mentionCommission(lang)}</small></div>}
                         {!privateMode && <ToolStackOverlapNote tool={tool} prefix={prefix} lang={lang} t={t} />}
                       </div>
 

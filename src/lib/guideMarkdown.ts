@@ -1,4 +1,4 @@
-import { estLienEditorialDofollow, estLienRemunere } from "@/lib/externalLink";
+import { estLienEditorialDofollow, lienAvecCommission, mentionCommission } from "@/lib/externalLink";
 
 export interface GuideTocItem {
   id: string;
@@ -23,9 +23,9 @@ export function renderGuideMarkdown(
   markdown: string,
   toc: GuideTocItem[],
   articleTitle: string,
-  options: { isStory?: boolean; storyHero?: string | null } = {},
+  options: { isStory?: boolean; storyHero?: string | null; lang?: string } = {},
 ): string {
-  const { isStory = false, storyHero } = options;
+  const { isStory = false, storyHero, lang = "fr" } = options;
   let html = markdown;
   let tocIndex = 0;
   const codeBlocks: string[] = [];
@@ -72,7 +72,7 @@ export function renderGuideMarkdown(
     // meme allowlist que le CTA des fiches outil : un domaine n'a qu'un seul
     // statut dofollow/nofollow a travers tout le site, jamais decide ici au
     // cas par cas.
-    const rel = estLienRemunere(href)
+    const rel = lienAvecCommission(href)
       ? "sponsored noopener noreferrer"
       : estLienEditorialDofollow(href) ? "noopener noreferrer" : "nofollow noopener noreferrer";
     return `<a href="${href}" target="_blank" rel="${rel}">${text}</a>`;
@@ -131,6 +131,18 @@ export function renderGuideMarkdown(
     /<div data-ga-code-block="(\d+)"><\/div>/g,
     (_match, index) => codeBlocks[Number(index)] || "",
   );
+  // Un lien qui rapporte une commission le dit : une phrase en tête, puis la mention à côté de chaque lien, qu'il soit
+  // écrit en markdown ou en bouton HTML. Le `rel` suit la même détection, quel que soit celui de la source.
+  let commission = false;
+  html = html.replace(/<a\b[^>]*\bhref="([^"]+)"[^>]*>[\s\S]*?<\/a>/g, (link, href: string) => {
+    if (!/^https?:/i.test(href) || !lienAvecCommission(href)) return link;
+    commission = true;
+    const marked = /\brel="/.test(link)
+      ? link.replace(/\brel="[^"]*"/, 'rel="sponsored noopener noreferrer"')
+      : link.replace("<a ", '<a rel="sponsored noopener noreferrer" ');
+    return `${marked} <small>(${lang === "en" ? "affiliate link" : "lien affilié"})</small>`;
+  });
+  if (commission) html = `<p><small>${mentionCommission(lang, "avis")}</small></p>\n${html}`;
   html = html.replace(/<hr \/>\s*(?=<h2\b)/g, "");
   html = html.replace(
     /(<h2\b[^>]*>[\s\S]*?<\/h2>)([\s\S]*?)(?=<h2\b|$)/g,

@@ -1,3 +1,9 @@
+## 2026-12-29 · Confiance · Liens à commission annoncés partout où ils apparaissent (branche `claude/project-thread-pb6o88`, local)
+
+- La fiche outil était seule à le dire. La même phrase (`mentionCommission`) est maintenant sous « Ouvrir … » dans Ma stack, sous les boutons des comparatifs, en tête des guides concernés et à côté de chacun de leurs liens. FR et EN, seulement quand un lien rapporte vraiment.
+- Moteurs : les liens d'un guide passés par un sous-domaine de campagne ou un réseau (`try.gamma.app/…`, `tidd.ly`) sortaient en `nofollow` ; ils sortent en `sponsored`, avec la même détection que la mention.
+- Affirmations inexactes retirées : « sans affiliation » et « outils testés » (description de secours des guides), « 100 % indépendant, sans accord commercial » (page Méthode).
+
 ## 2026-12-29 · Agents · Le compte et Ma stack au centre de la connexion (branche `claude/assistant-compte`, fermé par défaut)
 
 - Michael : se connecter permet d'agir sur sa stack, et ToolTrim est là pour gagner de l'argent et apprendre. La fenêtre met « avec Ma stack » en avant dès que l'option est ouverte ; le catalogue sans compte devient un lien discret. Option éteinte : fenêtre inchangée. Publier des avis demande Ma stack et n'est jamais coché d'avance.
