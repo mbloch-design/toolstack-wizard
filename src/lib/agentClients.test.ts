@@ -20,10 +20,10 @@ describe("plugging card (S1 bis)", () => {
     const stripe = servers.find((s) => s.slug === "stripe-mcp")!;
     expect(plugCard(stripe, "claude", "Stripe", "fr").find((s) => s.action)?.action).toMatchObject({ kind: "open", label: "Ouvrir dans Claude" });
     const cursor = plugCard(notion, "cursor", "Notion", "fr");
-    // Cursor documents a direct install link: it is the step's action, the copy goes under it.
-    expect(cursor.find((s) => s.action)?.action).toMatchObject({ kind: "open", label: "Ouvrir dans Cursor" });
+    // Grok Build (ex-Cursor) documents a direct install link: it is the step's action, the copy goes under it.
+    expect(cursor.find((s) => s.action)?.action).toMatchObject({ kind: "open", label: "Ouvrir dans Grok Build (ex-Cursor)" });
     expect(cursor.find((s) => s.secondary)?.secondary).toMatchObject({ kind: "copy", label: "Copier la configuration", type: "config" });
-    // Where to paste comes from Cursor's own documentation.
+    // Where to paste comes from Grok Build's own documentation.
     expect(cursor.map((s) => s.text).join(" ")).toContain("~/.cursor/mcp.json");
     // Gemini documents nothing we could read: the step says so and sends to the vendor's documentation.
     const miro = servers.find((s) => s.slug === "miro-mcp")!;

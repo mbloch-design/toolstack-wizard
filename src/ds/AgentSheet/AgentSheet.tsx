@@ -341,7 +341,7 @@ function CopyMenu({ sheet, lang, toolName, pageUrl }: { sheet: McpSheet; lang: L
     ...(claudeCode ? [{ label: t("Commande Claude Code", "Claude Code command"), help: t("Ajoute le serveur depuis le terminal", "Adds the server from the terminal"), icon: <Code2 />,
       run: () => copy(claudeCode.value, t("Commande copiée", "Command copied")) }] : []),
     ...(vsCode ? [{ label: t("Brancher à VS Code", "Plug into VS Code"), help: t("Ouvre VS Code et propose l'installation", "Opens VS Code and offers to install"), icon: <ClientMark client="vs-code" size={20} />, href: vsCode }] : []),
-    ...(cursor ? [{ label: t("Brancher à Cursor", "Plug into Cursor"), help: t("Ouvre Cursor et propose l'installation", "Opens Cursor and offers to install"), icon: <ClientMark client="cursor" size={20} />, href: cursor }] : []),
+    ...(cursor ? [{ label: t("Brancher à Grok Build (ex-Cursor)", "Plug into Grok Build (ex-Cursor)"), help: t("Ouvre Grok Build et propose l'installation", "Opens Grok Build and offers to install"), icon: <ClientMark client="cursor" size={20} />, href: cursor }] : []),
   ];
   const items = entries.map((entry) => (
     <li key={entry.label}>
