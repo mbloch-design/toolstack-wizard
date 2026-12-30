@@ -4,6 +4,7 @@ import App from "./App.tsx";
 import { preloadFullSummaries } from "@/lib/catalogRuntime";
 import { isComparisonSnapshotCompatible } from "@/lib/comparisonSnapshotContract";
 import { catalogRemoteReadsEnabled } from "@/lib/catalogReadSource";
+import { directRouteNeedsCatalog } from "@/lib/catalogStartupRoutes";
 import { SsrToolContext, SsrRelatedPostsContext, SsrComparePairContext, SsrPostContext } from "@/contexts/catalogSsrContexts";
 import { SsrStackContext } from "@/hooks/useStackDetailData";
 import "./index.css";
@@ -86,18 +87,19 @@ function mountApp() {
   }
 }
 
-// The direct home currently uses createRoot rather than hydration. Wait for
-// the complete catalogue before mounting it, so prerendered content is not
-// replaced by a loading fallback. The other known SSR catalogue families
-// keep their rendered HTML visible while the same full catalogue is loaded.
+// The direct home and global catalogue routes use createRoot rather than
+// hydration. Wait for the complete catalogue before mounting them, so
+// prerendered content is not replaced prematurely by a loading fallback.
+// The known SSR catalogue families keep their rendered HTML visible while
+// the same full catalogue is loaded.
 // A direct guide or legal page with no catalogue consumer does not request it.
-const directHome = /^\/(?:fr|en)?\/?$/.test(location.pathname);
+const directCatalog = directRouteNeedsCatalog(location.pathname);
 const compareRoute = location.pathname.match(/^\/(fr|en)\/comparatif\/([^/]+)$/);
 const compareSnapshot = ssrCompareEl && compareRoute && !catalogRemoteReadsEnabled() && (() => {
   try {return isComparisonSnapshotCompatible(JSON.parse(ssrCompareEl.textContent || "null")?.snapshot, compareRoute[2], compareRoute[1] as "fr" | "en");}
   catch {return false;}
 })();
-if (directHome || ssrToolEl || (ssrCompareEl && !compareSnapshot) || ssrStackEl) {
+if (directCatalog || ssrToolEl || (ssrCompareEl && !compareSnapshot) || ssrStackEl) {
   // On failure mount into the existing ErrorBoundary, whose chunk-error
   // recovery reloads once or provides an explicit retry. No partial data.
   void preloadFullSummaries().then(mountApp, mountApp);
