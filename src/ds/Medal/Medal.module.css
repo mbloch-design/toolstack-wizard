@@ -1,5 +1,4 @@
 .medal {
-  position: relative;
   display: inline-flex;
   align-items: center;
   gap: var(--tt-space-1);
@@ -7,36 +6,48 @@
   white-space: nowrap;
 }
 
-.mark {
+.seal {
   flex: none;
-  width: 20px;
-  height: 24px;
+  width: 18px;
+  height: 18px;
 }
 
-.ribbon {
-  fill: var(--tt-brand);
+.from {
+  stop-color: var(--tt-aura-brand-a);
 }
 
-.disc {
-  fill: var(--tt-area-amber);
+.to {
+  stop-color: var(--tt-aura-brand-b);
 }
 
-.ring {
+.mark {
   fill: none;
   stroke: var(--tt-on-color);
-  stroke-width: 1.5;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .label {
-  color: var(--tt-ink);
-  font: var(--tt-tag-font);
-  letter-spacing: var(--tt-tag-tracking);
+  color: var(--tt-ink-soft);
+  font: var(--tt-eyebrow-font);
+  transition: opacity var(--tt-dur-state) var(--tt-ease);
 }
 
-.hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
+@media (hover: hover) {
+  .label {
+    opacity: 0;
+  }
+
+  a:hover .label,
+  a:focus-visible .label,
+  .medal:hover .label {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .label {
+    transition: none;
+  }
 }

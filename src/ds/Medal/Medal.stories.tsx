@@ -5,10 +5,10 @@ const meta: Meta = { title: "Molécules/Médaille", tags: ["a-valider"] };
 export default meta;
 type Story = StoryObj;
 
-/** Alone after a name, then with its word when the place is paid. */
+/** Hover a medal to read its word; on a touch screen the word is always there. */
 export const Variants: Story = {
   render: (_args, { globals: { lang } }) => <div style={{ display: "grid", gap: 16, padding: 16 }}>
     <Medal label={lang === "en" ? "Partner" : "Partenaire"} />
-    <Medal label={lang === "en" ? "Sponsored" : "Sponsorisé"} showLabel />
+    <Medal label={lang === "en" ? "Sponsored" : "Sponsorisé"} />
   </div>,
 };

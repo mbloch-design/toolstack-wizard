@@ -11,7 +11,7 @@ type HomeTool = { id: string; slug?: string; name: string; shortDescription?: st
 /**
  * The paid slot of the homepage (« Mise en avant », from $99). Nothing at all while nobody has paid: no title, no gap.
  * Only entries marked `sponsored` or `medal` in catalogPlacements.ts get in, so an editorial pick can never pass for
- * one. A partner wears a medal instead of the tag; when the place is paid, the medal says « Sponsorisé » beside it. Drawn after mount: the page is prerendered, and a deal that ended since the build must not show.
+ * one. A partner wears a medal instead of the tag; when the place is paid, it says « Sponsorisé » on hover. Drawn after mount: the page is prerendered, and a deal that ended since the build must not show.
  */
 export default function HomeSponsored({ tools, lang, prefix, t }: { tools: HomeTool[]; lang: string; prefix: string; t: (fr: string, en: string) => string }) {
   const [today, setToday] = useState<string | null>(null);
@@ -41,7 +41,7 @@ export default function HomeSponsored({ tools, lang, prefix, t }: { tools: HomeT
               <ToolLogo tool={tool as any} size={52} className="v2-shelf-pick-logo" alt="" />
               <span className="v2-shelf-pick-copy">
                 <span className="v2-shelf-pick-name">{tool.name} {entry.medal
-                  ? <Medal label={entry.sponsored ? t("Sponsorisé", "Sponsored") : t("Partenaire", "Partner")} showLabel={entry.sponsored} />
+                  ? <Medal label={entry.sponsored ? t("Sponsorisé", "Sponsored") : t("Partenaire", "Partner")} />
                   : <Tag>{t("Sponsorisé", "Sponsored")}</Tag>}</span>
                 <span className="v2-shelf-pick-take">{displayText((lang === "en"
                   ? entry.pitchEn || tool.shortDescriptionEn : entry.pitchFr || tool.shortDescription) || "", lang)}</span>

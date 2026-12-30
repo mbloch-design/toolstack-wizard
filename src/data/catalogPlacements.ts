@@ -15,8 +15,8 @@
  * own, so an expired deal never lingers on the page.
  *
  * `medal: true` (homepage only) shows a partner's medal after the name instead
- * of the "Sponsored" tag. With `sponsored: true` the word stays, small, beside
- * the medal. A medal without `sponsored` is for a place nobody paid for.
+ * of the "Sponsored" tag. With `sponsored: true` the medal says it on hover,
+ * and at all times on a touch screen. A medal without `sponsored` is for a place nobody paid for.
  *
  * Copy fields are optional: without them the card falls back to the tool's
  * category and short description.

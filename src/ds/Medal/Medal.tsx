@@ -1,22 +1,29 @@
+import { useId } from "react";
 import styles from "./Medal.module.css";
 
-export type MedalProps = {
-  /** What the medal stands for, always read aloud. Never a score or an award: a paid place must say so. */
-  label: string;
-  /** Print the label beside the medal instead of only reading it aloud. */
-  showLabel?: boolean;
-};
+/** Ten round lobes on a 24 box. */
+const SEAL = "M12 2.4A3.06 3.06 0 0 1 17.64 4.23A3.06 3.06 0 0 1 21.13 9.03A3.06 3.06 0 0 1 21.13 14.97A3.06 3.06 0 0 1 17.64 19.77A3.06 3.06 0 0 1 12 21.6A3.06 3.06 0 0 1 6.36 19.77A3.06 3.06 0 0 1 2.87 14.97A3.06 3.06 0 0 1 2.87 9.03A3.06 3.06 0 0 1 6.36 4.23A3.06 3.06 0 0 1 12 2.4Z";
+/** The mark inside the seal: change this one path to change the medal. */
+const MARK = "m8 12.3 2.8 2.8 5.3-5.6";
 
-/** A partner's medal, after its name. A plain disc on a ribbon: no star, no figure, nothing that reads as a rating. */
-export default function Medal({ label, showLabel = false }: MedalProps) {
+/**
+ * A partner's medal, after its name: a small scalloped seal in the hero's blue to violet (Michael, 30/12/2026).
+ * Its word (« Sponsorisé » when the place is paid) appears, tiny, when the row is hovered or focused. Screen readers
+ * always get it, and a touch screen, which has no hover, always shows it.
+ */
+export default function Medal({ label }: { label: string }) {
+  const fill = useId();
   return (
-    <span className={styles.medal} title={showLabel ? undefined : label}>
-      <svg className={styles.mark} viewBox="0 0 20 24" aria-hidden="true" focusable="false">
-        <path className={styles.ribbon} d="M5.5 12 3.5 23l6.5-3.6L16.5 23l-2-11z" />
-        <circle className={styles.disc} cx="10" cy="9" r="8.5" />
-        <circle className={styles.ring} cx="10" cy="9" r="5.2" />
+    <span className={styles.medal}>
+      <svg className={styles.seal} viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <linearGradient id={fill} x1="0" y1="0" x2="1" y2="1">
+          <stop className={styles.from} />
+          <stop className={styles.to} offset="1" />
+        </linearGradient>
+        <path d={SEAL} fill={`url(#${fill})`} />
+        <path className={styles.mark} d={MARK} />
       </svg>
-      <span className={showLabel ? styles.label : styles.hidden}>{label}</span>
+      <span className={styles.label}>{label}</span>
     </span>
   );
 }
