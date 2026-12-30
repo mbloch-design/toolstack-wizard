@@ -1,7 +1,7 @@
 ## 2026-12-30 · Accueil · Rubrique IA et médaille pour un client mis en avant (branche `claude/project-thread-soz8w7`, local)
 
 - L'accueil a une rubrique IA parmi les besoins : elle avait été écartée exprès, l'IA étant jugée transversale.
-- `catalogPlacements.ts` accepte `{ placement: "home:ai-general", slug, sponsored: true, until }` : une quatrième ligne payée dans ce besoin, avec une médaille (`src/ds/Medal`). « Sponsorisé » apparaît en tout petit au survol ou au focus, et reste affiché sur écran tactile.
+- `catalogPlacements.ts` accepte `{ placement: "home:ai-general", slug, sponsored: true, until }` : la troisième ligne de ce besoin devient payée (toujours trois lignes), avec une médaille (`src/ds/Medal`). « Sponsorisé » apparaît en tout petit au survol ou au focus, et reste affiché sur écran tactile.
 - Aucun client n'est encore branché : Hoopia attend l'adresse de son site pour avoir sa fiche.
 
 ## 2026-12-29 · Soumettre · « 5 critères » sans bande bleue (branche `claude/project-thread-gmdt7o`, local)

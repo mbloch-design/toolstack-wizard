@@ -275,6 +275,17 @@ export default function HomePageV2() {
                   const tool = bySlug.get(pick.slug);
                   return tool ? [{ tool, take: lang === "en" ? pick.takeEn : pick.takeFr }] : [];
                 });
+                const rows = picks.map(({ tool, take }) => (
+                  <li key={tool.slug}>
+                    <Link to={`${prefix}/tool/${tool.slug}`} className="v2-shelf-pick">
+                      <ToolLogo tool={tool as any} size={52} className="v2-shelf-pick-logo" alt="" />
+                      <span className="v2-shelf-pick-copy">
+                        <span className="v2-shelf-pick-name">{tool.name}</span>
+                        <span className="v2-shelf-pick-take">{displayText(take, lang)}</span>
+                      </span>
+                    </Link>
+                  </li>
+                ));
                 return (
                   <article key={universe.categoryId} className="v2-shelf-cell">
                     {/* Need header: the category's own name (as on the page it opens),
@@ -298,18 +309,10 @@ export default function HomePageV2() {
                       )}
                     </div>
                     <ul className="v2-shelf-picks">
-                      {picks.map(({ tool, take }) => (
-                        <li key={tool.slug}>
-                          <Link to={`${prefix}/tool/${tool.slug}`} className="v2-shelf-pick">
-                            <ToolLogo tool={tool as any} size={52} className="v2-shelf-pick-logo" alt="" />
-                            <span className="v2-shelf-pick-copy">
-                              <span className="v2-shelf-pick-name">{tool.name}</span>
-                              <span className="v2-shelf-pick-take">{displayText(take, lang)}</span>
-                            </span>
-                          </Link>
-                        </li>
-                      ))}
-                      <HomeNeedSponsored categoryId={universe.categoryId} tools={tools} lang={lang} prefix={prefix} t={t as (fr: string, en: string) => string} />
+                      {rows.slice(0, 2)}
+                      <HomeNeedSponsored categoryId={universe.categoryId} tools={tools} lang={lang} prefix={prefix} t={t as (fr: string, en: string) => string}>
+                        {rows.slice(2)}
+                      </HomeNeedSponsored>
                     </ul>
                   </article>
                 );

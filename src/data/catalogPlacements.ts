@@ -8,8 +8,8 @@
  *     top picks shown when a visitor opens that need, e.g. "need:design";
  *   - placement "home": the "Sponsored" row of the homepage, three at most. Paid
  *     entries only; without one the row does not exist;
- *   - placement "home:<categoryId>": last in that need on the homepage, after the
- *     three editorial picks, with a medal that says "Sponsored" on hover (at all
+ *   - placement "home:<categoryId>": third in that need on the homepage, in place of
+ *     its last editorial pick, with a medal that says "Sponsored" on hover (at all
  *     times on a touch screen). Paid entries only, one per need.
  *
  * A paid placement MUST set `sponsored: true`: the page then labels it

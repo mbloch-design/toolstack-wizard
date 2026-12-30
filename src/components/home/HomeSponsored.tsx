@@ -41,10 +41,11 @@ function PaidRow({ entry, tool, lang, prefix, mark }: ReturnType<typeof usePaid>
   );
 }
 
-/** The paid place of one need: a fourth row, after the three editorial picks, told apart by its medal (Michael, 30/12/2026). */
-export function HomeNeedSponsored({ categoryId, tools, lang, prefix, t }: Props & { categoryId: string }) {
+/** The paid place of one need: it takes the third row from the last editorial pick (`children`), which returns when the
+ * deal ends. Always three rows; the medal tells it apart (Michael, 30/12/2026). */
+export function HomeNeedSponsored({ categoryId, tools, lang, prefix, t, children }: Props & { categoryId: string; children?: ReactNode }) {
   const [item] = usePaid(`home:${categoryId}`, tools, 1);
-  return item ? <PaidRow {...item} lang={lang} prefix={prefix} mark={<Medal label={t("Sponsorisé", "Sponsored")} />} /> : null;
+  return item ? <PaidRow {...item} lang={lang} prefix={prefix} mark={<Medal label={t("Sponsorisé", "Sponsored")} />} /> : <>{children}</>;
 }
 
 /**
