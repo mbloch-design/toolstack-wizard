@@ -302,15 +302,16 @@ const SubmitForm = () => {
     setPlan("paid"); setPaid(false); setStep(2); setStatus("idle"); setError("");
     trackEvent("submit_plan_upgrade", { from: "free", to: "paid", source: "badge_step" });
   };
-  const sendProgress = async (progressStep: 1 | 2, paidPath = false, overrides: Partial<Submission> = {}) => {
+  // One email to the team when someone starts; the next one is the finished form (contact.ts).
+  const sendProgress = async (paidPath: boolean, overrides: Partial<Submission>) => {
     // State updates are not applied yet when this runs, so normalised values are passed in.
     const payload = { ...submission, ...overrides };
-    const signature = `${progressStep}:${paidPath}:${JSON.stringify(payload)}`;
+    const signature = `${paidPath}:${JSON.stringify(payload)}`;
     if (sentProgressRef.current.has(signature)) return;
     const endpoint = "/api/submission-progress";
     const response = await fetch(endpoint, {
       method: "POST", headers: { "Content-Type": "application/json" }, keepalive: true,
-      body: JSON.stringify({ ...payload, progressStep, paid: paidPath, lang }),
+      body: JSON.stringify({ ...payload, progressStep: 1, paid: paidPath, lang }),
     });
     if (!response.ok) throw new Error("progress_email_failed");
     sentProgressRef.current.add(signature);
@@ -327,7 +328,7 @@ const SubmitForm = () => {
       saveDraft(next); setSubmission(next);
       // A fresh durable draft is a funnel start; reopening a draft is not a new lead.
       if (!submission.submissionId) trackEvent("submit_start", { plan: plan === "paid" ? "paid" : "free" });
-      void sendProgress(1, plan === "paid", next).catch(() => undefined);
+      void sendProgress(plan === "paid", next).catch(() => undefined);
       setStep(2); setStatus("idle");
       document.getElementById("submit-form")?.scrollIntoView({ behavior: "smooth", block: "start" });
     } catch { setStatus("error"); setError(t("L'enregistrement a échoué. Réessayez.", "This step could not be saved. Try again.")); }
@@ -346,7 +347,7 @@ const SubmitForm = () => {
       setSubmission((current) => ({ ...current, verificationToken: payload.token || "" }));
       const next = { ...submission, badgeUrl: badgePage.url, verificationToken: payload.token || "" };
       try { saveDraft(next); } catch { /* Final POST requires a complete recoverable draft. */ }
-      void sendProgress(2, false, { badgeUrl: badgePage.url }).catch(() => undefined); setStep(3); setStatus("idle");
+      setStep(3); setStatus("idle");
     } catch (caught) {
       const reason = caught instanceof TypeError ? "server_unavailable" : caught instanceof Error ? caught.message : "verification_failed";
       setStatus("error");
@@ -372,7 +373,6 @@ const SubmitForm = () => {
       return;
     }
     trackEvent("submit_priority_checkout", { price: promo ? PRIORITY_PROMO.amount : 29, currency: "USD" });
-    void sendProgress(2, true).catch(() => undefined);
   };
   const submit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault(); setStatus("submitting"); setError("");

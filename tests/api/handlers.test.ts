@@ -162,10 +162,14 @@ describe("submission-progress", () => {
     const h = httpFixture({ ...progressBody, progressStep: 2, badgeUrl: "http://example.com/badge" }); await progress(h.req, h.res);
     expect(h.res.statusCode).toBe(400); expect(h.body).toEqual({ error: "Invalid badge URL" }); expect(fakes.send).not.toHaveBeenCalled();
   });
-  it.each([{ progressStep: 1 }, { progressStep: 2, badgeUrl: "https://example.com/badge" }, { progressStep: 2, paid: true }])("accepts valid funnel step: %j", async patch => {
+  it.each([{ paid: false }, { paid: true }])("tells the team when a request starts: %j", async patch => {
     const h = httpFixture({ ...progressBody, ...patch }); await progress(h.req, h.res);
-    expect(h.res.statusCode).toBe(200); expect(h.body).toEqual({ success: true, progressStep: patch.progressStep }); expect(fakes.send).toHaveBeenCalledTimes(1);
-    expect(fakes.send.mock.calls[0][0]).toMatchObject({ to: "contact@tooltrim.com", replyTo: "ada@example.com" });
+    expect(h.res.statusCode).toBe(200); expect(h.body).toEqual({ success: true, progressStep: 1 }); expect(fakes.send).toHaveBeenCalledTimes(1);
+    expect(fakes.send.mock.calls[0][0]).toMatchObject({ to: "contact@tooltrim.com", replyTo: "ada@example.com", subject: expect.stringContaining("[1/3]") });
+  });
+  it.each([{ badgeUrl: "https://example.com/badge" }, { paid: true }])("accepts the second step from an older page, without an email: %j", async patch => {
+    const h = httpFixture({ ...progressBody, progressStep: 2, ...patch }); await progress(h.req, h.res);
+    expect(h.res.statusCode).toBe(200); expect(h.body).toEqual({ success: true, progressStep: 2 }); expect(fakes.send).not.toHaveBeenCalled();
   });
   it("returns 500 when progress delivery fails", async () => {
     vi.spyOn(console, "error").mockImplementation(() => {});

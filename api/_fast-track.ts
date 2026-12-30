@@ -73,11 +73,16 @@ export function fastTrackMails(e: Entry): { internal: MailPayload; confirmation:
   const name = escapeHtml(e.toolName);
   const internal: MailPayload = {
     from: FROM, to: TEAM, ...(e.email ? { replyTo: e.email } : {}),
-    subject: `[COUPE-FILE ${FAST_TRACK_PRICE} $] Réponse au plus tard le ${formatDay(e.dueOn, "fr")} : ${oneLine(e.toolName)}`,
-    html: `<p style="font-size:18px;"><strong>À traiter en priorité. Réponse au plus tard le ${formatDay(e.dueOn, "fr")}.</strong></p>
+    subject: `[COUPE-FILE PAYÉ · ${FAST_TRACK_PRICE} $] ${oneLine(e.toolName)} : réponse au plus tard le ${formatDay(e.dueOn, "fr")}`,
+    html: `<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:0 0 24px;border-collapse:separate;">
+        <tr><td style="padding:18px 20px;background:#1E52F1;color:#FFFFFF;border-radius:10px;">
+          <p style="margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.8px;">COUPE-FILE · ${FAST_TRACK_PRICE} $ PAYÉS</p>
+          <p style="margin:0;font-size:18px;font-weight:700;">À traiter en priorité. Réponse au plus tard le ${formatDay(e.dueOn, "fr")}.</p>
+        </td></tr>
+      </table>
       <p><strong>Outil :</strong> ${name}</p><p><strong>Site officiel :</strong> ${escapeHtml(e.toolUrl)}</p>
       <p><strong>Email :</strong> ${escapeHtml(e.email ?? "inconnu, voir la demande d'origine")}</p>
-      <hr /><p>La demande gratuite complète est dans l'email reçu à son envoi. Le badge reste demandé, le lien reste nofollow et la note ne change pas.</p>
+      <hr /><p>La demande gratuite complète est dans l'email [3/3] reçu à son envoi. Le badge reste demandé, le lien reste nofollow et la note ne change pas.</p>
       <p><strong>Si tu refuses l'outil :</strong> rembourse la commande dans Creem (checkout ${escapeHtml(e.checkoutId)}).</p>`,
   };
   const confirmation: MailPayload | null = e.email ? {

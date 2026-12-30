@@ -1,3 +1,8 @@
+## 2026-12-30 · Soumettre · Emails de suivi (branche `claude/project-thread-gmdt7o`, local)
+
+- L'équipe reçoit deux emails par demande : [1/3] coordonnées reçues et [3/3] formulaire validé. L'email de l'étape 2 (badge installé ou paiement lancé) est supprimé.
+- L'email du coupe-file payé dit « COUPE-FILE PAYÉ · 9 $ » dans l'objet, avec l'outil et la date limite de réponse. Les emails au client ne changent pas.
+
 ## 2026-12-29 · Soumettre · « 5 critères » sans bande bleue (branche `claude/project-thread-gmdt7o`, local)
 
 - Michael : « bug de couleur de fond ». La bande bleu pâle, reste d'une ancienne version et présente aussi sur tooltrim.com, est retirée : la section est posée sur la feuille blanche.
