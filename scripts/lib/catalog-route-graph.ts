@@ -16,7 +16,7 @@ export function assertPublicCatalogueBoundary(chunks: readonly CatalogueGraphChu
   const indexChunks = new Set(chunks.filter(c=>c.moduleIds.some(id=>normalized(id).includes("/src/data/tools_index.json"))).map(c=>c.fileName));
   if (indexChunks.size===0) throw new Error("Missing complete catalogue chunk from public build");
   const byName = new Map(chunks.map(c=>[c.fileName,c]));
-  const guarded = [["entry",entry],["ComparePage",chunks.find(c=>hasModule(c,"/src/pages/ComparePage.tsx"))],["GuideDetailPage",chunks.find(c=>hasModule(c,"/src/pages/GuideDetailPage.tsx"))]] as const;
+  const guarded = [["entry",entry],["ComparePage",chunks.find(c=>hasModule(c,"/src/pages/ComparePage.tsx"))],["GuideDetailPage",chunks.find(c=>hasModule(c,"/src/pages/GuideDetailPage.tsx"))],["ToolDetailPage",chunks.find(c=>hasModule(c,"/src/pages/ToolDetailPage.tsx"))]] as const;
   for(const [name,root] of guarded) {
     if(!root) throw new Error(`Missing guarded catalogue route: ${name}`);
     const visited = new Set<string>();

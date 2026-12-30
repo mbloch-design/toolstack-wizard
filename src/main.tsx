@@ -3,9 +3,10 @@ import { HelmetProvider } from "react-helmet-async";
 import App from "./App.tsx";
 import { preloadFullSummaries } from "@/lib/catalogRuntime";
 import { isComparisonSnapshotCompatible } from "@/lib/comparisonSnapshotContract";
+import { matchingToolPageSnapshot, type ToolPageSnapshot } from "@/lib/toolPageSnapshotContract";
 import { catalogRemoteReadsEnabled } from "@/lib/catalogReadSource";
 import { directRouteNeedsCatalog } from "@/lib/catalogStartupRoutes";
-import { SsrToolContext, SsrRelatedPostsContext, SsrComparePairContext, SsrPostContext } from "@/contexts/catalogSsrContexts";
+import { SsrToolContext, SsrToolPageSnapshotContext, SsrRelatedPostsContext, SsrComparePairContext, SsrPostContext } from "@/contexts/catalogSsrContexts";
 import { SsrStackContext } from "@/hooks/useStackDetailData";
 import "./index.css";
 import { installToolTrimSystem } from "./styles/tooltrim-system.js";
@@ -19,9 +20,21 @@ installToolTrimSystem({
 
 const container = document.getElementById("root")!;
 const ssrToolEl = document.getElementById("__SSR_TOOL__");
+const ssrToolSnapshotEl = document.getElementById("__SSR_TOOL_CATALOG__");
 const ssrCompareEl = document.getElementById("__SSR_COMPARE__");
 const ssrPostEl = document.getElementById("__SSR_POST__");
 const ssrStackEl = document.getElementById("__SSR_STACK__");
+// A malformed, stale, noncanonical or remote-mode snapshot is never a
+// substitute for the complete catalogue. Only this route context gets it.
+const validToolSnapshot: ToolPageSnapshot | undefined = (() => {
+  if(!ssrToolEl || !ssrToolSnapshotEl) return undefined;
+  try {
+    const tool=JSON.parse(ssrToolEl.textContent || "null");
+    const snapshot=JSON.parse(ssrToolSnapshotEl.textContent || "null");
+    return matchingToolPageSnapshot(snapshot,location.pathname,tool,catalogRemoteReadsEnabled()) ? snapshot : undefined;
+  } catch { return undefined; }
+})();
+
 
 function mountApp() {
   if (ssrToolEl) {
@@ -36,9 +49,11 @@ function mountApp() {
       container,
       <HelmetProvider>
         <SsrToolContext.Provider value={ssrTool}>
-          <SsrRelatedPostsContext.Provider value={ssrRelatedPosts}>
-            <App />
-          </SsrRelatedPostsContext.Provider>
+          <SsrToolPageSnapshotContext.Provider value={validToolSnapshot}>
+            <SsrRelatedPostsContext.Provider value={ssrRelatedPosts}>
+              <App />
+            </SsrRelatedPostsContext.Provider>
+          </SsrToolPageSnapshotContext.Provider>
         </SsrToolContext.Provider>
       </HelmetProvider>
     );
@@ -99,7 +114,7 @@ const compareSnapshot = ssrCompareEl && compareRoute && !catalogRemoteReadsEnabl
   try {return isComparisonSnapshotCompatible(JSON.parse(ssrCompareEl.textContent || "null")?.snapshot, compareRoute[2], compareRoute[1] as "fr" | "en");}
   catch {return false;}
 })();
-if (directCatalog || ssrToolEl || (ssrCompareEl && !compareSnapshot) || ssrStackEl) {
+if (((directCatalog || ssrToolEl) && !validToolSnapshot) || (ssrCompareEl && !compareSnapshot) || ssrStackEl) {
   // On failure mount into the existing ErrorBoundary, whose chunk-error
   // recovery reloads once or provides an explicit retry. No partial data.
   void preloadFullSummaries().then(mountApp, mountApp);

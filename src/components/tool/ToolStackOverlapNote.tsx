@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { Suspense, useEffect, useMemo, useState } from "react";
 import { Link } from "@/lib/routerLinks";
 import type { Tool } from "@/data/types";
 import { useStackPins } from "@/hooks/useStackPins";
@@ -30,20 +30,25 @@ export default function ToolStackOverlapNote({ tool, prefix, lang, t }: Props) {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   const { state } = useStackPins();
+  const key = toolKey(tool);
+  // SSR always omits this personal note. Do not mount the global catalogue
+  // consumer for first-time readers or when the candidate is already pinned.
+  if (!mounted || !state.pinnedToolSlugs.length || state.pinnedToolSlugs.includes(key) || state.pinnedToolSlugs.includes(tool.id)) return null;
+  return <Suspense fallback={null}><StackOverlapDetails tool={tool} prefix={prefix} lang={lang} t={t} pins={state.pinnedToolSlugs} /></Suspense>;
+}
+
+function StackOverlapDetails({ tool,prefix,lang,t,pins }: Props & {pins: string[]}) {
   const { tools } = useToolSummaries();
   const { categories } = useCategories();
   const key = toolKey(tool);
-
   const overlaps = useMemo(() => {
-    if (!mounted) return [];
-    const pinned = new Set(state.pinnedToolSlugs);
-    if (pinned.has(key) || pinned.has(tool.id)) return [];
+    const pinned = new Set(pins);
     const selected = tools.filter((item) => pinned.has(item.slug || item.id) || pinned.has(item.id));
     if (!selected.length) return [];
     return stackRelations(tool, selected, categories, lang)
       .filter((relation) => relation.explicit || relation.commonUses.length > 0)
       .map((relation) => relation.tool);
-  }, [mounted, state.pinnedToolSlugs, tools, categories, lang, tool, key]);
+  }, [pins, tools, categories, lang, tool, key]);
 
   if (!overlaps.length) return null;
   const first = overlaps[0];

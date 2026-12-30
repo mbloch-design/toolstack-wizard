@@ -1,3 +1,4 @@
+import type { ToolSummary } from "@/lib/catalogSummaryMapper";
 import { useState } from "react";
 import { Link } from "@/lib/routerLinks";
 import { ArrowRight, Check, CircleAlert, Compass, Copy, Flag, Info, Linkedin, Mail, MessageCircle, Share2 } from "@/lib/icons";
@@ -13,7 +14,7 @@ interface Props {
   tool: Tool;
   prefix: string;
   t: (fr: string, en: string) => string;
-  alternatives: Tool[];
+  alternatives: ToolSummary[];
   section?: "all" | "verdict" | "actions" | "share";
 }
 

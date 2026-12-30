@@ -11,7 +11,7 @@ import ScrollToTop from "@/components/ScrollToTop";
 import DynamicCanonical from "@/components/DynamicCanonical";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { AppRoutes, LangLayout } from "@/App";
-import { SsrToolContext, SsrRelatedPostsContext, SsrComparePairContext, SsrPostContext } from "@/contexts/catalogSsrContexts";
+import { SsrToolContext, SsrToolPageSnapshotContext, SsrRelatedPostsContext, SsrComparePairContext, SsrPostContext } from "@/contexts/catalogSsrContexts";
 import { loadLocalPosts } from "@/hooks/useSupabaseData";
 import type { Post } from "@/hooks/useSupabaseData";
 import type { Tool } from "@/data/types";
@@ -19,6 +19,11 @@ import { resolveComparisonContent } from "@/pages/ComparePage";
 import { comparisonAlternativeKeys, createComparisonSnapshot, resolveComparisonAlternatives } from "@/lib/comparisonSnapshot";
 import type { ComparisonSnapshot } from "@/lib/comparisonSnapshotContract";
 import { readFullSummaries } from "@/lib/catalogRuntime";
+import { catalogRemoteReadsEnabled } from "@/lib/catalogReadSource";
+import { collectToolPageRows, toolPageSelections } from "@/lib/toolPageSnapshot";
+import { createToolPageSnapshot, matchingToolPageSnapshot, TOOL_SNAPSHOT_PILOT, type ToolPageSnapshot } from "@/lib/toolPageSnapshotContract";
+
+const toolExploreShards=import.meta.glob<{default:Record<string,{w:string[]}>}>("./data/toolExplore/*.json",{eager:true});
 import type { StackGuide } from "@/data/stacks";
 import { SsrStackContext } from "@/hooks/useStackDetailData";
 import StackDetailPage from "@/pages/StackDetailPage";
@@ -46,6 +51,7 @@ import BestOfGuidePage from "@/pages/BestOfGuidePage";
 export interface RenderedToolPage {
   html: string;
   relatedPosts: { slug: string; title: string; readTime: string }[];
+  catalogSnapshot?: ToolPageSnapshot;
 }
 
 // Server-side render of a single tool page, used by staticPrerenderPlugin
@@ -57,18 +63,16 @@ export interface RenderedToolPage {
 // usePosts()'s client-only fetch, which starts empty) so the desktop
 // sidebar doesn't grow from nothing to 1-3 cards after hydration — that
 // was a guaranteed, full-page layout shift on every load.
-export async function renderToolPage(path: string, tool: Tool, lang: string): Promise<RenderedToolPage> {
+export async function renderToolPage(path: string, tool: Tool, lang: string, bootstrapTool: Tool = tool): Promise<RenderedToolPage> {
   const allPosts = await loadLocalPosts(lang);
   const relatedPosts = allPosts
     .filter((p) => `${p.title ?? ""} ${p.excerpt ?? ""} ${p.content ?? ""}`.toLowerCase().includes((tool.name ?? "").toLowerCase()))
     .slice(0, 3)
     .map((p) => ({ slug: p.slug, title: p.title, readTime: p.readTime }));
 
-  const queryClient = new QueryClient();
-
-  const html = renderToString(
+  const render = (snapshot?: ToolPageSnapshot) => renderToString(
     <HelmetProvider>
-      <QueryClientProvider client={queryClient}>
+      <QueryClientProvider client={new QueryClient()}>
         <TooltipProvider>
           <Toaster />
           <Sonner />
@@ -78,9 +82,11 @@ export async function renderToolPage(path: string, tool: Tool, lang: string): Pr
             <ErrorBoundary>
               <Suspense fallback={null}>
                 <SsrToolContext.Provider value={tool}>
-                  <SsrRelatedPostsContext.Provider value={relatedPosts}>
-                    <AppRoutes />
-                  </SsrRelatedPostsContext.Provider>
+                  <SsrToolPageSnapshotContext.Provider value={snapshot}>
+                    <SsrRelatedPostsContext.Provider value={relatedPosts}>
+                      <AppRoutes />
+                    </SsrRelatedPostsContext.Provider>
+                  </SsrToolPageSnapshotContext.Provider>
                 </SsrToolContext.Provider>
               </Suspense>
             </ErrorBoundary>
@@ -90,7 +96,20 @@ export async function renderToolPage(path: string, tool: Tool, lang: string): Pr
     </HelmetProvider>,
   );
 
-  return { html, relatedPosts };
+  const html=render();
+  const slug=tool.slug || tool.id;
+  if (catalogRemoteReadsEnabled() || !TOOL_SNAPSHOT_PILOT.has(slug)) return {html,relatedPosts};
+  const key=/^[a-z]/.test(slug)?slug[0]:"0";
+  const exploreKeys=toolExploreShards[`./data/toolExplore/${key}.json`]?.default[slug]?.w ?? [];
+  const full=readFullSummaries(),rows=collectToolPageRows(tool,full,exploreKeys);
+  const snapshot=createToolPageSnapshot(path,tool,rows);
+  if(!snapshot || !matchingToolPageSnapshot(snapshot,path,bootstrapTool)) throw new Error(`Invalid tool catalogue bootstrap for ${path}`);
+  if(JSON.stringify(toolPageSelections(tool,full,exploreKeys)) !== JSON.stringify(toolPageSelections(bootstrapTool,rows,exploreKeys))) throw new Error(`Tool catalogue selection mismatch for ${path}`);
+  // Compare the entire server-rendered tree before accepting an optimized
+  // document. No relaxed equality test that could erase a link or price.
+  const projectedHtml=render(snapshot);
+  if(projectedHtml!==html) throw new Error(`Tool catalogue SSR parity failed for ${path}`);
+  return {html:projectedHtml,relatedPosts,catalogSnapshot:snapshot};
 }
 
 // Same idea as renderToolPage, for /guide/:slug. GuideDetailPage must be an

@@ -1,3 +1,4 @@
+import type { ToolSummary } from "@/lib/catalogSummaryMapper";
 import { Link } from "@/lib/routerLinks";
 import type { Tool, Category } from "@/data/types";
 import { stripLeadingEmoji } from "@/lib/text";
@@ -14,7 +15,7 @@ import { localizePlanName } from "@/lib/planNames";
 interface Props {
   tool: Tool;
   category: Category | undefined;
-  alternatives: Tool[];
+  alternatives: ToolSummary[];
   displayPrice: number;
   lang: string;
   prefix: string;
