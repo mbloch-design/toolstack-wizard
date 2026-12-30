@@ -26,3 +26,16 @@ it("drops an ended deal, an unlabelled entry and an unknown tool", () => {
   place({ placement: "home", slug: "nope", sponsored: true });
   expect(show().container.innerHTML).toBe("");
 });
+it("gives a partner a medal instead of the tag, and keeps the word when the place is paid", () => {
+  place({ placement: "home", slug: "kit", medal: true, sponsored: true, until: "2999-01-01" });
+  const { container } = show();
+  expect(screen.getByRole("heading", { name: "Partenaire" })).toBeTruthy();
+  expect(screen.getByRole("link", { name: /Kit Sponsorisé/ })).toBeTruthy();
+  expect(container.querySelector("[data-tone]")).toBeNull();
+});
+it("shows the medal alone for a partner who did not pay", () => {
+  place({ placement: "home", slug: "kit", medal: true });
+  show();
+  expect(screen.getByRole("link", { name: /Kit Partenaire/ })).toBeTruthy();
+  expect(screen.queryByText(/Sponsorisé/)).toBeNull();
+});

@@ -1,3 +1,8 @@
+## 2026-12-30 · Accueil · Médaille pour un client mis en avant (branche `claude/project-thread-soz8w7`, local)
+
+- `catalogPlacements.ts` accepte `medal: true` sur l'accueil : une médaille (`src/ds/Medal`) remplace l'étiquette « Sponsorisé ». Avec `sponsored: true`, le mot reste en petit à côté.
+- Aucun client n'est encore branché : Hoopia attend l'adresse de son site pour avoir sa fiche.
+
 ## 2026-12-29 · Soumettre · « 5 critères » sans bande bleue (branche `claude/project-thread-gmdt7o`, local)
 
 - Michael : « bug de couleur de fond ». La bande bleu pâle, reste d'une ancienne version et présente aussi sur tooltrim.com, est retirée : la section est posée sur la feuille blanche.

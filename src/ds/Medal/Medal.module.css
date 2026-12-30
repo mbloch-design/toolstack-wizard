@@ -1,0 +1,42 @@
+.medal {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--tt-space-1);
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.mark {
+  flex: none;
+  width: 20px;
+  height: 24px;
+}
+
+.ribbon {
+  fill: var(--tt-brand);
+}
+
+.disc {
+  fill: var(--tt-area-amber);
+}
+
+.ring {
+  fill: none;
+  stroke: var(--tt-on-color);
+  stroke-width: 1.5;
+}
+
+.label {
+  color: var(--tt-ink);
+  font: var(--tt-tag-font);
+  letter-spacing: var(--tt-tag-tracking);
+}
+
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
