@@ -1,5 +1,6 @@
 import { createContext } from "react";
 import type { Tool } from "@/data/types";
+import type { ComparisonSnapshot } from "@/lib/comparisonSnapshotContract";
 import type { Post } from "@/hooks/useSupabaseData";
 
 // Ne dépend jamais du catalogue statique : ce module est importé à l'entrée SSR.
@@ -18,7 +19,7 @@ export const SsrRelatedPostsContext = createContext<Pick<Post, "slug" | "title" 
 // Same idea, for ComparePage (see entry-server.tsx's renderComparePage) - so
 // useToolPair can skip its loading state when the pair was already
 // server-rendered for this exact slugA/slugB.
-export const SsrComparePairContext = createContext<{ toolA: Tool; toolB: Tool } | undefined>(undefined);
+export const SsrComparePairContext = createContext<{ toolA: Tool; toolB: Tool; snapshot?: ComparisonSnapshot } | undefined>(undefined);
 
 // Same idea, for GuideDetailPage (see entry-server.tsx's renderGuidePage) - so
 // usePostBySlug can skip its client-only fetch when the post was already

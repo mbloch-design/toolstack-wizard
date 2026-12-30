@@ -15,6 +15,10 @@ import { SsrToolContext, SsrRelatedPostsContext, SsrComparePairContext, SsrPostC
 import { loadLocalPosts } from "@/hooks/useSupabaseData";
 import type { Post } from "@/hooks/useSupabaseData";
 import type { Tool } from "@/data/types";
+import { resolveComparisonContent } from "@/pages/ComparePage";
+import { comparisonAlternativeKeys, createComparisonSnapshot, resolveComparisonAlternatives } from "@/lib/comparisonSnapshot";
+import type { ComparisonSnapshot } from "@/lib/comparisonSnapshotContract";
+import { readFullSummaries } from "@/lib/catalogRuntime";
 import type { StackGuide } from "@/data/stacks";
 import { SsrStackContext } from "@/hooks/useStackDetailData";
 import StackDetailPage from "@/pages/StackDetailPage";
@@ -122,7 +126,15 @@ export async function renderGuidePage(path: string, post: Post): Promise<string>
 // lazy-loaded (see App.tsx), which silently defeats SSR — renderToString
 // can't resolve a lazy() chunk, so it just renders the Suspense fallback.
 // Made it an eager import for the same reason ToolDetailPage already is.
-export async function renderComparePage(path: string, toolA: Tool, toolB: Tool): Promise<string> {
+export function buildCompareSnapshot(path: string, toolA: Tool, toolB: Tool): ComparisonSnapshot {
+  const route = path.match(/^\/(fr|en)\/comparatif\/([^/]+)$/);
+  if (!route) throw new Error("Cannot build a snapshot for a non-comparison route");
+  const lang = route[1] as "fr" | "en", pair = route[2];
+  const content = resolveComparisonContent(pair,toolA,toolB,lang);
+  const keys = comparisonAlternativeKeys(toolA,toolB,resolveComparisonAlternatives(pair,content,lang));
+  return createComparisonSnapshot(pair,lang,keys,readFullSummaries());
+}
+export async function renderComparePage(path: string, toolA: Tool, toolB: Tool, snapshot: ComparisonSnapshot = buildCompareSnapshot(path,toolA,toolB)): Promise<string> {
   const queryClient = new QueryClient();
 
   return renderToString(
@@ -136,7 +148,7 @@ export async function renderComparePage(path: string, toolA: Tool, toolB: Tool):
             <DynamicCanonical />
             <ErrorBoundary>
               <Suspense fallback={null}>
-                <SsrComparePairContext.Provider value={{ toolA, toolB }}>
+                <SsrComparePairContext.Provider value={{ toolA, toolB, snapshot }}>
                   <AppRoutes />
                 </SsrComparePairContext.Provider>
               </Suspense>

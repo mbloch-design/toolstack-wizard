@@ -892,7 +892,8 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
         // content for non-JS crawlers). Tool sub-pages (/prix, /alternatives,
         // /avis, /faq) keep the previous meta-only prerender for now.
         let renderToolPage: ((path: string, tool: any, lang: string) => Promise<{ html: string; relatedPosts: any[] }>) | null = null;
-        let renderComparePage: ((path: string, toolA: any, toolB: any) => Promise<string>) | null = null;
+        let renderComparePage: ((path: string, toolA: any, toolB: any, snapshot?: any) => Promise<string>) | null = null;
+        let buildCompareSnapshot: ((path: string, toolA: any, toolB: any) => any) | null = null;
         let renderGuidePage: ((path: string, post: any) => Promise<string>) | null = null;
         let renderStackPage: ((path: string, stack: any) => Promise<string>) | null = null;
         let renderHomePage: ((path: string) => Promise<string>) | null = null;
@@ -921,6 +922,7 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
             assertSsrRenderers(ssrModule, [
               "renderToolPage",
               "renderComparePage",
+              "buildCompareSnapshot",
               "renderGuidePage",
               "renderStackPage",
               "renderHomePage",
@@ -945,6 +947,7 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
             ]);
             renderToolPage = ssrModule.renderToolPage;
             renderComparePage = ssrModule.renderComparePage;
+            buildCompareSnapshot = ssrModule.buildCompareSnapshot;
             renderGuidePage = ssrModule.renderGuidePage;
             renderStackPage = ssrModule.renderStackPage;
             renderHomePage = ssrModule.renderHomePage;
@@ -2164,7 +2167,9 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
 
             if (renderComparePage) {
               try {
-                const markup = await renderComparePage(`/${lang}/comparatif/${comp.slugPair}`, toolA, toolB);
+                const comparePath = `/${lang}/comparatif/${comp.slugPair}`;
+                const snapshot = buildCompareSnapshot!(comparePath,toolA,toolB);
+                const markup = await renderComparePage(comparePath, toolA, toolB, snapshot);
                 html = html.replace('<div id="root"></div>', `<div id="root">${markup}</div>`);
                 if (compiledCssPath) {
                   const utilityCss = extractUsedUtilityCss(markup, compiledCssPath);
@@ -2172,7 +2177,7 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
                     html = html.replace('<style id="critical-css">', `<style id="critical-css">${utilityCss}`);
                   }
                 }
-                const ssrJson = JSON.stringify({ toolA, toolB }).replace(/<\/script/gi, "<\\/script");
+                const ssrJson = JSON.stringify({ toolA, toolB, snapshot }).replace(/<\/script/gi, "<\\/script");
                 html = html.replace(
                   "</body>",
                   `    <script id="__SSR_COMPARE__" type="application/json">${ssrJson}</script>\n  </body>`
@@ -2547,7 +2552,10 @@ export default defineConfig(({ mode, isSsrBuild }) => {
   // "false" for an immediate build-time rollback to public.tools + JSON.
   const useCatalogProjectionForFiche = env.VITE_CATALOG_PROJECTION_FICHE !== "false";
 
+  const catalogRevision = crypto.createHash("sha256");
+  for (const file of ["src/data/tools_index.json", "src/data/toolUrlCorrections.json", "src/lib/toolVisibility.ts", "src/lib/catalogSummaryMapper.ts"]) catalogRevision.update(fs.readFileSync(path.resolve(__dirname,file)));
   return {
+  define: { __CATALOG_REVISION__: JSON.stringify(catalogRevision.digest("hex")) },
   // The SSR bundle is an intermediate renderer. Static files are copied once
   // by the client build into dist/ and are never read from dist-ssr/.
   publicDir: isSsrBuild ? false : undefined,
@@ -2631,6 +2639,10 @@ export default defineConfig(({ mode, isSsrBuild }) => {
           __dirname,
           isSsrBuild ? "./src/routes/detailPages.server.ts" : "./src/routes/detailPages.client.ts",
         ),
+      },
+      {
+        find: "@/lib/catalogRuntime",
+        replacement: path.resolve(__dirname, isSsrBuild ? "./src/lib/catalogRuntime.ts" : "./src/lib/catalogRuntime.client.ts"),
       },
       { find: "@", replacement: path.resolve(__dirname, "./src") },
     ],

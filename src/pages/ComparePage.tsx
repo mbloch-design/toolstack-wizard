@@ -1973,6 +1973,14 @@ function buildFallbackContent(toolA: Tool, toolB: Tool, lang: "fr" | "en"): Comp
 /* ─── Main page ──────────────────────────────────────────────────────────── */
 /* A pair retired in favour of its reverse order: redirect before any hook runs
    (vercel.json does the same with a 301 for crawlers and direct visits). */
+export function resolveComparisonContent(slugPair: string, toolA: Tool, toolB: Tool, lang: "fr" | "en"): CompareEditorialContent {
+  const battleData = slugPair && slugPair in BATTLE_COMPARISON_DATA
+    ? BATTLE_COMPARISON_DATA[slugPair as BattleComparisonSlug] as BattleRawData
+    : undefined;
+  return battleData ? buildBattleEditorialContent(battleData)
+    : EDITORIAL_CONTENT[slugPair] ?? buildFallbackContent(toolA, toolB, lang);
+}
+
 const ComparePage = () => {
   const { slugPair } = useParams<{ slugPair: string }>();
   const { prefix } = useLang();
@@ -2163,12 +2171,7 @@ const ComparePageContent = () => {
     );
   }
 
-  const battleData = slugPair && slugPair in BATTLE_COMPARISON_DATA
-    ? BATTLE_COMPARISON_DATA[slugPair as BattleComparisonSlug] as BattleRawData
-    : undefined;
-  const content = battleData
-    ? buildBattleEditorialContent(battleData)
-    : EDITORIAL_CONTENT[slugPair ?? ""] ?? buildFallbackContent(toolA, toolB, lang);
+  const content = resolveComparisonContent(slugPair || "", toolA, toolB, lang);
 
   return <ComparisonDecisionPage toolA={toolA} toolB={toolB} content={content} slugPair={slugPair || ""} />;
 };

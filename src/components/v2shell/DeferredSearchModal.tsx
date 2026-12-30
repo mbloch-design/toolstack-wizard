@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type ComponentType } from "react";
 import { useLang } from "@/hooks/useLang";
+import { preloadFullSummaries } from "@/lib/catalogRuntime";
 import { Link } from "@/lib/routerLinks";
 
 type SearchProps = { onClose: () => void; returnFocusTo?: HTMLElement | null };
@@ -7,7 +8,9 @@ let loaded: ComponentType<SearchProps> | null = null;
 let pending: Promise<ComponentType<SearchProps>> | null = null;
 function loadSearch() {
   if (loaded) return Promise.resolve(loaded);
-  if (!pending) pending = import("@/components/SearchModal").then(module => {
+  // Do both loads concurrently, while the existing accessible dialog owns
+  // focus. SearchModal never suspends the surrounding page on first render.
+  if (!pending) pending = Promise.all([import("@/components/SearchModal"), preloadFullSummaries()]).then(([module]) => {
     loaded = module.SearchModal;
     return loaded;
   }).finally(() => { pending = null; });

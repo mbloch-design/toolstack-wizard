@@ -6,10 +6,10 @@ import { useLocation } from "react-router-dom";
 import { catalogRemoteReadsEnabled } from "@/lib/catalogReadSource";
 import type { Tool, Category } from "@/data/types";
 import categoriesIndexJson from "@/data/categories_index.json";
-import toolsIndexJson from "@/data/tools_index.json";
+import { readFullSummaries } from "@/lib/catalogRuntime";
 import { getToolLogoUrl as resolveToolLogoUrl } from "@/lib/toolLogos";
 import { TOOLS_TABLE_SELECT } from "@/lib/toolsTableColumns";
-import { normalizeCatalogSummaries, type ToolSummary } from "@/lib/catalogSummaryMapper";
+import type { ToolSummary } from "@/lib/catalogSummaryMapper";
 export type { ToolSummary } from "@/lib/catalogSummaryMapper";
 // Local reviews pending reinjection, consistent with the JSON-only build.
 const LOCAL_REVIEW_SLUGS = new Set(['pixlr', 'piktochart', 'flexclip', 'pdf-agile', 'maniana', 'faceready', 'esign', 'engagebay', 'betterday-ai', 'b12', 'turbotic', 'kit', 'convertkit', 'activecampaign', 'adcreative-ai', 'aircall', 'amplemarket', 'apollo-io', 'brand24', 'brevo', 'buddy-punch', 'callrail', 'clickup', 'deel', 'descript', 'dext', 'gamma', 'getresponse', 'ignition', 'krispcall', 'leadpages', 'learnworlds', 'lusha', 'murf', 'prezi', 'reclaim', 'replyio', 'sanebox', 'seamless-ai', 'socialbee', 'surveymonkey', 'thordata', 'tidio', 'trainual', 'unbounce', 'beefree', 'shade', 'tapstitch']);
@@ -88,14 +88,9 @@ async function loadLocalTool(slug: string): Promise<Tool | null> {
   }
 }
 
-// Keep the current synchronous hook contract. Defer normalization until a
-// consumer actually needs the whole catalogue. A later route-aware phase can
-// replace this source with a snapshot without changing the mapper.
-let staticToolSummaries: ToolSummary[] | undefined;
-function getStaticToolSummaries(): ToolSummary[] {
-  return staticToolSummaries ??= normalizeCatalogSummaries(toolsIndexJson);
-}
-
+// Server renders synchronously. A browser route reads the same complete
+// catalogue, suspending until it is available if no preload has completed.
+const getStaticToolSummaries = readFullSummaries;
 
 function mapSupabaseCat(c: any): Category {
   const localFallback = staticCategories.find((category) => category.id === c.id);
