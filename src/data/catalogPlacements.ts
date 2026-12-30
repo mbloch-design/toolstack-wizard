@@ -35,7 +35,7 @@ export const CATALOG_PLACEMENTS: CatalogPlacement[] = [
   { placement: "spotlight", slug: "framer" },
   { placement: "spotlight", slug: "notion" },
   { placement: "spotlight", slug: "figma" },
-  { placement: "home:ai-general", slug: "happia", sponsored: true, pitchFr: "Vois si ChatGPT et les autres IA te recommandent.", pitchEn: "See whether ChatGPT and other AIs recommend you." },
+  { placement: "home:ai-general", slug: "happia", sponsored: true, until: "2027-02-13", pitchFr: "Vois si ChatGPT et les autres IA te recommandent.", pitchEn: "See whether ChatGPT and other AIs recommend you." },
 ];
 
 /** Placements still running on `today` (YYYY-MM-DD). */
