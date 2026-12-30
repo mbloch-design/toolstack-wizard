@@ -38,5 +38,8 @@ describe("exact public comparison summary snapshots", () => {
     expect(matchingComparisonSnapshot({...s,revision:"old"},"notion-vs-figma","fr",keys)).toBeUndefined();
     expect(matchingComparisonSnapshot(s,"notion-vs-figma","fr",["notion","asana"])).toBeUndefined();
     expect(matchingComparisonSnapshot({...s,rows:[null]},"notion-vs-figma","fr",keys)).toBeUndefined();
+    expect(s.rows.length).toBeGreaterThan(0);
+    expect(matchingComparisonSnapshot({...s,rows:[]},"notion-vs-figma","fr",keys)).toBeUndefined();
+    expect(matchingComparisonSnapshot({...s,rows:s.rows.slice(1)},"notion-vs-figma","fr",keys)).toBeUndefined();
   });
 });

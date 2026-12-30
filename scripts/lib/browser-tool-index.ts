@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import type { Plugin } from "vite";
+import { assertPublicCatalogueBoundary } from "./catalog-route-graph";
 import { DEPRECATED_TOOL_SLUGS } from "../../src/lib/toolVisibility";
 
 const virtualPrefix = "\0browser-tool-index:";
@@ -20,6 +21,11 @@ export function browserToolIndexProjection(): Plugin {
       // A JS suffix bypasses Vite's JSON parser; the original path remains in
       // the id so the existing manual chunk and preload policy still apply.
       return virtualPrefix + resolved.id + ".js";
+    },
+    generateBundle(_options, bundle) {
+      if (ssrBuild) return;
+      const chunks = Object.values(bundle).filter(file => file.type === "chunk");
+      assertPublicCatalogueBoundary(chunks);
     },
     load(id) {
       if (!id.startsWith(virtualPrefix)) return;
