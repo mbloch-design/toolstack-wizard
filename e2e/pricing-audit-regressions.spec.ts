@@ -47,7 +47,7 @@ for (const lang of ["fr", "en"]) {
   test(`${lang}: an unknown stack cost is not free and a mixed total is partial`, async ({ page }) => {
     await page.addInitScript(({ key, state }) => { if (!localStorage.getItem(key)) localStorage.setItem(key, JSON.stringify(state)); }, { key: stackKey, state: seed(["adp-workforce"]) });
     await page.goto(`/${lang}/ma-stack`, { waitUntil: "domcontentloaded" });
-    await expect(page.locator('[data-card="price"]')).toContainText(lang === "fr" ? "1 outil dans votre stack." : "1 tool in your stack.");
+    await expect(page.locator('[data-card="price"]')).toContainText(lang === "fr" ? "Il en faut au moins deux pour parler de stack." : "It takes at least two to call it a stack.");
     await expect(page.locator('[data-card="price"]')).not.toContainText(/Gratuit|Free|rien de payant|nothing paid/i);
     await page.locator("section[aria-labelledby=ms-all-title]").getByRole("button", { name: lang === "fr" ? "Ajouter un outil" : "Add a tool", exact: true }).click();
     await page.getByRole("searchbox").fill("chatgpt");
@@ -60,7 +60,7 @@ for (const lang of ["fr", "en"]) {
       localStorage.setItem(key, JSON.stringify(state));
     });
     await page.reload({ waitUntil: "domcontentloaded" });
-    await expect(page.locator('[data-card="price"]')).toContainText(lang === "fr" ? "Confirmer 1 prix et 1 formule" : "Confirm 1 price and 1 plan");
+    await expect(page.locator('[data-card="price"]')).toContainText(lang === "fr" ? "1 payant et 1 à préciser" : "1 paid and 1 to check");
     await expect(page.locator("[data-tool-id]")).toHaveCount(2);
   });
 }
@@ -70,8 +70,9 @@ test("a recorded saving retains its currency across changes and reloads", async 
     if (!localStorage.getItem(key)) localStorage.setItem(key, JSON.stringify(state));
     if (!localStorage.getItem("tooltrim:currency")) localStorage.setItem("tooltrim:currency", "EUR");
     localStorage.setItem("tooltrim-ma-stack-paid-plans-v1", JSON.stringify(["figma", "canva"]));
-  }, { key: stackKey, state: seed(["figma", "canva"]) });
+  }, { key: stackKey, state: seed(["figma", "canva", "pennylane"]) });
   await page.goto("/fr/ma-stack", { waitUntil: "domcontentloaded" });
+  // Two tools stay after the choice: the saving is a figure of the dashboard, shown from two tools up.
   // Both freemium plans are confirmed paid, then the pair comes up in the deck.
   const deck = page.locator("[data-card=decision]");
   const top = deck.locator("h3");
@@ -83,13 +84,13 @@ test("a recorded saving retains its currency across changes and reloads", async 
     await expect(top).not.toHaveText(title);
   }
   await deck.getByRole("button", { name: /^Garder Figma/ }).click();
-  // The saving is said once, in the budget card.
-  await expect(page.locator("[data-page]")).toContainText(/économisez déjà 9\s€ par mois/);
+  const saving = page.locator("[data-card=price]");
+  await expect(saving).toContainText(/−9\s€\/moisÉconomisépar tes décisions/);
   const stored = await page.evaluate(() => JSON.parse(localStorage.getItem("tooltrim-personal-stack-v4:anonymous") || "{}").decisions);
   expect(stored["canva|figma"].savingCurrency).toBe("EUR");
   await page.evaluate(() => localStorage.setItem("tooltrim:currency", "USD"));
   await page.reload({ waitUntil: "domcontentloaded" });
-  await expect(page.locator("[data-page]")).toContainText(/économisez déjà 11\s\$(US)? par mois/);
+  await expect(saving).toContainText(/−11\s\$(US)?\/moisÉconomisépar tes décisions/);
   await page.goto("/fr/comparatif/figma-vs-canva", { waitUntil: "domcontentloaded" });
   await expect(page.locator(".ms-cd-status")).toContainText("11");
 });
@@ -103,7 +104,7 @@ test("old savings without a currency keep the decision without inventing an amou
   await expect(page.locator("[data-page]")).toContainText("devise inconnue");
   await expect(page.locator("[data-page]")).not.toContainText("économisez");
   await page.goto("/fr/comparatif/figma-vs-canva", { waitUntil: "domcontentloaded" });
-  await expect(page.locator(".ms-cd-status")).toContainText("vous gardez Figma");
+  await expect(page.locator(".ms-cd-status")).toContainText("tu gardes Figma");
   await expect(page.locator(".ms-cd-status")).not.toContainText(/9|€/);
 });
 

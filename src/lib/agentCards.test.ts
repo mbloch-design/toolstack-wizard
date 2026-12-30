@@ -32,8 +32,9 @@ describe("skills (step 5)", () => {
     const everyone = skills.filter(forEveryone).map((skill) => skill.slug).sort();
     // R4 (26/11/2026): Word, Excel and PowerPoint are for everyone too: nothing to install.
     // The eight skills of the scouting (26/11/2026) have nothing to install either.
+    // 28/12/2026: nine more official Anthropic skills for everyone.
     // 03/12/2026: the analysed no-code skills carry audience "everyone" even with an install row.
-    expect(everyone).toEqual(["accessibility-audit", "bulk-cms-update", "canva-create-flyer", "canva-resize-for-social-media", "design-critique", "docx", "figma-create-new-file", "figma-generate-diagram", "figma-spec", "figma-use-figjam", "figma-use-slides", "make-scenario-building", "make-scenario-explore", "make-scenario-operations", "make-scenario-reference", "notion-knowledge-capture", "notion-skills", "pdf", "pptx", "seo-audit", "site-audit", "skill-creator", "status-report", "theme-factory", "webflow-asset-audit", "webflow-cms-best-practices", "webflow-cms-collection-setup", "webflow-custom-code-management", "webflow-flowkit-naming", "webflow-link-checker", "webflow-safe-publish", "webflow-site-activity-log", "xlsx", "zapier-build-workflows", "zapier-onboarding"]);
+    expect(everyone).toEqual(["accessibility-audit", "bulk-cms-update", "call-prep", "canva-create-flyer", "canva-resize-for-social-media", "competitive-brief", "contract-review", "design-critique", "docx", "draft-content", "email-sequence", "figma-create-new-file", "figma-generate-diagram", "figma-spec", "figma-use-figjam", "figma-use-slides", "frontend-design", "invoice-chase", "make-scenario-building", "make-scenario-explore", "make-scenario-operations", "make-scenario-reference", "notion-knowledge-capture", "notion-skills", "pdf", "pptx", "proposal-builder", "seo-audit", "site-audit", "skill-creator", "social-content-engine", "status-report", "theme-factory", "webflow-asset-audit", "webflow-cms-best-practices", "webflow-cms-collection-setup", "webflow-custom-code-management", "webflow-flowkit-naming", "webflow-link-checker", "webflow-safe-publish", "webflow-site-activity-log", "xlsx", "zapier-build-workflows", "zapier-onboarding"]);
   });
 });
 
@@ -44,7 +45,7 @@ describe("skill cards (step 5)", () => {
     const skills = index as unknown as { slug: string; everyone: boolean; agents: string[]; publisher: string }[];
     const foot = (slug: string) => skillFoot(skills.find((skill) => skill.slug === slug)!, "fr");
     expect(foot("notion-skills")).toEqual([{ kind: "ready", text: "Sans installation" }]);
-    expect(foot("figma-use")).toEqual([{ kind: "install", text: "Dans Claude Code, Codex, Cursor" }]);
+    expect(foot("figma-use")).toEqual([{ kind: "install", text: "Dans Claude Code, Codex, Grok Build" }]);
     for (const skill of skills) {
       const text = skillFoot(skill, "fr").map((fact) => fact.text).join(" ");
       expect(text).not.toMatch(/Savoir-faire/);

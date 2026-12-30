@@ -9,9 +9,10 @@ describe("CRO: localized initial Explorer routes and homepage navigation", () =>
       const { renderHomePage, renderExplorerLandingPage } = await import("@/entry-server");
       const home = await renderHomePage(`/${lang}`);
       const entry = await renderExplorerLandingPage(`/${lang}/explorer`);
-      expect(home).toMatch(new RegExp(`href="/${lang}/tools"[^>]*><span>${lang === "fr" ? "Voir le catalogue" : "Browse the catalogue"}`));
+      // The hero keeps two buttons (29/12/2026): the catalogue is linked from the rest of the page.
+      expect(home).toContain(`href="/${lang}/tools"`);
       expect(home).toMatch(new RegExp(`href="/${lang}/explorer"[^>]*>${lang === "fr" ? "Associer des outils" : "Find related tools"}`));
-      expect(entry).toContain(lang === "fr" ? "Partez d’un outil que vous utilisez." : "Start with a tool you use.");
+      expect(entry).toContain(lang === "fr" ? "Pars d’un outil que tu utilises." : "Start with a tool you use.");
       expect(entry).toContain(lang === "fr" ? "Exemples pour commencer" : "Examples to get started");
       expect(entry).not.toContain(lang === "fr" ? "Cette source n’est plus disponible" : "This source is no longer available");
       const catalogue = JSON.parse(readFileSync("src/data/tools_v4.json","utf8"));
@@ -24,7 +25,7 @@ describe("CRO: localized initial Explorer routes and homepage navigation", () =>
       expect(invalid).toContain(lang === "fr" ? "Cette source n’est plus disponible" : "This source is no longer available");
       expect(invalid).not.toContain('id="ex-entry-title"');
       const emptyStack = await renderExplorerLandingPage(`/${lang}/explorer?type=stack&source=ma-stack`);
-      expect(emptyStack).toContain(lang === "fr" ? "Ajoutez un outil pour explorer" : "Add a tool to start exploring");
+      expect(emptyStack).toContain(lang === "fr" ? "Ajoute un outil pour explorer" : "Add a tool to start exploring");
       expect(emptyStack).not.toContain('id="ex-entry-title"');
     }, 35000);
   }

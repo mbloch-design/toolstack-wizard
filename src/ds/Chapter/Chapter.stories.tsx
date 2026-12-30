@@ -19,10 +19,10 @@ export const Bandes: Story = {
     const fr = globals.lang !== "en";
     return (
       <Chapters>
-        <Chapter chapter="one" title={fr ? "Brancher Notion" : "Plug in Notion"} lead={fr ? "Choisissez votre assistant : les étapes s'adaptent." : "Pick your assistant: the steps follow."}>
+        <Chapter chapter="one" title={fr ? "Brancher Notion" : "Plug in Notion"} lead={fr ? "Choisis ton assistant : les étapes s'adaptent." : "Pick your assistant: the steps follow."}>
           <p className={atoms.text}>{fr ? "Le contenu d'un chapitre, sur la colonne de lecture." : "A chapter's content, on the reading column."}</p>
         </Chapter>
-        <Chapter chapter="two" width="wide" title={fr ? "Ce qu'il peut faire" : "What it can do"} lead={fr ? "L'assistant n'a jamais plus de droits que votre compte." : "The assistant never has more rights than your account."}>
+        <Chapter chapter="two" width="wide" title={fr ? "Ce qu'il peut faire" : "What it can do"} lead={fr ? "L'assistant n'a jamais plus de droits que ton compte." : "The assistant never has more rights than your account."}>
           <p className={atoms.text}>{fr ? "Le rythme vient de l'échelle, des écarts et des objets, jamais d'un fond gris." : "The rhythm comes from the scale, the gaps and the objects, never a grey background."}</p>
         </Chapter>
         <Chapter chapter="notes" tone="notes">

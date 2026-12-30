@@ -7,6 +7,7 @@ import { fitBrandedTitle, TITLE_MAX_CHARS } from "./seoTitle";
 import type { Lang, McpSheet, Pair, SkillSheet } from "./agents";
 import { agentsFaqLd } from "./agentsFaq";
 import { AI_TOOLS_FAQ, AI_TOOLS_GROUPS } from "../data/agents/aiToolsGuide";
+import { CONNECT_CHECKED, CONNECT_FAQ } from "../data/agents/connectGuide";
 
 export const AGENTS_SEO_BASE = "https://tooltrim.com";
 export type AgentsView = "all" | "mcp" | "mcp-all" | "skills" | "skills-all";
@@ -41,9 +42,9 @@ type IndexData = { servers: Pick<McpSheet, "slug" | "name" | "host_tool" | "host
 
 const INDEX_TITLES: Record<AgentsView, (n: number) => Pair> = {
   all: () => ({ fr: "Outils pour l'IA : ce que l'IA peut faire pour un freelance", en: "Tools for AI: what AI can do for a freelancer" }),
-  mcp: (n) => ({ fr: `Serveurs MCP officiels : ${n} outils comparés`, en: `Official MCP servers: ${n} tools compared` }),
-  skills: () => ({ fr: "Les skills : par tâche, avec un niveau de sécurité", en: "Skills: by task, with a security level" }),
-  "skills-all": () => ({ fr: "Tous les skills : par tâche, avec un niveau de sécurité", en: "All skills: by task, with a security level" }),
+  mcp: (n) => ({ fr: `${n} serveurs MCP officiels pour Claude et ChatGPT`, en: `${n} official MCP servers for Claude and ChatGPT` }),
+  skills: () => ({ fr: "Skills pour Claude : par tâche, avec un niveau de sécurité", en: "Claude skills: by task, with a security level" }),
+  "skills-all": (n) => ({ fr: `${n} skills officiels pour Claude, classés par tâche`, en: `${n} official Claude skills, sorted by task` }),
   "mcp-all": (n) => ({ fr: `Tous les serveurs MCP : ${n} outils, avec leurs droits`, en: `All MCP servers: ${n} tools, with their rights` }),
 };
 const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
@@ -60,8 +61,8 @@ const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
     en: "Skills so your AI does your quotes, reports and decks better: each skill is analysed and given a security level before it is shown.",
   }),
   "mcp-all": (n) => ({
-    fr: `Cherche parmi les ${n} serveurs MCP officiels : ce que ton assistant peut y lire, modifier, supprimer ou payer, et comment les brancher.`,
-    en: `Search the ${n} official MCP servers: what your assistant can read, change, delete or pay there, and how to plug them in.`,
+    fr: `Cherche parmi les ${n} serveurs MCP officiels : ce que ton assistant peut y lire, modifier, supprimer ou payer, et comment les connecter.`,
+    en: `Search the ${n} official MCP servers: what your AI assistant can read, change, delete or pay there, and how to connect them.`,
   }),
   "skills-all": (n) => ({
     fr: `${n} skills officiels publiés par les éditeurs : des modes d'emploi que Claude Code, Cursor ou Codex suivent pour mieux travailler dans leur outil.`,
@@ -122,27 +123,38 @@ export function agentsIndexSeo(view: AgentsView, lang: Lang, data: IndexData): A
   return { title, description, url, jsonLd, trail: agentsTrail(lang, view) };
 }
 
-const ASSISTANT_ORDER = ["chatgpt", "claude", "gemini", "copilot"] as const;
+const ASSISTANT_ORDER = ["claude", "chatgpt", "gemini", "copilot"] as const;
 const ASSISTANT_NAMES: Record<(typeof ASSISTANT_ORDER)[number], string> = { chatgpt: "ChatGPT", claude: "Claude", gemini: "Gemini", copilot: "Copilot" };
 
-/** « ChatGPT ou Claude »: the first two assistants the sheet can serve directly; « ton assistant IA » when none. */
-export function assistantsPhrase(sheet: Pick<McpSheet, "setup">, lang: Lang) {
+/** « Claude ou ChatGPT »: the first two assistants the sheet can serve directly; « ton assistant IA » when none.
+ *  Claude first (26/12/2026): Google completes « <tool> mcp » with Claude before any other assistant, in both languages. */
+export function assistantsPhrase(sheet: Pick<McpSheet, "setup" | "claude_directory">, lang: Lang) {
   const served = ASSISTANT_ORDER.filter((a) => (sheet.setup ?? []).some((w) => w.assistant === a)).slice(0, 2).map((a) => ASSISTANT_NAMES[a]);
+  // Listed in Claude's own directory (HubSpot, Slack, Canva): Claude connects it, even when the vendor's page names no assistant.
+  if (!served.length && sheet.claude_directory) return ASSISTANT_NAMES.claude;
   if (!served.length) return two(lang, "ton assistant IA", "your AI assistant");
   return served.join(two(lang, " ou ", " or "));
 }
 
-type ServerInput = Pick<McpSheet, "slug" | "name" | "publisher" | "host_tool" | "host_name" | "og_image" | "transport" | "setup" | "meta_description" | "verified_on" | "capabilities" | "plan_words" | "plan_note" | "control" | "advice">;
+/** The words people type when they are not the server's own name: « gmail mcp », not « google workspace mcp ». */
+const SEARCH_NAMES: Record<string, Pair> = { "google-workspace-mcp": { fr: "Gmail et Google Drive", en: "Gmail and Google Drive" } };
+
+type ServerInput = Pick<McpSheet, "slug" | "name" | "publisher" | "host_tool" | "host_name" | "og_image" | "transport" | "setup" | "meta_description" | "claude_directory" | "verified_on" | "capabilities" | "plan_words" | "plan_note" | "control" | "advice">;
 
 /** The tool's name for this server: « Figma », or « Figma » with « (MCP de bureau) » when it has a remote sibling. */
 export function serverSeo(sheet: ServerInput, lang: Lang, hasSibling: boolean): AgentsSeo {
   const tool = sheet.host_name ?? sheet.publisher;
   const asst = assistantsPhrase(sheet, lang);
   const desktop = hasSibling && sheet.transport === "local";
-  const official = desktop ? two(lang, "(MCP de bureau)", "(desktop MCP)") : two(lang, "(MCP officiel)", "(official MCP)");
-  const title = firstFit(lang === "en"
-    ? [`Connect ${tool} to ${asst} ${official}`, `Connect ${tool} to ${asst} (MCP)`, `${tool} ${official}`]
-    : [`Brancher ${tool} à ${asst} ${official}`, `Brancher ${tool} à ${asst} (MCP)`, `${tool} ${official}`]);
+  // 26/12/2026: the sheet's H1 first (« Notion MCP »), then the gesture. Google's suggestions, read in English and French,
+  // complete « notion mcp », « notion mcp claude » and « connect notion to claude »; « brancher notion » brings none.
+  const searched = SEARCH_NAMES[sheet.slug];
+  const name = searched ? pick(lang, searched) : tool;
+  const them = searched ? two(lang, "les connecter", "connect them") : two(lang, "le connecter", "connect it");
+  const repeated = searched ? them : two(lang, `connecter ${tool}`, `connect ${tool}`);
+  const head = desktop ? two(lang, `MCP ${name} de bureau : `, `${name} desktop MCP: `) : two(lang, `MCP ${name} : `, `${name} MCP: `);
+  const to = two(lang, ` à ${asst}`, ` to ${asst}`);
+  const title = firstFit([`${head}${repeated}${to}`, `${head}${them}${to}`, head.replace(/ ?: $/, "")]);
   const description = pick(lang, sheet.meta_description);
   const url = `${AGENTS_SEO_BASE}/${lang}/mcp/${sheet.slug}`;
   const leaf = desktop ? two(lang, `${tool}, application de bureau`, `${tool}, desktop app`) : tool;
@@ -281,13 +293,40 @@ export function aiToolsGuideSeo(lang: Lang): AgentsSeo {
   return { title, description, url, jsonLd, trail };
 }
 
+/** « ToolTrim dans ton assistant » (/agents/connect, 26/12/2026). */
+export function connectSeo(lang: Lang): AgentsSeo {
+  const title = fitBrandedTitle(two(lang, "Brancher ToolTrim à Claude ou ChatGPT (MCP)", "Connect ToolTrim to Claude or ChatGPT (MCP)"));
+  const description = two(lang,
+    "Branche ToolTrim à Claude ou ChatGPT et demande quel outil choisir : nos avis, des prix datés et des pièges sourcés. Gratuit, sans compte.",
+    "Connect ToolTrim to Claude or ChatGPT and ask which tool to pick: our verdicts, dated prices and sourced pitfalls. Free, with no account.");
+  const url = `${AGENTS_SEO_BASE}/${lang}/agents/connect`;
+  const name = two(lang, "ToolTrim dans ton assistant", "ToolTrim in your assistant");
+  const trail: TrailStep[] = [{ label: pick(lang, AGENTS_LABELS.all), path: "/agents" }, { label: name }];
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "WebPage", name, description, url, inLanguage: lang, dateModified: CONNECT_CHECKED, publisher: { "@type": "Organization", name: "ToolTrim" } },
+      { "@type": "FAQPage", inLanguage: lang, mainEntity: CONNECT_FAQ.map((item) => ({ "@type": "Question", name: pick(lang, item.q), acceptedAnswer: { "@type": "Answer", text: pick(lang, item.a) } })) },
+      breadcrumbLd(lang, trail, url),
+    ],
+  };
+  return { title, description, url, jsonLd, trail };
+}
+
 /** The guides' pages (R4, 26/11/2026): a need (« Documents et livrables ») and a vendor's guide, trail hub > skills > page. */
-export function skillGuideSeo(kind: "need" | "vendor" | "kit", guide: { id: string; title: Pair; lead?: Pair; tagline?: Pair; publisher?: string }, lang: Lang): AgentsSeo {
+export function skillGuideSeo(kind: "need" | "vendor", guide: { id: string; title: Pair; lead?: Pair; tagline?: Pair; publisher?: string; search_title?: Pair; meta_description?: Pair; skills?: string[]; groups?: { skills: string[] }[] }, lang: Lang, catalogue: Pick<SkillSheet, "slug" | "name" | "display_name">[] = []): AgentsSeo {
   const name = pick(lang, guide.title);
-  const title = firstFit([name, kind === "need" ? two(lang, "Skills pour tes livrables", "Skills for your deliverables") : kind === "kit" ? two(lang, `Skills pour ${name}`, `Skills for ${name}`) : name]);
-  const description = clip(pick(lang, (kind === "vendor" ? guide.tagline : guide.lead) as Pair), 155);
-  const url = `${AGENTS_SEO_BASE}/${lang}/skills/${kind === "need" ? "needs" : kind === "kit" ? "kits" : "vendors"}/${guide.id}`;
+  // 26/12/2026: what is inside, as it is typed (« claude skill for powerpoint », « webflow mcp skills »), not the shelf's name alone.
+  const title = firstFit([...(guide.search_title ? [pick(lang, guide.search_title)] : []), name]);
+  const description = clip(pick(lang, (guide.meta_description ?? (kind === "vendor" ? guide.tagline : guide.lead)) as Pair), 155);
+  const url = `${AGENTS_SEO_BASE}/${lang}/skills/${kind === "need" ? "needs" : "vendors"}/${guide.id}`;
   const trail = agentsTrail(lang, "skills", name);
-  const jsonLd = { "@context": "https://schema.org", "@graph": [breadcrumbLd(lang, trail, url)] };
+  // The page is a list of skills, and says so like the section's other lists (26/12/2026; it had only its trail).
+  const items = [...new Set(guide.skills ?? guide.groups?.flatMap((group) => group.skills) ?? [])].flatMap((slug) => catalogue.filter((skill) => skill.slug === slug));
+  const collection = {
+    "@type": "CollectionPage", name, description, url, inLanguage: lang,
+    mainEntity: { "@type": "ItemList", numberOfItems: items.length, itemListElement: items.map((item, i) => ({ "@type": "ListItem", position: i + 1, name: item.display_name ? pick(lang, item.display_name) : item.name, url: `${AGENTS_SEO_BASE}/${lang}/skills/${item.slug}` })) },
+  };
+  const jsonLd = { "@context": "https://schema.org", "@graph": [...(items.length ? [collection] : []), breadcrumbLd(lang, trail, url)] };
   return { title, description, url, jsonLd, trail };
 }

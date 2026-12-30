@@ -51,7 +51,7 @@ export function useStackDecisions(t: (fr: string, en: string) => string, formatS
     trackEvent("stack_decision", { kind, source, kept: kept.slug, removed: removed?.slug, saving: Math.round(saving) });
     if (kind === "keep-both" || !removed) {
       updatePersonalStack(current => ({ ...current, decisions: { ...current.decisions, [keyBoth]: { kind: "keep-both", kept: kept.slug, saving: 0, savingCurrency: currency, at: new Date().toISOString() } } }));
-      toast(note || t("Noté : vous gardez les deux.", "Noted: you keep both."), {
+      toast(note || t("Noté : tu gardes les deux.", "Noted: you keep both."), {
         duration: 5000,
         action: { label: t("Annuler", "Undo"), onClick: () => { if (getPersonalStackScope() !== scope || getPersonalStackScopeEpoch(scope) !== epoch) return; forget(keyBoth); trackEvent("stack_decision_undo", { kind, source }); } },
       });
@@ -68,9 +68,9 @@ export function useStackDecisions(t: (fr: string, en: string) => string, formatS
     }));
     const message = kind === "replace"
       ? t(`${removed.name} remplacé par ${kept.name}.`, `${removed.name} replaced with ${kept.name}.`)
-      : t(`${removed.name} retiré, vous gardez ${kept.name}.`, `${removed.name} removed, you keep ${kept.name}.`);
+      : t(`${removed.name} retiré, tu gardes ${kept.name}.`, `${removed.name} removed, you keep ${kept.name}.`);
     toast(message, {
-      description: saving > 0 ? t(`${formatSaving(saving)} en moins dans votre budget estimé. Abonnement à résilier séparément.`, `${formatSaving(saving)} less in your estimated budget. Cancel the subscription separately.`) : undefined,
+      description: saving > 0 ? t(`${formatSaving(saving)} en moins dans ton budget estimé. Abonnement à résilier séparément.`, `${formatSaving(saving)} less in your estimated budget. Cancel the subscription separately.`) : undefined,
       duration: 7000,
       action: {
         label: t("Annuler", "Undo"),

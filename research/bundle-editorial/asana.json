@@ -3,17 +3,32 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Asana — Work Management Platform (site officiel)", "url": "https://asana.com" }
+    {
+      "label": "Asana — Work Management Platform (site officiel)",
+      "url": "https://asana.com"
+    }
   ],
   "facts": {
     "what": "Plateforme de gestion du travail combinant gestion de projets, planification des ressources et automatisation alimentée par l'IA pour coordonner le travail entre équipes.",
     "what_en": "Work management platform combining project management, resource planning, and AI-powered automation to coordinate work across teams.",
     "pricing_model": "Abonnement avec tiers freemium ; plans Starter, Advanced, et Enterprise avec tarification par utilisateur.",
-    "free_tier": { "exists": true, "detail": "Tier gratuit avec fonctionnalités de base pour petites équipes ; essai gratuit sans carte de crédit." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Tier gratuit avec fonctionnalités de base pour petites équipes ; essai gratuit sans carte de crédit."
+    },
     "plans": [
-      { "name": "Starter", "price": "Plans payants à partir de montants sur la page officielle" },
-      { "name": "Advanced", "price": "Plans payants à partir de montants sur la page officielle" },
-      { "name": "Enterprise", "price": "Tarification personnalisée sur demande" }
+      {
+        "name": "Starter",
+        "price": "Plans payants à partir de montants sur la page officielle"
+      },
+      {
+        "name": "Advanced",
+        "price": "Plans payants à partir de montants sur la page officielle"
+      },
+      {
+        "name": "Enterprise",
+        "price": "Tarification personnalisée sur demande"
+      }
     ],
     "key_features": [
       "Gestion de tâches et projets multi-vues",
@@ -22,7 +37,71 @@
       "Suivi des objectifs et planification organisationnelle",
       "Intégrations 200+",
       "Collaboration en temps réel"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Asana — utiliser le serveur MCP",
+          "url": "https://developers.asana.com/docs/using-asanas-mcp-server"
+        },
+        {
+          "label": "Asana — liste des outils",
+          "url": "https://developers.asana.com/docs/mcp-tools-reference"
+        },
+        {
+          "label": "Claude — connecteur Asana",
+          "url": "https://claude.com/marketplace/plugins/asana-connector"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Asana MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docs_url": "https://developers.asana.com/docs/using-asanas-mcp-server"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les tâches, les projets, les portefeuilles et les commentaires",
+          "en": "Read tasks, projects, portfolios and comments"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et modifier des tâches, publier un point d'avancement",
+          "en": "Create and edit tasks, post a status update"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer une tâche et ses sous-tâches",
+          "en": "Delete a task and its subtasks"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ]
+    }
   },
   "fr": {
     "verdict": {
@@ -54,7 +133,11 @@
       "Suivre un portefeuille de projets en paralèle.",
       "Automatiser les mises à jour d'état de projet."
     ],
-    "relevant_for": ["Équipes marketing", "Équipes produit", "PME et Entreprises"]
+    "relevant_for": [
+      "Équipes marketing",
+      "Équipes produit",
+      "PME et Entreprises"
+    ]
   },
   "en": {
     "verdict": {
@@ -86,6 +169,10 @@
       "Track portfolio of parallel projects.",
       "Automate project status updates."
     ],
-    "relevant_for": ["Marketing teams", "Product teams", "SMEs and Enterprises"]
+    "relevant_for": [
+      "Marketing teams",
+      "Product teams",
+      "SMEs and Enterprises"
+    ]
   }
 }

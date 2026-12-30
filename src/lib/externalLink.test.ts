@@ -1,5 +1,17 @@
 import { describe, expect, it } from "vitest";
-import { relPourLienOutil, safeExternalUrl } from "./externalLink";
+import { lienAvecCommission, relPourLienOutil, safeExternalUrl } from "./externalLink";
+
+describe("lienAvecCommission", () => {
+  it.each([
+    "https://try.gamma.app/bu5hfvmiagd8", "https://tidd.ly/4hRTGb1", "https://www.legalstart.fr/?ae=785",
+    "https://lb.affilae.com/r/?p=6328&af=416", "https://unbounce.partnerlinks.io/qkwrva723hqq",
+    "https://www.meshy.ai?via=tooltrim", "https://partners.kit.com/u037oht6r48p",
+  ])("flags a link that earns a commission: %s", (url) => expect(lienAvecCommission(url)).toBe(true));
+  it.each([
+    "https://notion.so", "https://platform.claude.com/", "https://apollo.com", "https://motionarray.com/pricing/",
+    "https://go.dev/doc/", "https://www.microsoft.com/microsoft-teams", "", undefined,
+  ])("never announces a commission on a plain link: %s", (url) => expect(lienAvecCommission(url)).toBe(false));
+});
 
 describe("safeExternalUrl", () => {
   it("accepts absolute HTTP and HTTPS links", () => {

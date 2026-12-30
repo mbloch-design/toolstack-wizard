@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — email-productivity
 # Generated from src/data/tools_index.json
-# Family: email-productivity (50 of 1265 canonical tools)
+# Family: email-productivity (51 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -8,24 +8,24 @@
 
 [
   {
-    "name": "Beefree",
+    "name": "RGE Studio (ex-Beefree App)",
     "slug": "beefree",
     "url_fr": "https://tooltrim.com/fr/tool/beefree",
     "url_en": "https://tooltrim.com/en/tool/beefree",
     "website": "https://beefree.io/",
     "category": "email-productivity",
     "pricing": {
-      "free": "Starter : 10 designs et 6 exports par mois. Essai Business de 15 jours.",
-      "paid": "Professional 30 USD/mois, Business 160 USD/mois en mensuel. Équivalents annuels affichés : 25 et 134 USD/mois. Enterprise sur devis. Plateforme d’envoi non incluse, taxes à confirmer."
+      "free": "Starter : jusqu'à 10 designs enregistrés, 6 exports par mois. Essai Business 15 jours.",
+      "paid": "Professional 30 $/mois et Business 160 $/mois, au mois. En annuel, équivalents mensuels affichés à 25 et 134 $. Enterprise sur devis. Plateforme d'envoi distincte ; taxes à confirmer."
     },
-    "description_fr": "Conception collaborative d’emails HTML, sans remplacer votre plateforme d’envoi.",
+    "description_fr": "Conception collaborative d’emails HTML, sans remplacer ta plateforme d’envoi.",
     "description_en": "Collaborative HTML email design without replacing your sending platform.",
-    "price_verified_on": "2026-09-27",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "4/5",
       "label": "Excellent",
-      "keep_if": "Votre production email nécessite des validations et modèles réutilisables",
-      "avoid_if": "L’éditeur de votre plateforme d’envoi suffit",
+      "keep_if": "Ta production email nécessite des validations et modèles réutilisables",
+      "avoid_if": "L’éditeur de ta plateforme d’envoi suffit",
       "strengths": [
         "Exports HTML et ZIP",
         "Création et validations séparées de l’envoi"
@@ -67,8 +67,8 @@
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Votre équipe utilise déjà plusieurs outils de prospection",
-      "avoid_if": "Vous prospectez ponctuellement ou seul avec un petit budget",
+      "keep_if": "Ton équipe utilise déjà plusieurs outils de prospection",
+      "avoid_if": "Tu prospectes ponctuellement ou seul avec un petit budget",
       "strengths": [
         "Données B2B et séquences multicanal réunies",
         "Duo Copilot et signaux pour prioriser la prospection",
@@ -76,7 +76,7 @@
       ],
       "weaknesses": [
         "600 $US/mois pour l’offre Startup, avec engagement annuel",
-        "Qualité des contacts à vérifier sur votre marché",
+        "Qualité des contacts à vérifier sur ton marché",
         "Paramétrage du ciblage, des boîtes mail et du CRM nécessaire"
       ]
     },
@@ -112,8 +112,8 @@
     "description_en": "B2B intelligence platform for contacts and company insights.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous cherchez une base de données B2B abordable à l'entrée",
-      "avoid_if": "Vous cherchez un outil de prospection tout-en-un avec automation avancée",
+      "keep_if": "Tu cherches une base de données B2B abordable à l'entrée",
+      "avoid_if": "Tu cherches un outil de prospection tout-en-un avec automation avancée",
       "strengths": [
         "Entrée gratuite généreuse (250 emails/jour)",
         "Base APAC forte et données vérifiées",
@@ -155,8 +155,8 @@
     "description_en": "QR code tracking and analytics tool for agencies and marketers.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous gérez plusieurs lieux physiques et suivi de présence",
-      "avoid_if": "Vous cherchez un outil email ou marketing direct",
+      "keep_if": "Tu gères plusieurs lieux physiques et suivi de présence",
+      "avoid_if": "Tu cherches un outil email ou marketing direct",
       "strengths": [
         "Codes QR dynamiques très flexibles",
         "Formulaires avancés avec conditionnels et signatures",
@@ -195,8 +195,8 @@
     "description_en": "Email marketing with a landing page builder, designed for beginners.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous débutez en email marketing et cherchez un plan gratuit durable",
-      "avoid_if": "Vous avez besoin d'automation avancée et multi-canal",
+      "keep_if": "Tu débutes en email marketing et cherches un plan gratuit durable",
+      "avoid_if": "Tu as besoin d'automation avancée et multi-canal",
       "strengths": [
         "Plan gratuit durable et généreux",
         "Interface simple et intuitive",
@@ -238,8 +238,8 @@
     "description_en": "Grow a publication with newsletters, a website and monetization tools.",
     "price_verified_on": "2026-10-19",
     "verdict_fr": {
-      "keep_if": "Vous êtes un creator monétisant une newsletter et cherchez alternative à Substack",
-      "avoid_if": "Vous cherchez une simple plateforme email marketing B2B",
+      "keep_if": "Tu es un creator monétisant une newsletter et cherches alternative à Substack",
+      "avoid_if": "Tu cherches une simple plateforme email marketing B2B",
       "strengths": [
         "Free jusqu’à 2 500 abonnés",
         "Envois email illimités sur les forfaits annoncés",
@@ -281,8 +281,8 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Vous envoyez régulièrement des campagnes et souhaitez automatiser les suivis",
-      "avoid_if": "Vous cherchez seulement un éditeur de newsletter sans gestion marketing",
+      "keep_if": "Tu envoies régulièrement des campagnes et souhaites automatiser les suivis",
+      "avoid_if": "Tu cherches seulement un éditeur de newsletter sans gestion marketing",
       "strengths": [
         "Forfait gratuit permanent sans carte bancaire",
         "Emails marketing et transactionnels dans la même plateforme",
@@ -318,13 +318,16 @@
     "url_en": "https://tooltrim.com/en/tool/campaigner",
     "website": "https://campaigner.com",
     "category": "email-productivity",
-    "pricing": "Automatisations disponibles dès le plan Advanced à 35$/mois ; coût croissant avec la taille de la liste. Essai gratuit 30 jours.",
+    "pricing": {
+      "free": "Pas de plan gratuit permanent affiché, essai gratuit.",
+      "paid": "Dès 14 $/mois pour 1 000 contacts, plan Essentials ; automatisations dès Advanced, à 35 $/mois."
+    },
     "description_fr": "Email et SMS marketing avec logique conditionnelle dans les emails et IA générative.",
     "description_en": "Email and SMS marketing with conditional logic in emails and generative AI.",
-    "price_verified_on": "2026-03-13",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'automation avancée et multi-variate testing",
-      "avoid_if": "Vous cherchez un plan gratuit ou très bon marché",
+      "keep_if": "Tu as besoin d'automation avancée et multi-variate testing",
+      "avoid_if": "Tu cherches un plan gratuit ou très bon marché",
       "strengths": [
         "Automation avancée avec AI et guided flows",
         "Multi-variate testing et segmentation",
@@ -363,8 +366,8 @@
     "description_en": "Data enrichment and AI prospecting platform, aggregating dozens of sources.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous avez une grande liste de leads à enrichir multi-sources",
-      "avoid_if": "Vous cherchez un outil plug-and-play simple",
+      "keep_if": "Tu as une grande liste de leads à enrichir multi-sources",
+      "avoid_if": "Tu cherches un outil plug-and-play simple",
       "strengths": [
         "150+ providers d'enrichissement en un endroit",
         "Waterfall approach = meilleure accuracy emails",
@@ -435,7 +438,7 @@
     "category": "email-productivity",
     "pricing": {
       "free": "Plan gratuit : 200 vues de widget par mois, un seul widget, sites web illimités, marque Elfsight conservée",
-      "paid": "Dès 5 $/mois, plan Basic (single app)."
+      "paid": "Dès 5 $/mois en paiement annuel, plan Basic (single app)."
     },
     "description_fr": "Elfsight est une bibliothèque de plus de 90 widgets sans code (avis, flux sociaux, popups) qui s'installent sur la plupart des sites, facturés par application.",
     "description_en": "Elfsight is a library of 90+ no-code widgets (reviews, social feeds, popups) that install on most website platforms, priced per widget app.",
@@ -477,7 +480,7 @@
     "website": "https://www.getresponse.com",
     "category": "email-productivity",
     "pricing": {
-      "free": "Jusqu’à 500 contacts et 2 500 messages/mois. Essai premium de 14 jours sans carte bancaire.",
+      "free": "Compte gratuit permanent : 500 contacts et 2 500 emails/mois, avec 14 jours d’accès premium sans carte bancaire.",
       "paid": "Pour 1 000 abonnés : Starter 19 $US/mois, Marketer 59 $, Creator 69 $ en mensuel, hors taxes. Équivalents mensuels en annuel : 15,58 $, 48,38 $ et 56,58 $. Enterprise sur devis."
     },
     "description_fr": "Newsletters, automatisations et parcours e-commerce, avec webinaires et cours selon le forfait.",
@@ -489,8 +492,8 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Vous voulez relier formulaires, newsletters et séquences automatisées",
-      "avoid_if": "Vous cherchez uniquement un outil d’envoi ponctuel sans automatisation",
+      "keep_if": "Tu veux relier formulaires, newsletters et séquences automatisées",
+      "avoid_if": "Tu cherches uniquement un outil d’envoi ponctuel sans automatisation",
       "strengths": [
         "Formulaires, pages de destination et emails réunis",
         "Automatisations illimitées à partir de Marketer",
@@ -531,8 +534,8 @@
     "description_en": "Established social media management platform, with competitive monitoring and agency reporting.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous êtes une agence/enterprise gérant plusieurs clients sociaux",
-      "avoid_if": "Vous êtes freelance/petite team (overkill et prix élevé)",
+      "keep_if": "Tu es une agence/enterprise gérant plusieurs clients sociaux",
+      "avoid_if": "Tu es freelance/petite team (overkill et prix élevé)",
       "strengths": [
         "Social listening robuste et monitoring mentions",
         "Team management et collaboration avancée",
@@ -571,8 +574,8 @@
     "description_en": "Email marketing with AI-optimized send times based on each subscriber's behavior.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous êtes SMB cherchant deliverability robuste",
-      "avoid_if": "Vous cherchez automation très avancée",
+      "keep_if": "Tu es SMB cherchant deliverability robuste",
+      "avoid_if": "Tu cherches automation très avancée",
       "strengths": [
         "Support dédié et réactif",
         "Deliverability réputée solide",
@@ -614,8 +617,8 @@
     "description_en": "Platform to improve email deliverability and open rates.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous envoyez du cold email et avez besoin warm-up domaine",
-      "avoid_if": "Vous utilisez déjà un ESL avec warm-up built-in (Lemlist, Amplemarket)",
+      "keep_if": "Tu envoies du cold email et as besoin warm-up domaine",
+      "avoid_if": "Tu utilises déjà un ESL avec warm-up built-in (Lemlist, Amplemarket)",
       "strengths": [
         "Warm-up spécialisé avec seed accounts authentiques",
         "Monitoring proactif délivrabilité et health",
@@ -657,8 +660,8 @@
     "description_en": "B2B cold email software: high-volume sending with multiple accounts, account warm-up, campaign management, and deliverability tracking.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous faites de la prospection à froid par email à volume",
-      "avoid_if": "Vous ne faites pas de cold email",
+      "keep_if": "Tu fais de la prospection à froid par email à volume",
+      "avoid_if": "Tu ne fais pas de cold email",
       "strengths": [
         "Comptes d'envoi souvent illimités à tarif fixe",
         "Warmup automatique des boîtes",
@@ -700,8 +703,8 @@
     "description_en": "Landing page generator and optimization platform.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous gérez campagnes payantes (Google Ads, FB Ads) et optimisez ROI",
-      "avoid_if": "Vous cherchez outil landing page simple et gratuit",
+      "keep_if": "Tu gères campagnes payantes (Google Ads, FB Ads) et optimises ROI",
+      "avoid_if": "Tu cherches outil landing page simple et gratuit",
       "strengths": [
         "Landing pages haute-conversion et personalization",
         "A/B testing avancé et analytics détaillées",
@@ -743,8 +746,8 @@
     "description_en": "Behavioral analytics tool to increase conversions & engagement.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous êtes e-commerce ou SaaS trackant email-to-revenue attribution",
-      "avoid_if": "Vous n'avez pas besoin tracking revenue (content only)",
+      "keep_if": "Tu es e-commerce ou SaaS trackant email-to-revenue attribution",
+      "avoid_if": "Tu n'as pas besoin tracking revenue (content only)",
       "strengths": [
         "Revenue attribution email-to-purchase (unique focus)",
         "Multi-device tracking et journey mapping",
@@ -879,8 +882,8 @@
     "description_en": "Chatbot builder to automate lead capture and customer interactions.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous cherchez lead capture sans coding sur site/WhatsApp",
-      "avoid_if": "Vous besoin NLP très avancé (off-script handling)",
+      "keep_if": "Tu cherches lead capture sans coding sur site/WhatsApp",
+      "avoid_if": "Tu as besoin de NLP très avancé (off-script handling)",
       "strengths": [
         "Visual builder très accessible (no-code)",
         "Lead capture simplifié sur site et WhatsApp",
@@ -916,7 +919,7 @@
     "category": "email-productivity",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 18,75 $/mois, plan Starter."
+      "paid": "Dès 18,75 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Outil de planification social media et de link in bio avec calendrier visuel, à partir de 25 dollars par mois pour un ensemble de profils.",
     "description_en": "Social media scheduling and link-in-bio tool with a visual calendar, starting at $25 a month for one profile set.",
@@ -961,8 +964,8 @@
     "description_en": "AI-powered real estate lead generator.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous prospectez des biens immobiliers de façon systématique",
-      "avoid_if": "Vous n'exercez pas dans l'immobilier",
+      "keep_if": "Tu prospectes des biens immobiliers de façon systématique",
+      "avoid_if": "Tu n'exerces pas dans l'immobilier",
       "strengths": [
         "Score prédictif pour prioriser la prospection",
         "Bases de données propriétaires étendues",
@@ -998,7 +1001,7 @@
     "category": "email-productivity",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 55 $/mois, plan Email."
+      "paid": "Dès 55 $/mois en paiement annuel, plan Email."
     },
     "description_fr": "Plateforme de prospection email et multicanale avec base de leads intégrée, préchauffage des expéditeurs et personnalisation par IA, sans plan gratuit.",
     "description_en": "Cold email and multichannel outreach platform with a built-in lead database, sender warm-up and AI personalization, no free plan.",
@@ -1046,8 +1049,8 @@
     "description_fr": "Email produit pour onboarding, lifecycle et annonces SaaS.",
     "description_en": "Product email for onboarding, lifecycle, and SaaS announcements.",
     "verdict_fr": {
-      "keep_if": "Vous êtes SaaS envoyant marketing + lifecycle + transactional",
-      "avoid_if": "Vous faites email marketing basique (Mailchimp mieux)",
+      "keep_if": "Tu es SaaS envoyant marketing + lifecycle + transactional",
+      "avoid_if": "Tu fais email marketing basique (Mailchimp mieux)",
       "strengths": [
         "All-in-one : marketing + lifecycle + transactional",
         "API developer-friendly avec multiples SDKs",
@@ -1091,15 +1094,15 @@
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Vous enrichissez régulièrement votre CRM",
-      "avoid_if": "Votre outil actuel couvre déjà les mêmes contacts",
+      "keep_if": "Tu enrichis régulièrement ton CRM",
+      "avoid_if": "Ton outil actuel couvre déjà les mêmes contacts",
       "strengths": [
         "Enrichissement et exports CRM/CSV",
         "Échantillon gratuit pour tester la couverture"
       ],
       "weaknesses": [
         "Coût dépendant des crédits",
-        "Qualité à vérifier sur votre cible"
+        "Qualité à vérifier sur ta cible"
       ]
     },
     "verdict_en": {
@@ -1178,8 +1181,8 @@
     "description_en": "Build campaigns, signup forms and email automations for a small list.",
     "price_verified_on": "2026-10-19",
     "verdict_fr": {
-      "keep_if": "Vous débutez email + landing pages et cherchez plan gratuit bon marché",
-      "avoid_if": "Vous avez besoin automation très avancée",
+      "keep_if": "Tu débutes avec l'e-mail et les pages d'atterrissage, et tu cherches une offre gratuite pour commencer",
+      "avoid_if": "Tu as besoin d'automatisations très avancées",
       "strengths": [
         "Automatisations disponibles sur Free",
         "Formulaires et landing page pour commencer",
@@ -1216,8 +1219,8 @@
     "description_en": "Transactional email API for developers, with built-in validation and tracking.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous développez une application web et avez besoin d'envoyer des emails transactionnels",
-      "avoid_if": "Vous cherchez une plateforme all-in-one sans expertise technique",
+      "keep_if": "Tu développes une application web et as besoin d'envoyer des emails transactionnels",
+      "avoid_if": "Tu cherches une plateforme all-in-one sans expertise technique",
       "strengths": [
         "API flexible et bien documentée",
         "Excellent rapport qualité-prix jusqu'à 100 000 emails/mois",
@@ -1252,14 +1255,15 @@
     "website": "https://moosend.com",
     "category": "email-productivity",
     "pricing": {
-      "free": "Pas d'offre gratuite permanente.",
-      "paid": "Plan Pro à 7 $/mois en facturation annuelle pour 500 contacts (9 $ en mensuel), envois illimités."
+      "free": "Pas de plan gratuit permanent. Essai gratuit de 30 jours, jusqu’à 1 000 contacts, sans carte.",
+      "paid": "Pro : référence éditeur à 9 $ US/mois pour 500 contacts, envois illimités. Le prix varie selon le nombre de contacts et la durée d’engagement ; crédits d’envoi disponibles séparément."
     },
     "description_fr": "Outil d’email marketing et d’automatisation.",
     "description_en": "Email marketing and automation tool.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
-      "keep_if": "Vous cherchez une solution email marketing simple et abordable",
-      "avoid_if": "Vous avez des besoins SMS ou multichannel avancés",
+      "keep_if": "Tu cherches une solution email marketing simple et abordable",
+      "avoid_if": "Tu as des besoins SMS ou multichannel avancés",
       "strengths": [
         "Tarif très compétitif dès le départ",
         "Automatisation email puissante incluse",
@@ -1301,8 +1305,8 @@
     "description_en": "Converts online visitors into in-store customers by displaying local inventory.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous êtes un retailer avec une présence physique importante",
-      "avoid_if": "Vous êtes purement e-commerce (sans boutiques physiques)",
+      "keep_if": "Tu es un retailer avec une présence physique importante",
+      "avoid_if": "Tu es purement e-commerce (sans boutiques physiques)",
       "strengths": [
         "Résout un problème majeur pour les retailers : diriger le trafic en ligne vers les boutiques",
         "Intégrations simples avec la plupart des systèmes POS",
@@ -1344,8 +1348,8 @@
     "description_en": "Conversion optimization (CRO) tool designed to improve the user experience.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous gérez un site e-commerce et voulez augmenter les conversions",
-      "avoid_if": "Vous n'avez pas assez de trafic pour obtenir des résultats statistiques (moins de 10 000 visiteurs/mois)",
+      "keep_if": "Tu gères un site e-commerce et veux augmenter les conversions",
+      "avoid_if": "Tu n'as pas assez de trafic pour obtenir des résultats statistiques (moins de 10 000 visiteurs/mois)",
       "strengths": [
         "Plan gratuit généreux pour débuter",
         "Interface intuitive pour créer des tests sans développeur",
@@ -1387,8 +1391,8 @@
     "description_en": "Web push notifications app for Shopify.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous gérez un site Shopify et voulez des notifs push",
-      "avoid_if": "Vous ne ciblez pas les clients Shopify",
+      "keep_if": "Tu gères un site Shopify et veux des notifs push",
+      "avoid_if": "Tu ne cibles pas les clients Shopify",
       "strengths": [
         "Plan gratuit très généreux (500 abonnés, messages illimités)",
         "Interface simple et setup rapide",
@@ -1430,8 +1434,8 @@
     "description_en": "Multi-channel advertising platform to optimize e-commerce performance.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous avez un budget publicitaire e-commerce important",
-      "avoid_if": "Vous êtes nouveau vendeur sur Amazon avec petit budget",
+      "keep_if": "Tu as un budget publicitaire e-commerce important",
+      "avoid_if": "Tu es nouveau vendeur sur Amazon avec petit budget",
       "strengths": [
         "Gestion multi-canal en un seul endroit",
         "Optimisation par IA au niveau des produits (ASIN)",
@@ -1475,8 +1479,8 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Vous gérez des séquences commerciales récurrentes",
-      "avoid_if": "Vous attendez des rendez-vous garantis sans travail de ciblage",
+      "keep_if": "Tu gères des séquences commerciales récurrentes",
+      "avoid_if": "Tu attends des rendez-vous garantis sans travail de ciblage",
       "strengths": [
         "Séquences et CRM connectés",
         "Canaux regroupés dans Multichannel"
@@ -1563,8 +1567,8 @@
     "description_en": "AI-powered messaging software for B2C businesses.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous gérez une équipe support/ventes avec clients sur plusieurs canaux",
-      "avoid_if": "Vous n'utilisez qu'un ou deux canaux (email + chat suffisent)",
+      "keep_if": "Tu gères une équipe support/ventes avec clients sur plusieurs canaux",
+      "avoid_if": "Tu n'utilises qu'un ou deux canaux (email + chat suffisent)",
       "strengths": [
         "Vrai omnicanal : WhatsApp, Instagram, Messenger, Telegram, email, live chat",
         "AI Agents automatisant l'accueil et la qualification",
@@ -1645,16 +1649,16 @@
       "free": "Essai de 7 jours.",
       "paid": "Paiement mensuel : Snack 9,49 USD, Lunch 15,99 USD, Dinner 42,99 USD. Respectivement 1, 2 et 4 comptes email ; 2, 6 ou toutes les fonctions au choix. Remises annuelles/bisannuelles distinctes, taxes à confirmer."
     },
-    "description_fr": "Tri des emails, récapitulatifs et rappels dans votre messagerie.",
+    "description_fr": "Tri des emails, récapitulatifs et rappels dans ta messagerie.",
     "description_en": "Email sorting, digests and reminders in your existing mailbox.",
     "price_verified_on": "2026-09-27",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Le tri manuel interrompt régulièrement votre travail",
-      "avoid_if": "Les filtres natifs de votre messagerie suffisent",
+      "keep_if": "Le tri manuel interrompt régulièrement ton travail",
+      "avoid_if": "Les filtres natifs de ta messagerie suffisent",
       "strengths": [
-        "Conserve votre messagerie",
+        "Conserve ta messagerie",
         "Rappels et tri personnalisables"
       ],
       "weaknesses": [
@@ -1694,15 +1698,15 @@
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
-      "keep_if": "Votre prospection exige de nouvelles coordonnées B2B",
-      "avoid_if": "Vous ne pouvez pas valider la couverture avant engagement",
+      "keep_if": "Ta prospection exige de nouvelles coordonnées B2B",
+      "avoid_if": "Tu ne peux pas valider la couverture avant engagement",
       "strengths": [
         "Recherche et enrichissement regroupés",
         "Exports disponibles"
       ],
       "weaknesses": [
         "Tarifs payants sur devis",
-        "Qualité variable à tester sur votre marché"
+        "Qualité variable à tester sur ton marché"
       ]
     },
     "verdict_en": {
@@ -1729,7 +1733,7 @@
     "category": "email-productivity",
     "pricing": {
       "free": "Plan gratuit : 1 projet de démo, 10 rapports par jour, fonctionnalités de visibilité IA de base.",
-      "paid": "Dès 117,33 $/mois, plan SEO."
+      "paid": "Dès 117,33 $/mois en paiement annuel, plan SEO."
     },
     "description_fr": "Une plateforme SEO et de visibilité IA : recherche de mots-clés, suivi de position, analyse de backlinks et étude de la concurrence, dès 139 $/mois.",
     "description_en": "An SEO and AI-search visibility platform for keyword research, rank tracking, backlink analysis, and competitor research, priced per account from $139 a month.",
@@ -1858,7 +1862,7 @@
     "category": "email-productivity",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 23,20 $/mois, plan Standard (500 credits)."
+      "paid": "Dès 23,20 $/mois en paiement annuel, plan Standard (500 credits)."
     },
     "description_fr": "Plateforme d'envoi de campagnes SMS/MMS en masse et de messages bidirectionnels, facturée au crédit mensuel.",
     "description_en": "Platform for sending mass SMS/MMS marketing campaigns and two-way texts, priced by monthly text credits.",
@@ -1907,8 +1911,8 @@
     "description_en": "Transactional email service and API with high deliverability.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous envoyez du volume significatif d'emails transactionnels",
-      "avoid_if": "Vous n'envoyez que quelques centaines d'emails par mois",
+      "keep_if": "Tu envoies du volume significatif d'emails transactionnels",
+      "avoid_if": "Tu n'envoies que quelques centaines d'emails par mois",
       "strengths": [
         "Excellente délivrabilité rapportée",
         "Tarification compétitive avec volumes importants",
@@ -1944,7 +1948,7 @@
     "category": "email-productivity",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 24,17 $/mois, plan Bootstrap."
+      "paid": "Dès 24,17 $/mois en paiement annuel, plan Bootstrap."
     },
     "description_fr": "SocialBee planifie et recycle les posts sur les réseaux sociaux, avec une génération de contenu IA illimitée sur chaque plan payant.",
     "description_en": "SocialBee schedules and recycles social media posts across platforms, with unlimited AI content generation on every paid plan.",
@@ -1993,8 +1997,8 @@
     "description_en": "Publish a newsletter and offer paid subscriptions without a starting subscription fee.",
     "price_verified_on": "2026-10-19",
     "verdict_fr": {
-      "keep_if": "Vous êtes un créateur ou journaliste voulant démarrer une newsletter",
-      "avoid_if": "Vous avez besoin d'automatisation email complexe",
+      "keep_if": "Tu es un créateur ou journaliste voulant démarrer une newsletter",
+      "avoid_if": "Tu as besoin d'automatisation email complexe",
       "strengths": [
         "Publication gratuite sans forfait logiciel de départ",
         "Abonnements payants intégrés"
@@ -2032,8 +2036,8 @@
     "description_en": "Survey platform and feedback collection.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous cherchez une plateforme pour mesurer la satisfaction client (NPS)",
-      "avoid_if": "Vous ne faites que quelques sondages ponctuels",
+      "keep_if": "Tu cherches une plateforme pour mesurer la satisfaction client (NPS)",
+      "avoid_if": "Tu ne fais que quelques sondages ponctuels",
       "strengths": [
         "Plan gratuit avec sondages illimités",
         "Omnicanal (email, SMS, web, push)",
@@ -2075,8 +2079,8 @@
     "description_en": "Online review platform for businesses and consumers.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous êtes une entreprise cherchant à gérer et améliorer vos avis",
-      "avoid_if": "Vous ne voulez que des avis positifs (Trustpilot inclut les critiques)",
+      "keep_if": "Tu es une entreprise cherchant à gérer et améliorer tes avis",
+      "avoid_if": "Tu ne veux que des avis positifs (Trustpilot inclut les critiques)",
       "strengths": [
         "Plateforme gratuite accessible (avis vérifiés)",
         "Collecte automatisée des avis via email",
@@ -2111,12 +2115,12 @@
     "website": "https://typeform.com",
     "category": "email-productivity",
     "pricing": {
-      "free": "Plan gratuit : Jusqu'à 100 réponses par mois, 1 utilisateur, formulaires et questions illimités avec une personnalisation de base",
-      "paid": "Dès 28 $/mois, plan Basic."
+      "free": "Plan gratuit : 10 réponses par mois au total, 1 utilisateur, formulaires illimités.",
+      "paid": "Basic : 39 $ US/mois en mensuel ou 28 $ US/mois facturé à l’année (336 $ US/an), 100 réponses incluses ; supplément possible jusqu’à 750/mois."
     },
-    "description_fr": "Créateur de formulaires et d'enquêtes interactifs et conversationnels avec logique conditionnelle, gratuit jusqu'à 100 réponses par mois.",
-    "description_en": "Interactive, conversational form and survey builder with conditional logic, free up to 100 responses a month.",
-    "price_verified_on": "2026-09-25",
+    "description_fr": "Formulaires conversationnels et enquêtes avec logique conditionnelle. Offre gratuite limitée à 10 réponses mensuelles.",
+    "description_en": "Conversational forms and surveys with conditional logic. Free plan limited to 10 responses a month.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
@@ -2128,7 +2132,7 @@
         "L'offre Business ajoute des statistiques d'abandon et de conversion absentes des créateurs de formulaires moins chers"
       ],
       "weaknesses": [
-        "L'offre payante la moins chère plafonne quand même les réponses à 750 par mois, une limite stricte pour des formulaires actifs",
+        "Basic inclut 100 réponses par mois ; le plafond peut atteindre 750 avec supplément payant",
         "Retirer la marque Typeform exige de passer au-dessus de l'offre Basic d'entrée"
       ]
     },
@@ -2143,8 +2147,55 @@
         "Business plan adds drop-off and conversion analytics missing from cheaper form builders"
       ],
       "weaknesses": [
-        "The cheapest paid plan still caps responses at 750 a month, a hard limit for active forms",
+        "Basic includes 100 monthly responses; paid add-ons can raise the cap to 750",
         "Removing Typeform branding requires upgrading past the entry Basic plan"
+      ]
+    }
+  },
+  {
+    "name": "BacklinkGenie",
+    "slug": "backlinkgenie",
+    "url_fr": "https://tooltrim.com/fr/tool/backlinkgenie",
+    "url_en": "https://tooltrim.com/en/tool/backlinkgenie",
+    "website": "https://backlinkgenie.com/",
+    "category": "email-productivity",
+    "pricing": {
+      "free": "Rapport prospect gratuit, jusqu’à 40 articles. Pas d’envoi inclus.",
+      "paid": "Tarifs standard hors promotion : Starter 99 $/mois, Growth 249 $/mois, Agency 499 $/mois. La facturation annuelle standard correspond à dix mensualités ; offres promotionnelles à vérifier chez l’éditeur."
+    },
+    "description_fr": "Identifier des articles pertinents pour proposer des mentions éditoriales.",
+    "description_en": "Find relevant articles where your product could earn an editorial mention.",
+    "price_verified_on": "2026-12-25",
+    "verdict_fr": {
+      "score": "3.6/5",
+      "label": "Très bon",
+      "keep_if": "Tu as un produit documenté, des cibles pertinentes et le temps de relire chaque proposition",
+      "avoid_if": "Tu veux acheter une position ou obtenir des liens garantis",
+      "strengths": [
+        "Recherche de pages et qualification des prospects",
+        "Revue des propositions avant envoi en mode manuel",
+        "Suivi des liens gagnés et perdus"
+      ],
+      "weaknesses": [
+        "Le volume envoyé ne garantit aucun lien",
+        "Montée en charge progressive de la boîte",
+        "Risque d’abîmer la réputation par des contacts mal ciblés"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.6/5",
+      "label": "Very good",
+      "keep_if": "You can verify fit and review genuinely relevant proposals",
+      "avoid_if": "You want to buy ranking or guarantee backlinks",
+      "strengths": [
+        "Finds candidate articles and qualifies prospects",
+        "Manual review for outreach proposals",
+        "Monitors earned and lost links"
+      ],
+      "weaknesses": [
+        "Sending capacity does not guarantee placements",
+        "New mailboxes have a ramp-up period",
+        "Poorly targeted outreach can harm reputation"
       ]
     }
   }

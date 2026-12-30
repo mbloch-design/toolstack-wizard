@@ -21,15 +21,15 @@ const articleOf = (value: Record<string, unknown>) =>
   (value["@graph"] as Array<Record<string, any>>).find((node) => node["@type"] === "Article")!;
 
 describe("comparisonJsonLd", () => {
-  it("expose un Article avec un auteur Person, un about et des dates", () => {
+  it("expose un Article avec ToolTrim pour auteur, un about et des dates", () => {
     const article = articleOf(comparisonJsonLd(input));
     expect(article["@type"]).toBe("Article");
     expect(article.author).toMatchObject({
-      "@type": "Person",
-      name: "Michael Bloch",
+      "@type": "Organization",
+      name: "ToolTrim",
       url: `${base}/fr/about`,
     });
-    expect(article.author["@type"]).not.toBe("Organization");
+    expect(JSON.stringify(article)).not.toContain("Person");
     expect(article.about).toEqual([
       { "@type": "SoftwareApplication", name: "ChatGPT", url: "https://chatgpt.com" },
       { "@type": "SoftwareApplication", name: "Claude", url: "https://claude.com" },
@@ -80,7 +80,6 @@ describe("comparisonJsonLd", () => {
       (node) => node["@type"] === "BreadcrumbList",
     )!;
     expect(breadcrumb.itemListElement[1].name).toBe("Comparisons");
-    expect(articleOf(en).author.jobTitle).toBe("Creative director");
     expect(articleOf(en).author.url).toBe(`${base}/en/about`);
   });
 });

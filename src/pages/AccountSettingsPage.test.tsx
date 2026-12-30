@@ -238,5 +238,5 @@ it("leaves settings for home when the authenticated user signs out", () => {
   mocks.account = {...mocks.account, user:null, syncStatus:"local"};
   mounted.rerender(content());
   expect(screen.getByRole("heading", {name:"Accueil public"})).toBeVisible();
-  expect(screen.queryByText("Votre espace ToolTrim")).not.toBeInTheDocument();
+  expect(screen.queryByText("Ton espace ToolTrim")).not.toBeInTheDocument();
 });

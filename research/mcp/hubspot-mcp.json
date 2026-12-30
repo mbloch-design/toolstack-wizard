@@ -578,5 +578,9 @@
       "fr": "Après l'ajout d'autorisations, reconnecte ton assistant à HubSpot.",
       "en": "After permissions are added, reconnect your assistant to HubSpot."
     }
+  ],
+  "skills": [
+    "hubspot-crm-data-quality",
+    "hubspot-sales-reporting"
   ]
 }

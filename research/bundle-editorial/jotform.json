@@ -3,19 +3,40 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Jotform — Online Form Builder (site officiel)", "url": "https://www.jotform.com" }
+    {
+      "label": "Jotform — Online Form Builder (site officiel)",
+      "url": "https://www.jotform.com"
+    }
   ],
   "facts": {
     "what": "Constructeur de formulaires en ligne sans code avec interface glisser-déposer. Permet de créer des formulaires professionnels avec logique conditionnelle, paiements, rapports automatisés et intégrations vers 150+ services (CRM, email marketing, cloud storage).",
     "what_en": "No-code online form builder with drag-and-drop interface. Create professional forms with conditional logic, payment processing, automated reports, and 150+ integrations (CRM, email marketing, cloud storage).",
     "pricing_model": "Freemium avec plan gratuit limité et quatre plans payants. Facturation mensuelle ou annuelle. Rabais pour organisations à but non lucratif et institutions éducatives.",
-    "free_tier": { "exists": true, "detail": "Plan gratuit : 5 formulaires, 100 soumissions/mois, branding Jotform." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Plan gratuit : 5 formulaires, 100 soumissions/mois, branding Jotform."
+    },
     "plans": [
-      { "name": "Gratuit (Starter)", "price": "Gratuit (5 formulaires, 100 soumissions/mois)" },
-      { "name": "Bronze", "price": "34 $/mois annuel / 39 $/mois (1000 soumissions/mois)" },
-      { "name": "Silver", "price": "39 $/mois annuel / 49 $/mois (2500 soumissions/mois)" },
-      { "name": "Gold", "price": "99 $/mois annuel / 129 $/mois (10 000 soumissions/mois, HIPAA)" },
-      { "name": "Enterprise", "price": "Tarification personnalisée (usage illimité, accès multi-utilisateurs)"  }
+      {
+        "name": "Gratuit (Starter)",
+        "price": "Gratuit (5 formulaires, 100 soumissions/mois)"
+      },
+      {
+        "name": "Bronze",
+        "price": "34 $/mois annuel / 39 $/mois (1000 soumissions/mois)"
+      },
+      {
+        "name": "Silver",
+        "price": "39 $/mois annuel / 49 $/mois (2500 soumissions/mois)"
+      },
+      {
+        "name": "Gold",
+        "price": "99 $/mois annuel / 129 $/mois (10 000 soumissions/mois, HIPAA)"
+      },
+      {
+        "name": "Enterprise",
+        "price": "Tarification personnalisée (usage illimité, accès multi-utilisateurs)"
+      }
     ],
     "key_features": [
       "Interface glisser-déposer, aucun code requis",
@@ -25,7 +46,62 @@
       "Intégrations vers 150+ services (Salesforce, Slack, Zapier, etc.)",
       "Rapports et analyses automatisés",
       "Compliance HIPAA et sécurité entreprise"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Jotform — page du serveur MCP",
+          "url": "https://www.jotform.com/mcp/"
+        },
+        {
+          "label": "Claude — connecteur Jotform",
+          "url": "https://claude.com/marketplace/plugins/jotform"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Jotform MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docs_url": "https://www.jotform.com/mcp/"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les formulaires et leurs réponses",
+          "en": "Read forms and their responses"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer, copier et modifier un formulaire ; ajouter une réponse",
+          "en": "Create, copy and edit a form; add a response"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ]
+    }
   },
   "fr": {
     "verdict": {
@@ -60,7 +136,13 @@
       "Traiter des paiements par formulaire (abonnements, tickets).",
       "Automatiser des workflows entre formulaires et CRM."
     ],
-    "relevant_for": ["PME", "Equipes marketing", "Support client", "Événementiel", "Éducation"]
+    "relevant_for": [
+      "PME",
+      "Equipes marketing",
+      "Support client",
+      "Événementiel",
+      "Éducation"
+    ]
   },
   "en": {
     "verdict": {

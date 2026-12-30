@@ -122,26 +122,105 @@ test('free badge notification outage and lost accepted reply preserve recovery',
  await page.route('**/api/submission-progress',route=>route.fulfill({status:503,contentType:'application/json',body:JSON.stringify({error:'down'})}));
  await page.route('**/api/verify-badge',route=>{if(accepted)badgeCallsAfterAcceptance++;return route.fulfill({status:accepted?503:200,contentType:'application/json',body:JSON.stringify(accepted?{error:'page_unreachable'}:{token:'recipe-only-badge-proof'})});});
  await page.route('**/api/contact',route=>{const body=route.request().postDataJSON();if(body.replayOnly===true)return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({success:true})});accepted=true;return route.abort('failed');});
- await page.goto('/fr/submit');await page.getByRole('button',{name:'Rejoindre la revue standard →'}).click();await page.getByLabel('Site officiel').fill('example.com');await page.getByLabel("Nom de l'outil").fill('Sample');await page.getByLabel('Email',{exact:true}).fill('ada@example.com');await page.getByRole('button',{name:'Continuer vers le badge →'}).click();
- await page.getByLabel("J'ai ajouté le badge sur mon site").check();await page.getByLabel('URL de la page avec le badge').fill('https://example.com/badge');await page.getByRole('button',{name:'Valider et continuer →'}).click();await expect(page.getByText('Badge vérifié : revue standard')).toBeVisible();
+ await page.goto('/fr/submit');await page.getByRole('button',{name:'Soumettre gratuitement'}).click();await page.getByLabel('Site officiel').fill('example.com');await page.getByLabel("Nom de l'outil").fill('Sample');await page.getByLabel('Email',{exact:true}).fill('ada@example.com');await page.getByRole('button',{name:'Continuer vers le badge →'}).click();await page.getByRole('button',{name:'Vérifier le badge et continuer →'}).click();await expect(page.getByText('Badge vérifié : revue standard')).toBeVisible();
  await page.getByLabel("Votre lien avec l'outil").selectOption('founder');await page.getByLabel('Votre nom').fill('Ada');await page.getByLabel('Ce que nous devons comprendre').fill('Complete free details');await page.getByRole('button',{name:'Envoyer pour revue →'}).click();await expect(page.getByRole('alert')).toBeVisible();
  const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('tt_submit_draft')!));expect(saved.message).toBe('Complete free details');
- await page.reload();await expect(page.getByRole('heading',{name:/est dans la file de revue standard\./})).toBeVisible();expect(badgeCallsAfterAcceptance).toBe(0);
+ await page.reload();await expect(page.getByRole('heading',{name:/est dans la file d’attente\./})).toBeVisible();expect(badgeCallsAfterAcceptance).toBe(0);
 });
 
 for (const lang of ['fr', 'en'] as const) {
  test(`local HTML fallback cannot verify a badge (${lang})`, async ({page}) => {
   await page.route('**/api/verify-badge', route => route.fulfill({status:200,contentType:'text/html',body:'<!doctype html><title>Local preview</title>'}));
   await page.goto(`/${lang}/submit`);
-  await page.getByRole('button',{name:lang==='fr'?'Rejoindre la revue standard →':'Join the standard review →'}).click();
+  await page.getByRole('button',{name:lang==='fr'?'Soumettre gratuitement':'Submit for free'}).click();
   await page.getByLabel(lang==='fr'?'Site officiel':'Official website').fill('https://example.com');
   await page.getByLabel(lang==='fr'?"Nom de l'outil":'Tool name').fill('Sample');
   await page.getByLabel('Email',{exact:true}).fill('ada@example.com');
   await page.getByRole('button',{name:lang==='fr'?'Continuer vers le badge →':'Continue to the badge →'}).click();
-  await page.getByRole('checkbox').check();
-  await page.getByLabel(lang==='fr'?'URL de la page avec le badge':'URL of the page with the badge').fill('https://example.com/badge');
-  await page.getByRole('button',{name:lang==='fr'?'Valider et continuer →':'Validate and continue →'}).click();
+  await page.getByRole('button',{name:lang==='fr'?'Vérifier le badge et continuer →':'Check the badge and continue →'}).click();
   await expect(page.getByRole('alert')).toBeVisible();
   await expect(page.getByRole('button',{name:lang==='fr'?'Envoyer pour revue →':'Submit for review →'})).toHaveCount(0);
  });
+}
+
+// The fast track, sold once a free request is recorded. Creem is a stand-in page that comes back to the product's return address.
+const FAST_TRACK = 'prod_6Yb9oo1gHOY72T3fW8dfkS';
+for (const [lang, width] of [['fr', 1280], ['en', 1280], ['fr', 390], ['en', 390]] as const) {
+ const t = (fr: string, en: string) => lang === 'fr' ? fr : en;
+ test(`fast track: free request, simulated Creem, answer date (${lang} ${width})`, async ({page}) => {
+  await page.setViewportSize({width, height: 844});
+  let checkout: URL | undefined; const verified: unknown[] = []; let free: Record<string, unknown> = {};
+  await page.route('**/api/verify-badge', route => route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({token:'recipe-only-badge-proof'})}));
+  await page.route('**/api/contact', route => { free = route.request().postDataJSON(); return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({success:true})}); });
+  await page.route('**/api/verify-payment', route => {
+   verified.push(route.request().postDataJSON());
+   // Creem unreachable the first time: the person must be able to retry, never to pay again.
+   return verified.length === 1 ? route.fulfill({status:503,contentType:'application/json',body:'{"error":"down"}'})
+    : route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({verified:true,toolName:'Sample',dueOn:'2027-01-13',lang,duplicate:false})});
+  });
+  await page.route('https://www.creem.io/payment/**', (route, request) => {
+   checkout = new URL(request.url());
+   return route.fulfill({status:200,contentType:'text/html',body:`<!doctype html><title>Simulated</title><a href="${new URL(page.url()).origin}/submit?fast_track=1&checkout_id=ch_simulated1&product_id=${FAST_TRACK}">Pay</a>`});
+  });
+  await page.goto(`/${lang}/submit`);
+  await page.getByRole('button',{name:t('Soumettre gratuitement','Submit for free')}).click();
+  await page.getByLabel(t('Site officiel','Official website')).fill('https://example.com');
+  await page.getByLabel(t("Nom de l'outil",'Tool name')).fill('Sample');
+  await page.getByLabel('Email',{exact:true}).fill('ada@example.com');
+  await page.getByRole('button',{name:t('Continuer vers le badge →','Continue to the badge →')}).click();
+  await page.getByRole('button',{name:t('Vérifier le badge et continuer →','Check the badge and continue →')}).click();
+  await page.locator('select').first().selectOption('founder');
+  await page.getByLabel(t('Votre nom','Your name')).fill('Ada');
+  await page.locator('textarea').first().fill('A useful tool');
+  await page.getByRole('button',{name:t('Envoyer pour revue →','Submit for review →')}).click();
+  const pay = page.getByRole('link',{name:t('Accélérer l’examen de ma fiche · 9 $','Speed up my review · $9')});
+  await expect(pay).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await pay.click();
+  await page.getByRole('link',{name:'Pay'}).click();
+  expect(checkout!.pathname).toBe(`/payment/${FAST_TRACK}`);
+  expect(checkout!.searchParams.get('metadata[tooltrim_submission_id]')).toBe(free.submissionId);
+  // The server matches the payment by the request's id; the address is only there to read.
+  expect(checkout!.searchParams.get('metadata[tooltrim_tool_url]')).toBe('https://example.com');
+  await expect(page.getByRole('alert')).toContainText(t('Ne payez pas une seconde fois','Do not pay again'));
+  await page.getByRole('button',{name:t('Réessayer la vérification','Retry verification')}).click();
+  await expect(page.getByRole('heading',{name:t('Votre demande passe devant.','Your request moves to the front.')})).toBeVisible();
+  await expect(page.getByText(t('13 janvier 2027','13 January 2027'))).toBeVisible();
+  await expect(page).toHaveURL(new RegExp(`/${lang}/submit\\?`));
+  expect(verified.length).toBeGreaterThan(1);
+  for (const body of verified) expect(body).toEqual({kind:'fast_track',checkoutId:'ch_simulated1'});
+  // The dofollow review, offered once the fast track is paid: the form opens on it, tool filled in.
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.getByRole('button',{name:t('Choisir la fiche · 14,50 $','Get the review · $14.50')}).click();
+  await expect(page.getByLabel(t("Nom de l'outil",'Tool name'))).toHaveValue('Sample');
+  await expect(page.getByLabel(t('Site officiel','Official website'))).toHaveValue('https://example.com');
+  await expect(page).toHaveURL(new RegExp(`/${lang}/submit$`));
+  // Half price for this person only: the code travels to Creem, and goes away with another offer.
+  await page.getByLabel('Email',{exact:true}).fill('ada@example.com');
+  await page.getByRole('button',{name:t('Continuer vers le paiement →','Continue to payment →')}).click();
+  const half = page.getByRole('link',{name:t('Payer 14,50 $ et lancer ma fiche','Pay $14.50 and start my review')});
+  expect(new URL((await half.getAttribute('href'))!).searchParams.get('discount_code')).toBe('T6OVH6I6B5');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.reload();
+  await page.getByRole('button',{name:t('Publier sans badge · 29 $','Publish, no badge · $29')}).click();
+  await expect(page.locator('.sp-selected-plan')).toContainText(t('29 $','$29'));
+ });
+}
+
+for (const width of [1280, 390]) {
+  test(`back to the offers brings them into view and keeps what was typed (${width}px)`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto("/fr/submit");
+    const title = page.locator("#submit-plans-title");
+    for (const offer of ["Soumettre gratuitement", "Publier sans badge"]) {
+      await page.locator("[data-offers]").getByRole("button", { name: offer }).click();
+      const name = page.getByLabel("Nom de l'outil");
+      if (offer === "Soumettre gratuitement") await name.fill("Sample");
+      await expect(name).toHaveValue("Sample");
+      await page.getByRole("button", { name: "← Revoir les offres" }).click();
+      await expect(name).toHaveCount(0);
+      await expect(title).toBeFocused();
+      await expect.poll(async () => { const y = (await title.boundingBox())!.y; return y >= 0 && y < 400; }).toBe(true);
+    }
+  });
 }

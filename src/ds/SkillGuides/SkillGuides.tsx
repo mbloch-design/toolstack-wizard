@@ -11,6 +11,7 @@ import Prompt from "../Prompt/Prompt";
 import Chapter, { Chapters } from "../Chapter/Chapter";
 import { agentsCompare } from "@/lib/agentsFaq";
 import { AI_TOOLS_CHANGES, AI_TOOLS_FAQ, AI_TOOLS_GROUPS, AI_TOOLS_NAMES, AI_TOOLS_SOURCES, AI_TOOLS_STEPS } from "@/data/agents/aiToolsGuide";
+import { CONNECT_ASKS, CONNECT_FAQ, CONNECT_GETS, CONNECT_HOWTO, CONNECT_LINE, CONNECT_SOURCES } from "@/data/agents/connectGuide";
 import { MCP_TRY_CHIPS, TRY_CHIPS, matchesServer, matchesSkill, recommendedRank } from "@/lib/skillSearch";
 import SituationArt, { type SceneId } from "../Situation/SituationArt";
 // The same wide chapters and grey cards as the sheets: their stylesheet, not a copy of it.
@@ -25,8 +26,7 @@ import styles from "../AgentSheet/AgentSheet.module.css";
 export type GuideLink = (to: string, className: string, content: ReactNode, attrs?: Record<string, string>) => ReactNode;
 export type GuideNeed = { id: string; status: "ready" | "soon"; title: Pair; lead: Pair; intro?: Pair; skills: string[] };
 export type GuideVendor = { id: string; publisher: string; title: Pair; tagline: Pair; intro: Pair; groups: { id: string; code: boolean; title: Pair; lead: Pair; skills: string[] }[] };
-export type GuideKit = { id: string; status: "ready" | "soon"; title: Pair; lead: Pair; intro: Pair; first: string; next: string[]; mcp?: string[] };
-export type HowTo = { source: string; steps: Pair[]; commands?: string[] };
+export type HowTo = { source: string; steps: Pair[]; commands?: string[]; /** An address to paste, for an assistant with no command. */ address?: string };
 export type HowToTable = Partial<Record<ClientId, HowTo>>;
 
 const raise = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
@@ -64,6 +64,7 @@ function HowToAdd({ howto, lang }: { howto: HowToTable; lang: Lang }) {
           </li>
         ))}
       </ol>
+      {how.address && <CopyBlock value={how.address} type="url" lang={lang} label={t("Copier l'adresse", "Copy the address")} />}
       {(how.commands ?? []).map((command) => <CopyBlock key={command} value={command} type="command" lang={lang} label={t("Copier la commande", "Copy the command")} />)}
       <p className={styles.meta}><a className={linkClass()} href={how.source} target="_blank" rel="noopener noreferrer">{t(`La page de ${CLIENTS[current].name.fr}`, `${CLIENTS[current].name.en}'s page`)}<ArrowUpRight aria-hidden="true" /></a></p>
     </div>
@@ -165,6 +166,44 @@ export function AiToolsGuideView({ lang, link, reportHref }: { lang: Lang; link:
   );
 }
 
+/** « ToolTrim dans ton assistant » (/agents/connect, 26/12/2026): plug our own MCP server in, what to ask, what comes back, the questions. */
+export function ConnectView({ lang, reportHref }: { lang: Lang; reportHref: string }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const LOOK = { verdict: { icon: <ClipboardCheck />, palette: "sky" }, situations: { icon: <Briefcase />, palette: "mint" }, pitfalls: { icon: <ShieldCheck />, palette: "butter" } } as const;
+  return (
+    <div className={styles.sheet} data-agent-sheet="connect">
+      <Chapters>
+        <Chapter chapter="head" as="header" width="wide">
+          <div className={styles.hubHero} data-slab="">
+            <span className={styles.hubHeroLight} aria-hidden="true" />
+            <h1 className={styles.hubTitleBig}>{t("ToolTrim dans ton assistant", "ToolTrim in your assistant")}</h1>
+            <p className={styles.hubSub}>{t("Demande à Claude ou ChatGPT quel outil choisir. Il répond avec nos avis, nos prix datés et nos pièges sourcés.", "Ask Claude or ChatGPT which tool to pick. It answers with our verdicts, our dated prices and our sourced pitfalls.")}</p>
+          </div>
+        </Chapter>
+        <Chapter id="line" chapter="line" width="wide" title={t("Une ligne à coller", "One line to paste")} lead={t("Claude Code et Codex l'ajoutent avec ton accord. Claude et ChatGPT te guident pas à pas.", "Claude Code and Codex add it once you agree. Claude and ChatGPT guide you step by step.")}>
+          <Prompt text={lang === "en" ? CONNECT_LINE.en : CONNECT_LINE.fr} lang={lang} size="lead" />
+          <p className={styles.meta}><a className={linkClass()} href={`/${lang}/agents/connect.md`}>{t("Lire ce que ton assistant va lire", "Read what your assistant will read")}</a></p>
+        </Chapter>
+        <Chapter id="add" chapter="add" width="wide" title={t("Où utilises-tu l'IA ?", "Where do you use AI?")} lead={t("Tu préfères le faire toi-même ? Une adresse à coller, une seule fois.", "Rather do it yourself? One address to paste, just once.")}>
+          <HowToAdd howto={CONNECT_HOWTO} lang={lang} />
+        </Chapter>
+        <Chapter id="ask" chapter="ask" width="wide" title={t("Que lui demander ?", "What to ask it?")} lead={t("Copie une demande, puis remplace l'outil par le tien.", "Copy a request, then swap in your own tool.")}>
+          <ul className={styles.hubCards}>{CONNECT_ASKS.map((ask) => <li key={ask.en}><Prompt text={lang === "en" ? ask.en : ask.fr} lang={lang} /></li>)}</ul>
+        </Chapter>
+        <Chapter id="gets" chapter="gets" width="wide" title={t("Ce que tu reçois", "What you get back")}>
+          <ul className={styles.steps}>{CONNECT_GETS.map((item) => <GuideCard key={item.id} icon={LOOK[item.id].icon} palette={LOOK[item.id].palette} title={say(lang, item.title)}>{say(lang, item.text)}</GuideCard>)}</ul>
+        </Chapter>
+        <Chapter id="faq" chapter="faq" width="wide" title={t("Avant de le brancher", "Before you plug it in")}>
+          {CONNECT_FAQ.map((item) => <Fold key={item.q.fr} label={say(lang, item.q)}><p className={styles.reading}>{say(lang, item.a)}</p></Fold>)}
+        </Chapter>
+        <Chapter chapter="annex" tone="notes" width="wide">
+          <Sources lang={lang} reportHref={reportHref} groups={[{ title: t("Sources des éditeurs, vérifiées le 26 décembre 2026", "Vendors' sources, checked on 26 December 2026"), links: CONNECT_SOURCES.map((source) => ({ label: say(lang, source.label), url: source.url })) }]} />
+        </Chapter>
+      </Chapters>
+    </div>
+  );
+}
+
 export function SkillNeedView({ lang, need, skills, link, reportHref }: { lang: Lang; need: GuideNeed; skills: SkillSheet[]; link: GuideLink; reportHref: string }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const sources = [...new Map(skills.flatMap((skill) => [...skill.sources, ...(skill.advice?.sources ?? [])]).map((x) => [x.url, x])).values()];
@@ -239,57 +278,6 @@ export function SkillVendorView({ lang, vendor, skills, link }: { lang: Lang; ve
     </div>
   );
 }
-
-export function SkillKitView({ lang, kit, first, next, link, reportHref, mcpBlock }: { lang: Lang; kit: GuideKit; first: SkillSheet; next: SkillSheet[]; link: GuideLink; reportHref: string; /** The trade's MCP servers, in a block of their own (the page gives the catalogue's cards). */ mcpBlock?: ReactNode }) {
-  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const all = [first, ...next];
-  const sources = [...new Map(all.flatMap((skill) => [...skill.sources, ...(skill.advice?.sources ?? [])]).map((x) => [x.url, x])).values()];
-  const advice = first.advice!;
-  return (
-    <div className={styles.sheet} data-agent-sheet="skills-kit">
-      <Chapters>
-        <Chapter chapter="head" as="header">
-          <h1 className={styles.title}>{say(lang, kit.title)}</h1>
-          <p className={styles.lead}>{say(lang, kit.lead)}</p>
-          <p className={styles.reading}>{say(lang, kit.intro)}</p>
-        </Chapter>
-        <Chapter chapter="first" width="wide" title={t(`Le premier skill à installer : ${skillTitle(first, lang)}`, `The first skill to install: ${skillTitle(first, lang)}`)}>
-          <div className={styles.view}>
-            <SkillBrief advice={advice} lang={lang} />
-            <SkillCues skill={first} lang={lang} />
-            <section className={styles.adviceGroup} aria-label={t("Comment l'avoir", "How to get it")}>
-              <h3 className={styles.adviceHead}>{t("Comment l'avoir", "How to get it")}</h3>
-              <SkillPlug skill={first} advice={advice} lang={lang} />
-            </section>
-            <section className={styles.adviceGroup}>
-              <h3 className={styles.adviceHead}>{t("L'avis d'un free", "A freelancer's view")}</h3>
-              <p className={styles.reading}>{raise(say(lang, advice.verdict))}</p>
-              <p className={styles.reading}>{link(`/skills/${first.slug}`, linkClass(), <>{t("La fiche complète", "The full sheet")}<LinkArrow shown /></>)}</p>
-            </section>
-          </div>
-        </Chapter>
-        {next.length > 0 && (
-          <Chapter chapter="next" width="wide" title={t("Pour la suite", "For later")} lead={t("Quand le premier fait partie de tes habitudes, pas avant.", "Once the first is part of your routine, not before.")}>
-            <ul className={styles.adviceCards}>
-              {next.map((skill) => (
-                <GuideCard key={skill.slug} icon={<FileText />} palette="sky" title={skillTitle(skill, lang)}
-                  action={link(`/skills/${skill.slug}`, linkClass(), <>{t("Voir le skill", "See the skill")}<LinkArrow shown /></>)}>
-                  {raise(say(lang, skill.advice?.tagline ?? skill.summary))}
-                  <span className={styles.meta}> {skillCues(skill, lang).filter((cue) => cue.id !== "risk").map((cue) => cue.value).join(" · ")}</span>
-                </GuideCard>
-              ))}
-            </ul>
-          </Chapter>
-        )}
-        {mcpBlock && <Chapter chapter="mcp" width="wide" title={t("Serveurs MCP utiles", "Useful MCP servers")}>{mcpBlock}</Chapter>}
-        <Chapter chapter="annex" tone="notes" width="wide">
-          <Sources lang={lang} reportHref={reportHref} groups={[{ title: t("Pages des éditeurs", "Vendors' pages"), links: pageTitles(sources, lang) }]} />
-        </Chapter>
-      </Chapters>
-    </div>
-  );
-}
-
 
 export type HubCategory = { id: string; title: Pair; lead: Pair; count: number; /** Some of its skills sit behind the developers filter: the link opens the list with it on. */ dev?: boolean };
 
@@ -599,6 +587,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
   const radio = (key: string, value: string, label: string, current: string) => (
     <button key={value} type="button" className={styles.filterOption} aria-pressed={current === value} onClick={() => setParam(key, value)}>{label}</button>
   );
+  const forDevelopers = skills.filter((skill) => skill.listed === false);
   const visibleCategories = categories.filter((c) => skills.some((skill) => (withDev || skill.listed !== false) && (c.skills.includes(skill.slug) || (skill.category !== null && c.legacy.includes(skill.category)))));
   return (
     <div className={styles.sheet} data-agent-sheet="skills-list">
@@ -660,6 +649,18 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
                   </li>
                 ))}
               </ul>
+              )}
+              {/* 26/12/2026: the developers' skills stay out of the list, but named and linked here, folded: 29 of their sheets
+                  had no link at all from the site. By tool; gone as soon as a filter is on. */}
+              {active === 0 && forDevelopers.length > 0 && (
+                <Fold label={t(`Skills pour développeurs (${forDevelopers.length})`, `Skills for developers (${forDevelopers.length})`)}>
+                  {[...new Set(forDevelopers.map((skill) => skill.publisher))].map((publisher) => (
+                    <div key={publisher}>
+                      <h3 className={styles.strong}>{publisher}</h3>
+                      <ul>{forDevelopers.filter((skill) => skill.publisher === publisher).map((skill) => <li key={skill.slug}>{link(`/skills/${skill.slug}`, linkClass(), skill.display_name ? say(lang, skill.display_name) : skill.name)}</li>)}</ul>
+                    </div>
+                  ))}
+                </Fold>
               )}
             </div>
           </div>

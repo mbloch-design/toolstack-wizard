@@ -29,7 +29,7 @@ export default function BestOfCard({ guideId, lang }: { guideId: string; lang: L
       </span>
       <span className="gi-rank-copy">
         <span className="gi-rank-title">{guide.h1[lang]}</span>
-        <span className="gi-rank-meta">{t(`${cover.count} outils classés`, `${cover.count} tools ranked`)}</span>
+        <span className="gi-rank-meta">{(guide as { compare?: boolean }).compare ? t(`${cover.count} outils comparés`, `${cover.count} tools compared`) : t(`${cover.count} outils classés`, `${cover.count} tools ranked`)}</span>
       </span>
     </Link>
   );

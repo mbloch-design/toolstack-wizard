@@ -19,14 +19,14 @@
     { "id": "s2", "url": "https://brault.app/blog/file-transfer-and-sharing/wetransfer-pricing", "tier": 2, "accessedOn": "2026-09-25", "title": "WeTransfer pricing 2026: plans, real cost, alternatives (verified 2026-09-17)" },
     { "id": "s3", "url": "https://www.medianama.com/2025/07/223-wetransfer-terms-of-service-backlash-ai-training/", "tier": 2, "accessedOn": "2026-09-25", "title": "WeTransfer Clarifies Terms Of Service Amid AI Training Backlash" },
     { "id": "s4", "url": "https://wetransfer.com/explore/legal/terms", "tier": 1, "accessedOn": "2026-09-25", "title": "WeTransfer Terms of Service (official, JS-blocked at fetch time; last publicly noted update August 2026)" },
-    { "id": "s5", "url": "https://wetransfer.com/pricing", "tier": 1, "accessedOn": "2026-10-02", "title": "WeTransfer Plans et tarifs (live browser render, monthly and annual views): Free 0, Starter 8/7, Ultimate 23/19, Teams 19/16.58 per seat (min 2), all EUR via page geolocation" },
+    { "id": "s5", "url": "https://wetransfer.com/pricing", "tier": 1, "accessedOn": "2026-12-26", "title": "WeTransfer Plans et tarifs (live browser render, monthly and annual views): Free 0, Starter 8/7, Ultimate 37/30.42, Teams 19/16.58 per seat (min 2), all EUR via page geolocation" },
     { "id": "s6", "url": "https://wetransfer.com/pricing", "tier": 1, "accessedOn": "2026-10-02", "checkedOn": "2026-10-02", "title": "WeTransfer pricing re-checked for a USD grid (live browser): only a language selector exists (no country/currency option); switching the UI language to English and trying /en-us/pricing did not change the currency, page kept serving EUR by geolocation." }
   ],
   "pricing": {
     "model": "freemium",
     "currency": "EUR",
     "pricingUrl": "https://wetransfer.com/pricing",
-    "verifiedOn": "2026-10-02",
+    "verifiedOn": "2026-12-26",
     "region": "EU (page geolocation, no country/currency selector found; only a language switcher)",
     "taxIncluded": false,
     "freePlan": {
@@ -66,7 +66,7 @@
         "name": "Ultimate",
         "unit": "account",
         "minSeats": null,
-        "price": { "monthly": 23, "annualPerMonth": 19, "oneTime": null },
+        "price": { "monthly": 37, "annualPerMonth": 30.42, "oneTime": null },
         "onQuote": false,
         "keyLimits": [
           { "en": "Unlimited transfers, up to 1 TB per transfer", "fr": "Envois illimités, jusqu'à 1 To par envoi" },
@@ -103,7 +103,7 @@
     "comparePlanKey": "starter",
     "addOns": [],
     "cautions": [
-      { "en": "Starter's monthly price rose from 6.99 to 8 (EUR/USD, same numeric value) since mid-2026, confirmed directly on the live official pricing page on 2026-10-02.", "fr": "Le prix mensuel de Starter est passé de 6,99 à 8 (euros/dollars, même montant numérique) depuis mi-2026, confirmé directement sur la page tarifs officielle en direct le 2026-10-02.", "sourceIds": ["s2", "s5"] },
+      { "en": "Starter costs €8/month billed monthly, or €7/month billed annually (checked on 26 December 2026).", "fr": "Starter coûte 8 €/mois sans engagement, ou 7 €/mois en paiement annuel (vérifié le 26/12/2026).", "sourceIds": ["s2", "s5"] },
       { "en": "Even paid Starter keeps the 10-transfers-per-month cap and ads, which surprises users expecting an ad-free experience once they pay.", "fr": "Même en payant Starter, le plafond de 10 envois par mois et les publicités restent, ce qui surprend les utilisateurs qui pensaient payer pour s'en débarrasser.", "sourceIds": ["s2"] }
     ]
   },
@@ -164,8 +164,8 @@
       "fr": "Envoi de fichiers volumineux par lien, sans compte. Offre gratuite plafonnée depuis 2024."
     },
     "longDescription": {
-      "en": "WeTransfer solves one narrow problem well: getting a large file from you to someone else without either of you needing an account. The free tier still works for occasional use, but it has shrunk since 2024 to 3 GB per transfer and 10 transfers a month, with links that expire in 3 days.\n\nPaying doesn't remove the friction as much as you'd expect: Starter, at 8 EUR/month as of late 2026, lifts the size cap to 300 GB but keeps the 10-transfer limit and the ads. Only Ultimate (23 EUR/month) removes ads and gives real flexibility on expiry, at which point it competes directly with general cloud storage that does more for a similar price.\n\nIn 2025, WeTransfer briefly rewrote its terms to claim a broad license over uploaded content, including for machine-learning uses, then walked it back within two weeks after public backlash and clarified it does not train AI on user files.",
-      "fr": "WeTransfer règle bien un problème précis : faire passer un gros fichier de toi à quelqu'un d'autre sans que ni l'un ni l'autre n'ait besoin d'un compte. L'offre gratuite reste utilisable pour un usage occasionnel, mais elle a rétréci depuis 2024 à 3 Go par envoi et 10 envois par mois, avec des liens qui expirent en 3 jours.\n\nPayer ne retire pas autant de friction qu'on pourrait l'espérer : Starter, à 8 euros/mois fin 2026, fait passer la limite de taille à 300 Go mais garde le plafond de 10 envois et les publicités. Seule l'offre Ultimate (23 euros/mois) retire les pubs et assouplit vraiment l'expiration, à un tarif qui rivalise directement avec du stockage cloud généraliste offrant plus pour un prix comparable.\n\nEn 2025, WeTransfer a brièvement réécrit ses conditions pour revendiquer une licence large sur les contenus envoyés, y compris pour des usages de machine learning, avant de faire marche arrière sous deux semaines suite à la controverse publique et de clarifier qu'il n'entraîne pas d'IA sur les fichiers des utilisateurs."
+      "en": "WeTransfer solves one narrow problem well: getting a large file from you to someone else without either of you needing an account. The free tier still works for occasional use, but it has shrunk since 2024 to 3 GB per transfer and 10 transfers a month, with links that expire in 3 days.\n\nPaying doesn't remove the friction as much as you'd expect: Starter, at 8 EUR/month as of late 2026, lifts the size cap to 300 GB but keeps the 10-transfer limit and the ads. Only Ultimate (37 EUR/month, or 30.42 billed annually) removes ads and gives real flexibility on expiry. At that price, general cloud storage often does more.\n\nIn 2025, WeTransfer briefly rewrote its terms to claim a broad license over uploaded content, including for machine-learning uses, then walked it back within two weeks after public backlash and clarified it does not train AI on user files.",
+      "fr": "WeTransfer règle bien un problème précis : faire passer un gros fichier de toi à quelqu'un d'autre sans que ni l'un ni l'autre n'ait besoin d'un compte. L'offre gratuite reste utilisable pour un usage occasionnel, mais elle a rétréci depuis 2024 à 3 Go par envoi et 10 envois par mois, avec des liens qui expirent en 3 jours.\n\nPayer ne retire pas autant de friction qu'on pourrait l'espérer : Starter, à 8 euros/mois fin 2026, fait passer la limite de taille à 300 Go mais garde le plafond de 10 envois et les publicités. Seule l'offre Ultimate (37 euros/mois, ou 30,42 en annuel) retire les pubs et assouplit vraiment l'expiration. À ce prix, un stockage cloud classique offre souvent plus.\n\nEn 2025, WeTransfer a brièvement réécrit ses conditions pour revendiquer une licence large sur les contenus envoyés, y compris pour des usages de machine learning, avant de faire marche arrière sous deux semaines suite à la controverse publique et de clarifier qu'il n'entraîne pas d'IA sur les fichiers des utilisateurs."
     },
     "pros": [
       { "en": "No account required to send or receive on the free tier.", "fr": "Aucun compte requis pour envoyer ou recevoir sur l'offre gratuite." },
@@ -188,5 +188,5 @@
     "No dedicated docs/help-center URL was verified for this dossier; integrations list is empty because none could be confirmed from an official source within the fetch budget."
   ],
   "conflicts": [],
-  "priceCheckedOn": "2026-10-02"
+  "priceCheckedOn": "2026-12-26"
 }

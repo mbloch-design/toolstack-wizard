@@ -1,0 +1,102 @@
+{
+  "slug": "n8n",
+  "author": "ToolTrim — Mike",
+  "verified_on": "2026-12-26",
+  "sources": [
+    {
+      "label": "n8n — se connecter au serveur MCP",
+      "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server"
+    },
+    {
+      "label": "n8n — liste des outils",
+      "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference"
+    },
+    {
+      "label": "n8n — exemples par assistant",
+      "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-client-examples"
+    },
+    {
+      "label": "n8n — page tarifs",
+      "url": "https://n8n.io/pricing/"
+    }
+  ],
+  "facts": {
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "n8n — se connecter au serveur MCP",
+          "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server"
+        },
+        {
+          "label": "n8n — liste des outils",
+          "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference"
+        },
+        {
+          "label": "n8n — exemples par assistant",
+          "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-client-examples"
+        },
+        {
+          "label": "n8n — page tarifs",
+          "url": "https://n8n.io/pricing/"
+        }
+      ],
+      "servers": [
+        {
+          "name": "n8n MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "plan_note": "n8n en ligne et n8n sur ton serveur, d'après la documentation (lue le 26 décembre 2026).",
+          "plan_note_en": "n8n online and self-hosted n8n, per the documentation (read on 26 December 2026).",
+          "docs_url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire workflows ouverts, exécutions, tables et noms des accès",
+          "en": "Read opened workflows, executions, tables and credential names"
+        },
+        {
+          "kind": "write",
+          "fr": "Construire, modifier, publier et archiver des workflows",
+          "en": "Build, edit, publish and archive workflows"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer pour de bon une colonne de table, avec ses données",
+          "en": "Permanently delete a table column, with its data"
+        },
+        {
+          "kind": "send",
+          "fr": "Lancer un workflow, avec tout ce qu'il envoie",
+          "en": "Run a workflow, with everything it sends"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls",
+        "scoped_keys"
+      ]
+    }
+  }
+}

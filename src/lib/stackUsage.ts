@@ -113,7 +113,7 @@ export function stackRelations(source: ToolSummary | Tool, selected: ToolSummary
       .filter((key) => sourceUses.has(key) && usageLabels[key] && !broadRelationUses.has(key))
       .map((key) => label(usageLabels[key], lang));
     if (!explicit && !shared && commonUses.length === 0) return [];
-    const relationLabel = explicit ? (lang === "en" ? "Known alternative in your stack" : "Alternative connue dans votre stack")
+    const relationLabel = explicit ? (lang === "en" ? "Known alternative in your stack" : "Alternative connue dans ta stack")
       : commonUses.length > 0 ? (lang === "en" ? "Shared catalogue uses" : "Usages communs au catalogue")
       : (lang === "en" ? `Also in ${place.label}` : `Également dans ${place.label}`);
     return [{ tool, label: relationLabel, commonUses: Array.from(new Set(commonUses)), explicit }];

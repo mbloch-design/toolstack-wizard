@@ -1,7 +1,7 @@
 {
   "after-effects-plugins": {
-    "count": 11,
-    "checkedOn": "2026-10-02",
+    "count": 10,
+    "checkedOn": "2026-12-29",
     "tools": [
       {
         "slug": "motion-bro",
@@ -11,7 +11,7 @@
       {
         "slug": "ae-animation-composer",
         "name": "Animation Composer 3",
-        "websiteUrl": "https://misterhorse.com/animation-composer"
+        "websiteUrl": "https://misterhorse.com/animation-composer-for-after-effects"
       },
       {
         "slug": "ae-gifgun",
@@ -80,7 +80,7 @@
   },
   "3d-render-engines": {
     "count": 5,
-    "checkedOn": "2026-10-02",
+    "checkedOn": "2026-12-29",
     "tools": [
       {
         "slug": "octane-render",
@@ -211,7 +211,7 @@
   },
   "digital-sculpting-software": {
     "count": 6,
-    "checkedOn": "2026-10-02",
+    "checkedOn": "2026-12-29",
     "tools": [
       {
         "slug": "zbrush",
@@ -233,6 +233,77 @@
         "slug": "plasticity",
         "name": "Plasticity",
         "websiteUrl": "https://www.plasticity.xyz"
+      }
+    ]
+  },
+  "invoicing-ai-assistant": {
+    "count": 8,
+    "checkedOn": "2026-12-26",
+    "tools": [
+      {
+        "slug": "stripe",
+        "name": "Stripe",
+        "websiteUrl": "https://stripe.com"
+      },
+      {
+        "slug": "paypal",
+        "name": "PayPal",
+        "websiteUrl": "https://paypal.com"
+      },
+      {
+        "slug": "pennylane",
+        "name": "Pennylane",
+        "websiteUrl": "https://pennylane.com"
+      },
+      {
+        "slug": "qonto",
+        "name": "Qonto",
+        "websiteUrl": "https://qonto.com/fr"
+      }
+    ]
+  },
+  "automation-ai-assistant": {
+    "count": 3,
+    "checkedOn": "2026-12-26",
+    "tools": [
+      {
+        "slug": "zapier",
+        "name": "Zapier",
+        "websiteUrl": "https://zapier.com"
+      },
+      {
+        "slug": "make",
+        "name": "Make",
+        "websiteUrl": "https://make.com"
+      },
+      {
+        "slug": "n8n",
+        "name": "n8n",
+        "logo": "https://raw.githubusercontent.com/n8n-io/n8n/a2c19e46974990c39007ffe64ab2ae908fe2f1b9/assets/n8n-logo.png",
+        "websiteUrl": "https://n8n.io"
+      }
+    ]
+  },
+  "emailing-ai-assistant": {
+    "count": 3,
+    "checkedOn": "2026-10-19",
+    "tools": [
+      {
+        "slug": "mailchimp",
+        "name": "Mailchimp",
+        "websiteUrl": "https://mailchimp.com"
+      },
+      {
+        "slug": "brevo",
+        "name": "Brevo",
+        "logo": "/tool-media/logos/brevo.svg",
+        "websiteUrl": "https://www.brevo.com"
+      },
+      {
+        "slug": "mailerlite",
+        "name": "MailerLite",
+        "logo": "https://logo.clearbit.com/mailerlite.com",
+        "websiteUrl": "https://mailerlite.com"
       }
     ]
   }

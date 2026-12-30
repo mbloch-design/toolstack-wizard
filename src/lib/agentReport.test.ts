@@ -4,7 +4,7 @@ import { GRAVITY, SERVERS, STATUS_ORDER, featuredServers, hasVerdict, stackHeadl
 /** The sentence with plain spaces: the non-breaking ones are typography, checked apart. */
 const reportVerdict = (...args: Parameters<typeof verdictNbsp>) => verdictNbsp(...args).replace(/\u00a0/g, " ");
 
-const STACK = ["notion", "stripe", "hotjar", "slack", "canva", "google-analytics", "milanote", "trello", "figma"];
+const STACK = ["notion", "stripe", "hotjar", "slack", "canva", "google-analytics", "milanote", "basecamp", "figma"];
 const ASSISTANTS: HubAssistant[] = ["claude", "chatgpt", "gemini", "copilot", "other"];
 
 describe("the hub's report (step 4)", () => {
@@ -12,7 +12,7 @@ describe("the hub's report (step 4)", () => {
     expect(reportVerdict(reportRows(STACK, "claude"), "claude", "fr")).toBe("4 de tes 9 outils se branchent à Claude, dont 3 en un clic ; nous n'avons pas encore regardé 1 autre outil. 1 peut engager un paiement.");
     expect(reportVerdict(reportRows(STACK, "claude"), "claude", "en")).toBe("4 of your 9 tools plug into Claude, 3 of them in one click; we have not looked at 1 other tool yet. 1 can make a payment.");
     // With the tools' names, the one not looked at yet is named (one or two of them).
-    expect(reportVerdict(reportRows(STACK, "claude"), "claude", "fr", (slug) => (slug === "trello" ? "Trello" : slug))).toContain("nous n'avons pas encore regardé Trello.");
+    expect(reportVerdict(reportRows(STACK, "claude"), "claude", "fr", (slug) => (slug === "basecamp" ? "Basecamp" : slug))).toContain("nous n'avons pas encore regardé Basecamp.");
   });
 
   it("agrees with its rows, for every assistant: the counts in the sentence are the rows' counts", () => {
@@ -30,7 +30,7 @@ describe("the hub's report (step 4)", () => {
   });
 
   it("classes no tool without data: unknown is « not checked », checked without server is « none »", () => {
-    expect(toolStatus("trello", "claude").status).toBe("unchecked");
+    expect(toolStatus("basecamp", "claude").status).toBe("unchecked");
     expect(toolStatus("hotjar", "claude").status).toBe("none");
     expect(toolStatus("hotjar", "claude").card).toBeUndefined();
   });
@@ -52,22 +52,22 @@ describe("the hub's report (step 4)", () => {
   });
 
   // Plain words (step 8d): never « vérifié » as a state; the tools not looked at yet are named, or counted past two.
-  const NAMES: Record<string, string> = { notion: "Notion", trello: "Trello", asana: "Asana", "google-sheets": "Google Sheets", hotjar: "Hotjar" };
+  const NAMES: Record<string, string> = { notion: "Notion", basecamp: "Basecamp", procreate: "Procreate", "google-sheets": "Google Sheets", hotjar: "Hotjar" };
   const nameOf = (slug: string) => NAMES[slug] ?? slug;
   it("names the tools it has not looked at yet", () => {
-    expect(reportVerdict(reportRows(["notion", "trello", "asana"], "claude"), "claude", "fr", nameOf)).toBe("1 de tes 3 outils se branche à Claude, en un clic ; nous n'avons pas encore regardé Trello et Asana. 1 peut supprimer des données.");
-    expect(reportVerdict(reportRows(["google-sheets", "asana"], "claude"), "claude", "fr", nameOf)).toBe("Nous n'avons pas encore vérifié si Google Sheets et Asana se branchent à Claude.");
-    expect(reportVerdict(reportRows(["google-sheets", "asana", "trello"], "claude"), "claude", "fr", nameOf)).toBe("Nous n'avons pas encore vérifié si tes 3 outils se branchent à Claude.");
-    expect(hasVerdict(reportRows(["google-sheets", "asana"], "claude"))).toBe(false);
-    expect(hasVerdict(reportRows(["notion", "asana"], "claude"))).toBe(true);
+    expect(reportVerdict(reportRows(["notion", "basecamp", "procreate"], "claude"), "claude", "fr", nameOf)).toBe("1 de tes 3 outils se branche à Claude, en un clic ; nous n'avons pas encore regardé Basecamp et Procreate. 1 peut supprimer des données.");
+    expect(reportVerdict(reportRows(["google-sheets", "procreate"], "claude"), "claude", "fr", nameOf)).toBe("Nous n'avons pas encore vérifié si Google Sheets et Procreate se branchent à Claude.");
+    expect(reportVerdict(reportRows(["google-sheets", "procreate", "basecamp"], "claude"), "claude", "fr", nameOf)).toBe("Nous n'avons pas encore vérifié si tes 3 outils se branchent à Claude.");
+    expect(hasVerdict(reportRows(["google-sheets", "procreate"], "claude"))).toBe(false);
+    expect(hasVerdict(reportRows(["notion", "procreate"], "claude"))).toBe(true);
   });
 
   it("says when nothing plugs in", () => {
-    expect(reportVerdict(reportRows(["hotjar", "trello"], "claude"), "claude", "fr", nameOf)).toBe("Aucun de tes 2 outils ne se branche encore à Claude ; nous n'avons pas encore regardé Trello.");
+    expect(reportVerdict(reportRows(["hotjar", "basecamp"], "claude"), "claude", "fr", nameOf)).toBe("Aucun de tes 2 outils ne se branche encore à Claude ; nous n'avons pas encore regardé Basecamp.");
   });
 
   it("gives the hub's line without the details", () => {
-    expect(stackHeadline(reportRows(["notion", "asana"], "claude"), "claude", "fr", nameOf).replace(/\u00a0/g, " ")).toBe("1 de tes 2 outils se branche à Claude ; nous n'avons pas encore regardé Asana");
+    expect(stackHeadline(reportRows(["notion", "procreate"], "claude"), "claude", "fr", nameOf).replace(/\u00a0/g, " ")).toBe("1 de tes 2 outils se branche à Claude ; nous n'avons pas encore regardé Procreate");
   });
 });
 
@@ -98,7 +98,7 @@ describe("the comparison line « Avec ton assistant » (step 7)", () => {
 
   it("gives no line when either tool has no data", async () => {
     const { compareAssistant } = await import("./agentReport");
-    expect(compareAssistant({ slug: "notion", name: "Notion" }, { slug: "trello", name: "Trello" }, "claude", "fr")).toBeNull();
+    expect(compareAssistant({ slug: "notion", name: "Notion" }, { slug: "basecamp", name: "Basecamp" }, "claude", "fr")).toBeNull();
   });
 });
 

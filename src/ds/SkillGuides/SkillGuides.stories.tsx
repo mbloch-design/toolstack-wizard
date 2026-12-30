@@ -1,11 +1,10 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { expect, within } from "storybook/test";
+import { expect, userEvent, within } from "storybook/test";
 import { SafetyBadge } from "../AgentSheet/AgentSheet";
 import { agentsCompare } from "@/lib/agentsFaq";
-import { McpListView, type McpListRow, AgentCards, AgentsCompare, AgentsTrust, SkillMark, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, AiToolsGuideView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
+import { McpListView, type McpListRow, AgentCards, AgentsCompare, AgentsTrust, SkillMark, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, AiToolsGuideView, ConnectView, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
-import kitsData from "@/data/agents/kits.json";
 import skillsIndex from "@/data/agents/skills_index.json";
 import cardLines from "@/data/agents/card_lines.json";
 import Logo from "../Logo/Logo";
@@ -28,7 +27,6 @@ type Story = StoryObj<typeof AiToolsGuideView>;
 const SKILLS = catalog.skills as unknown as SkillSheet[];
 const NEEDS = guides.needs as unknown as GuideNeed[];
 const VENDORS = guides.vendors as unknown as GuideVendor[];
-const KITS = kitsData.kits as unknown as GuideKit[];
 const HOWTO = guides.howto as unknown as HowToTable;
 const link: GuideLink = (to, className, content, attrs) => <a href={`/fr${to}`} className={className} {...attrs}>{content}</a>;
 const chapters = (root: HTMLElement) => [...root.querySelectorAll<HTMLElement>("[data-chapter]")].map((el) => el.dataset.chapter);
@@ -159,6 +157,20 @@ export const Entry: Story = {
   },
 };
 
+/** « ToolTrim dans ton assistant »: the one line to paste, the address per assistant, four requests to copy, what comes back, the questions. */
+export const Connect: Story = {
+  render: (_args, context) => <ConnectView lang={context.globals.lang} reportHref="/fr/contact" />,
+  play: async ({ canvas, canvasElement, globals }) => {
+    const fr = globals.lang !== "en";
+    await expect(chapters(canvasElement)).toEqual(["head", "line", "add", "ask", "gets", "faq", "annex"]);
+    await assertHeadings(canvasElement);
+    await expect(canvasElement.querySelector("[data-chapter=add] pre")).toHaveTextContent("https://tooltrim.com/api/mcp");
+    await userEvent.click(canvas.getByRole("tab", { name: "Claude Code" }));
+    await expect(canvasElement.querySelector("[data-chapter=add] pre")).toHaveTextContent("claude mcp add --transport http --scope user tooltrim https://tooltrim.com/api/mcp");
+    await expect(canvas.getAllByRole("button", { name: fr ? "Copier la demande" : "Copy the request" })).toHaveLength(5);
+  },
+};
+
 /** A need: each skill with its header (benefit line, Sans / Avec, three markers), how to get it, a free's view. */
 export const Need: Story = {
   render: (_args, context) => {
@@ -168,19 +180,6 @@ export const Need: Story = {
   play: async ({ canvasElement }) => {
     await expect(chapters(canvasElement)).toEqual(["head", "skill", "skill", "skill", "annex"]);
     await expect(canvasElement.querySelectorAll("[data-skill-brief]")).toHaveLength(3);
-  },
-};
-
-/** A trade's kit: the first skill to install in full, then two for later. */
-export const Kit: Story = {
-  render: (_args, context) => {
-    const kit = KITS[1];
-    const by = (slug: string) => SKILLS.find((skill) => skill.slug === slug)!;
-    return <SkillKitView lang={context.globals.lang} kit={kit} first={by(kit.first)} next={kit.next.map(by)} link={link} reportHref="/fr/contact" />;
-  },
-  play: async ({ canvasElement }) => {
-    await expect(chapters(canvasElement)).toEqual(["head", "first", "next", "annex"]);
-    await expect(canvasElement.querySelectorAll("[data-skill-cues] > div")).toHaveLength(5);
   },
 };
 

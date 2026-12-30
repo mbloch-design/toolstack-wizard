@@ -1,6 +1,6 @@
 # ToolTrim editorial index
 # Generated from dist/sitemap.xml and its canonical prerendered pages.
-# Records: 270 (108 guides, 162 comparisons, localized FR/EN pages)
+# Records: 276 (114 guides, 162 comparisons, localized FR/EN pages)
 # Titles and available source summaries only. A missing summary is not inferred. Consult each canonical URL for full content and current offers.
 
 [
@@ -26,7 +26,7 @@
     "slug": "mesurer-visibilite-ia-geo-2026",
     "url": "https://tooltrim.com/fr/guide/mesurer-visibilite-ia-geo-2026",
     "title": "Visibilité dans les IA : mesurer son GEO en 2026",
-    "summary": "Mesurez votre visibilité dans ChatGPT, Perplexity et Google AI Search : panel de prompts, données Search Console, limites des scores GEO et outils."
+    "summary": "Mesure ta visibilité dans ChatGPT, Perplexity et Google AI Search : panel de prompts, données Search Console, limites des scores GEO et outils."
   },
   {
     "type": "guide",
@@ -42,7 +42,7 @@
     "slug": "creer-video-produit-sans-montage",
     "url": "https://tooltrim.com/fr/guide/creer-video-produit-sans-montage",
     "title": "Créer une vidéo produit sans savoir monter | ToolTrim",
-    "summary": "Du brief au fichier exporté : préparez une vidéo produit courte avec FlexClip ou Movavi, sans confondre essai gratuit, effets payants et droits des médias."
+    "summary": "Du brief au fichier exporté : prépare une vidéo produit courte avec FlexClip ou Movavi, sans confondre essai gratuit, effets payants et droits des médias."
   },
   {
     "type": "guide",
@@ -58,7 +58,7 @@
     "slug": "choisir-outil-premiere-newsletter",
     "url": "https://tooltrim.com/fr/guide/choisir-outil-premiere-newsletter",
     "title": "Première newsletter : Brevo, GetResponse ou Kit ? | ToolTrim",
-    "summary": "Choisissez selon votre cadence, votre nombre d’abonnés et votre parcours d’inscription. Trois options, leurs limites utiles et un test avant de payer."
+    "summary": "Choisis selon ta cadence, ton nombre d’abonnés et ton parcours d’inscription. Trois options, leurs limites utiles et un test avant de payer."
   },
   {
     "type": "guide",
@@ -106,7 +106,7 @@
     "slug": "andrew-huberman-kit-systeme-audience",
     "url": "https://tooltrim.com/fr/guide/andrew-huberman-kit-systeme-audience",
     "title": "Huberman Lab : un million d'abonnés avec Kit",
-    "summary": "Étude de cas Huberman Lab : découvrez comment Kit a relié lead magnet, automatisations et recommandations pour dépasser un million d’abonnés."
+    "summary": "Étude de cas Huberman Lab : découvre comment Kit a relié lead magnet, automatisations et recommandations pour dépasser un million d’abonnés."
   },
   {
     "type": "guide",
@@ -138,7 +138,7 @@
     "slug": "auditer-stack-saas-45-minutes",
     "url": "https://tooltrim.com/fr/guide/auditer-stack-saas-45-minutes",
     "title": "Auditer sa stack SaaS en 45 minutes : la méthode",
-    "summary": "Auditez vos abonnements SaaS en 45 minutes : usages, doublons, dépendances, coûts et matrice pour garder, challenger, remplacer ou supprimer."
+    "summary": "Audite tes abonnements SaaS en 45 minutes : usages, doublons, dépendances, coûts et matrice pour garder, challenger, remplacer ou supprimer."
   },
   {
     "type": "guide",
@@ -202,7 +202,7 @@
     "slug": "pourquoi-visualiser-stack-saas",
     "url": "https://tooltrim.com/fr/guide/pourquoi-visualiser-stack-saas",
     "title": "Visualiser sa stack SaaS plutôt qu'un tableur",
-    "summary": "Découvrez pourquoi une carte visuelle révèle mieux qu'Excel les doublons, les trous et les frictions de votre stack SaaS."
+    "summary": "Découvre pourquoi une carte visuelle révèle mieux qu'Excel les doublons, les trous et les frictions de ta stack SaaS."
   },
   {
     "type": "guide",
@@ -298,7 +298,7 @@
     "slug": "agents-ia-freelances-2026-lesquels-valent-le-coup",
     "url": "https://tooltrim.com/fr/guide/agents-ia-freelances-2026-lesquels-valent-le-coup",
     "title": "Agents IA pour freelances en 2026 : guide pratique | ToolTrim",
-    "summary": "Découvrez quels agents IA peuvent réellement aider un freelance, comment les tester et où conserver une validation humaine."
+    "summary": "Découvre quels agents IA peuvent réellement aider un freelance, comment les tester et où conserver une validation humaine."
   },
   {
     "type": "guide",
@@ -314,7 +314,7 @@
     "slug": "claude-vs-chatgpt-2026-lequel-choisir-business",
     "url": "https://tooltrim.com/fr/guide/claude-vs-chatgpt-2026-lequel-choisir-business",
     "title": "Claude ou ChatGPT en 2026 : lequel choisir ? | ToolTrim",
-    "summary": "Comparez Claude et ChatGPT sur des usages concrets, le temps de correction et l’intégration à votre travail pour choisir le bon assistant IA."
+    "summary": "Compare Claude et ChatGPT sur des usages concrets, le temps de correction et l’intégration à ton travail pour choisir le bon assistant IA."
   },
   {
     "type": "guide",
@@ -354,7 +354,7 @@
     "slug": "claude-opus-4-6-guide-complet-freelances",
     "url": "https://tooltrim.com/fr/guide/claude-opus-4-6-guide-complet-freelances",
     "title": "Claude Opus : Le Guide Complet pour Freelances en 2026",
-    "summary": "Claude Opus révolutionne la productivité des freelances avec des capacités de raisonnement avancées et un outil de codage révolutionnaire. Découvrez comment l'i"
+    "summary": "Claude Opus révolutionne la productivité des freelances avec des capacités de raisonnement avancées et un outil de codage révolutionnaire. Découvre comment l'in"
   },
   {
     "type": "guide",
@@ -386,7 +386,7 @@
     "slug": "stack-minimaliste-freelance-2026",
     "url": "https://tooltrim.com/fr/guide/stack-minimaliste-freelance-2026",
     "title": "Stack minimaliste freelance 2026 : 7 outils, 15 à couper",
-    "summary": "Découvrez la méthodologie complète pour construire une stack d'outils rentable : 7 outils essentiels avec ROI calculé, 15 outils à annuler immédiatement, et un"
+    "summary": "Découvre la méthodologie complète pour construire une stack d'outils rentable : 7 outils essentiels avec ROI calculé, 15 outils à annuler immédiatement, et un f"
   },
   {
     "type": "guide",
@@ -626,7 +626,7 @@
     "slug": "mcp-freelances-non-developpeurs",
     "url": "https://tooltrim.com/fr/guide/mcp-freelances-non-developpeurs",
     "title": "MCP pour freelances non-développeurs : le guide | ToolTrim",
-    "summary": "Ce qu'un serveur MCP permet à votre assistant IA dans Notion, Canva ou Calendly, et quoi vérifier avant de le connecter : écriture, forfait, installation."
+    "summary": "Ce qu'un serveur MCP permet à ton assistant IA dans Notion, Canva ou Calendly, et quoi vérifier avant de le connecter : écriture, forfait, installation."
   },
   {
     "type": "guide",
@@ -905,16 +905,16 @@
     "language": "fr",
     "slug": "github-copilot-vs-cursor",
     "url": "https://tooltrim.com/fr/comparatif/github-copilot-vs-cursor",
-    "title": "GitHub Copilot vs Cursor : comparatif 2026 | ToolTrim",
-    "summary": "GitHub Copilot vs Cursor. Garder ton éditeur ou changer d’environnement pour coder avec l’IA : évalue le gain sur ton dépôt. Prix vérifiés et verdict ToolTrim."
+    "title": "GitHub Copilot vs Grok Build (ex-Cursor) : comparatif 2026",
+    "summary": "GitHub Copilot vs Grok Build (ex-Cursor). Garder ton éditeur ou changer d’environnement pour coder avec l’IA : évalue le gain sur ton dépôt."
   },
   {
     "type": "comparison",
     "language": "en",
     "slug": "github-copilot-vs-cursor",
     "url": "https://tooltrim.com/en/comparatif/github-copilot-vs-cursor",
-    "title": "GitHub Copilot vs Cursor: comparison 2026 | ToolTrim",
-    "summary": "GitHub Copilot vs Cursor. Keep your editor or change environments to code with AI: assess the benefit on your repository. Verified prices and ToolTrim verdict."
+    "title": "GitHub Copilot vs Grok Build (ex-Cursor): comparison 2026",
+    "summary": "GitHub Copilot vs Grok Build (ex-Cursor). Keep your editor or change environments to code with AI: assess the benefit on your repository."
   },
   {
     "type": "comparison",
@@ -2163,5 +2163,53 @@
     "url": "https://tooltrim.com/en/guide/best-digital-sculpting-software",
     "title": "Best digital sculpting software in 2026: ZBrush and alternatives",
     "summary": "ZBrush, Blender, Nomad Sculpt, Plasticity, Maya and Cinema 4D compared for a freelance 3D artist: subscription, licence or free, and what each one is built for."
+  },
+  {
+    "type": "guide",
+    "language": "fr",
+    "slug": "logiciel-facturation-assistant-ia",
+    "url": "https://tooltrim.com/fr/guide/logiciel-facturation-assistant-ia",
+    "title": "Quel logiciel de facturation brancher à Claude ou ChatGPT ?",
+    "summary": "Stripe, PayPal et six logiciels français : ce que ton assistant IA peut lire, préparer, envoyer ou rembourser, et l'offre qu'il te faut."
+  },
+  {
+    "type": "guide",
+    "language": "en",
+    "slug": "invoicing-software-ai-assistant",
+    "url": "https://tooltrim.com/en/guide/invoicing-software-ai-assistant",
+    "title": "Which invoicing software works with Claude or ChatGPT?",
+    "summary": "Stripe, PayPal and six French products: what your AI assistant can read, prepare, send or refund in each one, and the plan you need."
+  },
+  {
+    "type": "guide",
+    "language": "fr",
+    "slug": "make-zapier-n8n-assistant-ia",
+    "url": "https://tooltrim.com/fr/guide/make-zapier-n8n-assistant-ia",
+    "title": "Make, Zapier ou n8n : lequel brancher à Claude ou ChatGPT ?",
+    "summary": "Make, Zapier ou n8n avec un assistant IA : ce qu'il peut lancer, construire ou envoyer avec chacun, et ce que ça consomme dans ton offre."
+  },
+  {
+    "type": "guide",
+    "language": "en",
+    "slug": "automation-tool-ai-assistant",
+    "url": "https://tooltrim.com/en/guide/automation-tool-ai-assistant",
+    "title": "Make, Zapier or n8n: which one works best with Claude or ChatGPT?",
+    "summary": "Make, Zapier or n8n with an AI assistant: what it can run, build or send in each one, and what it uses up in your plan."
+  },
+  {
+    "type": "guide",
+    "language": "fr",
+    "slug": "mailchimp-brevo-mailerlite-assistant-ia",
+    "url": "https://tooltrim.com/fr/guide/mailchimp-brevo-mailerlite-assistant-ia",
+    "title": "Mailchimp, Brevo ou MailerLite avec Claude ou ChatGPT",
+    "summary": "Newsletter et assistant IA : ce que Claude ou ChatGPT peut lire, préparer ou programmer dans Mailchimp, Brevo et MailerLite, et ce qui part sans toi."
+  },
+  {
+    "type": "guide",
+    "language": "en",
+    "slug": "email-marketing-ai-assistant",
+    "url": "https://tooltrim.com/en/guide/email-marketing-ai-assistant",
+    "title": "Mailchimp, Brevo or MailerLite with Claude or ChatGPT",
+    "summary": "Newsletters and AI assistants: what Claude or ChatGPT can read, prepare or schedule in Mailchimp, Brevo and MailerLite, and what goes out without you."
   }
 ]

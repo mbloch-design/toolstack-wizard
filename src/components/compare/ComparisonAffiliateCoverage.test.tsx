@@ -26,11 +26,11 @@ describe('Mailchimp comparison affiliate coverage', () => {
       // including the commission and editorial independence clauses.
       const disclosure = slug === 'getresponse'
         ? lang === 'fr'
-          ? 'ToolTrim est affilié à GetResponse et peut percevoir une commission si vous achetez via ce lien. La note éditoriale reste indépendante.'
+          ? 'ToolTrim est affilié à GetResponse et peut percevoir une commission si tu achètes via ce lien. La note éditoriale reste indépendante.'
           : 'ToolTrim is a GetResponse affiliate and may earn a commission if you purchase through this link. The editorial rating remains independent.'
         : lang === 'fr'
-          ? 'Lien affilié : ToolTrim peut percevoir une commission si vous achetez via ce lien. La note éditoriale reste indépendante.'
-          : 'Affiliate link: ToolTrim may receive a commission if you purchase through this link. The editorial rating remains independent.';
+          ? 'Lien affilié : on touche une commission si tu t’abonnes, sans surcoût pour toi. La note n’en dépend pas.'
+          : 'Affiliate link: we earn a commission if you subscribe, at no extra cost to you. It doesn\'t affect the score.';
       expect(screen.getByText(disclosure, { exact: true })).toBeVisible();
       cleanup();
     }

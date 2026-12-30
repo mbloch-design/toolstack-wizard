@@ -55,6 +55,42 @@
     "notion-knowledge-capture": {
       "fr": "Demande « le compte rendu de lundi » : Claude le range dans Notion.",
       "en": "Ask “Monday's meeting notes”: Claude files them in Notion."
+    },
+    "invoice-chase": {
+      "fr": "Demande « relance mes factures en retard » : Claude prépare un message par client.",
+      "en": "Ask “chase my overdue invoices”: Claude drafts one message per customer."
+    },
+    "proposal-builder": {
+      "fr": "Demande « une proposition d'après mes notes » : Claude la chiffre avec tes tarifs.",
+      "en": "Ask “a proposal from my notes”: Claude prices it with your rates."
+    },
+    "contract-review": {
+      "fr": "Demande « relis ce contrat avant que je signe » : Claude cite les clauses à négocier.",
+      "en": "Ask “review this contract before I sign”: Claude quotes the clauses to negotiate."
+    },
+    "social-content-engine": {
+      "fr": "Demande « un mois de posts dans mon style » : Claude te rend un calendrier.",
+      "en": "Ask “a month of posts in my style”: Claude hands you a calendar."
+    },
+    "draft-content": {
+      "fr": "Demande « un article pour mon blog » : Claude te questionne, puis rédige.",
+      "en": "Ask “an article for my blog”: Claude asks you questions, then writes."
+    },
+    "email-sequence": {
+      "fr": "Demande « une série de bienvenue » : Claude écrit les e-mails et leur rythme.",
+      "en": "Ask “a welcome series”: Claude writes the emails and their pace."
+    },
+    "competitive-brief": {
+      "fr": "Demande « compare-moi à ce concurrent » : Claude montre la place qu'il laisse.",
+      "en": "Ask “compare me with this competitor”: Claude shows the space it leaves."
+    },
+    "call-prep": {
+      "fr": "Demande « prépare mon appel avec Dupont » : Claude te rend une page.",
+      "en": "Ask “prepare my call with Dupont”: Claude hands you one page."
+    },
+    "frontend-design": {
+      "fr": "Demande « la page d'accueil de Dupont » : Claude propose un style, puis la page.",
+      "en": "Ask “Dupont's home page”: Claude suggests a style, then the page."
     }
   }
 }

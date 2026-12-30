@@ -28,7 +28,6 @@ function Frame({ lang, signedIn, count: start, folded = false }: { lang: Lang; s
     { id: "stacks", label: t(lang, "Stacks", "Stacks"), to: "#", icon: <Boxes /> },
     { id: "compare", label: t(lang, "Comparatifs", "Compare"), to: "#", icon: <Columns2 /> },
     { id: "guides", label: t(lang, "Guides", "Guides"), to: "#", icon: <Lightbulb /> },
-    { id: "stack", label: t(lang, "Ma stack", "My stack"), to: "#", icon: <Bookmark />, count },
   ];
   return (
     <div style={{ display: "grid", gridTemplateColumns: "auto minmax(0, 1fr)", minHeight: 560, background: "var(--tt-bg)" }}>

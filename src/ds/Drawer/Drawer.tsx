@@ -19,7 +19,9 @@ export default function Drawer({ open, onClose, closeLabel, children, onOpenAuto
   const content = (
         <Dialog.Content className={styles.panel} data-drawer="" data-inline={inline || undefined} style={style} aria-describedby={undefined}
           onOpenAutoFocus={(event) => { event.preventDefault(); (event.currentTarget as HTMLElement | null)?.focus({ preventScroll: true }); onOpenAutoFocus?.(event); }}
-          onCloseAutoFocus={onCloseAutoFocus}>
+          onCloseAutoFocus={onCloseAutoFocus}
+          // Radix misses an Escape pressed in the instant the panel opens. Only the panel itself: a control inside keeps its own Escape.
+          onKeyDown={(event) => { if (event.key === "Escape" && !event.defaultPrevented && event.target === event.currentTarget) { event.preventDefault(); onClose(); } }}>
           <span className={styles.close}><Dialog.Close asChild><IconButton label={closeLabel} icon={CLOSE} tone="grey" size={40} /></Dialog.Close></span>
           {children}
         </Dialog.Content>

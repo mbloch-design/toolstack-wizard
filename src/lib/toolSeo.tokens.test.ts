@@ -22,6 +22,12 @@ describe("written SEO text tokens", () => {
     expect(text).toMatch(/^Prix de Demo : dès 9,50\s?€\/mois\. Prix vérifiés en [a-zéû]+ 20\d\d, note 3,6\/5\.$/);
   });
 
+  it("drops the mention of a score when the tool is not scored", () => {
+    const unscored = { ...tool, toolTrimRating: undefined, seo: { avisMetaDescriptionFr: "Avis Demo, noté {rating} : simple.", avisMetaDescriptionEn: "Demo review, rated {rating}: simple." } };
+    expect(toolSeoDescription(unscored, "avis", "fr", 2026)).toBe("Avis Demo : simple.");
+    expect(toolSeoDescription(unscored, "avis", "en", 2026)).toBe("Demo review: simple.");
+  });
+
   it("brands a written title when it fits", () => {
     expect(toolSeoTitle(tool, "prix", "en", 2026)).toMatch(/^Demo pricing: from €9\.50\/mo \| ToolTrim$/);
   });

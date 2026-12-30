@@ -1,0 +1,348 @@
+{
+  "slug": "deepl-mcp",
+  "name": "DeepL MCP",
+  "publisher": "DeepL",
+  "official": true,
+  "host_tool": "deepl",
+  "category": "ai-general",
+  "summary": {
+    "fr": "Le serveur officiel de DeepL traduit et corrige tes textes et tes fichiers sans quitter la discussion. L'offre gratuite y donne accès. Le ton, les glossaires et les règles de style demandent une offre payante.",
+    "en": "DeepL's official server translates and corrects your texts and files without leaving the chat. The free plan gives access. Tone, glossaries and style rules require a paid plan."
+  },
+  "card": {
+    "fr": "Un fichier traduit, sans changer d'onglet.",
+    "en": "A file translated, without switching tabs."
+  },
+  "meta_description": {
+    "fr": "DeepL dans Claude ou ChatGPT : un e-mail traduit, un devis rendu en anglais, tes termes de métier respectés. Ce que l'offre gratuite ne permet pas.",
+    "en": "DeepL in Claude or ChatGPT: an email translated, a quote turned into English, your trade terms respected. And what the free plan does not let you do."
+  },
+  "examples": [
+    {
+      "fr": "Traduis cet e-mail en allemand.",
+      "en": "Translate this email into German."
+    },
+    {
+      "fr": "Traduis ma proposition Word en anglais.",
+      "en": "Translate my Word proposal into English."
+    },
+    {
+      "fr": "Quels glossaires ai-je dans DeepL ?",
+      "en": "Which glossaries do I have in DeepL?"
+    }
+  ],
+  "for": {
+    "fr": "Tu écris à des clients étrangers et tu tiens à la qualité de DeepL.",
+    "en": "You write to clients abroad and care about DeepL's quality."
+  },
+  "not_for": {
+    "fr": "Ton assistant traduit déjà tes e-mails courts assez bien pour toi.",
+    "en": "Your assistant already translates your short emails well enough for you."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Les outils suivent ton offre",
+        "en": "Tools follow your plan"
+      },
+      "icon": "limit",
+      "fr": "L'assistant ne voit que ce que ton offre et tes droits permettent.",
+      "en": "The assistant only sees what your plan and your rights allow."
+    },
+    {
+      "title": {
+        "fr": "Un accès qui se coupe",
+        "en": "Access you can cut"
+      },
+      "icon": "cut",
+      "fr": "Quand l'assistant rend son accès, DeepL le ferme aussitôt.",
+      "en": "When the assistant gives up its access, DeepL closes it at once."
+    },
+    {
+      "title": {
+        "fr": "Le blocage par l'équipe",
+        "en": "Blocking by the team"
+      },
+      "icon": "admin",
+      "fr": "L'administrateur d'une équipe DeepL peut interdire les assistants à tout le monde.",
+      "en": "A DeepL team's admin can forbid assistants for everyone."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Ouvert dès l'offre gratuite de DeepL, pour traduire textes, fichiers et images.",
+      "en": "Open from DeepL's free plan, to translate texts, files and images."
+    },
+    "advanced": {
+      "fr": "Choisir le ton, appliquer un glossaire ou une règle de style demande une offre payante.",
+      "en": "Choosing the tone, or applying a glossary or a style rule, requires a paid plan."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Quelles langues DeepL propose-t-il ?",
+        "en": "Which languages does DeepL offer?"
+      },
+      {
+        "fr": "Liste mes glossaires.",
+        "en": "List my glossaries."
+      },
+      {
+        "fr": "Corrige les fautes de ce paragraphe.",
+        "en": "Correct the mistakes in this paragraph."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Traduis « Bonjour, voici le devis » en anglais et en espagnol.",
+        "en": "Translate “Hello, here is the quote” into French and Spanish."
+      },
+      "check": {
+        "fr": "Les deux versions s'affichent dans la discussion. Rien ne change dans ton compte.",
+        "en": "Both versions appear in the chat. Nothing changes in your account."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Un fichier ne part pas depuis Claude ? Choisis-le dans la fenêtre d'envoi qui s'affiche dans la discussion.",
+      "en": "A file will not go through from Claude? Pick it in the upload window that appears in the chat."
+    },
+    {
+      "fr": "La connexion est refusée ? L'administrateur de ton équipe DeepL a peut-être coupé l'accès des assistants.",
+      "en": "The sign-in is refused? Your DeepL team's admin may have turned off access for assistants."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.deepl.com/v1/mcp. Connexion par OAuth, sans clé d'API.",
+      "en": "Server address: https://mcp.deepl.com/v1/mcp. Sign-in by OAuth, no API key."
+    },
+    {
+      "fr": "Un ancien serveur s'installe sur ton ordinateur avec une clé d'API. DeepL conseille celui en ligne.",
+      "en": "An older server installs on your computer with an API key. DeepL recommends the online one."
+    },
+    {
+      "fr": "Une demande vers plusieurs langues compte une traduction par langue.",
+      "en": "A request into several languages counts one translation per language."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire tes glossaires, tes règles de style et les langues proposées",
+      "en": "Read your glossaries, style rules and available languages"
+    },
+    {
+      "kind": "write",
+      "fr": "Traduire, reformuler et corriger ; créer un glossaire",
+      "en": "Translate, rephrase and correct; create a glossary"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer un glossaire ou une règle de style",
+      "en": "Delete a glossary or a style rule"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir les termes de tes glossaires",
+        "en": "see the terms in your glossaries"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "traduire un devis, ajouter un terme au glossaire",
+        "en": "translate a quote, add a term to the glossary"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "effacer un glossaire partagé avec l'équipe",
+        "en": "delete a glossary shared with the team"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "admin_controls"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre l'annuaire des connecteurs, cherche DeepL et connecte ton compte.",
+        "en": "In Claude, open the connector directory, search for DeepL and connect your account."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, ouvre les plugins, cherche DeepL et connecte ton compte.",
+        "en": "In ChatGPT, open the plugins, search for DeepL and connect your account."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.deepl.com/v1/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "Microsoft Copilot",
+    "cursor",
+    "vscode"
+  ],
+  "docs_url": "https://developers.deepl.com/docs/mcp",
+  "sources": [
+    {
+      "label": "DeepL — serveur MCP en ligne",
+      "url": "https://developers.deepl.com/docs/mcp"
+    },
+    {
+      "label": "DeepL — page tarifs",
+      "url": "https://www.deepl.com/fr/pro"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu traduis des fichiers pour tes clients ? Branche DeepL, même en gratuit, et juge sur un vrai document. Pour deux phrases, ton assistant seul suffit.",
+      "en": "Do you translate files for clients? Plug in DeepL, even on the free plan, and judge on a real document. For two sentences, your assistant alone is enough.",
+      "source": "https://developers.deepl.com/docs/mcp"
+    },
+    "intro": {
+      "fr": "La proposition est prête, et le client demande la version anglaise pour demain. Ici, tu la déposes dans la discussion et tu la récupères traduite. Le connecteur, c'est le lien entre ton assistant et DeepL. Relis quand même : le client, lui, lira tout.",
+      "en": "The proposal is ready, and the client wants the English version by tomorrow. Here, you drop it into the chat and get it back translated. The connector is the link between your assistant and DeepL. Still, read it through: the client will."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Le devis à traduire",
+          "en": "The quote to translate"
+        },
+        "ask": {
+          "fr": "Traduis ce devis Word en anglais avec DeepL et rends-moi le fichier.",
+          "en": "Translate this Word quote into English with DeepL and give me the file back."
+        },
+        "gain": {
+          "fr": "Un fichier à relire, pas à recopier.",
+          "en": "A file to review, not to retype."
+        },
+        "source": "https://developers.deepl.com/docs/mcp",
+        "icon": "doc"
+      },
+      {
+        "title": {
+          "fr": "L'e-mail délicat",
+          "en": "The delicate email"
+        },
+        "ask": {
+          "fr": "Traduis ma réponse en allemand avec DeepL, puis explique-moi les phrases qui sonnent trop sec.",
+          "en": "Translate my reply into German with DeepL, then point out the sentences that sound too blunt."
+        },
+        "gain": {
+          "fr": "Le bon message, dans la bonne langue.",
+          "en": "The right message, in the right language."
+        },
+        "source": "https://developers.deepl.com/docs/mcp",
+        "icon": "email"
+      },
+      {
+        "title": {
+          "fr": "Les mots du métier",
+          "en": "The trade terms"
+        },
+        "ask": {
+          "fr": "Relève dans ce texte les termes à ajouter à mon glossaire. Montre-moi la liste avant de l'enregistrer.",
+          "en": "Pick out the terms in this text to add to my glossary. Show me the list before saving it."
+        },
+        "gain": {
+          "fr": "Le même mot partout, avec une offre payante.",
+          "en": "The same word everywhere, with a paid plan."
+        },
+        "source": "https://developers.deepl.com/docs/mcp",
+        "icon": "data"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Nomme DeepL dans ta demande",
+          "en": "Name DeepL in your request"
+        },
+        "source": "https://developers.deepl.com/docs/mcp",
+        "icon": "brief",
+        "fr": "Ton assistant sait aussi traduire seul. Écris « avec DeepL » pour être sûr de passer par lui.",
+        "en": "Your assistant can also translate by itself. Write “with DeepL” to be sure it goes through it."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le glossaire est ignoré ?",
+          "en": "The glossary is ignored?"
+        },
+        "fr": "Avec l'offre gratuite, les outils de glossaire et de style sont cachés à l'assistant.",
+        "en": "On the free plan, the glossary and style tools are hidden from the assistant.",
+        "workaround": {
+          "fr": "Donne tes termes dans la demande, puis vérifie-les dans le résultat.",
+          "en": "Give your terms in the request, then check them in the result."
+        },
+        "source": "https://developers.deepl.com/docs/mcp",
+        "community": false,
+        "icon": "limit"
+      },
+      {
+        "title": {
+          "fr": "Un glossaire d'équipe a changé ?",
+          "en": "A team glossary changed?"
+        },
+        "fr": "Avec les droits nécessaires, l'assistant peut modifier ou effacer un glossaire que d'autres utilisent.",
+        "en": "With the right permissions, the assistant can edit or delete a glossary others use.",
+        "workaround": {
+          "fr": "Demande toujours la liste des changements avant de valider.",
+          "en": "Always ask for the list of changes before approving."
+        },
+        "source": "https://developers.deepl.com/docs/mcp",
+        "community": false,
+        "icon": "rights"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DeepL — serveur MCP en ligne",
+        "url": "https://developers.deepl.com/docs/mcp"
+      }
+    ]
+  }
+}

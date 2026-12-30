@@ -1,4 +1,4 @@
-import { Activity, Database, FileText, Layers3, MessageSquare, Users, Home } from "@/lib/icons";
+import { Activity, Clock, Database, FileText, Layers3, MessageSquare, Users, Home } from "@/lib/icons";
 import type { BackofficeNavigationModel, BackofficeSection } from "@/components/backoffice/backofficeNavigation";
 import styles from "./BackofficeNavigation.module.css";
 
@@ -7,6 +7,7 @@ const entries = [
   ["catalog", "Fiches", "Records", FileText],
   ["users", "Utilisateurs", "Users", Users],
   ["stacks", "Stacks et outils", "Stacks and tools", Layers3],
+  ["fast-track", "Coupe-file", "Fast track", Clock],
   ["reviews", "Avis des membres", "Member reviews", MessageSquare],
   ["usage", "Activité", "Activity", Activity],
   ["sources", "Sources", "Sources", Database],

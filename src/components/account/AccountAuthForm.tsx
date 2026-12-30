@@ -190,7 +190,7 @@ export default function AccountAuthForm({
           {step === "reset" && (
             <p>
               {t(
-                "Recevez un lien pour définir un nouveau mot de passe.",
+                "Reçois un lien pour définir un nouveau mot de passe.",
                 "Receive a link to set a new password.",
               )}
             </p>
@@ -269,7 +269,7 @@ export default function AccountAuthForm({
             disabled={disabled || (step === "reset" && cooldown > 0)}
           >
             {disabled
-              ? t("Patientez…", "Please wait…")
+              ? t("Patiente…", "Please wait…")
               : step === "reset"
                 ? t("Envoyer le lien", "Send link")
                 : mode === "signup"
@@ -280,10 +280,10 @@ export default function AccountAuthForm({
       )}
       {step === "confirm" && (
         <div className="ac-confirm">
-          <h3>{t("Vérifiez votre e-mail", "Check your email")}</h3>
+          <h3>{t("Vérifie ton e-mail", "Check your email")}</h3>
           <p>
             {t(
-              `Ouvrez le lien envoyé à ${email} pour confirmer votre compte.`,
+              `Ouvre le lien envoyé à ${email} pour confirmer ton compte.`,
               `Open the link sent to ${email} to confirm your account.`,
             )}
           </p>
@@ -313,7 +313,7 @@ export default function AccountAuthForm({
       {sent && (
         <p className="ac-notice" role="status">
           {t(
-            "Si cette adresse peut recevoir ce message, un lien vous sera envoyé. Consultez aussi les courriers indésirables.",
+            "Si cette adresse peut recevoir ce message, un lien te sera envoyé. Consulte aussi les courriers indésirables.",
             "If this address can receive this message, a link will be sent. Check your spam folder too.",
           )}
         </p>

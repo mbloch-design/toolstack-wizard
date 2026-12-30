@@ -20,7 +20,7 @@ export interface StackAutoClassification {
 
 const KNOWN_TOOL_NEEDS: Partial<Record<SuggestedStackNeedId, string[]>> = {
   ia: ["chatgpt", "claude", "perplexity", "gemini", "deepseek", "mistral", "midjourney", "runway"],
-  organisation: ["notion", "clickup", "asana", "monday", "trello", "basecamp", "coda", "slack", "google-drive", "dropbox", "loom", "calendly"],
+  organisation: ["notion", "clickup", "asana", "monday-com", "trello", "basecamp", "coda", "slack", "google-drive", "dropbox", "loom", "calendly"],
   design: ["figma", "canva", "framer", "adobe-photoshop", "adobe-illustrator", "affinity-designer", "blender", "sketch"],
   automation: ["make", "zapier", "n8n", "activepieces", "softr", "bubble"],
   marketing: ["mailchimp", "brevo", "buffer", "google-analytics", "semrush", "ahrefs"],

@@ -38,7 +38,7 @@ export default function AccountAuthPage({ mode }: { mode: AuthMode }) {
           : t("Se connecter", "Sign in")
       }
       intro={t(
-        "Retrouvez vos outils et gérez votre stack, sur tous vos appareils.",
+        "Retrouve tes outils et gère ta stack, sur tous tes appareils.",
         "Keep your tools and manage your stack across your devices.",
       )}
     >
@@ -46,7 +46,7 @@ export default function AccountAuthPage({ mode }: { mode: AuthMode }) {
         <div className={`ac-auth-layout${mode === "signup" ? " ac-auth-layout--signup" : ""}`}>
           {mode === "signup" && <AccountWelcome />}
           <div className="ac-auth-card">
-            <span className="ac-eyebrow">{mode === "signup" ? t("Un compte gratuit, une stack à vous", "A free account, a stack of your own") : t("Content de vous revoir", "Good to see you again")}</span>
+            <span className="ac-eyebrow">{mode === "signup" ? t("Un compte gratuit, une stack à toi", "A free account, a stack of your own") : t("Content de te revoir", "Good to see you again")}</span>
           <AccountAuthJourney
             mode={mode}
             returnTo={destination}
@@ -63,7 +63,7 @@ export default function AccountAuthPage({ mode }: { mode: AuthMode }) {
       ) : (
         <p className="ac-notice">
           {t(
-            "Les comptes seront bientôt disponibles. Votre stack reste utilisable sur cet appareil.",
+            "Les comptes seront bientôt disponibles. Ta stack reste utilisable sur cet appareil.",
             "Accounts will be available soon. You can keep using your stack on this device.",
           )}
         </p>

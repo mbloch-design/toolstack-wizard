@@ -10,7 +10,7 @@ import styles from "./UsagePlay.module.css";
 export type UsageRow = { tool: LogoTool & { id: string }; cost: number; usage?: number; setUsage: (value: number | null) => void };
 
 /**
- * « Vos usages », une partie de cartes (validée le 31/10/2026, reconstruite dans src/ds le 09/11/2026).
+ * « Tes usages », une partie de cartes (validée le 31/10/2026, reconstruite dans src/ds le 09/11/2026).
  * Une question à la fois, toujours l'usage : la carte du dessus, trois réponses, la carte file
  * vers sa pile ; un logo d'une pile se touche pour rejouer la carte. À la fin, le tableau des
  * scores. Les réponses s'enregistrent sur l'échelle historique à cinq niveaux (5, 3, 1) ; les
@@ -18,7 +18,7 @@ export type UsageRow = { tool: LogoTool & { id: string }; cost: number; usage?: 
  */
 type Pick = "daily" | "sometimes" | "cut";
 const PICKS: { id: Pick; level: number; label: [string, string]; key: string; pile: [string, string]; joke: [string, string] }[] = [
-  { id: "daily", level: 5, label: ["Tous les jours", "Every day"], key: "←", pile: ["Au quotidien", "Daily"], joke: ["Il connaît vos raccourcis par cœur.", "It knows your shortcuts by heart."] },
+  { id: "daily", level: 5, label: ["Tous les jours", "Every day"], key: "←", pile: ["Au quotidien", "Daily"], joke: ["Il connaît tes raccourcis par cœur.", "It knows your shortcuts by heart."] },
   { id: "sometimes", level: 3, label: ["Parfois", "Sometimes"], key: "↓", pile: ["De passage", "Now and then"], joke: ["Il passe faire coucou.", "Drops by to say hello."] },
   { id: "cut", level: 1, label: ["Prend la poussière", "Gathers dust"], key: "→", pile: ["La poussière", "Dust"], joke: ["Il fait surtout de la figuration.", "Mostly a cameo."] },
 ];
@@ -90,9 +90,9 @@ export default function UsagePlay({ rows, lang, format, freeOnly = false, histor
     if (dx < -70) answer("daily"); else if (dx > 70) answer("cut"); else if (dy > 70) answer("sometimes");
   };
 
-  if (rows.length === 0) return <article className={styles.play} data-card="usage" aria-label={t("Vos usages", "Your use")}>
-    <div className={styles.head}><h2 className={styles.eyebrow}>{t("Vos usages", "Your use")}</h2></div>
-    <p className={styles.titleM}>{freeOnly ? t("Votre stack, sans abonnement payant.", "Your stack has no paid plans.") : t("Personne à faire auditionner.", "No auditions today.")}</p>
+  if (rows.length === 0) return <article className={styles.play} data-card="usage" aria-label={t("Tes usages", "Your use")}>
+    <div className={styles.head}><h2 className={styles.eyebrow}>{t("Tes usages", "Your use")}</h2></div>
+    <p className={styles.titleM}>{freeOnly ? t("Ta stack, sans abonnement payant.", "Your stack has no paid plans.") : t("Personne à faire auditionner.", "No auditions today.")}</p>
     <p className={styles.text}>{t("Pas d’outil payant à évaluer.", "No paid tools to review.")}</p>
     {history && <div className={styles.history}>{history}</div>}
   </article>;
@@ -102,11 +102,11 @@ export default function UsagePlay({ rows, lang, format, freeOnly = false, histor
     : dust.length === 2 ? t("Deux figurants payés à ne rien faire.", "Two extras paid to do nothing.")
     : t(`${dust.length} figurants payés à ne rien faire. Le tournage coûte cher.`, `${dust.length} extras paid to do nothing. Expensive shoot.`);
 
-  return <article className={styles.play} data-card="usage" data-done={done ? "" : undefined} data-paused={paused ? "" : undefined} data-dense={dense || undefined} aria-label={t("Vos usages", "Your use")} onKeyDown={onKey}>
+  return <article className={styles.play} data-card="usage" data-done={done ? "" : undefined} data-paused={paused ? "" : undefined} data-dense={dense || undefined} aria-label={t("Tes usages", "Your use")} onKeyDown={onKey}>
     <div className={styles.head}>
-      <h2 className={styles.eyebrow}>{t("Vos usages", "Your use")}</h2>
+      <h2 className={styles.eyebrow}>{t("Tes usages", "Your use")}</h2>
       <span className={styles.note}>{done ? t("Partie terminée", "Game over") : t(`Il reste ${left} carte${left > 1 ? "s" : ""}`, `${left} card${left > 1 ? "s" : ""} left`)}</span>
-      {!done && <TextButton onClick={() => { setPaused((value) => !value); setSay(paused ? t("On reprend la partie.", "Back to the game.") : t("Partie en pause, vos cartes sont gardées. Reprenez quand vous voulez.", "Game paused, your cards are kept. Pick it up whenever you like.")); }}>{paused ? t("Reprendre", "Resume") : t("Plus tard", "Later")}</TextButton>}
+      {!done && <TextButton onClick={() => { setPaused((value) => !value); setSay(paused ? t("On reprend la partie.", "Back to the game.") : t("Partie en pause, tes cartes sont gardées. Reprends quand tu veux.", "Game paused, your cards are kept. Pick it up whenever you like.")); }}>{paused ? t("Reprendre", "Resume") : t("Plus tard", "Later")}</TextButton>}
     </div>
 
     {showHistory && history ? <div className={styles.history}>{history}<TextButton onClick={() => setShowHistory(false)}>{t("Retour à la partie", "Back to the game")}</TextButton></div> : <div className={styles.stage}>
@@ -117,16 +117,16 @@ export default function UsagePlay({ rows, lang, format, freeOnly = false, histor
               <div key={row.tool.id} className={styles.card} data-depth={depth} data-fly={depth === 0 && flying ? flying : undefined}
                 {...(depth === 0 ? { onPointerDown, onPointerMove, onPointerUp, onPointerCancel: onPointerUp } : {})}>
                 <Logo tool={row.tool} size={40} localOnly={localLogosOnly} />
-                <span className={styles.cardText}><span className={styles.titleM}>{t(`${row.tool.name}, vous vous en servez…`, `${row.tool.name}, how often do you use it…`)}</span><span className={styles.note}>{t(`${format(row.cost)} par mois`, `${format(row.cost)} a month`)}</span></span>
+                <span className={styles.cardText}><span className={styles.titleM}>{t(`${row.tool.name}, tu t'en sers…`, `${row.tool.name}, how often do you use it…`)}</span><span className={styles.note}>{t(`${format(row.cost)} par mois`, `${format(row.cost)} a month`)}</span></span>
               </div>)}
           </div>
         </div>
-        <div className={styles.picks} role="group" aria-label={t("Votre réponse", "Your answer")}>
+        <div className={styles.picks} role="group" aria-label={t("Ta réponse", "Your answer")}>
           {PICKS.map((pick) => <Chip key={pick.id} size="md" tone={pick.id === "cut" ? "cut" : "ink"} data-pick={pick.id} disabled={paused} onClick={() => answer(pick.id)}>
             {pick.id !== "cut" && <kbd aria-hidden="true">{pick.key}</kbd>}{tr(pick.label)}{pick.id === "cut" && <kbd aria-hidden="true">{pick.key}</kbd>}
           </Chip>)}
         </div>
-        <div className={styles.reply}><p className={styles.note} aria-live="polite">{say ?? t("Du figurant au copilote : à vous de distribuer les rôles.", "From cameo to co-pilot: you’re casting.")}</p>
+        <div className={styles.reply}><p className={styles.note} aria-live="polite">{say ?? t("Du figurant au copilote : à toi de distribuer les rôles.", "From cameo to co-pilot: you’re casting.")}</p>
           {undo.length > 0 && <TextButton onClick={() => { const row = deck.find((r) => r.tool.id === undo[undo.length - 1]); if (row) replay(row); }}>{t("Annuler", "Undo")}</TextButton>}</div>
       </>}
       {done && <div className={styles.end}>

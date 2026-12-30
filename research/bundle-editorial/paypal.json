@@ -3,18 +3,36 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "PayPal Merchant Fees (site officiel)", "url": "https://www.paypal.com/us/business/paypal-business-fees" }
+    {
+      "label": "PayPal Merchant Fees (site officiel)",
+      "url": "https://www.paypal.com/us/business/paypal-business-fees"
+    }
   ],
   "facts": {
     "what": "Plateforme de paiement en ligne permettant aux particuliers et entreprises de recevoir des paiements par carte bancaire, PayPal, et autres moyens de paiement internationaux.",
     "what_en": "Online payment platform enabling individuals and businesses to accept card payments, PayPal transfers, and international payment methods.",
     "pricing_model": "Commission par transaction pour chaque paiement reçu. Tarifs variables selon le type de paiement (carte de crédit, débit, UPI, virement bancaire). Pas de frais mensuels ni d'inscription.",
-    "free_tier": { "exists": true, "detail": "Aucun frais d'inscription ; vous ne payez que lorsque vous recevez un paiement." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Aucun frais d'inscription ; vous ne payez que lorsque vous recevez un paiement."
+    },
     "plans": [
-      { "name": "PayPal Checkout (standard)", "price": "3,49% + 0,49 $ par transaction" },
-      { "name": "Cartes crédit/débit standards", "price": "2,99% + 0,49 $ par transaction" },
-      { "name": "Virements bancaires (Pay by Bank)", "price": "1,50% par transaction" },
-      { "name": "Transactions en personne (Zettle)", "price": "2,29% + 0,09 $ par transaction" }
+      {
+        "name": "PayPal Checkout (standard)",
+        "price": "3,49% + 0,49 $ par transaction"
+      },
+      {
+        "name": "Cartes crédit/débit standards",
+        "price": "2,99% + 0,49 $ par transaction"
+      },
+      {
+        "name": "Virements bancaires (Pay by Bank)",
+        "price": "1,50% par transaction"
+      },
+      {
+        "name": "Transactions en personne (Zettle)",
+        "price": "2,29% + 0,09 $ par transaction"
+      }
     ],
     "key_features": [
       "Acceptation de plusieurs moyens de paiement (cartes, PayPal, portefeuilles numériques)",
@@ -22,7 +40,67 @@
       "Facturation récurrente et abonnements",
       "Rapports de transaction détaillés",
       "Intégrations avec plateformes d'e-commerce et point de vente"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "PayPal — guide du serveur MCP",
+          "url": "https://developer.paypal.com/ai-tools/mcp-server"
+        },
+        {
+          "label": "Claude — connecteur PayPal",
+          "url": "https://claude.com/marketplace/plugins/paypal-connector"
+        }
+      ],
+      "servers": [
+        {
+          "name": "PayPal MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docs_url": "https://developer.paypal.com/ai-tools/mcp-server"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les factures, les transactions, les litiges et les commandes",
+          "en": "Read invoices, transactions, disputes and orders"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer une facture, un produit ou un abonnement ; annuler une facture envoyée",
+          "en": "Create an invoice, a product or a subscription; cancel a sent invoice"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer une facture ou une relance au client",
+          "en": "Send an invoice or a reminder to the client"
+        },
+        {
+          "kind": "pay",
+          "fr": "Rembourser un paiement ou accepter un litige",
+          "en": "Refund a payment or accept a dispute claim"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
   },
   "fr": {
     "verdict": {
@@ -55,7 +133,11 @@
       "Recevoir des virements internationaux de clients.",
       "Vendre des services numériques avec facturation récurrente."
     ],
-    "relevant_for": ["Vendeurs e-commerce", "Prestataires de services", "Entreprises B2C internationales"]
+    "relevant_for": [
+      "Vendeurs e-commerce",
+      "Prestataires de services",
+      "Entreprises B2C internationales"
+    ]
   },
   "en": {
     "verdict": {

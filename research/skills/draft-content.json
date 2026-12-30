@@ -1,0 +1,342 @@
+{
+  "slug": "draft-content",
+  "name": "draft-content",
+  "display_name": {
+    "fr": "Rédaction de contenu",
+    "en": "Content drafting"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "creation",
+  "summary": {
+    "fr": "Rédiger un article, un post, une newsletter ou une page de vente.",
+    "en": "Draft an article, a post, a newsletter or a landing page."
+  },
+  "use_case": {
+    "fr": "Pose les bonnes questions, puis rédige un article, un post, une newsletter ou une page de vente.",
+    "en": "Asks the right questions, then drafts an article, a post, a newsletter or a landing page."
+  },
+  "example": {
+    "fr": "Rédige un article de blog sur le choix d'un logo, pour des artisans, ton simple et concret.",
+    "en": "Draft a blog article on choosing a logo, for tradespeople, in a plain, concrete tone."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Anthropic : rédiger un article, un post, une newsletter ou une page de vente, avec titres au choix et conseils SEO. ZIP à importer.",
+    "en": "Official Anthropic skill: draft an article, a post, a newsletter or a landing page, with headline options and SEO tips. Import the ZIP in Claude."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
+        "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install marketing@knowledge-work-plugins"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : l'exécution de code activée. Une charte de ton, si tu en as une, donne un texte plus proche de toi.",
+    "en": "In Claude: code execution turned on. Tone guidelines, if you have some, give a text closer to you."
+  },
+  "verified_on": "2026-12-28",
+  "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content",
+  "sources": [
+    {
+      "label": "Anthropic — skill draft-content (plugin marketing)",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Fini la page blanche : il te demande le sujet, le public et le message avant d'écrire. Le premier jet est bien construit, mais les exemples vécus doivent venir de toi.",
+      "en": "No more blank page: it asks for the topic, the audience and the message before writing. The first draft is well built, but the real-life examples must come from you.",
+      "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content"
+    },
+    "what": {
+      "fr": "Tu choisis un format et un sujet : l'assistant te questionne, puis rend un texte structuré avec plusieurs titres.",
+      "en": "You choose a format and a topic: the assistant asks you questions, then returns a structured text with several headlines."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui donne le plan attendu pour chaque format, de l'article au communiqué de presse.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one gives it the expected outline for each format, from article to press release."
+    },
+    "tagline": {
+      "fr": "Un premier jet bien construit, pour chaque format.",
+      "en": "A well-built first draft, for every format."
+    },
+    "without": {
+      "fr": "tu demandes un article et tu reçois un texte plat, sans public ni but.",
+      "en": "you ask for an article and get a flat text, with no audience or purpose."
+    },
+    "with": {
+      "fr": "l'assistant demande ce qu'il lui faut, puis rend un texte au bon format.",
+      "en": "the assistant asks for what it needs, then returns a text in the right format."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Aucun outil à brancher",
+        "en": "No tool to connect"
+      },
+      {
+        "fr": "Import du ZIP dans Claude",
+        "en": "Import the ZIP in Claude"
+      }
+    ],
+    "verify": {
+      "fr": "Demande un article sans rien préciser : il doit te questionner sur le public, les messages et le ton.",
+      "en": "Ask for an article with no detail: it should ask you about the audience, the messages and the tone."
+    },
+    "for": {
+      "fr": "Tu écris pour toi ou pour des clients, dans plusieurs formats.",
+      "en": "You write for yourself or for clients, in several formats."
+    },
+    "not_for": {
+      "fr": "Tu cherches une série d'e-mails automatiques : prends le skill Série d'e-mails.",
+      "en": "You want a series of automated emails: use the Email sequence skill."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : plugin marketing, draft-content",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content"
+    },
+    "contains": [
+      {
+        "fr": "Le plan d'un article, avec plusieurs titres.",
+        "en": "The outline of an article, with several headlines."
+      },
+      {
+        "fr": "Les codes de chaque réseau social.",
+        "en": "The codes of each social network."
+      },
+      {
+        "fr": "Une newsletter, avec objet et texte d'aperçu.",
+        "en": "A newsletter, with subject line and preview text."
+      },
+      {
+        "fr": "Une page de vente, un communiqué, une étude de cas.",
+        "en": "A landing page, a press release, a case study."
+      },
+      {
+        "fr": "Des conseils SEO : mot-clé, liens et description.",
+        "en": "SEO tips: keyword, links and description."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il laisse des emplacements vides pour les citations et les chiffres : à toi de les fournir.",
+        "en": "It leaves blanks for quotes and figures: you provide them."
+      },
+      {
+        "fr": "Les conseils SEO sont généraux : il ne mesure pas les recherches réelles.",
+        "en": "The SEO tips are general: it does not measure real searches."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Écrire un article de blog",
+          "en": "Write a blog article"
+        },
+        "ask": {
+          "fr": "Rédige un article sur le choix d'un logo, pour des artisans, avec plusieurs titres et un appel à me contacter.",
+          "en": "Draft an article on choosing a logo, for tradespeople, with several headlines and a call to contact me."
+        },
+        "gain": {
+          "fr": "Un article structuré à relire.",
+          "en": "A structured article to review."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content",
+        "icon": "doc"
+      },
+      {
+        "title": {
+          "fr": "Raconter un projet client",
+          "en": "Tell a client project"
+        },
+        "ask": {
+          "fr": "Fais une étude de cas à partir de ces notes de projet et demande-moi les chiffres qui manquent.",
+          "en": "Write a case study from these project notes and ask me for the missing figures."
+        },
+        "gain": {
+          "fr": "Une étude de cas à publier.",
+          "en": "A case study to publish."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content",
+        "icon": "feedback"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne ton vrai ton",
+          "en": "Give your real tone"
+        },
+        "fr": "Colle un texte que tu aimes, ou ta charte. Sinon, il écrit sur un ton neutre et professionnel.",
+        "en": "Paste a text you like, or your guidelines. Otherwise, it writes in a neutral, professional tone.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content",
+        "icon": "copy"
+      },
+      {
+        "title": {
+          "fr": "Demande une variante",
+          "en": "Ask for a variation"
+        },
+        "fr": "À la fin, demande le même contenu pour un autre canal. Il garde le message et change la forme.",
+        "en": "At the end, ask for the same content for another channel. It keeps the message and changes the form.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content",
+        "icon": "refine"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un chiffre sans source ?",
+          "en": "A figure with no source?"
+        },
+        "fr": "Le plan demande des exemples et des données. L'IA peut en proposer qui n'existent pas.",
+        "en": "The outline calls for examples and data. The AI may suggest some that do not exist.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content",
+        "icon": "draft",
+        "workaround": {
+          "fr": "Fournis tes propres chiffres et retire tout ce que tu ne peux pas prouver.",
+          "en": "Provide your own figures and remove anything you cannot prove."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill draft-content (plugin marketing)",
+        "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 3,
+  "checked_on": "2026-12-28",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il rédige du texte et ne publie rien : vérifie les faits avant de mettre en ligne.",
+    "en": "It writes text and publishes nothing: check the facts before you put it online."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Rédaction",
+      "en": "Writing"
+    },
+    {
+      "fr": "Blog",
+      "en": "Blog"
+    },
+    {
+      "fr": "Marketing",
+      "en": "Marketing"
+    }
+  ],
+  "metrics": {
+    "read_on": "2026-12-28",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/draft-content"
+    },
+    "repo": "anthropics/knowledge-work-plugins",
+    "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "installs": 3400,
+    "first_seen": "2026-03-13",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/draft-content/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/draft-content/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/draft-content/security/snyk"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il demande le sujet, le public, les messages et le ton avant d'écrire.",
+      "en": "It asks for the topic, audience, messages and tone before writing."
+    },
+    {
+      "fr": "Il suit le plan propre à chaque format : article, post, newsletter, page de vente.",
+      "en": "It follows the outline of each format: article, post, newsletter, landing page."
+    },
+    {
+      "fr": "Il propose plusieurs titres et des conseils SEO.",
+      "en": "It offers several headlines and SEO tips."
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-28",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 38705,
+    "last_update": "2026-03-13",
+    "read_on": "2026-12-28"
+  },
+  "skill_md": {
+    "path": "/skill-files/draft-content/SKILL.md",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/draft-content/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 118,
+    "zip": {
+      "path": "/skill-files/draft-content/draft-content.zip",
+      "bytes": 6541
+    }
+  }
+}

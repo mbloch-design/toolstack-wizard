@@ -3,7 +3,7 @@ import { useLang } from "@/hooks/useLang";
 import { StackAccountReactContext } from "@/contexts/StackAccountContext";
 import { useOptionalAccountExperience } from "@/components/account/AccountExperienceProvider";
 import Reviews, { type ReviewInput, type ReviewsState } from "@/ds/Reviews/Reviews";
-import { REVIEWS_PAGE, type ItemReview, type ReviewKind } from "@/lib/itemReviews";
+import { REVIEWS_PAGE, withOwnReview, type ItemReview, type ReviewKind } from "@/lib/itemReviews";
 import { deleteItemReview, loadItemReviews, saveItemReview } from "@/lib/itemReviewsApi";
 
 /**
@@ -70,18 +70,12 @@ function Section({ kind, slug, name, account, openAuth }: { kind: ReviewKind; sl
     setState((previous) => {
       if (previous.status !== "ready") return previous;
       const before = previous.data.reviews.find((review) => review.id === mine?.id) ?? mine;
-      const reviews = previous.data.reviews.filter((review) => review.id !== mine?.id);
-      const distribution = { ...previous.data.distribution };
-      let count = previous.data.count;
-      let total = (previous.data.average ?? 0) * count;
-      if (before && !before.hidden) { distribution[before.rating as 1] = Math.max(0, distribution[before.rating as 1] - 1); count -= 1; total -= before.rating; }
-      if (own && !own.hidden) { distribution[own.rating as 1] += 1; count += 1; total += own.rating; reviews.unshift(own); }
-      return { status: "ready", data: { count, average: count > 0 ? total / count : null, distribution, reviews } };
+      return { status: "ready", data: withOwnReview(previous.data, before, own) };
     });
   }, [mine]);
 
   const visible = state.status === "ready" ? state.data : null;
-  const hasMore = visible ? visible.reviews.length < visible.count && visible.reviews.length >= page * REVIEWS_PAGE : false;
+  const hasMore = visible ? visible.reviews.length < visible.count + visible.assistants.count && visible.reviews.length >= page * REVIEWS_PAGE : false;
   return (
     // Nothing in the prerendered page: the block is client-only and would add ~1.5 KB to every sheet's HTML.
     <div ref={root}>

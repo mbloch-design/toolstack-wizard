@@ -31,7 +31,7 @@ describe('Awin LinkBuilder placement pilot',()=>{
  it('shows named B12 disclosure without weakening existing referrer policy',()=>{
   expect(affiliateDisclosureText('en','b12')).toContain('ToolTrim is a B12 affiliate');
   expect(affiliateDisclosureText('fr','b12')).toContain('ToolTrim est affilié à B12');
-  expect(affiliateDisclosureText('en','pdf-agile')).toContain('ToolTrim may receive a commission');
+  expect(affiliateDisclosureText('en','pdf-agile')).toContain('we earn a commission');
   expect(relExterne('affilie')).toContain('noreferrer');
  });
  it('renders only the intended EN comparison offer and keeps Acrobat neutral',()=>{

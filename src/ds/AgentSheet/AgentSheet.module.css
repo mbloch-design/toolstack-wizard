@@ -650,6 +650,11 @@
   composes: strong from "../atoms.module.css";
 }
 
+/* A small heading: the site's tight spacing is for large titles only. */
+h3.strong {
+  letter-spacing: 0;
+}
+
 /* A consequence's head row in the actions table (step 8d): its 20 px mark in its colour, the label in bold, the count,
    a quiet note at its right. */
 .sectionHead {
@@ -3704,13 +3709,13 @@
 .glossaryTitle,
 .guideH3 { font-weight: var(--tt-w-em); }
 
-[data-agent-sheet="ai-tools-guide"] .sourcesTitle {
+:is([data-agent-sheet="ai-tools-guide"], [data-agent-sheet="connect"]) .sourcesTitle {
   font: var(--tt-title-section-font);
   letter-spacing: var(--tt-title-section-tracking, var(--tt-title-m-tracking));
 }
 
 @container (max-width: 640px) {
-  [data-agent-sheet="ai-tools-guide"] .sourcesTitle { font: var(--tt-title-h2-font); }
+  :is([data-agent-sheet="ai-tools-guide"], [data-agent-sheet="connect"]) .sourcesTitle { font: var(--tt-title-h2-font); }
 }
 
 /* The step's number in its mark: the card titles' face, not the browser's default serif. */

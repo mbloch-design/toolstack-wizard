@@ -3,25 +3,110 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Page tarifaire officielle Zoom", "url": "https://www.zoom.com/en/pricing/" }
+    {
+      "label": "Page tarifaire officielle Zoom",
+      "url": "https://www.zoom.com/en/pricing/"
+    }
   ],
   "facts": {
     "what": "Plateforme de visioconférence de référence : réunions, chat d'équipe, webinaires, téléphonie et assistant IA (AI Companion) sous un même abonnement.",
     "what_en": "Leading video conferencing platform: meetings, team chat, webinars, phone and an AI assistant (AI Companion) under one subscription.",
     "pricing_model": "Palier gratuit puis abonnements par utilisateur (mensuel/annuel). Quatre plans : Basic, Pro, Business, Enterprise. AI Companion inclus sur les plans payants.",
-    "free_tier": { "exists": true, "detail": "Basic gratuit : réunions 1:1 illimitées, réunions de groupe limitées à 40 min, jusqu'à 100 participants." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Basic gratuit : réunions 1:1 illimitées, réunions de groupe limitées à 40 min, jusqu'à 100 participants."
+    },
     "plans": [
-      { "name": "Basic", "price": "0 $" },
-      { "name": "Pro", "price": "13,33 $/utilisateur/mois (annuel), 16,99 $ en mensuel" },
-      { "name": "Business", "price": "18,33 $/utilisateur/mois (annuel)" },
-      { "name": "Enterprise", "price": "sur devis" }
+      {
+        "name": "Basic",
+        "price": "0 $"
+      },
+      {
+        "name": "Pro",
+        "price": "13,33 $/utilisateur/mois (annuel), 16,99 $ en mensuel"
+      },
+      {
+        "name": "Business",
+        "price": "18,33 $/utilisateur/mois (annuel)"
+      },
+      {
+        "name": "Enterprise",
+        "price": "sur devis"
+      }
     ],
     "key_features": [
       "Réunions vidéo (jusqu'à 100+ participants)",
       "Chat d'équipe, webinaires et téléphonie",
       "AI Companion (résumés, actions, aide à la rédaction)",
       "Enregistrement et intégrations"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Zoom — documentation MCP",
+          "url": "https://developers.zoom.us/docs/mcp/"
+        },
+        {
+          "label": "Zoom — documentation MCP complète",
+          "url": "https://developers.zoom.us/docs/mcp/llms-full.txt"
+        },
+        {
+          "label": "Claude — connecteur Zoom",
+          "url": "https://claude.com/marketplace/plugins/zoom-for-claude"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Zoom MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "paid",
+          "plan_note": "Zoom Workplace Pro, Pro Plus, Business, Business Plus ou Enterprise.",
+          "plan_note_en": "Zoom Workplace Pro, Pro Plus, Business, Business Plus or Enterprise.",
+          "docs_url": "https://developers.zoom.us/docs/mcp/"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les résumés, transcriptions, enregistrements, notes et messages",
+          "en": "Read summaries, transcripts, recordings, notes and messages"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer ou modifier une réunion ; écrire un document et le partager",
+          "en": "Create or change a meeting; write a document and share it"
+        },
+        {
+          "kind": "delete",
+          "fr": "Annuler une réunion",
+          "en": "Cancel a meeting"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "copilot",
+          "how": "connector"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls"
+      ]
+    }
   },
   "fr": {
     "verdict": {
@@ -53,7 +138,11 @@
       "Organiser des webinaires.",
       "Centraliser visio, chat et téléphonie."
     ],
-    "relevant_for": ["Équipes distribuées", "PME", "Formateurs et webinaires"]
+    "relevant_for": [
+      "Équipes distribuées",
+      "PME",
+      "Formateurs et webinaires"
+    ]
   },
   "en": {
     "verdict": {

@@ -9,7 +9,10 @@ import { useTheme } from "@/hooks/useTheme";
 import { useCurrency, type Currency } from "@/hooks/useCurrency";
 import { useAccountExperience } from "@/components/account/AccountExperienceProvider";
 import AccountPageFrame from "@/components/account/AccountPageFrame";
+import ConnectedAssistants from "@/components/account/ConnectedAssistants";
+import { STACK_ASSISTANT_ENABLED } from "@/config/features";
 import AccountStackStatus from "@/components/account/AccountStackStatus";
+import StackAlertOptIn from "@/components/stack/StackAlertOptIn";
 import { accountErrorMessage } from "@/components/account/accountMessages";
 import { accountPath } from "@/lib/accountPaths";
 import {
@@ -69,7 +72,7 @@ function ProfileEditor({
       />
       <p className="ac-note">
         {t(
-          "Le nom qui apparaît dans votre menu de compte. 80 caractères maximum.",
+          "Le nom qui apparaît dans ton menu de compte. 80 caractères maximum.",
           "The name shown in your account menu. Up to 80 characters.",
         )}
       </p>
@@ -89,7 +92,7 @@ function ProfileEditor({
           {message === "saved"
             ? t("Nom enregistré.", "Name saved.")
             : t(
-                "Le nom n’a pas été enregistré. Réessayez.",
+                "Le nom n’a pas été enregistré. Réessaye.",
                 "Your name was not saved. Try again.",
               )}
         </p>
@@ -188,7 +191,7 @@ export default function AccountSettingsPage() {
       icon={<Settings2 size={24} />}
       title={t("Paramètres du compte", "Account settings")}
       intro={t(
-        "Votre profil, vos préférences et vos données, au même endroit.",
+        "Ton profil, tes préférences et tes données, au même endroit.",
         "Your profile, preferences and data, in one place.",
       )}
     >
@@ -250,7 +253,7 @@ export default function AccountSettingsPage() {
                 <>
                   <p className="ac-error" role="alert">
                     {t(
-                      "Le profil est indisponible. Vos données n’ont pas été remplacées.",
+                      "Le profil est indisponible. Tes données n’ont pas été remplacées.",
                       "Your profile is unavailable. Your data has not been replaced.",
                     )}
                   </p>
@@ -271,7 +274,7 @@ export default function AccountSettingsPage() {
               </h2>
               <p>
                 {t(
-                  "Les méthodes associées à votre compte.",
+                  "Les méthodes associées à ton compte.",
                   "The sign-in methods linked to your account.",
                 )}
               </p>
@@ -309,7 +312,7 @@ export default function AccountSettingsPage() {
               )}
               <p>
                 {t(
-                  "Un lien par e-mail permet de définir ou réinitialiser votre mot de passe.",
+                  "Un lien par e-mail permet de définir ou réinitialiser ton mot de passe.",
                   "An email link lets you set or reset your password.",
                 )}
               </p>
@@ -341,12 +344,13 @@ export default function AccountSettingsPage() {
                 >
                   {reset === "sent"
                     ? t(
-                        "Si cette adresse peut recevoir ce message, un lien vous sera envoyé.",
+                        "Si cette adresse peut recevoir ce message, un lien te sera envoyé.",
                         "If this address can receive this message, a link will be sent.",
                       )
                     : accountErrorMessage(reset, t)}
                 </p>
               )}
+              {STACK_ASSISTANT_ENABLED && <ConnectedAssistants key={account.user?.id} />}
             </div>
           </section>
           <section
@@ -416,13 +420,14 @@ export default function AccountSettingsPage() {
               <h2 id="ac-data"><Database size={21} aria-hidden />{t("Stack et données", "Stack and data")}</h2>
               <p>
                 {t(
-                  "Gardez une copie et contrôlez vos données.",
+                  "Garde une copie et contrôle tes données.",
                   "Keep a copy and control your data.",
                 )}
               </p>
             </div>
             <div className="ac-section-content">
               <AccountStackStatus key={account.user?.id} />
+              <StackAlertOptIn placement="settings" />
               <div className="ac-actions">
                 <Link className="ac-button" to={`${prefix}/ma-stack`}>
                   {t("Ouvrir Ma stack", "Open My stack")}
@@ -439,14 +444,14 @@ export default function AccountSettingsPage() {
                       "The export contains the version currently on this device.",
                     )
                   : t(
-                      "La version sur cet appareil n’est pas synchronisée. L’export peut différer de votre sauvegarde en ligne.",
+                      "La version sur cet appareil n’est pas synchronisée. L’export peut différer de ta sauvegarde en ligne.",
                       "The version on this device is not synced. Your export may differ from your online backup.",
                     )}
               </p>
               {exportError && (
                 <p className="ac-error" role="alert">
                   {t(
-                    "L’export est indisponible pendant le chargement de votre stack. Réessayez.",
+                    "L’export est indisponible pendant le chargement de ta stack. Réessaye.",
                     "Export is unavailable while your stack loads. Try again.",
                   )}
                 </p>
@@ -455,7 +460,7 @@ export default function AccountSettingsPage() {
                 <h3>{t("Supprimer mon compte", "Delete my account")}</h3>
                 <p>
                   {t(
-                    "La suppression est définitive. Une confirmation vous sera demandée.",
+                    "La suppression est définitive. Une confirmation te sera demandée.",
                     "Deletion is permanent. You will be asked to confirm.",
                   )}
                 </p>

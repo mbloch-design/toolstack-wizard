@@ -1,0 +1,326 @@
+{
+  "slug": "jotform-mcp",
+  "name": "Jotform MCP",
+  "publisher": "Jotform",
+  "official": true,
+  "host_tool": "jotform",
+  "category": "nocode-web",
+  "summary": {
+    "fr": "Le serveur officiel de Jotform laisse ton assistant créer un formulaire, le modifier et lire les réponses. Il marche avec toutes les offres, même gratuite. Les réponses de tes clients passent alors par ton assistant.",
+    "en": "Jotform's official server lets your assistant create a form, edit it and read the responses. It works with every plan, even the free one. Your clients' answers then go through your assistant."
+  },
+  "card": {
+    "fr": "Un formulaire décrit, un formulaire prêt.",
+    "en": "Describe a form, get a form."
+  },
+  "meta_description": {
+    "fr": "Jotform dans Claude ou ChatGPT : créer un formulaire, ajouter un champ, résumer des réponses. Ouvert à toutes les offres, avec un point à surveiller.",
+    "en": "Jotform in Claude or ChatGPT: create a form, add a field, sum up the responses. Open to every plan, with one point about client data to keep in mind."
+  },
+  "examples": [
+    {
+      "fr": "Crée un formulaire de demande de devis.",
+      "en": "Create a quote request form."
+    },
+    {
+      "fr": "Résume les réponses de la semaine.",
+      "en": "Sum up this week's responses."
+    },
+    {
+      "fr": "Ajoute un champ budget à mon formulaire.",
+      "en": "Add a budget field to my form."
+    }
+  ],
+  "for": {
+    "fr": "Tu refais souvent des formulaires de brief, d'avis ou d'inscription.",
+    "en": "You often rebuild brief, feedback or sign-up forms."
+  },
+  "not_for": {
+    "fr": "Ton formulaire recueille des données de santé sans cadre prévu.",
+    "en": "Your form collects health data without the right safeguards."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "La liste des accès",
+        "en": "The access list"
+      },
+      "icon": "cut",
+      "fr": "Dans Jotform, ouvre My Account, puis Connected Apps. Tu y retires un assistant en un clic.",
+      "en": "In Jotform, open My Account, then Connected Apps. You can remove an assistant there in one click."
+    },
+    {
+      "title": {
+        "fr": "Ton compte, tes droits",
+        "en": "Your account, your rights"
+      },
+      "icon": "account",
+      "fr": "L'assistant voit les formulaires que ton compte peut ouvrir, équipe comprise.",
+      "en": "The assistant sees the forms your account can open, team included."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Toutes les offres, gratuite comprise, sans supplément.",
+      "en": "Every plan, free included, at no extra cost."
+    },
+    "advanced": {
+      "fr": "Les limites de ton offre s'appliquent aux formulaires créés et aux réponses reçues.",
+      "en": "Your plan's limits apply to the forms you create and the responses you receive."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Liste mes formulaires.",
+        "en": "List my forms."
+      },
+      {
+        "fr": "Montre les dernières réponses reçues.",
+        "en": "Show the latest responses."
+      },
+      {
+        "fr": "Quels champs contient mon formulaire de contact ?",
+        "en": "Which fields does my contact form contain?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un formulaire « Test ToolTrim » avec un nom et un e-mail.",
+        "en": "Create a “ToolTrim test” form with a name and an email."
+      },
+      "check": {
+        "fr": "Il apparaît dans ta liste. Supprime-le depuis Jotform.",
+        "en": "It appears in your list. Delete it from Jotform."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Un formulaire est introuvable ? Vérifie quel compte Jotform est connecté, surtout si tu en as deux.",
+      "en": "A form cannot be found? Check which Jotform account is connected, especially if you have two."
+    },
+    {
+      "fr": "L'accès est refusé ? Retire Jotform de ton assistant, ajoute-le à nouveau et autorise-le.",
+      "en": "Access is refused? Remove Jotform from your assistant, add it again and authorise it."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.jotform.com. Connexion par OAuth seulement.",
+      "en": "Server address: https://mcp.jotform.com. Sign-in by OAuth only."
+    },
+    {
+      "fr": "Dans une équipe, seul un administrateur peut installer l'application MCP.",
+      "en": "In a team, only an administrator can install the MCP app."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire les formulaires et leurs réponses",
+      "en": "Read forms and their responses"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer, copier et modifier un formulaire ; ajouter une réponse",
+      "en": "Create, copy and edit a form; add a response"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "résumer les avis reçus",
+        "en": "sum up the feedback received"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "ajouter une question",
+        "en": "add a question"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "admin_controls"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre Connectors, cherche Jotform et autorise ton compte.",
+        "en": "In Claude, open Connectors, search for Jotform and authorise your account."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, ouvre la liste des applications, cherche Jotform et connecte ton compte.",
+        "en": "In ChatGPT, open the app list, search for Jotform and connect your account."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.jotform.com"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "cursor",
+    "Manus"
+  ],
+  "docs_url": "https://www.jotform.com/mcp/",
+  "sources": [
+    {
+      "label": "Jotform — page du serveur MCP",
+      "url": "https://www.jotform.com/mcp/"
+    },
+    {
+      "label": "Claude — connecteur Jotform",
+      "url": "https://claude.com/marketplace/plugins/jotform"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu refais un formulaire par projet ? Branche Jotform, l'offre gratuite suffit pour essayer. Relis chaque question avant de partager.",
+      "en": "Do you rebuild a form for each project? Plug in Jotform, the free plan is enough to try. Read every question before sharing.",
+      "source": "https://www.jotform.com/mcp/"
+    },
+    "intro": {
+      "fr": "Ton formulaire de brief a vingt questions, et les clients s'arrêtent à la sixième. Ici, tu demandes une version courte, puis tu lis le résumé des réponses. Le connecteur, c'est le lien entre ton assistant et Jotform. Couper les questions inutiles reste un plaisir humain.",
+      "en": "Your brief form has twenty questions, and clients stop at the sixth. Here, you ask for a short version, then read the summary of the answers. The connector is the link between your assistant and Jotform. Cutting useless questions remains a human pleasure."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Le brief d'un nouveau client",
+          "en": "A new client's brief"
+        },
+        "ask": {
+          "fr": "Crée un formulaire de brief pour un site vitrine. Huit questions courtes, une seule obligatoire.",
+          "en": "Create a brief form for a small business site. Eight short questions, only one required."
+        },
+        "gain": {
+          "fr": "Un brief que les clients terminent.",
+          "en": "A brief that clients actually finish."
+        },
+        "source": "https://claude.com/marketplace/plugins/jotform",
+        "icon": "form"
+      },
+      {
+        "title": {
+          "fr": "Les avis de fin de projet",
+          "en": "End-of-project feedback"
+        },
+        "ask": {
+          "fr": "Lis les réponses de mon formulaire d'avis. Donne trois points forts et deux points à corriger.",
+          "en": "Read the responses to my feedback form. Give three strengths and two things to fix."
+        },
+        "gain": {
+          "fr": "Tu sais quoi changer au prochain projet.",
+          "en": "You know what to change on the next project."
+        },
+        "source": "https://claude.com/marketplace/plugins/jotform",
+        "icon": "feedback"
+      },
+      {
+        "title": {
+          "fr": "L'atelier à remplir",
+          "en": "The workshop to fill"
+        },
+        "ask": {
+          "fr": "Combien de personnes sont inscrites à mon atelier, et quelles questions reviennent ?",
+          "en": "How many people signed up for my workshop, and which questions come up?"
+        },
+        "gain": {
+          "fr": "Tu prépares l'atelier avec leurs vraies questions.",
+          "en": "You prepare the workshop with their real questions."
+        },
+        "source": "https://claude.com/marketplace/plugins/jotform",
+        "icon": "social"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne le nom exact du formulaire",
+          "en": "Give the exact form name"
+        },
+        "source": "https://www.jotform.com/mcp/",
+        "icon": "title",
+        "fr": "Plusieurs formulaires se ressemblent vite. Le nom exact évite de modifier le mauvais.",
+        "en": "Several forms soon look alike. The exact name avoids editing the wrong one."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un formulaire en ligne a changé ?",
+          "en": "A live form has changed?"
+        },
+        "fr": "Une modification touche le formulaire que tes clients remplissent déjà.",
+        "en": "An edit affects the form your clients are already filling in.",
+        "workaround": {
+          "fr": "Demande une copie, modifie-la, puis remplace l'ancien lien.",
+          "en": "Ask for a copy, edit it, then replace the old link."
+        },
+        "source": "https://claude.com/marketplace/plugins/jotform",
+        "community": false,
+        "icon": "copy"
+      },
+      {
+        "title": {
+          "fr": "Des données privées dans les réponses ?",
+          "en": "Private data in the responses?"
+        },
+        "fr": "Noms, e-mails et numéros arrivent dans la discussion avec les réponses.",
+        "en": "Names, emails and numbers land in the chat along with the responses.",
+        "workaround": {
+          "fr": "Demande un résumé sans nom ni coordonnées.",
+          "en": "Ask for a summary without names or contact details."
+        },
+        "source": "https://www.jotform.com/mcp/",
+        "community": false,
+        "icon": "rights"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jotform — page du serveur MCP",
+        "url": "https://www.jotform.com/mcp/"
+      },
+      {
+        "label": "Claude — connecteur Jotform",
+        "url": "https://claude.com/marketplace/plugins/jotform"
+      }
+    ]
+  }
+}

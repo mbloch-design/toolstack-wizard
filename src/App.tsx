@@ -1,3 +1,4 @@
+import { FAST_TRACK_LANG_KEY } from "@/lib/fastTrack";
 import { loadStackPage } from "@/lib/stackPageLoader";
 import AccountExperienceProvider from "@/components/account/AccountExperienceProvider";
 import { lazy, Suspense } from "react";
@@ -33,13 +34,16 @@ const HostPage = lazy(() => import("@/pages/HostPage"));
 const AgentsIndexPage = lazy(() => import("@/pages/AgentsIndexPage"));
 const AgentSheetPage = lazy(() => import("@/pages/AgentSheetPage"));
 const AiToolsGuidePage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.AiToolsGuidePage })));
+// The kits by trade joined their stack (26/12/2026); vercel.json redirects the same two addresses before the app loads.
+const KIT_STACKS: Record<string, string> = { graphiste: "designer-graphique-pro", consultant: "consultant-freelance-generaliste-solopreneur" };
+const SkillKitRedirect = () => { const { lang, id = "" } = useParams(); return <Navigate to={KIT_STACKS[id] ? `/${lang}/stacks/${KIT_STACKS[id]}#assistant-ia` : `/${lang}/skills`} replace />; };
+const ConnectPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.ConnectPage })));
 const SkillsStartRedirect = () => { const { lang } = useParams(); return <Navigate to={`/${lang}/agents/start`} replace />; };
 const SkillsHubPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsHubPage })));
 const SkillsListPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsListPage })));
 const McpListPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.McpListPage })));
 const SkillNeedPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillNeedPage })));
 const AgentsHubPage = lazy(() => import("@/pages/AgentsHomePage"));
-const SkillKitPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillKitPage })));
 const SkillVendorPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillVendorPage })));
 const CategoriesIndexPage = lazy(() => import("@/pages/CategoriesIndexPage"));
 const GuidesPage = lazy(() => import("@/pages/GuidesPage"));
@@ -150,6 +154,8 @@ const AccountAuthPage = lazy(() => import("@/pages/AccountAuthPage"));
 const AccountCallbackPage = lazy(() => import("@/pages/AccountCallbackPage"));
 const AccountRecoveryPage = lazy(() => import("@/pages/AccountRecoveryPage"));
 const AccountSettingsPage = lazy(() => import("@/pages/AccountSettingsPage"));
+const AssistantConsentPage = lazy(() => import("@/pages/AssistantConsentPage"));
+const AssistantConsentEntry = lazy(() => import("@/pages/AssistantConsentPage").then((page) => ({ default: page.AssistantConsentEntry })));
 
 export const LangLayout = () => {
   const { lang } = useParams<{ lang: string }>();
@@ -207,6 +213,7 @@ export const AppRoutes = () => {
   return (
   <Routes>
     <Route path="/" element={<Navigate to="/en" replace />} />
+    <Route path="/oauth/consent" element={<AssistantConsentEntry />} />
 
     {/* Legacy redirects */}
     <Route path="/methodology" element={<Navigate to="/en/transparency" replace />} />
@@ -243,6 +250,7 @@ export const AppRoutes = () => {
       {/* Section agents (S1, 16/11/2026) : serveurs MCP et skills officiels ; remplace la page hôte « mcp ». */}
       <Route path="agents" element={<AgentsHubPage />} />
       <Route path="agents/start" element={<AiToolsGuidePage />} />
+      <Route path="agents/connect" element={<ConnectPage />} />
       <Route path="mcp" element={<AgentsIndexPage view="mcp" />} />
       <Route path="mcp/:slug" element={<AgentSheetPage kind="mcp" />} />
       {/* R4 (26/11/2026) : /skills est la page d'entrée « Les skills, en clair » ; la liste des skills des éditeurs est /skills/all. */}
@@ -251,7 +259,7 @@ export const AppRoutes = () => {
       <Route path="skills/all" element={<SkillsListPage />} />
       <Route path="mcp/all" element={<McpListPage />} />
       <Route path="skills/needs/:id" element={<SkillNeedPage />} />
-      <Route path="skills/kits/:id" element={<SkillKitPage />} />
+      <Route path="skills/kits/:id" element={<SkillKitRedirect />} />
       <Route path="skills/vendors/:id" element={<SkillVendorPage />} />
       <Route path="skills/:slug" element={<AgentSheetPage kind="skill" />} />
       <Route path="guides" element={<GuidesPage />} />
@@ -306,6 +314,8 @@ export const AppRoutes = () => {
       <Route path="account/reset-password" element={<AccountRecoveryPage />} />
       <Route path="compte/parametres" element={<AccountSettingsPage />} />
       <Route path="account/settings" element={<AccountSettingsPage />} />
+      <Route path="compte/assistant" element={<AssistantConsentPage />} />
+      <Route path="account/assistant" element={<AssistantConsentPage />} />
       <Route path="v2" element={<RedirectV2ToHome />} />
     </Route>
     <Route path="*" element={<NotFound />} />
@@ -440,15 +450,16 @@ function RedirectCategoryToEn() {
   return <Navigate to={`/en/category/${slug}`} replace />;
 }
 
-/** Creem's Return URL has no language segment; recover it from the saved draft and re-enter the flow. */
+/** Creem's Return URL has no language segment: the saved draft knows it, then the fast-track link (its draft is already sent), then the browser. */
 function RedirectSubmitReturn() {
   const location = useLocation();
-  let lang = "fr";
+  let lang = /^fr\b/i.test(window.navigator.language) ? "fr" : "en";
   try {
     const draft = window.localStorage.getItem("tt_submit_draft");
-    if (draft) lang = JSON.parse(draft).lang === "en" ? "en" : "fr";
+    const known = draft ? JSON.parse(draft).lang ?? "fr" : window.localStorage.getItem(FAST_TRACK_LANG_KEY);
+    if (known) lang = known === "en" ? "en" : "fr";
   } catch {
-    // ignore malformed/unavailable storage, fall back to fr
+    // ignore malformed/unavailable storage, keep the browser's language
   }
   return <Navigate to={`/${lang}/submit${location.search}`} replace />;
 }

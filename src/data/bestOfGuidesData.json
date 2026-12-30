@@ -118,24 +118,24 @@
     "slug": "ae-animation-composer",
     "name": "Animation Composer 3",
     "logo": null,
-    "websiteUrl": "https://misterhorse.com/animation-composer",
+    "websiteUrl": "https://misterhorse.com/animation-composer-for-after-effects",
     "tagline": {
       "fr": "Presets d'animation AE",
       "en": "AE animation presets"
     },
-    "shortDescription": "Animation Composer est un plugin Mister Horse pour After Effects et Premiere Pro qui fournit une bibliothèque d'animations prêtes à l'emploi, gratuite avec plus de 1 000 assets ou à 16,50 $/mois (annuel) pour plus de 6 000.",
-    "shortDescriptionEn": "Animation Composer is a Mister Horse plugin for After Effects and Premiere Pro that provides a browsable library of animation presets, free with 1,000+ assets or $16.50/month (annual) for 6,000+.",
+    "shortDescription": "Animation Composer de Mister Horse est un plugin de presets et de composants animés pour After Effects et Premiere Pro, avec une bibliothèque gratuite et des packs payants.",
+    "shortDescriptionEn": "Mister Horse Animation Composer is a preset and animated-component plug-in for After Effects and Premiere Pro, with a free library and paid packs.",
     "pricing": {
-      "free": "Plan gratuit : L'offre gratuite comprend plus de 1 000 assets et les 4 outils de gain de temps, contre plus de 6 000 assets sur l'abonnement payant ; le brief mentionne aussi une limite de bibliothèque allant jusqu'à 500 éléments sur l'offre gratuite selon les données sources.",
-      "paid": "Dès 16,50 $/mois, plan Mister Horse Subscription (annual)."
+      "free": "Plus de 1 000 ressources et quatre outils gratuits ; bibliothèque personnelle limitée à 500 éléments dans After Effects.",
+      "paid": "19,90 $/mois ou 198 $/an (16,50 $/mois facturés à l’année)."
     },
     "pricingEn": {
-      "free": "Free plan: Free plan includes over 1,000 assets and the 4 time-saving tools, versus 6,000+ assets on the paid subscription; brief also notes a library limit of up to 500 items on the free tier per the seed data.",
-      "paid": "From $16.50/mo, Mister Horse Subscription (annual) plan."
+      "free": "Over 1,000 assets and four free tools; personal library limited to 500 items in After Effects.",
+      "paid": "$19.90/month or $198/year ($16.50/month billed annually)."
     },
     "defaultMonthlyPrice": 14.17,
     "pricing_v5": {
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "compare_plan_name": "Mister Horse Subscription (annual)",
       "usage_sensitive": false,
       "plans": [
@@ -147,7 +147,7 @@
           "nativeAmount": 0,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
+          "billingCommitment": null,
           "pricingUnit": "account"
         },
         {
@@ -164,7 +164,7 @@
       ]
     },
     "pricing_v5En": {
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "compare_plan_name": "Mister Horse Subscription (annual)",
       "usage_sensitive": false,
       "plans": [
@@ -176,7 +176,7 @@
           "nativeAmount": 0,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
+          "billingCommitment": null,
           "pricingUnit": "account"
         },
         {
@@ -207,11 +207,11 @@
       "avoidIf": [
         "Tu n'utilises ni After Effects ni Premiere Pro, car Animation Composer ne fonctionne qu'en plugin dans ces deux applications."
       ],
-      "threshold": "L'abonnement annuel à 16,50 $/mois (environ 198 $/an) vaut le coût dès que la bibliothèque plus large de 6 000+ assets et les 4 outils gain de temps font gagner plus de temps de montage que ce que couvre déjà le palier gratuit avec 1 000+ assets.",
+      "threshold": "Commence gratuitement. Paie seulement si les ressources supplémentaires ou la bibliothèque personnelle illimitée répondent à un besoin récurrent.",
       "billingTraps": [
         {
           "title": "Avant de payer",
-          "text": "Ajouter des membres d'équipe est facturé au prorata plutôt qu'à un tarif fixe par siège, et les anciens possesseurs de licence perpétuelle peuvent voir un tarif de mise à niveau différent, visible seulement après connexion, non affiché sur la page tarifs publique."
+          "text": "Chaque utilisateur est licencié ; ajout de nouveaux sièges au prorata du cycle de facturation. Une remise de mise à niveau peut être proposée aux anciens acheteurs après connexion."
         }
       ]
     },
@@ -222,11 +222,11 @@
       "avoidIf": [
         "You do not use After Effects or Premiere Pro, since Animation Composer only works as a plugin inside those two apps."
       ],
-      "threshold": "Worth the $16.50/month annual subscription (about $198/year) once the larger 6,000+ asset library and the 4 time-saving tools save more editing time than the free tier's 1,000+ assets already cover.",
+      "threshold": "Start free. Pay only if extra assets or the unlimited personal library solve a recurring need.",
       "billingTraps": [
         {
           "title": "Before you pay",
-          "text": "Adding team members is prorated rather than billed at a flat per-seat fee, and prior perpetual-license owners may see different upgrade pricing only visible after logging in, not shown on the public pricing page."
+          "text": "Licensing is per user; new seats are prorated for the billing cycle. Prior perpetual-license customers may see upgrade discounts after signing in."
         }
       ]
     },
@@ -240,11 +240,11 @@
     ],
     "cons": [
       "C'est un plugin, pas un outil autonome, donc il s'ajoute au coût d'un abonnement Adobe Creative Cloud existant plutôt que de le remplacer.",
-      "Ajouter un membre d'équipe est facturé au prorata plutôt qu'à un tarif fixe par siège, donc le coût d'équipe n'est pas un simple multiple du prix individuel."
+      "Les contenus et formats disponibles varient selon l’application ; chaque utilisateur de l’équipe doit être licencié."
     ],
     "consEn": [
       "It is a plugin, not a standalone tool, so it adds to an existing Adobe Creative Cloud subscription cost rather than replacing it.",
-      "Adding a team member is billed pro-rata rather than at a flat per-seat rate, so team cost is not a simple multiple of the individual price."
+      "Available assets and formats depend on the host app; each team member needs a license."
     ],
     "researchedOn": "2026-09-25",
     "demand": 1526
@@ -591,19 +591,19 @@
       "fr": "Éditeur d'easing After Effects",
       "en": "After Effects easing editor"
     },
-    "shortDescription": "Flow est une extension After Effects qui remplace le Graph Editor natif par un éditeur de courbes d'easing moderne et une bibliothèque de presets réutilisables.",
-    "shortDescriptionEn": "Flow is an After Effects extension that replaces the native Graph Editor with a modern easing-curve editor and a reusable preset library.",
+    "shortDescription": "Flow est un plugin d’easing pour After Effects : dessine une courbe d’accélération, applique-la aux images clés et conserve-la pour tes prochains projets.",
+    "shortDescriptionEn": "Flow is an After Effects easing plug-in: shape a motion curve, apply it to keyframes and save it for your next project.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
+      "free": "Essai gratuit ; pas de plan gratuit permanent.",
       "paid": "Dès 35 $ (licence à vie), plan Flow (Single User License)."
     },
     "pricingEn": {
-      "free": "No free plan.",
+      "free": "Free trial; no permanent free plan.",
       "paid": "From $35 (lifetime license), Flow (Single User License) plan."
     },
     "defaultMonthlyPrice": 0,
     "pricing_v5": {
-      "verified_on": "2026-10-01",
+      "verified_on": "2026-12-29",
       "compare_plan_name": "Flow (Single User License)",
       "usage_sensitive": false,
       "plans": [
@@ -614,14 +614,14 @@
           "isFree": false,
           "nativeAmount": 35,
           "nativeCurrency": "USD",
-          "billingPeriod": null,
+          "billingPeriod": "one_time",
           "billingCommitment": null,
           "pricingUnit": "one_time"
         }
       ]
     },
     "pricing_v5En": {
-      "verified_on": "2026-10-01",
+      "verified_on": "2026-12-29",
       "compare_plan_name": "Flow (Single User License)",
       "usage_sensitive": false,
       "plans": [
@@ -632,7 +632,7 @@
           "isFree": false,
           "nativeAmount": 35,
           "nativeCurrency": "USD",
-          "billingPeriod": null,
+          "billingPeriod": "one_time",
           "billingCommitment": null,
           "pricingUnit": "one_time"
         }
@@ -752,12 +752,12 @@
     },
     "verdict": {
       "keepIf": [
-        "Vous créez régulièrement du texte ou des formes courbes et ondulantes.",
-        "Vous avez besoin de distorsions organiques qui suivent des courbes précises."
+        "Tu crées régulièrement du texte ou des formes courbes et ondulantes.",
+        "Tu as besoin de distorsions organiques qui suivent des courbes précises."
       ],
       "avoidIf": [
-        "Vous êtes débutant et voulez tester avant d'acheter (pas de démo gratuite).",
-        "Vous faites peu d'animations complexes."
+        "Tu es débutant et veux tester avant d'acheter (pas de démo gratuite).",
+        "Tu fais peu d'animations complexes."
       ],
       "threshold": "BAO Boa s'impose pour les animateurs spécialisés dans le texte courbe et les déformations organiques ; pour un usage occasionnel, After Effects natif suffit.",
       "billingTraps": []
@@ -907,25 +907,25 @@
       "fr": "Plugin physique pour AE",
       "en": "AE physics plugin"
     },
-    "shortDescription": "Newton 4 est un plugin After Effects qui donne aux calques une physique 2D réaliste (gravité, collisions, ressorts) sans animation manuelle, en licence à vie.",
-    "shortDescriptionEn": "Newton 4 is an After Effects plugin that gives layers realistic 2D physics (gravity, collisions, springs) without manual keyframing, sold as a one-time license.",
+    "shortDescription": "Newton 4 simule la gravité, les collisions et les rebonds des calques 2D dans After Effects, puis exporte le mouvement en images clés.",
+    "shortDescriptionEn": "Newton 4 simulates gravity, collisions and bounces on 2D After Effects layers, then exports motion as editable keyframes.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 249,99 $ (licence à vie), plan Newton 4 (current version)."
+      "free": "Pas de plan gratuit permanent. Essai gratuit sans limite de temps, export limité à 25 images.",
+      "paid": "249,99 $ en achat unique."
     },
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "From $249.99 (lifetime license), Newton 4 (current version) plan."
+      "free": "No permanent free plan. Free trial with no time limit; exports capped at 25 frames.",
+      "paid": "$249.99 one-time purchase."
     },
     "defaultMonthlyPrice": 0,
     "pricing_v5": {
-      "verified_on": "2026-10-02",
-      "compare_plan_name": "Newton 4 (current version)",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "Newton 4",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "newton4",
-          "displayName": "Newton 4 (current version)",
+          "displayName": "Newton 4",
           "isComparePlan": true,
           "isFree": false,
           "nativeAmount": 249.99,
@@ -937,13 +937,13 @@
       ]
     },
     "pricing_v5En": {
-      "verified_on": "2026-10-02",
-      "compare_plan_name": "Newton 4 (current version)",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "Newton 4",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "newton4",
-          "displayName": "Newton 4 (current version)",
+          "displayName": "Newton 4",
           "isComparePlan": true,
           "isFree": false,
           "nativeAmount": 249.99,
@@ -964,122 +964,42 @@
     },
     "verdict": {
       "keepIf": [
-        "Tu animes dans After Effects et tu as régulièrement besoin d'un mouvement réaliste piloté par la physique, comme des rebonds, collisions ou ressorts."
+        "Les collisions, empilements ou cascades d'objets reviennent dans tes projets After Effects."
       ],
       "avoidIf": [
-        "Tu n'utilises pas After Effects, ou tu n'as besoin de ce type de mouvement qu'occasionnellement et peux l'animer à la main."
+        "Un rebond simple peut être fait avec des images clés natives, ou ton besoin est en 3D."
       ],
-      "threshold": "À 249,99 $ en achat unique (ou 99,99 $ pour la mise à niveau depuis Newton 3), ça devient rentable dès que l'animation pilotée par la physique revient régulièrement dans ton travail de motion design.",
+      "threshold": "Teste 25 images d'une collision réelle, puis compare le temps gagné sur les révisions d'un projet récurrent.",
       "billingTraps": []
     },
     "verdictEn": {
       "keepIf": [
-        "You animate in After Effects and regularly need realistic physics-driven motion like bounces, collisions or springs."
+        "Collisions, stacks or cascades of objects recur in your After Effects projects."
       ],
       "avoidIf": [
-        "You don't use After Effects, or you only need this kind of motion occasionally and can hand-keyframe it."
+        "A simple bounce can use native keyframes, or you need 3D physics."
       ],
-      "threshold": "At 249.99 USD one-time (or 99.99 USD to upgrade from Newton 3), it pays off once physics-driven animation becomes a recurring part of your motion design work.",
+      "threshold": "Test 25 frames of a real collision, then compare the revision time on a recurring project.",
       "billingTraps": []
     },
     "pros": [
-      "Remplace l'animation manuelle par images clés pour les rebonds, collisions et ressorts par une simulation physique.",
-      "Licence à vie, sans abonnement récurrent, avec une mise à niveau à prix réduit pour les propriétaires de Newton 3."
+      "Les collisions entre plusieurs calques se calculent dans la simulation.",
+      "Les mouvements exportés deviennent des images clés After Effects éditables."
     ],
     "prosEn": [
-      "Replaces manual keyframing for bounces, collisions and springs with a physics simulation.",
-      "One-time license with no recurring subscription fee, and a discounted upgrade path for Newton 3 owners."
+      "The simulation calculates collisions between multiple layers.",
+      "Exported motion becomes editable After Effects keyframes."
     ],
     "cons": [
-      "Les exports de l'essai gratuit sont limités à 25 images, trop court pour valider un plan complet avant d'acheter.",
-      "Fonctionne uniquement dans After Effects, sans usage autonome."
+      "Essai limité à 25 images par export, même sans limite de temps.",
+      "Plugin 2D dans After Effects ; ne remplace pas un moteur physique 3D."
     ],
     "consEn": [
-      "The free trial exports are capped at 25 frames, too short to validate a full shot before buying.",
-      "Works only inside After Effects, with no standalone use."
+      "Trial exports are capped at 25 frames, though there is no time limit.",
+      "2D After Effects plugin, not a 3D physics engine."
     ],
     "researchedOn": "2026-09-25",
     "demand": 0
-  },
-  "magic-bullet": {
-    "id": "magic-bullet",
-    "slug": "magic-bullet",
-    "name": "Magic Bullet",
-    "logo": "https://mxwebnuxtprod01.blob.core.windows.net/media/images/Products/Red-Giant/RedGiant_icon.svg",
-    "websiteUrl": "https://www.maxon.net/en/product-detail/red-giant/color/magicbullet-looks",
-    "tagline": {
-      "fr": "Plugin d'étalonnage",
-      "en": "Color grading plugin"
-    },
-    "shortDescription": "Un plugin d'étalonnage et d'émulation film pour monteurs vidéo, inclus dans l'abonnement Red Giant Complete à un prix non publié.",
-    "shortDescriptionEn": "A color grading and film emulation plugin for video editors, bundled inside the Red Giant Complete subscription at an unpublished price.",
-    "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Plans payants affichés à prix promotionnel ; prix hors promotion non publié."
-    },
-    "pricingEn": {
-      "free": "No free plan.",
-      "paid": "Paid plans shown at promotional prices; regular price not published."
-    },
-    "defaultMonthlyPrice": 0,
-    "pricing_v5": {
-      "verified_on": "2026-07-24",
-      "compare_plan_name": "Prix non public",
-      "usage_sensitive": false,
-      "plans": []
-    },
-    "pricing_v5En": {
-      "verified_on": "2026-07-24",
-      "compare_plan_name": "Prix non public",
-      "usage_sensitive": false,
-      "plans": []
-    },
-    "toolTrimRating": {
-      "valeurAjoutee": 3,
-      "simplicite": 3,
-      "utilisation": 4,
-      "puissance": 3,
-      "reversibilite": 2,
-      "lastActivityVerifiedOn": null
-    },
-    "verdict": {
-      "keepIf": [
-        "Tu montes déjà dans un logiciel hôte compatible et veux des préréglages d'étalonnage cinématographique sans changer d'outil."
-      ],
-      "avoidIf": [
-        "Tu veux uniquement l'étalonnage, sans payer pour le reste du bundle Red Giant et ses 100+ outils."
-      ],
-      "threshold": "Le prix de Red Giant Complete n'étant pas publié, compare-le aux outils d'étalonnage intégrés et gratuits de DaVinci Resolve avant de t'engager sur le bundle.",
-      "billingTraps": []
-    },
-    "verdictEn": {
-      "keepIf": [
-        "You already edit in a supported host app and want cinematic color presets without switching tools."
-      ],
-      "avoidIf": [
-        "You want color grading only, without paying for the rest of the 100+ tool Red Giant bundle."
-      ],
-      "threshold": "Since the Red Giant Complete price isn't published, compare it against DaVinci Resolve's built-in, free color grading tools before committing to the bundle.",
-      "billingTraps": []
-    },
-    "pros": [
-      "S'installe directement dans les principaux logiciels hôtes (Premiere Pro, After Effects, DaVinci Resolve, et plus) sans application séparée à apprendre.",
-      "Accès groupé à la boîte à outils Red Giant plus large (100+ outils), pas seulement l'étalonnage, dans le même abonnement."
-    ],
-    "prosEn": [
-      "Installs directly inside major host editors (Premiere Pro, After Effects, DaVinci Resolve, and more) without a separate app to learn.",
-      "Bundled access to the wider 100+ tool Red Giant toolkit, not just color grading, inside the same subscription."
-    ],
-    "cons": [
-      "Ne peut pas être acheté seul ; le prix n'est publié que dans le cadre du bundle Red Giant Complete complet.",
-      "Nécessite un logiciel de montage hôte compatible pour fonctionner ; ce n'est pas une application autonome."
-    ],
-    "consEn": [
-      "Cannot be bought standalone; the price is only published as part of the full Red Giant Complete bundle.",
-      "Requires a supported host video editor to run at all; it isn't a standalone application."
-    ],
-    "researchedOn": "2026-09-25",
-    "demand": 431
   },
   "ae-red-giant": {
     "id": "ae-red-giant",
@@ -1091,29 +1011,29 @@
       "fr": "Suite VFX complète",
       "en": "VFX plugin powerhouse"
     },
-    "shortDescription": "Red Giant est une suite professionnelle complète de plus de 50 plugins VFX et motion design créés par Maxon pour After Effects, Premiere Pro, et autres applications vidéo. Inclut Trapcode (particules, éclats lens, lumières), Universe (transitions, effets), effets de couleur, et toolsets spécialisés. Livré avec mises à jour mensuelles et accès à Maxon Studio (templates).",
-    "shortDescriptionEn": "Red Giant is a professional suite of 50+ VFX and motion design plugins created by Maxon for After Effects, Premiere Pro, and video apps. Includes Trapcode (particles, lens flares, lights), Universe (transitions, effects), color tools, and specialized toolsets. Ships with monthly updates and Maxon Studio (templates).",
+    "shortDescription": "La suite Maxon réunit Trapcode, Universe, Magic Bullet, VFX et Maxon Studio pour le motion design, le montage et la postproduction.",
+    "shortDescriptionEn": "Maxon's suite combines Trapcode, Universe, Magic Bullet, VFX and Maxon Studio for motion design, editing and postproduction.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 53 $/mois, plan Red Giant (complet, avec Universe)."
+      "free": "Pas de plan gratuit permanent ; essai Maxon One de 14 jours.",
+      "paid": "Boutique France : 59,90 €/mois équivalent annuel (718,80 €/an), ou 94,80 €/mois en facturation mensuelle. TVA potentielle incluse."
     },
     "pricingEn": {
-      "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $53/mo, Red Giant (complet, avec Universe) plan."
+      "free": "No permanent free plan; 14-day Maxon One trial.",
+      "paid": "French store: €59.90/month annual equivalent (€718.80/year) or €94.80 billed monthly. Potential VAT included."
     },
-    "defaultMonthlyPrice": 45.51,
+    "defaultMonthlyPrice": 59.9,
     "pricing_v5": {
-      "verified_on": "2026-09-25",
-      "compare_plan_name": "Red Giant (complet, avec Universe)",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "Red Giant",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "red-giant-universe",
-          "displayName": "Red Giant (complet, avec Universe)",
+          "displayName": "Red Giant",
           "isComparePlan": true,
           "isFree": false,
-          "nativeAmount": 53,
-          "nativeCurrency": "USD",
+          "nativeAmount": 59.9,
+          "nativeCurrency": "EUR",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
           "pricingUnit": "seat"
@@ -1121,17 +1041,17 @@
       ]
     },
     "pricing_v5En": {
-      "verified_on": "2026-09-25",
-      "compare_plan_name": "Red Giant (complet, avec Universe)",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "Red Giant",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "red-giant-universe",
-          "displayName": "Red Giant (complet, avec Universe)",
+          "displayName": "Red Giant",
           "isComparePlan": true,
           "isFree": false,
-          "nativeAmount": 53,
-          "nativeCurrency": "USD",
+          "nativeAmount": 59.9,
+          "nativeCurrency": "EUR",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
           "pricingUnit": "seat"
@@ -1148,31 +1068,31 @@
     },
     "verdict": {
       "keepIf": [
-        "Tu travailles déjà quotidiennement dans After Effects ou Premiere Pro et utilises régulièrement des effets d'au moins deux ou trois des quatre suites (particules, transitions, couleur, VFX)."
+        "Plusieurs familles d'effets reviennent régulièrement dans tes projets et sont compatibles avec tes hôtes."
       ],
       "avoidIf": [
-        "Tu n'as besoin que d'un seul type d'effet précis (par ex. juste des transitions, ou juste l'étalonnage) ou tu n'utilises pas déjà une application Adobe hôte compatible."
+        "Tu n'utilises que les transitions ou l'étalonnage, et une solution ciblée ou native suffit."
       ],
-      "threshold": "Si tu utilises moins de deux des quatre suites incluses sur une base régulière, un plugin plus ciblé (par ex. Universe seul, ou un seul outil Trapcode) est généralement plus rentable.",
+      "threshold": "Compare le coût annuel à la marge conservée sur les projets récurrents ; teste les effets précis dans ton logiciel.",
       "billingTraps": [
         {
           "title": "Avant de payer",
-          "text": "La facturation mensuelle à 85 USD/mois coûte près de 60% de plus par mois que le tarif effectif de 53 USD/mois en facturation annuelle ; vérifie si l'annulation en cours de cycle conserve l'accès jusqu'à la fin de la période avant de t'engager."
+          "text": "Le tarif annuel correspond à une année facturée d'avance, pas à un prélèvement mensuel. Vérifie le pays, la TVA et les conditions d'annulation."
         }
       ]
     },
     "verdictEn": {
       "keepIf": [
-        "You already work daily in After Effects or Premiere Pro and regularly use effects from at least two or three of the four suites (particles, transitions, color, VFX)."
+        "You regularly use several effect categories and they are compatible with your host apps."
       ],
       "avoidIf": [
-        "You only need one specific effect type (e.g. just transitions, or just color grading) or don't already use a compatible Adobe host app."
+        "You only need transitions or color grading, and a focused or built-in solution is sufficient."
       ],
-      "threshold": "If you're using fewer than two of the four bundled suites on a regular basis, a narrower plugin (e.g. Universe alone, or a single Trapcode tool) is usually more cost-effective.",
+      "threshold": "Compare annual cost against margin retained on recurring projects; try the exact effects in your host.",
       "billingTraps": [
         {
-          "title": "Before you pay",
-          "text": "Monthly billing at $85/month is nearly 60% more expensive per month than the $53/month effective rate on annual billing; check whether canceling mid-cycle keeps access until the period ends before committing."
+          "title": "Before paying",
+          "text": "Annual pricing means a year billed upfront, not monthly installments. Check region, VAT and cancellation terms."
         }
       ]
     },
@@ -1185,12 +1105,12 @@
       "Deep, native-feeling integration inside After Effects and Premiere Pro's own effects panel."
     ],
     "cons": [
-      "Tarification uniquement par abonnement, sans option de licence perpétuelle, contrairement à certains concurrents.",
-      "Nécessite une application hôte compatible pour fonctionner ; inutilisable en tant que logiciel autonome."
+      "Abonnement récurrent ; coût élevé si une seule famille d'effets suffit.",
+      "Chaque plugin exige un hôte compatible, pas un logiciel autonome."
     ],
     "consEn": [
-      "Subscription-only pricing with no perpetual license option, unlike some competitors.",
-      "Requires a compatible host app to function at all; it is not usable as standalone software."
+      "Recurring subscription; expensive if only one kind of effect is needed.",
+      "Each plugin requires a compatible host, not a standalone app."
     ],
     "researchedOn": "2026-09-25",
     "demand": 2997
@@ -1209,11 +1129,11 @@
     "shortDescriptionEn": "Visual Kanban board tool with cards, lists, Power-Ups and built-in automation for lightweight project tracking.",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 10 collaborateurs et 10 tableaux par Workspace, cartes illimitées, 250 exécutions de commandes Workspace par mois, 10 Mo par fichier.",
-      "paid": "Dès 5 $/mois, plan Standard."
+      "paid": "Dès 5 $/mois en paiement annuel, plan Standard."
     },
     "pricingEn": {
       "free": "Free plan: Up to 10 collaborators and 10 boards per Workspace, unlimited cards, 250 Workspace command runs/month, 10 MB/file storage.",
-      "paid": "From $5/mo, Standard plan."
+      "paid": "From $5/mo billed annually, Standard plan."
     },
     "defaultMonthlyPrice": 4.29,
     "pricing_v5": {
@@ -1345,11 +1265,11 @@
     "shortDescriptionEn": "Asana is a project and task management tool with boards, timelines, calendars, workflow automation and cross-project reporting for teams.",
     "pricing": {
       "free": "Plan gratuit : Gestion de base des tâches et des projets pour les particuliers et petites équipes jusqu'à 10 membres.",
-      "paid": "Dès 9,63 $/mois, plan Starter."
+      "paid": "Dès 9,63 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: Basic project and task management for individuals and small teams up to 10 members.",
-      "paid": "From $9.63/mo, Starter plan."
+      "paid": "From $9.63/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 8.27,
     "pricing_v5": {
@@ -1481,11 +1401,11 @@
     "shortDescriptionEn": "All-in-one work management tool combining tasks, docs, dashboards and chat, with a 60 MB free plan and per-seat paid tiers.",
     "pricing": {
       "free": "Plan gratuit : 60 Mo de stockage, tâches illimitées, jusqu'à 2 équipes/espaces, 1 formulaire, vues de base, 100 exécutions d'automatisation par mois.",
-      "paid": "Dès 7 $/mois, plan Unlimited."
+      "paid": "Dès 7 $/mois en paiement annuel, plan Unlimited."
     },
     "pricingEn": {
       "free": "Free plan: 60 MB storage, unlimited tasks, up to 2 teams/spaces, 1 form, basic views, 100 automation executions/month.",
-      "paid": "From $7/mo, Unlimited plan."
+      "paid": "From $7/mo billed annually, Unlimited plan."
     },
     "defaultMonthlyPrice": 6.01,
     "pricing_v5": {
@@ -1595,11 +1515,11 @@
     "shortDescriptionEn": "All-in-one workspace for notes, docs, wikis and databases, with a generous free plan and per-seat paid tiers.",
     "pricing": {
       "free": "Plan gratuit : Pages/blocs illimités pour un usage individuel (limité à partir de 2 membres), fichiers de 5 Mo maximum, historique des pages sur 7 jours, 10 invités",
-      "paid": "Dès 9,50 €/mois, plan Plus."
+      "paid": "Dès 9,50 €/mois en paiement annuel, plan Plus."
     },
     "pricingEn": {
       "free": "Free plan: Unlimited pages/blocks for individuals (limited for 2+ members), 5MB file uploads, 7-day page history, 10 guests",
-      "paid": "From €9.50/mo, Plus plan."
+      "paid": "From €9.50/mo billed annually, Plus plan."
     },
     "defaultMonthlyPrice": 9.5,
     "pricing_v5": {
@@ -1731,11 +1651,11 @@
     "shortDescriptionEn": "Airtable is a spreadsheet-style relational database with views and automations, free for small teams and billed per edit seat beyond that.",
     "pricing": {
       "free": "Plan gratuit : Gratuit pour les équipes ; les collaborateurs en lecture seule, les soumissions de formulaire et les liens de partage ne comptent pas dans les sièges.",
-      "paid": "Dès 20 $/mois, plan Team."
+      "paid": "Dès 20 $/mois en paiement annuel, plan Team."
     },
     "pricingEn": {
       "free": "Free plan: Free for teams; read-only collaborators, form submissions and share links do not count toward seats.",
-      "paid": "From $20/mo, Team plan."
+      "paid": "From $20/mo billed annually, Team plan."
     },
     "defaultMonthlyPrice": 17.17,
     "pricing_v5": {
@@ -1993,11 +1913,11 @@
     "shortDescriptionEn": "Plutio is an all-in-one platform for freelancers and small agencies, combining projects, invoicing, proposals and a client portal.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 15 $/mois, plan Core."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Core."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $15/mo, Core plan."
+      "paid": "From $15/mo billed annually, Core plan."
     },
     "defaultMonthlyPrice": 12.88,
     "pricing_v5": {
@@ -2201,11 +2121,11 @@
     "shortDescriptionEn": "Obsidian is a free, local-first Markdown note-taking app with bidirectional linking, a plugin ecosystem, and optional paid sync and publish services.",
     "pricing": {
       "free": "Plan gratuit : L'application principale (bureau/mobile) est gratuite sans restriction de fonctionnalités ; l'usage commercial est autorisé sans paiement",
-      "paid": "Dès 4 $/mois, plan Sync."
+      "paid": "Dès 4 $/mois en paiement annuel, plan Sync."
     },
     "pricingEn": {
       "free": "Free plan: Core desktop/mobile app is free with no feature restrictions; commercial use is allowed without payment",
-      "paid": "From $4/mo, Sync plan."
+      "paid": "From $4/mo billed annually, Sync plan."
     },
     "defaultMonthlyPrice": 3.43,
     "pricing_v5": {
@@ -2441,11 +2361,11 @@
     "shortDescriptionEn": "Heptabase is visual note-taking software with infinite-canvas whiteboards and a built-in AI agent, sold only as a paid subscription after a 7-day trial.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 8,99 $/mois, plan Pro."
+      "paid": "Dès 8,99 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $8.99/mo, Pro plan."
+      "paid": "From $8.99/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 7.72,
     "pricing_v5": {
@@ -2555,11 +2475,11 @@
     "shortDescriptionEn": "Reflect is a networked note-taking app with backlinks, AI writing help and voice transcription, priced at one $12 monthly plan with no free tier.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 10 $/mois, plan Pro."
+      "paid": "Dès 10 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $10/mo, Pro plan."
+      "paid": "From $10/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 8.59,
     "pricing_v5": {
@@ -2659,11 +2579,11 @@
     "shortDescriptionEn": "Roam Research is a networked note-taking app built on bidirectional links, daily notes and block references.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 31 jours.",
-      "paid": "Dès 13,75 $/mois, plan Pro."
+      "paid": "Dès 13,75 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "No permanent free plan, 31-day trial.",
-      "paid": "From $13.75/mo, Pro plan."
+      "paid": "From $13.75/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 11.81,
     "pricing_v5": {
@@ -2759,25 +2679,25 @@
       "fr": "Rendu GPU",
       "en": "GPU rendering"
     },
-    "shortDescription": "OctaneRender est un moteur de rendu GPU spectral avec support RTX, en abonnement Studio+ dès 23,95 €/mois, essai de 30 jours, sans plan gratuit.",
-    "shortDescriptionEn": "OctaneRender is a GPU-accelerated spectral renderer with RTX support, sold as one Studio+ subscription from €23.95/month, with a 30-day trial and no free plan.",
+    "shortDescription": "OctaneRender est un moteur de rendu GPU spectral. Studio+ coûte 19,99 €/mois en équivalent annuel ou 23,95 €/mois en facturation mensuelle.",
+    "shortDescriptionEn": "OctaneRender is a spectral GPU renderer. Studio+ costs €19.99/month billed annually or €23.95/month billed monthly.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 19,99 €/mois, plan Octane Studio+."
+      "free": "Prime : licence gratuite à renouvellement automatique, un GPU, certains plugins uniquement, sans rendu réseau ni Standalone CUDA.",
+      "paid": "Studio+ : 19,99 €/mois facturés à l’année, ou 23,95 €/mois facturés au mois."
     },
     "pricingEn": {
-      "free": "No permanent free plan, 30-day trial.",
-      "paid": "From €19.99/mo, Octane Studio+ plan."
+      "free": "Prime: free auto-renewing licence, one GPU, limited plug-ins, no network rendering or CUDA Standalone.",
+      "paid": "Studio+: €19.99/month billed annually, or €23.95/month billed monthly."
     },
     "defaultMonthlyPrice": 19.99,
     "pricing_v5": {
-      "verified_on": "2026-10-02",
-      "compare_plan_name": "Octane Studio+",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "Octane Studio+ (annuel)",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "studio-plus",
-          "displayName": "Octane Studio+",
+          "displayName": "Octane Studio+ (annual)",
           "isComparePlan": true,
           "isFree": false,
           "nativeAmount": 19.99,
@@ -2785,23 +2705,45 @@
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
           "pricingUnit": "account"
+        },
+        {
+          "planKey": "prime",
+          "displayName": "OctaneRender Prime",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "pricingUnit": "account"
         }
       ]
     },
     "pricing_v5En": {
-      "verified_on": "2026-10-02",
-      "compare_plan_name": "Octane Studio+",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "Octane Studio+ (annual)",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "studio-plus",
-          "displayName": "Octane Studio+",
+          "displayName": "Octane Studio+ (annual)",
           "isComparePlan": true,
           "isFree": false,
           "nativeAmount": 19.99,
           "nativeCurrency": "EUR",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "prime",
+          "displayName": "OctaneRender Prime",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
           "pricingUnit": "account"
         }
       ]
@@ -2816,39 +2758,39 @@
     },
     "verdict": {
       "keepIf": [
-        "Tu rends déjà sur des GPU NVIDIA et tu veux un seul abonnement couvrant le rendu spectral, le débruitage par IA et le rendu réseau illimité."
+        "Tu disposes d’un GPU compatible et veux du rendu spectral avec débruitage IA et jusqu’à dix nœuds de rendu réseau natif par défaut."
       ],
       "avoidIf": [
-        "Tu rends principalement sur du matériel non NVIDIA, car les gains d'accélération RTX ne s'appliqueront pas."
+        "Ton poste ne répond pas aux exigences matérielles d’Octane ou tu recherches une licence perpétuelle."
       ],
-      "threshold": "Rentable dès que les 23,95 €/mois (ou 19,99 €/mois en facturation annuelle) remplacent une licence de rendu par nœud pour un studio avec 10 nœuds de rendu ou plus.",
+      "threshold": "Pour plusieurs machines, compare les nœuds natifs inclus au coût de tes autres licences. Pour un gestionnaire de ferme tiers, compte une licence Studio+ par nœud.",
       "billingTraps": []
     },
     "verdictEn": {
       "keepIf": [
-        "You already render on NVIDIA GPUs and want one subscription covering spectral rendering, AI denoising and unlimited network rendering."
+        "You have a compatible GPU and want spectral rendering with AI denoising and up to ten native network render nodes by default."
       ],
       "avoidIf": [
-        "You render mainly on non-NVIDIA hardware, since the RTX-accelerated speedups will not apply."
+        "Your workstation does not meet Octane’s hardware requirements or you need a perpetual licence."
       ],
-      "threshold": "Worth it once the €23.95/month (or €19.99/month billed annually) replaces a per-node rendering license for a studio with 10 or more render nodes.",
+      "threshold": "Compare included native nodes with your other licences. For a third-party render manager, budget one Studio+ licence per node.",
       "billingTraps": []
     },
     "pros": [
-      "L'accélération RTX offre un gain mesuré de 2 à 5x sur les GPU NVIDIA, plutôt qu'une promesse de performance vague.",
-      "Un seul abonnement Studio+ inclut le rendu réseau illimité sur 10+ nœuds, au lieu d'une licence par nœud."
+      "Accélération GPU avec RTX sur les cartes NVIDIA compatibles ; Octane X sur Apple Silicon.",
+      "Studio+ inclut dix nœuds de rendu réseau natif par défaut, sans limite de GPU par machine ; au-delà, contacter OTOY."
     ],
     "prosEn": [
-      "RTX acceleration gives a measured 2-5x speedup on NVIDIA GPUs instead of a vague performance claim.",
-      "One Studio+ subscription includes unlimited network rendering across 10+ nodes instead of per-node licensing."
+      "GPU acceleration with RTX on supported NVIDIA cards; Octane X on Apple Silicon.",
+      "Studio+ includes ten native network render nodes by default, with no GPU limit per machine; contact OTOY for more."
     ],
     "cons": [
-      "Les gains de vitesse RTX dépendent de posséder des GPU NVIDIA ; le moteur est moins avantageux sur un autre matériel.",
-      "Les pages marketing ne détaillent pas les applications hôtes prises en charge (3ds Max, Cinema 4D, Blender), donc la compatibilité des plugins doit être vérifiée séparément."
+      "Sous Windows et Linux, le rendu exige une carte NVIDIA compatible CUDA ; Octane X a ses propres exigences matérielles.",
+      "Deadline et Team Render nécessitent une licence Studio+ par nœud. Vérifie la compatibilité avec la version de ton logiciel 3D."
     ],
     "consEn": [
-      "RTX speed gains depend on owning NVIDIA GPUs; the renderer is less advantageous on other hardware.",
-      "The marketing pages do not detail which host applications (3ds Max, Cinema 4D, Blender) are supported, so plugin compatibility needs checking separately."
+      "On Windows and Linux, rendering requires a compatible NVIDIA CUDA card; Octane X has separate hardware requirements.",
+      "Deadline and Team Render require a Studio+ licence per node. Check compatibility with your 3D software version."
     ],
     "researchedOn": "2026-09-25",
     "demand": 177
@@ -2867,11 +2809,11 @@
     "shortDescriptionEn": "Redshift is a GPU-accelerated renderer that plugs into Houdini, Maya, 3ds Max, Blender and other 3D applications for fast photorealistic rendering.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 24,08 $/mois, plan Redshift standalone (annual billing)."
+      "paid": "Dès 24,08 $/mois en paiement annuel, plan Redshift standalone (annual billing)."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $24.08/mo, Redshift standalone (annual billing) plan."
+      "paid": "From $24.08/mo billed annually, Redshift standalone (annual billing) plan."
     },
     "defaultMonthlyPrice": 20.68,
     "pricing_v5": {
@@ -2923,9 +2865,9 @@
         "Tu utilises déjà Houdini, Maya, 3ds Max ou Blender et as besoin d'un rendu GPU rapide sans passer à Cinema 4D."
       ],
       "avoidIf": [
-        "Tu as déjà un abonnement Cinema 4D ou Maxon One, puisque Redshift est déjà inclus sans coût supplémentaire."
+        "Tu as déjà Cinema 4D ou Maxon One et ne rends que sur ton poste principal : un abonnement Redshift séparé n’est pas nécessaire."
       ],
-      "threshold": "Prévois environ 49 $/mois en autonome (environ 24 $/mois sur un plan annuel selon un revendeur) avant de l'acheter hors d'un pack Maxon.",
+      "threshold": "Pour étendre une ferme GPU, compte une licence par machine de rendu supplémentaire, et non une licence par carte graphique.",
       "billingTraps": []
     },
     "verdictEn": {
@@ -2933,26 +2875,26 @@
         "You already use Houdini, Maya, 3ds Max or Blender and need fast GPU rendering without switching to Cinema 4D."
       ],
       "avoidIf": [
-        "You already have a Cinema 4D or Maxon One subscription, since Redshift is already included at no extra cost."
+        "You already subscribe to Cinema 4D or Maxon One and render only on your primary workstation: no separate Redshift subscription is needed."
       ],
-      "threshold": "Budget around $49/month standalone (about $24/month on an annual plan per a reseller listing) before buying it outside a Maxon bundle.",
+      "threshold": "To extend a GPU render farm, budget for one licence per additional render machine, not per graphics card.",
       "billingTraps": []
     },
     "pros": [
       "Se connecte à la plupart des grandes applications 3D (Houdini, Maya, 3ds Max, Blender), donc un studio n'a pas besoin de changer de logiciel principal pour obtenir le rendu GPU.",
-      "Déjà inclus gratuitement avec Cinema 4D et Maxon One, donc les clients Maxon existants l'obtiennent sans abonnement supplémentaire."
+      "Redshift GPU est inclus avec Cinema 4D et Maxon One sur le poste licencié."
     ],
     "prosEn": [
       "Plugs into most major 3D applications (Houdini, Maya, 3ds Max, Blender), so a studio does not need to switch its main software to get GPU rendering.",
-      "Already included free with Cinema 4D and Maxon One, so existing Maxon customers get it without an extra subscription."
+      "Redshift GPU is included with Cinema 4D and Maxon One on the licensed workstation."
     ],
     "cons": [
       "Aucun palier gratuit pour une utilisation autonome, contrairement à certaines alternatives open source.",
-      "Seul, il ne sert à rien sans une application 3D hôte compatible et un GPU, donc il s'ajoute à une facture logicielle existante plutôt que d'en remplacer une."
+      "Nécessite un hôte 3D compatible ; peut utiliser le CPU ou un GPU compatible. Les nœuds de rendu GPU supplémentaires nécessitent leur propre licence."
     ],
     "consEn": [
       "No free tier at all for standalone use, unlike some open-source alternatives.",
-      "On its own it does nothing without a compatible host 3D application and a GPU, so it adds to an existing software bill rather than replacing one."
+      "Requires a compatible 3D host; can render using the CPU or a supported GPU. Additional GPU render nodes need their own licence."
     ],
     "researchedOn": "2026-09-25",
     "demand": 96
@@ -2971,11 +2913,11 @@
     "shortDescriptionEn": "A photorealistic render engine for 3ds Max and Cinema 4D, known for being easier to use in architectural visualization work.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 34,50 $/mois, plan Corona Solo."
+      "paid": "Dès 34,50 $/mois en paiement annuel, plan Corona Solo."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $34.50/mo, Corona Solo plan."
+      "paid": "From $34.50/mo billed annually, Corona Solo plan."
     },
     "defaultMonthlyPrice": 29.63,
     "pricing_v5": {
@@ -4213,12 +4155,12 @@
     "toolTrimRating": null,
     "verdict": {
       "keepIf": [
-        "Vous cherchez un gestionnaire de mots de passe open-source et de confiance.",
-        "L'auto-hébergement ou le contrôle des données est crucial pour vous."
+        "Tu cherches un gestionnaire de mots de passe open-source et de confiance.",
+        "L'auto-hébergement ou le contrôle des données est crucial pour toi."
       ],
       "avoidIf": [
-        "Vous avez besoin du support commercial premium inclus.",
-        "Vous préférez une interface web entièrement gérée."
+        "Tu as besoin du support commercial premium inclus.",
+        "Tu préfères une interface web entièrement gérée."
       ],
       "threshold": "Bitwarden convient aux équipes et entreprises valorisant l'open-source et le contrôle des données ; pour un usage très basique gratuit, des alternatives plus simples existent.",
       "billingTraps": []
@@ -4683,12 +4625,12 @@
     "toolTrimRating": null,
     "verdict": {
       "keepIf": [
-        "Vous avez besoin gestionnaire passwords cloud simple.",
-        "Vous préférez zero-knowledge encryption garantie."
+        "Tu as besoin gestionnaire passwords cloud simple.",
+        "Tu préfères zero-knowledge encryption garantie."
       ],
       "avoidIf": [
-        "Vous cherchez solution open-source self-hosted.",
-        "Vous avez besoin sync mobile ET desktop simultanément en gratuit."
+        "Tu cherches solution open-source self-hosted.",
+        "Tu as besoin sync mobile ET desktop simultanément en gratuit."
       ],
       "threshold": "LastPass convient utilisateurs cherchant gestionnaire cloud simple et de confiance ; pour open-source ou self-hosted, Bitwarden convient mieux.",
       "billingTraps": []
@@ -4738,11 +4680,11 @@
     "shortDescriptionEn": "Professional RAW photo editing and tethering software, available as a subscription or a perpetual license.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 20,50 €/mois, plan Pro."
+      "paid": "Dès 20,50 €/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From €20.50/mo, Pro plan."
+      "paid": "From €20.50/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 20.5,
     "pricing_v5": {
@@ -5392,11 +5334,11 @@
     "shortDescriptionEn": "A portfolio site builder for designers and artists, with collaborative editing and a built-in shop.",
     "pricing": {
       "free": "Plan gratuit : Construction et édition en privé, sans publication publique",
-      "paid": "Dès 14 $/mois, plan Standard."
+      "paid": "Dès 14 $/mois en paiement annuel, plan Standard."
     },
     "pricingEn": {
       "free": "Free plan: Build and edit privately, cannot publish the site publicly",
-      "paid": "From $14/mo, Standard plan."
+      "paid": "From $14/mo billed annually, Standard plan."
     },
     "defaultMonthlyPrice": 12.02,
     "pricing_v5": {
@@ -5518,11 +5460,11 @@
     "shortDescriptionEn": "A visual website builder for animated, editorial-style sites and portfolios, with custom domains and code export on higher plans.",
     "pricing": {
       "free": "Plan gratuit : Un site sur un sous-domaine Readymag, jusqu'à 10 pages.",
-      "paid": "Dès 13 €/mois, plan Personal."
+      "paid": "Dès 13 €/mois en paiement annuel, plan Personal."
     },
     "pricingEn": {
       "free": "Free plan: One site on a Readymag subdomain, up to 10 pages.",
-      "paid": "From $14/mo, Personal plan."
+      "paid": "From $14/mo billed annually, Personal plan."
     },
     "defaultMonthlyPrice": 12.02,
     "pricing_v5": {
@@ -5748,11 +5690,11 @@
     "shortDescriptionEn": "ArtStation hosts searchable online portfolios and a marketplace for concept, 3D and game artists, with a free ad-supported tier and a paid Pro tier.",
     "pricing": {
       "free": "Plan gratuit : Portfolio gratuit et accès à la communauté avec des fonctions de base.",
-      "paid": "Dès 9,95 $/mois, plan Pro."
+      "paid": "Dès 9,95 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: Free portfolio and community access with basic features.",
-      "paid": "From $9.95/mo, Pro plan."
+      "paid": "From $9.95/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 8.54,
     "pricing_v5": {
@@ -5823,12 +5765,12 @@
     },
     "verdict": {
       "keepIf": [
-        "Vous êtes artiste 3D, concept ou jeu vidéo et cherchez de la visibilité.",
-        "Vous voulez vendre des ressources digitales à une audience ciblée."
+        "Tu es artiste 3D, concept ou jeu vidéo et cherches de la visibilité.",
+        "Tu veux vendre des ressources digitales à une audience ciblée."
       ],
       "avoidIf": [
-        "Votre travail n'est pas lié aux arts visuels / 3D.",
-        "Vous voulez un site totalement personnalisé et indépendant."
+        "Ton travail n'est pas lié aux arts visuels / 3D.",
+        "Tu veux un site totalement personnalisé et indépendant."
       ],
       "threshold": "ArtStation est incontournable pour se montrer dans l'industrie de l'art 3D et du jeu ; hors de ce domaine, une autre plateforme convient mieux.",
       "billingTraps": []
@@ -5878,11 +5820,11 @@
     "shortDescriptionEn": "Framer is a no-code visual website builder with a built-in CMS, staging environment and AI-assisted design and content features.",
     "pricing": {
       "free": "Plan gratuit : Domaine framer.site, 1 000 pages, 10 collections CMS, 1 Go de bande passante, envois de fichiers de 5 Mo, 500 crédits IA, pas de domaine personnalisé.",
-      "paid": "Dès 10 $/mois, plan Basic."
+      "paid": "Dès 10 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "Free plan: framer.site domain, 1,000 pages, 10 CMS collections, 1 GB bandwidth, 5 MB file uploads, 500 AI credits, no custom domain.",
-      "paid": "From $10/mo, Basic plan."
+      "paid": "From $10/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 8.59,
     "pricing_v5": {
@@ -5992,11 +5934,11 @@
     "shortDescriptionEn": "Client photo gallery delivery, portfolio website and print/digital sales for photographers, with a free plan that takes a 15% sales commission.",
     "pricing": {
       "free": "Plan gratuit : 3 Go de stockage, galeries illimitées, jusqu'à 3 applications mobiles, commission de 15 % sur les ventes en boutique",
-      "paid": "Dès 8 $/mois, plan Basic."
+      "paid": "Dès 8 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "Free plan: 3 GB storage, unlimited galleries, up to 3 mobile apps, 15% commission on store sales",
-      "paid": "From $8/mo, Basic plan."
+      "paid": "From $8/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 6.87,
     "pricing_v5": {
@@ -6128,11 +6070,11 @@
     "shortDescriptionEn": "ZBrush is Maxon's professional digital sculpting software for characters, creatures and hard-surface models, sold only as a subscription from $54/month or $35.90/month billed annually.",
     "pricing": {
       "free": "Plan gratuit : Offre gratuite de ZBrush pour iPad : 28 brosses, Dynamesh/SculptrisPro/ZSpheres/ZRemesher limités, maximum 20 millions de polygones par maillage. Pas de version bureau gratuite.",
-      "paid": "Dès 35,90 $/mois, plan ZBrush (desktop + iPad)."
+      "paid": "Dès 35,90 $/mois en paiement annuel, plan ZBrush (desktop + iPad)."
     },
     "pricingEn": {
       "free": "Free plan: ZBrush for iPad free tier: 28 brushes, limited Dynamesh/SculptrisPro/ZSpheres/ZRemesher, max 20 million polygons per mesh. No free desktop version.",
-      "paid": "From $35.90/mo, ZBrush (desktop + iPad) plan."
+      "paid": "From $35.90/mo billed annually, ZBrush (desktop + iPad) plan."
     },
     "defaultMonthlyPrice": 30.83,
     "pricing_v5": {
@@ -6258,31 +6200,31 @@
     "websiteUrl": "https://nomadsculpt.com",
     "tagline": {
       "fr": "Sculpture numérique 3D",
-      "en": "Mobile 3D sculpting"
+      "en": "3D sculpting and painting"
     },
-    "shortDescription": "Nomad Sculpt est une appli de sculpture et peinture 3D avec sculpture multirésolution, tessellation dynamique et matériaux PBR, vendue à l'achat unique par plateforme.",
-    "shortDescriptionEn": "Nomad Sculpt is a 3D sculpting and painting app with multires sculpting, dynamic tessellation and PBR materials, sold as a one-time purchase per platform.",
+    "shortDescription": "Sculpture et peinture 3D sur iPad, iPhone, Android, Windows et macOS, avec achat séparé par plateforme.",
+    "shortDescriptionEn": "3D sculpting and painting for iPad, iPhone, Android, Windows and macOS, purchased separately by platform.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 15 $ (licence à vie), plan Mobile license (iPad/iPhone/Android, per platform)."
+      "free": "Pas de plan gratuit complet ; démo ordinateur avec outils d’édition limités.",
+      "paid": "iPhone/iPad : 22,99 € sur l’App Store France, achat unique. Ordinateur : environ 35 $ US pour deux postes. Android : montant à vérifier dans la boutique ; chaque plateforme est achetée séparément."
     },
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "From $15 (lifetime license), Mobile license (iPad/iPhone/Android, per platform) plan."
+      "free": "No full free plan; desktop demo with limited editing tools.",
+      "paid": "iPhone/iPad: $19.99 on the US App Store, one-time purchase. Desktop: about US$35 for two computers. Android: check your store for pricing; each platform is purchased separately."
     },
     "defaultMonthlyPrice": 0,
     "pricing_v5": {
-      "verified_on": "2026-09-25",
-      "compare_plan_name": "Mobile license (iPad/iPhone/Android, per platform)",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "iPhone / iPad (App Store)",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "mobile",
-          "displayName": "Mobile license (iPad/iPhone/Android, per platform)",
+          "displayName": "iPhone / iPad (App Store)",
           "isComparePlan": true,
           "isFree": false,
-          "nativeAmount": 15,
-          "nativeCurrency": "USD",
+          "nativeAmount": 22.99,
+          "nativeCurrency": "EUR",
           "billingPeriod": null,
           "billingCommitment": null,
           "pricingUnit": "one_time"
@@ -6290,16 +6232,16 @@
       ]
     },
     "pricing_v5En": {
-      "verified_on": "2026-09-25",
-      "compare_plan_name": "Mobile license (iPad/iPhone/Android, per platform)",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "iPhone / iPad (App Store)",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "mobile",
-          "displayName": "Mobile license (iPad/iPhone/Android, per platform)",
+          "displayName": "iPhone / iPad (App Store)",
           "isComparePlan": true,
           "isFree": false,
-          "nativeAmount": 15,
+          "nativeAmount": 19.99,
           "nativeCurrency": "USD",
           "billingPeriod": null,
           "billingCommitment": null,
@@ -6317,43 +6259,43 @@
     },
     "verdict": {
       "keepIf": [
-        "Vous sculptez en 3D sur iPad ou tablette Android au stylet.",
-        "Vous voulez un outil pro sans abonnement."
+        "Tu veux sculpter au stylet ou au bureau sans abonnement.",
+        "Tu privilégies les formes et matières au rigging ou à la CAO paramétrique."
       ],
       "avoidIf": [
-        "Vous travaillez uniquement sur desktop avec un pipeline lourd.",
-        "Vous avez besoin de CAO paramétrique plutôt que de sculpture."
+        "Tu dois animer et rigger des personnages dans le même logiciel.",
+        "Tu as besoin d’un modèle paramétrique aux cotes précises."
       ],
-      "threshold": "Nomad Sculpt est idéal pour la sculpture 3D mobile ; pour un pipeline studio desktop complet, un logiciel de bureau reste préférable.",
+      "threshold": "Nomad est un atelier de sculpture ; utilise Blender ou ton logiciel 3D de production pour animation et rigging.",
       "billingTraps": []
     },
     "verdictEn": {
       "keepIf": [
-        "You sculpt in 3D on an iPad or Android tablet with a stylus.",
-        "You want a pro tool with no subscription."
+        "You want to sculpt with a stylus or at a desk without a subscription.",
+        "You prioritise shapes and materials over rigging or parametric CAD."
       ],
       "avoidIf": [
-        "You work only on desktop with a heavy pipeline.",
-        "You need parametric CAD rather than sculpting."
+        "You need to animate and rig characters in the same software.",
+        "You need a dimension-constrained parametric model."
       ],
-      "threshold": "Nomad Sculpt is ideal for mobile 3D sculpting; for a full desktop studio pipeline, a desktop app is still better.",
+      "threshold": "Nomad is a sculpting workspace; use Blender or your production 3D package for animation and rigging.",
       "billingTraps": []
     },
     "pros": [
-      "Achat unique, sans abonnement.",
-      "Très abordable pour un outil pro."
+      "Achat unique plutôt qu’un abonnement.",
+      "Calques de sculpture et peinture, multirésolution et matériaux PBR."
     ],
     "prosEn": [
-      "One-time purchase, no subscription.",
-      "Very affordable for a pro tool."
+      "One-time purchase rather than a subscription.",
+      "Sculpting and painting layers, multiresolution and PBR materials."
     ],
     "cons": [
-      "Limité aux appareils mobiles compatibles.",
-      "Moins puissant qu'un logiciel desktop haut de gamme."
+      "Nouvel achat en changeant de boutique ou de plateforme.",
+      "Sur iPhone/iPad, Quad Remesher est un achat intégré distinct."
     ],
     "consEn": [
-      "Limited to compatible mobile devices.",
-      "Less powerful than high-end desktop software."
+      "A new purchase when switching store or platform.",
+      "On iPhone/iPad, Quad Remesher is a separate in-app purchase."
     ],
     "researchedOn": "2026-09-25",
     "demand": 342
@@ -6476,11 +6418,11 @@
     "shortDescriptionEn": "Autodesk Maya is a professional 3D suite for modeling, rigging, character animation, effects and rendering used by major studios.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 168 $/mois, plan Annual subscription."
+      "paid": "Dès 168 $/mois en paiement annuel, plan Annual subscription."
     },
     "pricingEn": {
       "free": "No permanent free plan, 30-day trial.",
-      "paid": "From $168/mo, Annual subscription plan."
+      "paid": "From $168/mo billed annually, Annual subscription plan."
     },
     "defaultMonthlyPrice": 144.27,
     "pricing_v5": {
@@ -6590,11 +6532,11 @@
     "shortDescriptionEn": "Cinema 4D is a 3D modeling, animation and rendering suite for motion design, bundling the Redshift GPU renderer in every subscription.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 69,92 $/mois, plan Cinema 4D (annual billing)."
+      "paid": "Dès 69,92 $/mois en paiement annuel, plan Cinema 4D (annual billing)."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $69.92/mo, Cinema 4D (annual billing) plan."
+      "paid": "From $69.92/mo billed annually, Cinema 4D (annual billing) plan."
     },
     "defaultMonthlyPrice": 60.04,
     "pricing_v5": {
@@ -6679,5 +6621,1492 @@
     ],
     "researchedOn": "2026-09-25",
     "demand": 96
+  },
+  "stripe": {
+    "id": "stripe",
+    "slug": "stripe",
+    "name": "Stripe",
+    "logo": null,
+    "websiteUrl": "https://stripe.com",
+    "tagline": null,
+    "shortDescription": "Stripe encaisse les paiements en ligne : carte, prélèvement, abonnements, ou simple lien de paiement à envoyer à un client.",
+    "shortDescriptionEn": "Stripe takes online payments: cards, direct debit, subscriptions, or a simple payment link to send to a client.",
+    "pricing": {
+      "free": "Pas d'abonnement",
+      "paid": "Commission par transaction (1.5% + 0.25€ en UE)"
+    },
+    "pricingEn": {
+      "free": "No subscription",
+      "paid": "Transaction fee (1.5% + 0.25€ in EU)"
+    },
+    "defaultMonthlyPrice": 0,
+    "pricing_v5": {
+      "verified_on": "2026-03-13",
+      "compare_plan_name": "Standard processing",
+      "usage_sensitive": false,
+      "plans": []
+    },
+    "toolTrimRating": null,
+    "verdict": {
+      "keepIf": [
+        "Tu as une app/site web et besoin paiement intégré.",
+        "Tu cherches API robuste et flexible."
+      ],
+      "avoidIf": [
+        "Tu veux les frais absolument les plus bas (Razorpay moins cher).",
+        "Tu es sur Shopify (Shopify Payments plus simple)."
+      ],
+      "threshold": "Stripe convient à la plupart des développeurs/apps ; pour ecommerce Shopify, utiliser Shopify Payments. Pour très volume, négocier tarifs.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You have a web/mobile app needing payment integration.",
+        "You want robust, flexible API."
+      ],
+      "avoidIf": [
+        "You want absolutely lowest fees (Razorpay cheaper).",
+        "You're on Shopify (Shopify Payments simpler)."
+      ],
+      "threshold": "Stripe suits most developers/apps; for Shopify ecommerce, use Shopify Payments. For very high volume, negotiate rates.",
+      "billingTraps": []
+    },
+    "pros": [
+      "API la plus flexible et robuste du marché.",
+      "Support 135+ pays et 135+ devises."
+    ],
+    "prosEn": [
+      "Most flexible and robust API on market.",
+      "Support 135+ countries and 135+ currencies."
+    ],
+    "cons": [
+      "Frais légèrement plus hauts que alternatives (Razorpay, Adyen).",
+      "Cartes internationales : frais supplémentaires."
+    ],
+    "consEn": [
+      "Fees slightly higher than alternatives (Razorpay, Adyen).",
+      "International cards: additional fees."
+    ],
+    "researchedOn": null,
+    "demand": 218,
+    "mcp": "stripe-mcp"
+  },
+  "paypal": {
+    "id": "paypal",
+    "slug": "paypal",
+    "name": "PayPal",
+    "logo": null,
+    "websiteUrl": "https://paypal.com",
+    "tagline": null,
+    "shortDescription": "Paiements en ligne et transferts",
+    "shortDescriptionEn": "Online payments and transfers.",
+    "pricing": {
+      "free": "Compte personnel gratuit",
+      "paid": "Encaissement pro : 2,99% + 0,49$ par transaction domestique (+ 1,5% pour les paiements internationaux)"
+    },
+    "pricingEn": {
+      "free": "Free personal account",
+      "paid": "Business receiving: 2.99% + $0.49 per domestic transaction (+1.5% for international payments)"
+    },
+    "defaultMonthlyPrice": 0,
+    "pricing_v5": null,
+    "toolTrimRating": null,
+    "verdict": {
+      "keepIf": [
+        "Tu vends en ligne ou en personne et cherches une solution de paiement établie.",
+        "Tu as une clientèle internationale ou multi-devises."
+      ],
+      "avoidIf": [
+        "Les frais de transaction te semblent élevés (comparer avec Stripe, Razorpay).",
+        "Tu as un volume très élevé et peux négocier des tarifs customs."
+      ],
+      "threshold": "PayPal convient à la plupart des vendeurs en ligne ; pour un volume très élevé ou des besoins spécialisés, négocier des tarifs customs ou explorer Stripe peut réduire les frais.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You sell online or in-person and need an established payment solution.",
+        "You have international customers or multi-currency needs."
+      ],
+      "avoidIf": [
+        "Transaction fees feel too high (compare with Stripe, Razorpay).",
+        "You have very high volume and can negotiate custom rates."
+      ],
+      "threshold": "PayPal suits most online sellers; for very high volume or specialized needs, negotiating custom rates or exploring Stripe may reduce fees.",
+      "billingTraps": []
+    },
+    "pros": [
+      "Reconnu mondialement, accepté par les clients partout.",
+      "Protection intégrée vendeur/acheteur."
+    ],
+    "prosEn": [
+      "Globally recognized and accepted everywhere.",
+      "Built-in buyer and seller protection."
+    ],
+    "cons": [
+      "Frais de transaction parmi les plus élevés du marché.",
+      "Frais de litige et de contrepassation élevés."
+    ],
+    "consEn": [
+      "Transaction fees among the highest on the market.",
+      "High dispute and chargeback fees."
+    ],
+    "researchedOn": null,
+    "demand": 0,
+    "mcp": "paypal-mcp"
+  },
+  "pennylane": {
+    "id": "pennylane",
+    "slug": "pennylane",
+    "name": "Pennylane",
+    "logo": null,
+    "websiteUrl": "https://pennylane.com",
+    "tagline": {
+      "fr": "Comptabilité et facturation",
+      "en": "Accounting and invoicing"
+    },
+    "shortDescription": "Pennylane est un logiciel de facturation et comptabilité pour un seul utilisateur, pensé pour les indépendants français, avec facturation électronique incluse partout.",
+    "shortDescriptionEn": "Pennylane is single-user accounting and invoicing software for French independents, with electronic invoicing compliance included on every plan.",
+    "pricing": {
+      "free": "Pas de plan gratuit permanent, essai de 15 jours.",
+      "paid": "Dès 7 €/mois, plan Starter."
+    },
+    "pricingEn": {
+      "free": "No permanent free plan, 15-day trial.",
+      "paid": "From €7/mo, Starter plan."
+    },
+    "defaultMonthlyPrice": 7,
+    "pricing_v5": {
+      "verified_on": "2026-09-25",
+      "compare_plan_name": "Starter",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 7,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-09-25",
+      "compare_plan_name": "Starter",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 7,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 3,
+      "lastActivityVerifiedOn": null
+    },
+    "verdict": {
+      "keepIf": [
+        "Garde Pennylane si tu es indépendant en France et que tu veux une facturation et une comptabilité partagées en direct avec ton comptable."
+      ],
+      "avoidIf": [
+        "Évite Pennylane si tu as besoin de plusieurs utilisateurs ou de plus de 1 200 factures par an : aucun forfait ne le couvre."
+      ],
+      "threshold": "Le tarif d'entrée est de 7 € par mois (84 € par an) pour le forfait Starter, le moins cher qu'une seule personne peut utiliser pour facturer.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "Keep it if you are a solo independent in France who wants invoicing and accounting shared live with your accountant."
+      ],
+      "avoidIf": [
+        "Avoid it if you need more than one user or more than 1,200 invoices a year: no plan covers that."
+      ],
+      "threshold": "Entry cost is 7 EUR a month (84 EUR a year) for the Starter plan, the cheapest a single person can use for invoicing.",
+      "billingTraps": []
+    },
+    "pros": [
+      "La conformité à la facturation électronique est incluse sur tous les forfaits, sans coût additionnel.",
+      "L'accès partagé en temps réel permet au comptable de travailler sur les mêmes données que le dirigeant."
+    ],
+    "prosEn": [
+      "Electronic invoicing compliance is included on every plan at no extra cost.",
+      "Real-time shared access lets the accountant work from the same data as the business owner."
+    ],
+    "cons": [
+      "Chaque forfait est limité à un seul utilisateur, ce qui ne convient pas à une équipe qui grandit.",
+      "Le forfait Starter demande d'activer un compte Pennylane Pro séparé avant utilisation."
+    ],
+    "consEn": [
+      "Every plan is limited to a single user, so it does not fit a growing team.",
+      "The Starter plan requires activating a separate Pennylane Pro account before use."
+    ],
+    "researchedOn": "2026-09-25",
+    "demand": 235,
+    "mcp": "pennylane-mcp"
+  },
+  "qonto": {
+    "id": "qonto",
+    "slug": "qonto",
+    "name": "Qonto",
+    "logo": null,
+    "websiteUrl": "https://qonto.com/fr",
+    "tagline": {
+      "fr": "Compte bancaire pro",
+      "en": "Business bank account"
+    },
+    "shortDescription": "Qonto est un compte bancaire pro français avec IBAN, cartes, facturation et synchronisation comptable pour freelances et petites équipes.",
+    "shortDescriptionEn": "Qonto is a French business bank account with IBAN, cards, invoicing and accounting sync for freelancers and small teams.",
+    "pricing": {
+      "free": "Pas de plan gratuit permanent, essai de 30 jours.",
+      "paid": "Dès 9 €/mois, plan Solo Basic."
+    },
+    "pricingEn": {
+      "free": "No permanent free plan, 30-day trial.",
+      "paid": "From €9/mo, Solo Basic plan."
+    },
+    "defaultMonthlyPrice": 9,
+    "pricing_v5": {
+      "verified_on": "2026-09-25",
+      "compare_plan_name": "Solo Basic",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "solo-basic",
+          "displayName": "Solo Basic",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 9,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "seat"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-09-25",
+      "compare_plan_name": "Solo Basic",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "solo-basic",
+          "displayName": "Solo Basic",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 9,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "seat"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 3,
+      "lastActivityVerifiedOn": null
+    },
+    "verdict": {
+      "keepIf": [
+        "Tu as besoin d'un compte pro français avec cartes et facturation ouvert rapidement, et ton volume de virements rentre dans le plafond d'un plan."
+      ],
+      "avoidIf": [
+        "Tu as besoin d'un compte gratuit, ou ton volume mensuel de virements dépasse régulièrement les plafonds des plans."
+      ],
+      "threshold": "Solo Basic coûte 108 euros/an hors taxes pour 30 virements par mois ; compare ce chiffre à ton volume mensuel réel avant de choisir un plan.",
+      "billingTraps": [
+        {
+          "title": "Avant de payer",
+          "text": "Les prix affichés sont hors taxes, et le taux de rémunération de la trésorerie du compte peut baisser après une période promotionnelle, deux points à vérifier avant de signer."
+        }
+      ]
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You need a French business account with cards and invoicing open quickly, and your transfer volume fits a plan's cap."
+      ],
+      "avoidIf": [
+        "You need a free account, or your monthly transfer volume regularly exceeds the plan caps."
+      ],
+      "threshold": "Solo Basic costs 108 euros/year excluding VAT for 30 transfers a month; compare that to your actual monthly transfer count before choosing a tier.",
+      "billingTraps": [
+        {
+          "title": "Before you pay",
+          "text": "Prices shown exclude VAT, and the cash remuneration rate on account balances can drop after a promotional period, both worth checking before signing."
+        }
+      ]
+    },
+    "pros": [
+      "Ouverture de compte rapide comparée à une banque traditionnelle, avec cartes et facturation disponibles rapidement.",
+      "Les comptes secondaires avec IBAN dédié simplifient la séparation des budgets à partir de Solo Smart."
+    ],
+    "prosEn": [
+      "Fast account opening compared to a traditional bank, with cards and invoicing ready quickly.",
+      "Sub-accounts with dedicated IBANs make budget separation straightforward from Solo Smart upward."
+    ],
+    "cons": [
+      "Pas de plan gratuit ; la facturation démarre à la fin de l'essai.",
+      "Les plafonds mensuels de virements sur chaque plan obligent les entreprises à fort volume à monter en gamme."
+    ],
+    "consEn": [
+      "No free plan; billing starts once the trial ends.",
+      "Monthly transfer caps on every plan mean high-volume businesses need to upgrade tiers."
+    ],
+    "researchedOn": "2026-09-25",
+    "demand": 771,
+    "mcp": "qonto-mcp"
+  },
+  "abby": {
+    "id": "abby",
+    "slug": "abby",
+    "name": "Abby",
+    "logo": null,
+    "websiteUrl": "https://abby.fr/",
+    "tagline": {
+      "fr": "Factures et Urssaf pour indépendants",
+      "en": "Invoices and Urssaf for freelancers"
+    },
+    "shortDescription": "Facturation et comptabilité pour indépendants français : devis, factures, livre des recettes et déclaration Urssaf, avec une offre gratuite et un accès pour ton assistant IA.",
+    "shortDescriptionEn": "Invoicing and accounting for French freelancers: quotes, invoices, income ledger and Urssaf returns, with a free plan and access for your AI assistant.",
+    "pricing": {
+      "free": "Basique, gratuit : devis et factures illimités, facturation électronique, livre des recettes. Pas d'envoi par e-mail.",
+      "paid": "Start : 9 € HT/mois ; Plus : 15 € HT/mois ; Premium : 33 € HT/mois. Essai de 14 jours."
+    },
+    "pricingEn": {
+      "free": "Basique, free: unlimited quotes and invoices, e-invoicing, income ledger. No sending by email.",
+      "paid": "Start: €9 excl. tax/month; Plus: €15 excl. tax/month; Premium: €33 excl. tax/month. 14-day trial."
+    },
+    "defaultMonthlyPrice": 9,
+    "pricing_v5": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "Start",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "basique",
+          "displayName": "Basique",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "start",
+          "displayName": "Start",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 9,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "Start",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "basique",
+          "displayName": "Basique",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "start",
+          "displayName": "Start",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 9,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 3,
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "verdict": {
+      "keepIf": [
+        "Tu es en micro-entreprise et tu veux factures et Urssaf au même endroit.",
+        "Tu veux confier la préparation de tes factures à un assistant IA."
+      ],
+      "avoidIf": [
+        "Ton comptable exige un export FEC dès maintenant.",
+        "Tu factures avec TVA et tu cherches une offre gratuite."
+      ],
+      "threshold": "Commence par le gratuit. Passe à Start quand envoyer tes factures à la main te pèse, et à Plus le jour où tu factures la TVA ou veux brancher ton assistant.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You run a micro-enterprise and want invoices and Urssaf in one place.",
+        "You want an AI assistant to prepare your invoices."
+      ],
+      "avoidIf": [
+        "Your accountant needs a FEC export right now.",
+        "You invoice with VAT and want a free plan."
+      ],
+      "threshold": "Start free. Move to Start when sending invoices by hand becomes a chore, and to Plus the day you charge VAT or want to plug in your assistant.",
+      "billingTraps": []
+    },
+    "pros": [
+      "Devis et factures illimités dès l'offre gratuite.",
+      "Déclaration Urssaf depuis l'outil, à partir de l'offre Start."
+    ],
+    "prosEn": [
+      "Unlimited quotes and invoices from the free plan.",
+      "Urssaf returns filed from the tool, starting with Start."
+    ],
+    "cons": [
+      "L'offre gratuite n'envoie pas tes factures par e-mail.",
+      "Facturer avec TVA demande l'offre Plus."
+    ],
+    "consEn": [
+      "The free plan does not send your invoices by email.",
+      "Invoicing with VAT requires the Plus plan."
+    ],
+    "researchedOn": "2026-12-26",
+    "demand": 0,
+    "mcp": "abby-mcp"
+  },
+  "shine": {
+    "id": "shine",
+    "slug": "shine",
+    "name": "Shine",
+    "logo": null,
+    "websiteUrl": "https://www.shine.fr",
+    "tagline": {
+      "fr": "Compte pro français",
+      "en": "French business account"
+    },
+    "shortDescription": "Shine est un compte bancaire professionnel français pour indépendants avec facturation gratuite, du plan gratuit à 60 €/mois pour une équipe complète.",
+    "shortDescriptionEn": "Shine is a French business bank account for freelancers with free invoicing, from a free plan to €60/month for a full team plan.",
+    "pricing": {
+      "free": "Plan gratuit : 1 compte IBAN, 5 virements SEPA gratuits/mois (puis 0,40 € chacun), 1 Mastercard basique, cartes virtuelles optionnelles à 2 €/mois chacune",
+      "paid": "Dès 9 €/mois, plan Start."
+    },
+    "pricingEn": {
+      "free": "Free plan: 1 IBAN account, 5 free SEPA transfers/month (then 0.40 EUR each), 1 basic Mastercard, optional virtual cards at 2 EUR/month each",
+      "paid": "From €9/mo, Start plan."
+    },
+    "defaultMonthlyPrice": 9,
+    "pricing_v5": {
+      "verified_on": "2026-09-25",
+      "compare_plan_name": "Start",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Gratuit",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "start",
+          "displayName": "Start",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 9,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-09-25",
+      "compare_plan_name": "Start",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Gratuit",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "start",
+          "displayName": "Start",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 9,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 3,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 3,
+      "lastActivityVerifiedOn": null
+    },
+    "verdict": {
+      "keepIf": [
+        "Tu es indépendant en France et tu veux un IBAN professionnel avec facturation et suivi des dépenses intégrés, à partir du plan gratuit ou d'un plan payant abordable."
+      ],
+      "avoidIf": [
+        "Tu as besoin d'un prix annuel confirmé et cohérent avant de t'engager, car les montants annuels du dossier n'ont pas pu être vérifiés face au tarif mensuel."
+      ],
+      "threshold": "Le plan Start à 9 €/mois devient rentable dès que les 30 virements inclus et le tableau de bord de suivi remplacent un tableur et un outil de facturation séparé.",
+      "billingTraps": [
+        {
+          "title": "Avant de payer",
+          "text": "Les virements SEPA au-delà du quota coûtent 0,40 € chacun, et les virements internationaux ou paiements par carte à l'étranger ajoutent des frais de 0,45 % à 2 % ; les montants annuels affichés sur le site n'ont pas pu être réconciliés avec le tarif mensuel lors de cette relecture."
+        }
+      ]
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You are a freelancer in France who wants a business IBAN with built-in invoicing and expense tracking, from a free or low-cost paid plan."
+      ],
+      "avoidIf": [
+        "You need a confirmed, reconciled annual price before committing, since the dossier's annual figures could not be verified against the monthly rate."
+      ],
+      "threshold": "Worth the Start plan at €9/month once the 30 included transfers and the income-tracking dashboard replace a spreadsheet and a separate invoicing tool.",
+      "billingTraps": [
+        {
+          "title": "Before you pay",
+          "text": "Extra SEPA transfers beyond the plan's quota cost €0.40 each, and international transfers or card payments abroad add 0.45%-2% fees; the annual pricing figures on the site could not be reconciled with the monthly rate in this review."
+        }
+      ]
+    },
+    "pros": [
+      "Le plan gratuit est un vrai compte IBAN avec facturation, pas seulement un essai d'un compte payant.",
+      "Les sous-comptes et le tableau de bord de suivi des paiements sont inclus dès le premier plan payant plutôt que vendus séparément."
+    ],
+    "prosEn": [
+      "The free plan is a real IBAN account with invoicing, not just a trial of a paid account.",
+      "Sub-accounts and a payment-tracking dashboard are included from the entry paid plan rather than sold separately."
+    ],
+    "cons": [
+      "Les virements SEPA du plan gratuit sont limités à 5 par mois avant l'application de frais par virement.",
+      "Les cartes premium et plusieurs sous-comptes nécessitent de passer au plan Plus ou Business."
+    ],
+    "consEn": [
+      "Free-plan SEPA transfers are capped at 5 a month before a per-transfer fee kicks in.",
+      "Premium cards and multiple sub-accounts require moving up to the Plus or Business plan."
+    ],
+    "researchedOn": "2026-09-25",
+    "demand": 177,
+    "mcp": "shine-mcp"
+  },
+  "axonaut": {
+    "id": "axonaut",
+    "slug": "axonaut",
+    "name": "Axonaut",
+    "logo": null,
+    "websiteUrl": "https://axonaut.com",
+    "tagline": {
+      "fr": "La gestion d'une TPE en un seul compte",
+      "en": "A small company's back office in one account"
+    },
+    "shortDescription": "Logiciel de gestion français pour TPE et PME : clients, devis, factures, trésorerie, projets, notes de frais et stock au même endroit, avec un accès pour ton assistant IA.",
+    "shortDescriptionEn": "French business software for small companies: clients, quotes, invoices, cash flow, projects, expenses and stock in one place, with access for your AI assistant.",
+    "pricing": {
+      "free": "Pas de plan gratuit, essai de 15 jours.",
+      "paid": "97 € HT/mois par utilisateur sans engagement ; de 77,60 € à 58,20 € selon un engagement d'un à trois ans."
+    },
+    "pricingEn": {
+      "free": "No free plan, 15-day trial.",
+      "paid": "€97 excl. tax/month per user with no commitment; from €77.60 down to €58.20 with a one- to three-year commitment."
+    },
+    "defaultMonthlyPrice": 97,
+    "pricing_v5": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "TPE, sans engagement",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "tpe",
+          "displayName": "TPE, sans engagement",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 97,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "seat"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "TPE, no commitment",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "tpe",
+          "displayName": "TPE, no commitment",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 97,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "seat"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 3,
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "verdict": {
+      "keepIf": [
+        "Tu gères une TPE française et tu veux clients, devis, factures et projets au même endroit.",
+        "Tu veux interroger toute ta gestion depuis un assistant IA."
+      ],
+      "avoidIf": [
+        "Tu es seul et tu n'as besoin que de facturer.",
+        "Tu ne veux pas t'engager, et le prix au mois te paraît trop élevé."
+      ],
+      "threshold": "Utilise l'essai avec un vrai client, du devis au paiement. Prends Axonaut s'il remplace au moins deux outils que tu paies déjà. Sinon, garde un logiciel de facturation simple.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You run a small French company and want clients, quotes, invoices and projects in one place.",
+        "You want to query your whole back office from an AI assistant."
+      ],
+      "avoidIf": [
+        "You work alone and only need to invoice.",
+        "You do not want to commit, and the monthly price feels too high."
+      ],
+      "threshold": "Use the trial with a real client, from quote to payment. Take Axonaut if it replaces at least two tools you already pay for. Otherwise, keep a simple invoicing tool.",
+      "billingTraps": []
+    },
+    "pros": [
+      "Tous les modules dans une seule offre, du devis au stock.",
+      "Plateforme Agréée pour la facturation électronique."
+    ],
+    "prosEn": [
+      "Every module in a single plan, from quotes to stock.",
+      "Approved platform for French e-invoicing."
+    ],
+    "cons": [
+      "Le prix se compte par utilisateur : chaque personne en plus coûte autant que la première.",
+      "Les remises demandent un engagement d'un à trois ans."
+    ],
+    "consEn": [
+      "Priced per user: each extra person costs as much as the first.",
+      "Discounts require a one- to three-year commitment."
+    ],
+    "researchedOn": "2026-12-26",
+    "demand": 0,
+    "mcp": "axonaut-mcp"
+  },
+  "sellsy": {
+    "id": "sellsy",
+    "slug": "sellsy",
+    "name": "Sellsy",
+    "logo": "https://cdn.prod.website-files.com/6058a411307dccf59c654f37/612dde748938e88d67b08a01_Sellsy-DesktopIcon-Site-256.png",
+    "websiteUrl": "https://go.sellsy.com",
+    "tagline": {
+      "fr": "Devis, clients et factures en équipe",
+      "en": "Quotes, clients and invoices for teams"
+    },
+    "shortDescription": "Suivi commercial et facturation pour petites équipes françaises : prospects, devis, factures et relances, avec un accès pour ton assistant IA à partir de l'offre Evolution.",
+    "shortDescriptionEn": "Sales tracking and invoicing for small French teams: leads, quotes, invoices and reminders, with AI assistant access from the Evolution plan.",
+    "pricing": {
+      "free": "Pas de plan gratuit, essai de 15 jours.",
+      "paid": "Facturation Standard : 39 € HT/mois par utilisateur ; Vente Standard : 29 € ; les deux : 49 €. Paiement annuel, deux utilisateurs au minimum."
+    },
+    "pricingEn": {
+      "free": "No free plan, 15-day trial.",
+      "paid": "Facturation Standard: €39 excl. tax/month per user; Vente Standard: €29; both: €49. Billed yearly, two users minimum."
+    },
+    "defaultMonthlyPrice": 39,
+    "pricing_v5": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "Facturation Standard",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "facturation-standard",
+          "displayName": "Facturation Standard",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 39,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "pricingUnit": "seat"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "Facturation Standard",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "facturation-standard",
+          "displayName": "Facturation Standard",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 39,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "pricingUnit": "seat"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 3,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 2,
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "verdict": {
+      "keepIf": [
+        "Ton équipe compte au moins deux personnes qui vendent et facturent des services.",
+        "Tu veux préparer tes rendez-vous depuis un assistant IA."
+      ],
+      "avoidIf": [
+        "Tu travailles seul : tu paierais deux utilisateurs.",
+        "Tu ne veux pas t'engager sur douze mois."
+      ],
+      "threshold": "Compte le prix réel : le niveau dont tu as besoin, fois deux utilisateurs, fois douze mois. Si tu ne suis pas d'opportunités commerciales, un logiciel de facturation seul suffit.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "Your team has at least two people selling and invoicing services.",
+        "You want to prepare meetings from an AI assistant."
+      ],
+      "avoidIf": [
+        "You work alone: you would pay for two users.",
+        "You do not want a twelve-month commitment."
+      ],
+      "threshold": "Work out the real price: the level you need, times two users, times twelve months. If you do not track sales deals, an invoicing tool alone is enough.",
+      "billingTraps": []
+    },
+    "pros": [
+      "Le devis, la facture et la relance partent de la même fiche client.",
+      "Tu peux ne prendre que la vente ou que la facturation."
+    ],
+    "prosEn": [
+      "Quote, invoice and reminder start from the same client record.",
+      "You can take sales only, or invoicing only."
+    ],
+    "cons": [
+      "Deux utilisateurs au minimum, même si tu es seul.",
+      "Engagement de douze mois, payé au mois ou à l'année."
+    ],
+    "consEn": [
+      "Two users minimum, even if you work alone.",
+      "Twelve-month commitment, whether paid monthly or yearly."
+    ],
+    "researchedOn": "2026-12-26",
+    "demand": 0,
+    "mcp": "sellsy-mcp"
+  },
+  "zapier": {
+    "id": "zapier",
+    "slug": "zapier",
+    "name": "Zapier",
+    "logo": null,
+    "websiteUrl": "https://zapier.com",
+    "tagline": null,
+    "shortDescription": "Outil d’automatisation pour connecter des applications et workflows.",
+    "shortDescriptionEn": "Automation tool for connecting applications and workflows.",
+    "pricing": {
+      "free": "Plan gratuit disponible",
+      "paid": "19,99$/mois (Professional)"
+    },
+    "pricingEn": {
+      "free": "Free plan available",
+      "paid": "$19.99/month (Professional)"
+    },
+    "defaultMonthlyPrice": 17.31,
+    "pricing_v5": {
+      "verified_on": "2026-03-13",
+      "compare_plan_name": "Professional",
+      "usage_sensitive": true,
+      "plans": []
+    },
+    "toolTrimRating": null,
+    "verdict": {
+      "keepIf": [
+        "Tu as besoin de 9000+ intégrations sans limites.",
+        "Tu cherches la plateforme la plus mature et documentée."
+      ],
+      "avoidIf": [
+        "Tu cherches la solution la moins chère (Pabbly/Integrately moins cher).",
+        "Tu as un usage très léger (tier gratuit peut suffire mais limité)."
+      ],
+      "threshold": "Zapier s'adresse aux organisations de toutes tailles cherchant la plateforme d'automation la plus complète et mature, avec 9000+ intégrations, compliance et support expert.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You need 9,000+ integrations without limits.",
+        "You seek the most mature and documented platform."
+      ],
+      "avoidIf": [
+        "You seek the cheapest solution (Pabbly/Integrately cheaper).",
+        "You have very light usage (free tier may suffice but limited)."
+      ],
+      "threshold": "Zapier targets organizations of all sizes seeking the most complete automation platform, with 9,000+ integrations, compliance, and expert support.",
+      "billingTraps": []
+    },
+    "pros": [
+      "9000+ intégrations (plus complète du marché).",
+      "Tier gratuit permanent (100 tâches/mois)."
+    ],
+    "prosEn": [
+      "9,000+ integrations (most comprehensive on market).",
+      "Permanent free tier (100 tasks/month)."
+    ],
+    "cons": [
+      "Tarification par tâches peut coûter très cher à l'échelle.",
+      "Tier gratuit très limité (100 tâches, max 2-step)."
+    ],
+    "consEn": [
+      "Per-task pricing can get very expensive at scale.",
+      "Free tier very limited (100 tasks, max 2-step)."
+    ],
+    "researchedOn": null,
+    "demand": 0,
+    "mcp": "zapier-mcp"
+  },
+  "make": {
+    "id": "make",
+    "slug": "make",
+    "name": "Make",
+    "logo": null,
+    "websiteUrl": "https://make.com",
+    "tagline": null,
+    "shortDescription": "Make relie tes applications entre elles et automatise tes tâches répétitives, dans un schéma que tu construis à la souris.",
+    "shortDescriptionEn": "Make connects your apps and automates repetitive tasks, in a diagram you build with your mouse.",
+    "pricing": {
+      "free": "Plan gratuit disponible",
+      "paid": "9$/mois (Core)"
+    },
+    "pricingEn": {
+      "free": "Free plan available",
+      "paid": "$9 USD/month (Core)"
+    },
+    "defaultMonthlyPrice": 7.79,
+    "pricing_v5": {
+      "verified_on": "2026-03-13",
+      "compare_plan_name": "Core",
+      "usage_sensitive": true,
+      "plans": []
+    },
+    "toolTrimRating": null,
+    "verdict": {
+      "keepIf": [
+        "Tu cherches un équilibre entre visuel, code et prompts naturels.",
+        "Tu as besoin de 3000+ intégrations sans limite."
+      ],
+      "avoidIf": [
+        "Tu cherches une solution ultra-simple pour non-techniciens.",
+        "Tu as un usage très léger (peu de workflows)."
+      ],
+      "threshold": "Make s'adresse aux équipes d'automatisation, aux entreprises et aux développeurs cherchant une plateforme flexible pour construire des automations et des agents IA à grande échelle.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You want a balance between visual, code, and natural language.",
+        "You need 3,000+ integrations without limits."
+      ],
+      "avoidIf": [
+        "You seek an ultra-simple solution for non-technical users.",
+        "You have very light usage (few workflows)."
+      ],
+      "threshold": "Make targets automation teams, enterprises, and developers seeking a flexible platform to build automations and AI agents at scale.",
+      "billingTraps": []
+    },
+    "pros": [
+      "3000+ intégrations pré-construites.",
+      "Interface visuelle puissante + code + prompts naturels."
+    ],
+    "prosEn": [
+      "3,000+ pre-built integrations.",
+      "Powerful visual interface + code + natural language prompts."
+    ],
+    "cons": [
+      "Tarification par tasks peut devenir chère à l'échelle.",
+      "Courbe d'apprentissage pour maîtriser tous les formats."
+    ],
+    "consEn": [
+      "Per-task pricing can get expensive at scale.",
+      "Learning curve to master all formats."
+    ],
+    "researchedOn": null,
+    "demand": 0,
+    "mcp": "make-mcp"
+  },
+  "n8n": {
+    "id": "n8n",
+    "slug": "n8n",
+    "name": "n8n",
+    "logo": "https://raw.githubusercontent.com/n8n-io/n8n/a2c19e46974990c39007ffe64ab2ae908fe2f1b9/assets/n8n-logo.png",
+    "websiteUrl": "https://n8n.io",
+    "tagline": null,
+    "shortDescription": "Automatisation par étapes, en ligne ou sur ton serveur",
+    "shortDescriptionEn": "Step-by-step automation, hosted or on your own server",
+    "pricing": {
+      "free": "Version Community gratuite, à installer sur ton serveur. En ligne : essai gratuit, sans offre gratuite.",
+      "paid": "Starter : 20 €/mois ; Pro : 50 €/mois, payés à l'année."
+    },
+    "pricingEn": {
+      "free": "Free Community version, to install on your own server. Online: free trial, no free plan.",
+      "paid": "Starter: €20/month; Pro: €50/month, billed annually."
+    },
+    "defaultMonthlyPrice": 20,
+    "pricing_v5": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "Starter",
+      "usage_sensitive": true,
+      "plans": [
+        {
+          "planKey": "community",
+          "displayName": "Community",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 20,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "Starter",
+      "usage_sensitive": true,
+      "plans": [
+        {
+          "planKey": "community",
+          "displayName": "Community",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 20,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 2,
+      "utilisation": 4,
+      "puissance": 5,
+      "reversibilite": 4,
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "verdict": {
+      "keepIf": [
+        "Tu as des automatisations à beaucoup d'étapes : une exécution compte pour une, même longue.",
+        "Tu sais tenir un serveur, ou tu connais quelqu'un qui le fait."
+      ],
+      "avoidIf": [
+        "Tu veux relier deux applications en cinq minutes, sans rien apprendre.",
+        "Tu veux le gratuit sans gérer de serveur."
+      ],
+      "threshold": "Teste tes premiers workflows pendant l'essai en ligne. Passe sur ton propre serveur seulement si tu acceptes de faire les mises à jour.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You have automations with many steps: one run counts as one, even a long one.",
+        "You can run a server, or know someone who does."
+      ],
+      "avoidIf": [
+        "You want to link two apps in five minutes, without learning anything.",
+        "You want free without managing a server."
+      ],
+      "threshold": "Try your first workflows during the online trial. Move to your own server only if you accept doing the updates.",
+      "billingTraps": []
+    },
+    "pros": [
+      "Le nombre d'étapes ne change pas le prix",
+      "Version gratuite sur ton serveur"
+    ],
+    "prosEn": [
+      "The number of steps does not change the price",
+      "Free version on your own server"
+    ],
+    "cons": [
+      "Plus technique que Zapier ou Make",
+      "Pas d'offre gratuite en ligne"
+    ],
+    "consEn": [
+      "More technical than Zapier or Make",
+      "No free plan online"
+    ],
+    "researchedOn": "2026-12-26",
+    "demand": 539,
+    "mcp": "n8n-mcp"
+  },
+  "mailchimp": {
+    "id": "mailchimp",
+    "slug": "mailchimp",
+    "name": "Mailchimp",
+    "logo": null,
+    "websiteUrl": "https://mailchimp.com",
+    "tagline": {
+      "fr": "Email marketing",
+      "en": "Email marketing"
+    },
+    "shortDescription": "Une plateforme d'email marketing freemium : campagnes, automatisation, segmentation, gratuite jusqu'à 250 contacts, payante dès 13 $/mois selon la taille de liste.",
+    "shortDescriptionEn": "A freemium email marketing platform: campaigns, automation, and segmentation, free up to 250 contacts, paid from $13/month, scaling with list size.",
+    "pricing": {
+      "free": "Plan gratuit : Jusqu'à 250 contacts, 500 emails/mois (max 250/jour), 1 audience, 1 siège, modèles limités, pas de planification.",
+      "paid": "Dès 13 $/mois, plan Essentials."
+    },
+    "pricingEn": {
+      "free": "Free plan: Up to 250 contacts, 500 emails/month (max 250/day), 1 audience, 1 seat, limited templates, no scheduling.",
+      "paid": "From $13/mo, Essentials plan."
+    },
+    "defaultMonthlyPrice": 11.16,
+    "pricing_v5": {
+      "verified_on": "2026-10-01",
+      "compare_plan_name": "Essentials",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "essentials",
+          "displayName": "Essentials",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 13,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-10-01",
+      "compare_plan_name": "Essentials",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "essentials",
+          "displayName": "Essentials",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 13,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 3,
+      "simplicite": 4,
+      "utilisation": 3,
+      "puissance": 4,
+      "reversibilite": 3,
+      "lastActivityVerifiedOn": null
+    },
+    "verdict": {
+      "keepIf": [
+        "Tu envoies des campagnes email régulières à une liste petite à moyenne et veux modèles, automatisation et reporting réunis."
+      ],
+      "avoidIf": [
+        "Ta liste de contacts est grande et grandit vite ; le prix par contact va augmenter rapidement."
+      ],
+      "threshold": "En dessous du prix affiché du forfait Essentials, 13 $/mois (environ 156 $/an avant la fin d'une éventuelle remise promotionnelle), la limite de 250 contacts du forfait gratuit suffit probablement.",
+      "billingTraps": [
+        {
+          "title": "Avant de payer",
+          "text": "Les prix mensuels affichés incluent déjà une remise promotionnelle (environ 15 % pendant les 12 premiers mois) ; vérifie le prix de renouvellement avant de t'engager."
+        }
+      ]
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You send regular email campaigns to a small-to-medium list and want templates, automation, and reporting together."
+      ],
+      "avoidIf": [
+        "Your contact list is large and growing fast; the per-contact pricing will scale up quickly."
+      ],
+      "threshold": "Below the Essentials plan's list price of $13/month (about $156/year before any promotional discount ends), the free plan's 250-contact cap likely suffices.",
+      "billingTraps": [
+        {
+          "title": "Before you pay",
+          "text": "Displayed monthly prices already include a promotional discount (about 15% for the first 12 months); confirm the renewal price before committing."
+        }
+      ]
+    },
+    "pros": [
+      "Le forfait gratuit couvre 250 contacts et 500 emails par mois sans paiement.",
+      "Les campagnes, formulaires et pages d'atterrissage basés sur des modèles ne demandent aucune compétence en design ou en code pour démarrer."
+    ],
+    "prosEn": [
+      "Free plan covers 250 contacts and 500 emails a month with no payment required.",
+      "Template-based campaigns, forms, and landing pages need no design or coding skill to start."
+    ],
+    "cons": [
+      "Le prix évolue avec la taille de la liste de contacts, donc le coût peut augmenter sensiblement à mesure que la liste grandit.",
+      "Les prix affichés incluent une remise promotionnelle de première année, donc le prix de renouvellement est probablement plus élevé."
+    ],
+    "consEn": [
+      "Pricing scales with contact list size, so cost can rise significantly as a list grows.",
+      "Displayed prices include a first-year promotional discount, so the renewal price is likely higher."
+    ],
+    "researchedOn": "2026-09-25",
+    "demand": 451,
+    "mcp": "mailchimp-mcp"
+  },
+  "brevo": {
+    "id": "brevo",
+    "slug": "brevo",
+    "name": "Brevo",
+    "logo": "/tool-media/logos/brevo.svg",
+    "websiteUrl": "https://www.brevo.com",
+    "tagline": null,
+    "shortDescription": "Campagnes email, transactionnel et automatisations pour une petite équipe multicanale.",
+    "shortDescriptionEn": "Email campaigns, transactional messaging and automation for a multichannel small team.",
+    "pricing": {
+      "free": "Gratuit sans carte bancaire : 300 emails/jour, jusqu’à 100 000 contacts. Quota quotidien non reportable.",
+      "paid": "Tarifs publics en EUR : Starter dès 7 €/mois, Standard dès 17 €/mois, Pro dès 499 €/mois. Volume, contacts et options déterminent le coût final."
+    },
+    "pricingEn": {
+      "free": "Free: 300 emails/day and up to 100,000 stored contacts.",
+      "paid": "US entry prices: Starter $9/month; Standard $18/month. Each tier sets sends and stored contacts; options can cost extra."
+    },
+    "defaultMonthlyPrice": 7,
+    "pricing_v5": {
+      "verified_on": "2026-09-26",
+      "compare_plan_name": "Starter",
+      "usage_sensitive": true,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Gratuit",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "pricingUnit": null
+        },
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 7,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "pricingUnit": null
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-10-19",
+      "compare_plan_name": "Starter",
+      "usage_sensitive": true,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "pricingUnit": null
+        },
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 9,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "pricingUnit": "5,000 sends / 500 stored contacts"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 3,
+      "lastActivityVerifiedOn": null
+    },
+    "verdict": {
+      "keepIf": [
+        "Tu envoies régulièrement des campagnes et souhaites automatiser les suivis.",
+        "Tu as vérifié que le palier couvre à la fois tes contacts et tes emails."
+      ],
+      "avoidIf": [
+        "Tu cherches seulement un éditeur de newsletter sans gestion marketing.",
+        "Tu supposes que SMS, CRM avancé et contacts illimités sont inclus au prix d’entrée."
+      ],
+      "threshold": "Commence gratuitement pour valider le flux. Passe à Starter pour dépasser le plafond quotidien, ou à Standard pour les tests A/B et l’automatisation élargie.",
+      "billingTraps": [
+        {
+          "title": "5 000 emails suffisent-ils pour 1 200 contacts ?",
+          "text": "Quatre newsletters vers 1 200 abonnés représentent 4 800 emails, mais le premier palier Starter ou Standard, à 5 000 emails mensuels, ne permet de stocker que 500 contacts. Pour conserver les 1 200 abonnés, regarde le palier de 10 000 emails et 1 500 contacts. Si tu dépasses ensuite 1 500 contacts, Brevo indique un passage automatique au palier suivant."
+        },
+        {
+          "title": "Une newsletter urgente sur le gratuit ?",
+          "text": "Avec 1 000 destinataires et le quota de 300 emails par jour, les 300 premiers emails partent le premier jour et il faut relancer l’envoi vers les contacts restants les jours suivants. Compte quatre jours au minimum si tout le quota sert à cette campagne."
+        }
+      ]
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You send recurring campaigns and want automated follow-ups.",
+        "Your selected tier covers both contact storage and email volume."
+      ],
+      "avoidIf": [
+        "You only need a newsletter editor without marketing operations.",
+        "You expect SMS, advanced CRM and unlimited contacts at the entry price."
+      ],
+      "threshold": "Start free to validate the workflow. Choose Starter to remove the daily send cap, or Standard for A/B testing and expanded automation.",
+      "billingTraps": [
+        {
+          "title": "Are 5,000 emails enough for 1,200 contacts?",
+          "text": "Four newsletters to 1,200 subscribers require 4,800 emails, but the first Starter or Standard tier with 5,000 monthly sends only stores 500 contacts. To keep all 1,200, look at the 10,000-send tier with storage for 1,500 contacts. If you subsequently exceed 1,500 contacts, Brevo says it automatically moves you to the next tier."
+        },
+        {
+          "title": "Need a time-sensitive newsletter on Free?",
+          "text": "With 1,000 recipients and the 300-email daily quota, the first 300 emails go out on day one and you need to resend the campaign to remaining contacts on subsequent days. Allow at least four days if the whole quota is used for this campaign."
+        }
+      ]
+    },
+    "pros": [
+      "Forfait gratuit permanent sans carte bancaire.",
+      "Emails marketing et transactionnels dans la même plateforme."
+    ],
+    "prosEn": [
+      "Permanent free plan without a credit card.",
+      "Marketing and transactional email in one platform."
+    ],
+    "cons": [
+      "Gratuit limité à 300 emails par jour, sans report.",
+      "Le palier email détermine aussi la limite de contacts."
+    ],
+    "consEn": [
+      "Free plan capped at 300 emails daily with no rollover.",
+      "Email tiers also determine contact storage limits."
+    ],
+    "researchedOn": "2026-10-19",
+    "demand": 0,
+    "mcp": "brevo-mcp"
+  },
+  "mailerlite": {
+    "id": "mailerlite",
+    "slug": "mailerlite",
+    "name": "MailerLite",
+    "logo": "https://logo.clearbit.com/mailerlite.com",
+    "websiteUrl": "https://mailerlite.com",
+    "tagline": null,
+    "shortDescription": "Créer des campagnes, formulaires et automatisations email pour une petite liste.",
+    "shortDescriptionEn": "Build campaigns, signup forms and email automations for a small list.",
+    "pricing": {
+      "free": "Gratuit : 250 abonnés et 2 500 emails par mois.",
+      "paid": "Tarif selon palier dans le sélecteur officiel ; aucun ancien prix converti conservé."
+    },
+    "pricingEn": {
+      "free": "Free: 250 subscribers and 2,500 monthly emails.",
+      "paid": "Price depends on the tier in the official selector; no legacy converted amount retained."
+    },
+    "defaultMonthlyPrice": 0,
+    "pricing_v5": {
+      "verified_on": "2026-10-19",
+      "compare_plan_name": "Free",
+      "usage_sensitive": true,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "isComparePlan": true,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "pricingUnit": null
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-10-19",
+      "compare_plan_name": "Free",
+      "usage_sensitive": true,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "isComparePlan": true,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "pricingUnit": null
+        }
+      ]
+    },
+    "toolTrimRating": null,
+    "verdict": {
+      "keepIf": [
+        "Tu débutes avec l'e-mail et les pages d'atterrissage, et tu cherches une offre gratuite pour commencer.",
+        "Tu préfères un outil simple à une longue liste de fonctions."
+      ],
+      "avoidIf": [
+        "Tu as besoin d'automatisations très avancées.",
+        "Tu gères une très grande liste, au-delà de 50 000 contacts."
+      ],
+      "threshold": "MailerLite gagne pour débutants/creators gratuit ; pour automation avancée, ActiveCampaign/GetResponse meilleur.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You're starting email + landing pages and want a free, cheap option.",
+        "You prioritize support and ease-of-use over advanced features."
+      ],
+      "avoidIf": [
+        "You need very advanced automation.",
+        "You manage large contact bases (>50k)."
+      ],
+      "threshold": "MailerLite wins for free/cheap creator start; for advanced automation, ActiveCampaign/GetResponse better.",
+      "billingTraps": []
+    },
+    "pros": [
+      "Automatisations disponibles sur Free.",
+      "Formulaires et landing page pour commencer."
+    ],
+    "prosEn": [
+      "Automations available on Free.",
+      "Signup forms and a landing page to get started."
+    ],
+    "cons": [
+      "Free est limité à 250 abonnés et 2 500 emails mensuels.",
+      "Le coût et les plafonds payants varient selon le palier sélectionné."
+    ],
+    "consEn": [
+      "Free is capped at 250 subscribers and 2,500 monthly sends.",
+      "Paid cost and allowances depend on the selected tier."
+    ],
+    "researchedOn": "2026-10-19",
+    "demand": 5,
+    "mcp": "mailerlite-mcp"
   }
 }

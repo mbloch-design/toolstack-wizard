@@ -301,7 +301,7 @@
       "fr": [
         {
           "slug": "notion-canva-ai-tax-pricing-2026",
-          "title": "La taxe IA cachée : comment Notion et Canva ont transformé \"IA incluse\" en \"payez plus\"",
+          "title": "La taxe IA cachée : comment Notion et Canva ont transformé \"IA incluse\" en \"paie plus\"",
           "date": "2026-09-20",
           "category": "Comparatifs",
           "thumbnail": "/guides/ai-tax-hero.jpg",
@@ -1092,7 +1092,7 @@
       "related": [
         {
           "slug": "pourquoi-visualiser-stack-saas",
-          "title": "Pourquoi visualiser votre stack SaaS plutôt que la gérer dans Excel",
+          "title": "Pourquoi visualiser ta stack SaaS plutôt que la gérer dans Excel",
           "thumbnail": "/editorial/stack-visuale/hero-stack-visuelle.jpg",
           "readTime": "6 min",
           "category": "Productivité"
@@ -1486,7 +1486,7 @@
         },
         {
           "slug": "notion-canva-ai-tax-pricing-2026",
-          "title": "La taxe IA cachée : comment Notion et Canva ont transformé \"IA incluse\" en \"payez plus\"",
+          "title": "La taxe IA cachée : comment Notion et Canva ont transformé \"IA incluse\" en \"paie plus\"",
           "thumbnail": "/guides/ai-tax-hero.jpg",
           "readTime": "7 min",
           "category": "Comparatifs"
@@ -1522,7 +1522,7 @@
         {
           "slug": "n8n",
           "name": "n8n",
-          "hasPricing": false,
+          "hasPricing": true,
           "logo": "https://raw.githubusercontent.com/n8n-io/n8n/a2c19e46974990c39007ffe64ab2ae908fe2f1b9/assets/n8n-logo.png",
           "websiteUrl": "https://n8n.io"
         }
@@ -1549,7 +1549,7 @@
         },
         {
           "slug": "notion-canva-ai-tax-pricing-2026",
-          "title": "La taxe IA cachée : comment Notion et Canva ont transformé \"IA incluse\" en \"payez plus\"",
+          "title": "La taxe IA cachée : comment Notion et Canva ont transformé \"IA incluse\" en \"paie plus\"",
           "thumbnail": "/guides/ai-tax-hero.jpg",
           "readTime": "7 min",
           "category": "Comparatifs"
@@ -1598,7 +1598,7 @@
         },
         {
           "slug": "notion-canva-ai-tax-pricing-2026",
-          "title": "La taxe IA cachée : comment Notion et Canva ont transformé \"IA incluse\" en \"payez plus\"",
+          "title": "La taxe IA cachée : comment Notion et Canva ont transformé \"IA incluse\" en \"paie plus\"",
           "thumbnail": "/guides/ai-tax-hero.jpg",
           "readTime": "7 min",
           "category": "Comparatifs"
@@ -1700,7 +1700,7 @@
         },
         {
           "slug": "claude-vs-chatgpt-2026-lequel-choisir-business",
-          "title": "Claude ou ChatGPT en 2026 : lequel choisir pour votre activité ?",
+          "title": "Claude ou ChatGPT en 2026 : lequel choisir pour ton activité ?",
           "thumbnail": "/editorial/claude-vs-chatgpt-2026/hero-comparaison.jpg",
           "readTime": "7 min",
           "category": "Comparatifs"
@@ -2535,7 +2535,7 @@
       "related": [
         {
           "slug": "notion-canva-ai-tax-pricing-2026",
-          "title": "La taxe IA cachée : comment Notion et Canva ont transformé \"IA incluse\" en \"payez plus\"",
+          "title": "La taxe IA cachée : comment Notion et Canva ont transformé \"IA incluse\" en \"paie plus\"",
           "thumbnail": "/guides/ai-tax-hero.jpg",
           "readTime": "7 min",
           "category": "Comparatifs"
@@ -2805,7 +2805,7 @@
         {
           "slug": "n8n",
           "name": "n8n",
-          "hasPricing": false,
+          "hasPricing": true,
           "logo": "https://raw.githubusercontent.com/n8n-io/n8n/a2c19e46974990c39007ffe64ab2ae908fe2f1b9/assets/n8n-logo.png",
           "websiteUrl": "https://n8n.io"
         }

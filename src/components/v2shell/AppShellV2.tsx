@@ -267,12 +267,13 @@ export default function AppShellV2({ children }: { children: ReactNode }) {
       // The section opens its group under « Outils pour l'IA » while one of its pages is open (the docs' convention).
       ? { id: item.id, label: t(item.labelFr, item.labelEn), to: `${prefix}${item.to}`, icon: <item.Icon />, current: isCurrent(item), section: isCurrent(item), children: AGENT_NAV.map((entry) => ({ id: entry.id, label: t(entry.fr, entry.en), to: `${prefix}${entry.path}`, current: agentEntry === entry.id })) }
       : { id: item.id, label: t(item.labelFr, item.labelEn), to: `${prefix}${item.to}`, icon: <item.Icon />, current: isCurrent(item) }),
-    { id: "stack", label: cartLabel, to: stackHref, icon: <Bookmark />, current: onStack, count: cartCount },
   ];
+  // Ma stack: the pill at the top right on a computer, a tab on a phone, never in the sidebar (Michael, 29/12/2026).
+  const stackItem = { id: "stack", label: cartLabel, to: stackHref, icon: <Bookmark />, current: onStack, count: cartCount };
   const tabIds = ["home", "tools", "compare"];
   const tabItems = [
     ...sideItems.filter((item) => tabIds.includes(item.id)),
-    sideItems[sideItems.length - 1],
+    stackItem,
     // « Plus » (04/12/2026, d'après l'onglet « More » de ChatGPT) : ce que la barre ne porte pas, plus le compte et les réglages.
     { id: "menu", label: t("Plus", "More"), to: "#", icon: <MoreHorizontal />, onClick: openMenu },
   ];

@@ -1,0 +1,348 @@
+{
+  "slug": "email-sequence",
+  "name": "email-sequence",
+  "display_name": {
+    "fr": "Série d'e-mails",
+    "en": "Email sequence"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "email-productivity",
+  "summary": {
+    "fr": "Écrire une série d'e-mails automatiques, du premier au dernier.",
+    "en": "Write a series of automated emails, from first to last."
+  },
+  "use_case": {
+    "fr": "Conçoit une série de bienvenue, de relance ou de lancement : textes, objets, délais et conditions de sortie.",
+    "en": "Designs a welcome, follow-up or launch series: texts, subject lines, timing and exit conditions."
+  },
+  "example": {
+    "fr": "Écris une série de bienvenue pour les inscrits à ma newsletter de photographe.",
+    "en": "Write a welcome series for the subscribers to my photography newsletter."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Anthropic : écrire une série d'e-mails de bienvenue, de relance ou de lancement, avec objets, délais et conditions. ZIP à importer.",
+    "en": "Official Anthropic skill: write a welcome, follow-up or launch email series, with subject lines, timing and exit conditions. Import the ZIP."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
+        "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install marketing@knowledge-work-plugins"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : l'exécution de code activée. Ton outil d'e-mailing n'a pas besoin d'être branché.",
+    "en": "In Claude: code execution turned on. Your email tool does not need to be connected."
+  },
+  "verified_on": "2026-12-28",
+  "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence",
+  "sources": [
+    {
+      "label": "Anthropic — skill email-sequence (plugin marketing)",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Penser la série avant d'écrire change tout : chaque message a un rôle, jusqu'à la sortie. Il reste à recopier les textes dans ton outil d'envoi.",
+      "en": "Planning the series before writing changes everything: each message has a role, and readers leave once they have acted. You still have to copy the texts into your sending tool.",
+      "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence"
+    },
+    "what": {
+      "fr": "Tu donnes le but et le public : l'assistant rend tous les messages, leur rythme et un schéma du parcours.",
+      "en": "You give the goal and the audience: the assistant returns every message, their pace and a diagram of the journey."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à construire une suite d'e-mails qui se répondent, avec un début et une fin.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to build linked emails, with a start and an end."
+    },
+    "tagline": {
+      "fr": "Toute ta série d'e-mails, prête à copier dans ton outil.",
+      "en": "Your whole email series, ready to copy into your tool."
+    },
+    "without": {
+      "fr": "tu écris un premier e-mail, puis tu ne sais plus quoi dire ensuite.",
+      "en": "you write a first email, then no longer know what to say next."
+    },
+    "with": {
+      "fr": "tu reçois la série complète, avec le moment d'envoi de chaque message.",
+      "en": "you get the full series, with the sending time of each message."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Textes prêts à copier",
+        "en": "Texts ready to copy"
+      },
+      {
+        "fr": "Import du ZIP dans Claude",
+        "en": "Import the ZIP in Claude"
+      }
+    ],
+    "verify": {
+      "fr": "Demande une série de bienvenue : tu dois recevoir des objets au choix, les textes et un schéma du parcours.",
+      "en": "Ask for a welcome series: you should get subject lines, texts and a diagram of the journey."
+    },
+    "for": {
+      "fr": "Tu as une liste d'inscrits et aucun message automatique.",
+      "en": "You have a subscriber list and no automated message."
+    },
+    "not_for": {
+      "fr": "Tu envoies une seule newsletter : le skill Rédaction de contenu suffit.",
+      "en": "You send a single newsletter: the Content drafting skill is enough."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : plugin marketing, email-sequence",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence"
+    },
+    "contains": [
+      {
+        "fr": "Des modèles : bienvenue, relance, lancement, reconquête et autres.",
+        "en": "Templates: welcome, follow-up, launch, win-back and more."
+      },
+      {
+        "fr": "Plusieurs objets et un texte d'aperçu par message.",
+        "en": "Several subject lines and a preview text per message."
+      },
+      {
+        "fr": "Le moment d'envoi de chaque message.",
+        "en": "The sending time of each message."
+      },
+      {
+        "fr": "Les conditions qui font sortir quelqu'un de la série.",
+        "en": "The conditions that take someone out of the series."
+      },
+      {
+        "fr": "Des idées de comparaison et les chiffres à suivre.",
+        "en": "Comparison ideas and the figures to follow."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il écrit la série mais ne la programme pas dans ton outil.",
+        "en": "It writes the series but does not schedule it in your tool."
+      },
+      {
+        "fr": "Ses repères de résultats sont des moyennes : compare plutôt avec tes propres envois.",
+        "en": "Its result benchmarks are averages: compare with your own sends instead."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Accueillir de nouveaux inscrits",
+          "en": "Welcome new subscribers"
+        },
+        "ask": {
+          "fr": "Écris une série de bienvenue pour ma newsletter de photographe, avec une offre dans le dernier message.",
+          "en": "Write a welcome series for my photography newsletter, with an offer in the last message."
+        },
+        "gain": {
+          "fr": "Une série prête à programmer.",
+          "en": "A series ready to schedule."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence",
+        "icon": "email"
+      },
+      {
+        "title": {
+          "fr": "Réveiller d'anciens clients",
+          "en": "Wake up past customers"
+        },
+        "ask": {
+          "fr": "Prépare une courte série pour des clients sans nouvelles depuis longtemps, sans remise.",
+          "en": "Prepare a short series for customers I have not heard from in a long time, with no discount."
+        },
+        "gain": {
+          "fr": "Des clients recontactés sans forcer.",
+          "en": "Customers contacted again, without pressure."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence",
+        "icon": "feedback"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Dis quand la série s'arrête",
+          "en": "Say when the series stops"
+        },
+        "fr": "Précise l'action attendue : une réponse, un achat, un rendez-vous. Le skill en fait la sortie de la série.",
+        "en": "State the action you expect: a reply, a purchase, a meeting. The skill makes it the exit of the series.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Vérifie les branches",
+          "en": "Check the branches"
+        },
+        "fr": "Une série avec des conditions demande un outil d'envoi qui les gère. Demande une version simple sinon.",
+        "en": "A series with conditions needs a sending tool that handles them. Ask for a simple version otherwise.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence",
+        "icon": "settings"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Trop de messages ?",
+          "en": "Too many messages?"
+        },
+        "fr": "Sans consigne, il suit la longueur type de chaque modèle. Elle peut être trop forte pour une petite liste.",
+        "en": "With no instruction, it follows the usual length of each template. That can be too much for a small list.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence",
+        "icon": "mail",
+        "workaround": {
+          "fr": "Fixe toi-même le nombre de messages et leur rythme.",
+          "en": "Set the number of messages and their pace yourself."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill email-sequence (plugin marketing)",
+        "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 3,
+  "checked_on": "2026-12-28",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il écrit les messages et n'envoie rien : relis tes liens et tes offres avant de programmer.",
+    "en": "It writes the messages and sends nothing: reread your links and offers before scheduling."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "E-mail",
+      "en": "Email"
+    },
+    {
+      "fr": "Marketing",
+      "en": "Marketing"
+    },
+    {
+      "fr": "Newsletter",
+      "en": "Newsletter"
+    }
+  ],
+  "metrics": {
+    "read_on": "2026-12-28",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/email-sequence"
+    },
+    "repo": "anthropics/knowledge-work-plugins",
+    "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "installs": 3400,
+    "first_seen": "2026-03-13",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/email-sequence/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/email-sequence/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/email-sequence/security/snyk",
+        "audited_on": "2026-12-22",
+        "level": "medium",
+        "reason": {
+          "fr": "branché à un CRM, il peut lire des textes saisis par tes contacts, qui peuvent influencer l'IA",
+          "en": "connected to a CRM, it can read text typed by your contacts, which can steer the AI"
+        }
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il donne un rôle à chaque message avant d'écrire.",
+      "en": "It gives each message a role before writing."
+    },
+    {
+      "fr": "Il rend les textes, plusieurs objets et le moment d'envoi.",
+      "en": "It returns the texts, several subject lines and the sending time."
+    },
+    {
+      "fr": "Il prévoit quand quelqu'un sort de la série.",
+      "en": "It plans when someone leaves the series."
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-28",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 38705,
+    "last_update": "2026-03-13",
+    "read_on": "2026-12-28"
+  },
+  "skill_md": {
+    "path": "/skill-files/email-sequence/SKILL.md",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/email-sequence/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 221,
+    "zip": {
+      "path": "/skill-files/email-sequence/email-sequence.zip",
+      "bytes": 8934
+    }
+  }
+}

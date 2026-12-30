@@ -64,7 +64,7 @@ export function ReviewsModeration() {
               <tr key={review.id}>
                 <td>
                   <strong>{review.rating}/5 · <a href={path(review)} target="_blank" rel="noreferrer">{review.slug}</a> ({review.kind})</strong>
-                  <small>{review.author.name ?? t("Sans nom", "No name")} · {date(review.updatedAt, lang)}{review.hidden ? ` · ${t("Masqué", "Hidden")}` : ""}</small>
+                  <small>{review.author.name ?? t("Sans nom", "No name")} · {date(review.updatedAt, lang)}{review.writtenBy === "assistant" ? ` · ${t("Écrit par un assistant", "Written by an assistant")}` : ""}{review.hidden ? ` · ${t("Masqué", "Hidden")}` : ""}</small>
                   <small>{review.body}</small>
                 </td>
                 <td>

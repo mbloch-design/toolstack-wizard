@@ -1,0 +1,323 @@
+{
+  "slug": "squarespace-mcp",
+  "name": "Squarespace MCP",
+  "publisher": "Squarespace",
+  "official": true,
+  "host_tool": "squarespace",
+  "category": "nocode-web",
+  "summary": {
+    "fr": "Le serveur officiel de Squarespace laisse ton assistant chercher un nom de domaine. Il suit aussi ta boutique : commandes, produits, contacts. Il ne modifie pas les pages de ton site.",
+    "en": "Squarespace's official server lets your assistant look for a domain name and follow your store: orders, products, contacts. It does not edit your site's pages."
+  },
+  "card": {
+    "fr": "Ta boutique Squarespace, sans les menus.",
+    "en": "Your Squarespace store, minus the menus."
+  },
+  "meta_description": {
+    "fr": "Squarespace dans Claude ou ChatGPT : trouver un nom de domaine, suivre une commande, ajouter un produit. Et ce que le connecteur ne fait pas.",
+    "en": "Squarespace in Claude or ChatGPT: find a domain name, follow an order, add a product. And what the connector does not change on your website."
+  },
+  "examples": [
+    {
+      "fr": "Ce nom de domaine est-il libre ?",
+      "en": "Is this domain name available?"
+    },
+    {
+      "fr": "Quelles commandes attendent un envoi ?",
+      "en": "Which orders are waiting to ship?"
+    },
+    {
+      "fr": "Quelles tailles reste-t-il pour ce tablier ?",
+      "en": "Which sizes does this apron come in?"
+    }
+  ],
+  "for": {
+    "fr": "Tu vends en ligne avec Squarespace, ou tu cherches un nom de domaine.",
+    "en": "You sell online with Squarespace, or you are looking for a domain name."
+  },
+  "not_for": {
+    "fr": "Tu veux changer les textes ou le design de ton site.",
+    "en": "You want to change your site's copy or design."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Deux niveaux d'accès",
+        "en": "Two levels of access"
+      },
+      "icon": "account",
+      "fr": "Chercher un domaine ne demande aucun compte. Pour la boutique, tu te connectes et tu choisis un site.",
+      "en": "Looking for a domain needs no account. For the store, you sign in and choose a site."
+    },
+    {
+      "title": {
+        "fr": "Le retrait se fait dans l'assistant",
+        "en": "Removal happens in the assistant"
+      },
+      "icon": "cut",
+      "fr": "La connexion n'apparaît pas dans Squarespace. Retire-la dans les réglages de Claude ou de ChatGPT.",
+      "en": "The connection does not show in Squarespace. Remove it in Claude's or ChatGPT's settings."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "La page d'aide ne cite pas d'offre minimale. Un compte n'est pas requis pour les domaines.",
+      "en": "The help page names no minimum plan. No account is required for domains."
+    },
+    "advanced": {
+      "fr": "Les outils de boutique demandent le rôle Administrator ou Store Manager.",
+      "en": "Store tools require the Administrator or Store Manager role."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Propose des noms pour un atelier de céramique.",
+        "en": "Suggest names for a ceramics studio."
+      },
+      {
+        "fr": "Montre les commandes en attente.",
+        "en": "Show pending orders."
+      },
+      {
+        "fr": "Liste mes produits avec leurs prix.",
+        "en": "List my products with their prices."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Ajoute un contact « Test ToolTrim » avec ma propre adresse.",
+        "en": "Add a “ToolTrim test” contact with my own address."
+      },
+      "check": {
+        "fr": "Il apparaît dans tes contacts Squarespace. Supprime-le là-bas.",
+        "en": "It appears in your Squarespace contacts. Delete it there."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "L'assistant répond sans regarder ta boutique ? Écris « Squarespace » dans ta demande.",
+      "en": "The assistant answers without looking at your store? Mention “Squarespace” in your request."
+    },
+    {
+      "fr": "Les outils de boutique manquent ? Ils marchent seulement dans Claude et ChatGPT.",
+      "en": "Store tools are missing? They only work in Claude and ChatGPT."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.squarespace.com/mcp. Connexion à ton compte seulement pour la boutique.",
+      "en": "Server address: https://mcp.squarespace.com/mcp. Account sign-in is only for the store."
+    },
+    {
+      "fr": "Les outils travaillent sur un site à la fois. Demande à changer de site si besoin.",
+      "en": "The tools work on one site at a time. Ask to switch site if needed."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth",
+    "none"
+  ],
+  "access": "read_write",
+  "plan": "unknown",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Chercher un domaine ; lire les commandes, les produits et les contacts",
+      "en": "Look for a domain; read orders, products and contacts"
+    },
+    {
+      "kind": "write",
+      "fr": "Ajouter un produit ou un contact ; mettre à jour une commande",
+      "en": "Add a product or a contact; update an order"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir les commandes à envoyer",
+        "en": "see orders to ship"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "ajouter un numéro de suivi",
+        "en": "add a tracking number"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre les connecteurs, cherche Squarespace et ajoute-le. Connecte ton compte pour la boutique.",
+        "en": "In Claude, open Connectors, search for Squarespace and add it. Connect your account for the store."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, ouvre la liste des plugins, cherche Squarespace et connecte-le.",
+        "en": "In ChatGPT, open the plugin list, search for Squarespace and connect it."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.squarespace.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt"
+  ],
+  "docs_url": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+  "sources": [
+    {
+      "label": "Squarespace — connecter un assistant IA",
+      "url": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant"
+    },
+    {
+      "label": "Claude — connecteur Squarespace",
+      "url": "https://claude.com/marketplace/plugins/squarespace"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Pour une boutique Squarespace, il est pratique au quotidien : commandes, contacts, produits. Pour les pages du site, reste dans l'éditeur. La recherche de domaine s'essaie sans compte.",
+      "en": "For a Squarespace store, it is handy day to day: orders, contacts, products. For the site's pages, stay in the editor. You can try the domain search without an account.",
+      "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant"
+    },
+    "intro": {
+      "fr": "Le nom parfait t'est venu sous la douche, et il est pris depuis longtemps. Ici, tu demandes dix variantes et tu vois lesquelles sont libres. Le connecteur, c'est le lien entre ton assistant et Squarespace. Il ne juge pas les jeux de mots.",
+      "en": "The perfect name came to you in the shower, and it was taken long ago. Here, you ask for ten variations and see which are free. The connector is the link between your assistant and Squarespace. It does not judge puns."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Nommer un nouveau projet",
+          "en": "Name a new project"
+        },
+        "ask": {
+          "fr": "Propose des noms pour un atelier de céramique et vérifie quels domaines sont libres.",
+          "en": "Suggest names for a ceramics studio and check which domains are free."
+        },
+        "gain": {
+          "fr": "Des noms que tu peux vraiment prendre.",
+          "en": "Names you can actually take."
+        },
+        "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Les envois du matin",
+          "en": "The morning shipments"
+        },
+        "ask": {
+          "fr": "Montre les commandes en attente de cette semaine, de la plus ancienne à la plus récente.",
+          "en": "Show this week's pending orders, from oldest to newest."
+        },
+        "gain": {
+          "fr": "Tu sais quel colis faire d'abord.",
+          "en": "You know which parcel comes first."
+        },
+        "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+        "icon": "shop"
+      },
+      {
+        "title": {
+          "fr": "Le client qui écrit",
+          "en": "The customer who writes in"
+        },
+        "ask": {
+          "fr": "Retrouve l'historique de commandes de ce client et prépare une réponse. Je l'enverrai moi-même.",
+          "en": "Find this customer's order history and prepare a reply. I will send it myself."
+        },
+        "gain": {
+          "fr": "Une réponse juste, sans fouiller.",
+          "en": "An accurate reply, without digging."
+        },
+        "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+        "icon": "email"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Nomme le site",
+          "en": "Name the site"
+        },
+        "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+        "icon": "title",
+        "fr": "Si tu gères plusieurs sites, écris lequel dès la première demande. L'assistant garde ce choix ensuite.",
+        "en": "If you run several sites, say which one in your first request. The assistant then keeps that choice."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "L'adresse d'une commande a changé ?",
+          "en": "An order's address has changed?"
+        },
+        "fr": "L'assistant peut modifier une vraie commande, livraison comprise.",
+        "en": "The assistant can edit a real order, delivery included.",
+        "workaround": {
+          "fr": "Fais-lui relire le numéro et la nouvelle adresse avant d'accepter.",
+          "en": "Have it read back the number and the new address before you accept."
+        },
+        "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+        "community": false,
+        "icon": "confirm"
+      },
+      {
+        "title": {
+          "fr": "Un prix de domaine différent ?",
+          "en": "A different domain price?"
+        },
+        "fr": "Le prix affiché dans la discussion peut ne pas être le dernier.",
+        "en": "The price shown in the chat may not be the latest.",
+        "workaround": {
+          "fr": "Fie-toi au prix de la page de paiement de Squarespace.",
+          "en": "Trust the price on Squarespace's checkout page."
+        },
+        "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+        "community": false,
+        "icon": "amount"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Squarespace — connecter un assistant IA",
+        "url": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant"
+      },
+      {
+        "label": "Claude — connecteur Squarespace",
+        "url": "https://claude.com/marketplace/plugins/squarespace"
+      }
+    ]
+  }
+}

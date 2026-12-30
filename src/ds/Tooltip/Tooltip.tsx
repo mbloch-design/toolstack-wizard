@@ -1,5 +1,6 @@
 import * as RadixTooltip from "@radix-ui/react-tooltip";
 import type { ReactElement, ReactNode } from "react";
+import { Info } from "@/lib/icons";
 import styles from "./Tooltip.module.css";
 
 /**
@@ -18,4 +19,11 @@ export default function Tooltip({ label, side = "top", children }: { label: Reac
       </RadixTooltip.Root>
     </RadixTooltip.Provider>
   );
+}
+
+/** A discreet « i » after a claim that has a condition: hover or focus says it, a click or a tap opens the page that details it, in a new tab. */
+export function InfoLink({ label, href, newTab }: { label: string; href: string;
+  /** For screen readers, after the label (« nouvel onglet »). */
+  newTab: string }) {
+  return <Tooltip label={label}><a className={styles.info} href={href} target="_blank" rel="noopener" aria-label={`${label} (${newTab})`}><Info aria-hidden /></a></Tooltip>;
 }

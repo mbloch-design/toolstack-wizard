@@ -50,9 +50,9 @@ function Told({ lang, state }: { lang: Lang; state: State }) {
       {Inventory.ByArea.render?.({ note: t(lang, "Les voici, rangés par domaine : 8 outils, 78 €/mois, 5 prix encore à préciser.", "Here they are, by area: 8 tools, €78/mo, 5 prices still to confirm.") } as never, ctx)}
 
       <Section labelledBy="story-next">
-        <SectionHead title={t(lang, "Et pour la suite ?", "And next?")} titleId="story-next" note={t(lang, "D’autres approches autour de vos outils. La prochaine bonne pioche est peut-être ici.", "Fresh approaches around your tools. Your next good find could be here.")} />
+        <SectionHead title={t(lang, "Et pour la suite ?", "And next?")} titleId="story-next" note={t(lang, "D’autres approches autour de tes outils. La prochaine bonne pioche est peut-être ici.", "Fresh approaches around your tools. Your next good find could be here.")} />
         <MediaCards label={t(lang, "Idées à découvrir", "Ideas to discover")}>
-          {[["Loom", "loom", ["Vidéo", "Video"], ["Montrer plutôt qu’écrire.", "Show instead of write."]], ["Make", "make", ["Automatisation", "Automation"], ["Pour relier vos outils sans code.", "To connect your tools without code."]], ["Airtable", "airtable", ["Bases de données", "Databases"], ["Pour structurer ce que Notion range en pages.", "To structure what Notion keeps as pages."]]].map(([name, slug, cat, why]) =>
+          {[["Loom", "loom", ["Vidéo", "Video"], ["Montrer plutôt qu’écrire.", "Show instead of write."]], ["Make", "make", ["Automatisation", "Automation"], ["Pour relier tes outils sans code.", "To connect your tools without code."]], ["Airtable", "airtable", ["Bases de données", "Databases"], ["Pour structurer ce que Notion range en pages.", "To structure what Notion keeps as pages."]]].map(([name, slug, cat, why]) =>
             <MediaCard key={slug as string} lang={lang} tool={{ name: name as string, slug: slug as string }} image={<span style={{ display: "grid", placeItems: "center", width: "100%", height: "100%" }}><Logo tool={{ name: name as string, slug: slug as string }} size={40} localOnly /></span>}
               category={lang === "fr" ? (cat as string[])[0] : (cat as string[])[1]} reason={lang === "fr" ? (why as string[])[0] : (why as string[])[1]}
               renderLink={(className, content) => <a className={className} href={`#${slug}`}>{content}</a>} add={{ state: "idle", onAdd: () => {} }} localLogosOnly />)}
@@ -74,13 +74,13 @@ function StoryBento({ lang, state }: { lang: Lang; state: State }) {
   const tiles: { id: string; node: (row: string[]) => React.ReactNode }[] = [
     { id: "split", node: (row) => <Tile key="split" span={5} label={t(lang, "Où va l’argent", "Where the money goes")} art={<MiniRing parts={[{ color: "var(--tt-area-1)", share: 0.46 }, { color: "var(--tt-area-2)", share: 0.38 }, { color: "var(--tt-area-3)", share: 0.16 }]} />}
       statement={<Key>46&nbsp;%</Key>}
-      status={{ text: t(lang, "pour vous organiser. Notion pèse le plus lourd.", "to get organised. Notion weighs the most.") }}
+      status={{ text: t(lang, "pour t'organiser. Notion pèse le plus lourd.", "to get organised. Notion weighs the most.") }}
       detail={<Split {...splitStates.threeAreas(lang)} dense localLogosOnly />} {...more("split", row)} /> },
   ];
   if (state.decision) tiles.push({ id: "decision", node: (row) => <Tile key="decision" span={7} tone="question" label={t(lang, "Ce qui se recoupe · 1 sur 3", "What overlaps · 1 of 3")}
     art={<a className={linkClass()} href="#compare">{t(lang, "Comparer", "Compare")}</a>} condensed={!!open && open !== "decision" && row.includes(open)}>
-    <Question media={<><Logo tool={{ name: "Notion", slug: "notion" }} size={32} localOnly /></>}>{<>{t(lang, "Et ", "And ")}<Key tone="overlap">{t(lang, "deux outils", "two tools")}</Key>{t(lang, " font le même travail. Lequel gardez-vous ?", " do the same job. Which one stays?")}</>}</Question>
-    <Choices label={t(lang, "Votre réponse", "Your answer")}>
+    <Question media={<><Logo tool={{ name: "Notion", slug: "notion" }} size={32} localOnly /></>}>{<>{t(lang, "Et ", "And ")}<Key tone="overlap">{t(lang, "deux outils", "two tools")}</Key>{t(lang, " font le même travail. Lequel gardes-tu ?", " do the same job. Which one stays?")}</>}</Question>
+    <Choices label={t(lang, "Ta réponse", "Your answer")}>
       <Choice media={<Logo tool={{ name: "Notion", slug: "notion" }} size={32} localOnly />} name={t(lang, "Garder Notion", "Keep Notion")} amount={`−${money(lang, 24)}`} unit={per(lang)} saving onClick={() => {}} />
       <Choice media={<Logo tool={{ name: "Airtable", slug: "airtable" }} size={32} localOnly />} name={t(lang, "Garder Airtable", "Keep Airtable")} amount={`−${money(lang, 36)}`} unit={per(lang)} saving onClick={() => {}} />
       <Choice pair media={<><Logo tool={{ name: "Notion", slug: "notion" }} size={24} localOnly /><Logo tool={{ name: "Airtable", slug: "airtable" }} size={24} localOnly /></>} name={t(lang, "Garder les deux", "Keep both")} amount={t(lang, "Inchangé", "Unchanged")} onClick={() => {}} />
@@ -89,8 +89,8 @@ function StoryBento({ lang, state }: { lang: Lang; state: State }) {
   if (state.usage) tiles.push({ id: "usage", node: (row) => <Tile key="usage" span={row.length === 1 ? 12 : 5} tone="question" label={t(lang, "Ce qui sert vraiment · 2 cartes", "What really serves · 2 cards")}
     detail={<UsagePlay rows={[["Notion", "notion", 36], ["Loom", "loom", 15]].map(([name, slug, cost]) => ({ tool: { id: slug as string, name: name as string, slug: slug as string }, cost: cost as number, setUsage: () => {} }))} lang={lang} format={(n) => money(lang, n)} onReviewTools={() => {}} dense localLogosOnly />}
     {...more("usage", row)}>
-    <Question media={<Logo tool={{ name: "Notion", slug: "notion" }} size={40} localOnly />}>{t(lang, "Notion, vous vous en servez vraiment ?", "Notion, do you really use it?")}</Question>
-    <Answers label={t(lang, "Votre réponse", "Your answer")}>
+    <Question media={<Logo tool={{ name: "Notion", slug: "notion" }} size={40} localOnly />}>{t(lang, "Notion, tu t'en sers vraiment ?", "Notion, do you really use it?")}</Question>
+    <Answers label={t(lang, "Ta réponse", "Your answer")}>
       {[["Tous les jours", "Every day"], ["Parfois", "Sometimes"], ["Prend la poussière", "Gathers dust"]].map(([a, b], i) => <Answer key={a} name={t(lang, a, b)} tone={i === 2 ? "cut" : "ink"} onClick={() => {}} />)}
     </Answers>
   </Tile> });

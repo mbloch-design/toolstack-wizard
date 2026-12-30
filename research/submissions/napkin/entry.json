@@ -1,0 +1,362 @@
+{
+  "id": "napkin",
+  "slug": "napkin",
+  "name": "Napkin AI",
+  "category": "creation",
+  "shortDescription": "Tu colles un texte, Napkin te propose des schémas, des graphiques ou des cartes mentales à retoucher.",
+  "shortDescriptionEn": "Paste a text and Napkin suggests diagrams, charts or mind maps for you to edit.",
+  "description": "Napkin transforme un paragraphe en schéma. Tu choisis parmi plusieurs propositions, puis tu changes les couleurs, les icônes et les mots. Il crée aussi des présentations complètes. L'offre gratuite exporte en PNG et PDF, avec la marque Napkin. Pour un fichier PowerPoint ou SVG modifiable, il faut payer.",
+  "longDescription": "Ton client ne lira pas les trois paragraphes qui expliquent ta méthode. Un schéma, peut-être. Tu colles le texte dans Napkin, tu cliques, et plusieurs dessins apparaissent. Tu gardes le plus clair, puis tu le retouches.\n\nPas besoin d'écrire une longue consigne : l'outil part de ton texte. C'est aussi sa limite. Un paragraphe confus donne un schéma confus. Vérifie que les flèches disent bien ce que tu voulais dire.\n\nLe format décide du prix. En gratuit, tu sors une image ou un PDF qui porte la marque Napkin. Pour retravailler le dessin dans PowerPoint ou dans Figma, il te faut l'export PowerPoint ou SVG, donc Plus.\n\nAvant d'y coller le texte d'un client, ouvre les réglages. Sur un compte personnel, le texte choisi et tes choix de visuels peuvent servir à améliorer l'IA de Napkin, sous forme anonyme. Le réglage se coupe. Les données sont hébergées aux États-Unis.",
+  "longDescriptionEn": "Your client will not read the three paragraphs that explain your method. A diagram, maybe. You paste the text into Napkin, click, and several drawings appear. You keep the clearest one, then edit it.\n\nNo need to write a long prompt: the tool starts from your text. That is also its limit. A muddled paragraph gives a muddled diagram. Check that the arrows say what you meant.\n\nThe format decides the price. For free, you get an image or a PDF carrying Napkin's branding. To rework the drawing in PowerPoint or Figma, you need the PowerPoint or SVG export, so Plus.\n\nBefore pasting a client's text, open the settings. On a personal account, the text you select and your visual choices may help improve Napkin's AI, in anonymised form. You can turn that off. Data is hosted in the United States.",
+  "pricing": {
+    "free": "Version gratuite : 500 crédits par semaine, export PNG et PDF, avec la marque Napkin.",
+    "paid": "Plus : 9 €/mois ; Pro : 22 €/mois. Par personne, facturé à l'année."
+  },
+  "pricingEn": {
+    "free": "Free version: 500 credits per week, PNG and PDF export, with Napkin branding.",
+    "paid": "Plus: €9/month; Pro: €22/month. Per person, billed yearly."
+  },
+  "defaultMonthlyPrice": 9,
+  "compareMonthlyPrice": 9,
+  "pricing_v5": {
+    "compare_price_monthly_eur": 9,
+    "compare_plan_name": "Plus",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://www.napkin.ai/pricing/",
+    "source_domain": "napkin.ai",
+    "location_sensitive": false,
+    "usage_sensitive": true,
+    "cautions": [
+      "Prix par personne, avec une facturation à l'année. Au mois, c'est plus cher.",
+      "La page affiche des euros depuis la France. Elle ne précise pas si la TVA est comprise.",
+      "Chaque mot choisi pour créer un visuel utilise environ un crédit."
+    ],
+    "plans": [
+      {
+        "planKey": "free",
+        "detailsSourceUrl": "https://www.napkin.ai/pricing/",
+        "pricingUnit": "account",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Free",
+        "summary": "Pour un schéma de temps en temps.",
+        "featureHighlights": [
+          "500 crédits par semaine",
+          "Export PNG et PDF illimité",
+          "Marque Napkin sur les visuels"
+        ]
+      },
+      {
+        "planKey": "plus",
+        "detailsSourceUrl": "https://www.napkin.ai/pricing/",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 9,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Plus",
+        "summary": "Pour livrer des schémas à ses clients.",
+        "featureHighlights": [
+          "10 000 crédits par mois",
+          "Export PowerPoint et SVG",
+          "Sans la marque Napkin"
+        ]
+      },
+      {
+        "planKey": "pro",
+        "detailsSourceUrl": "https://www.napkin.ai/pricing/",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 22,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Pro",
+        "summary": "Pour suivre plusieurs chartes graphiques.",
+        "featureHighlights": [
+          "30 000 crédits par mois",
+          "Chartes illimitées",
+          "Tes propres polices"
+        ]
+      }
+    ],
+    "cautionsEn": [
+      "Prices are per person, billed yearly. Paying monthly costs more.",
+      "The page shows euros when read from France. It does not say whether VAT is included.",
+      "Each word selected to create a visual uses about one credit."
+    ]
+  },
+  "pricing_v5En": {
+    "compare_price_monthly_eur": 9,
+    "compare_plan_name": "Plus",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://www.napkin.ai/pricing/",
+    "source_domain": "napkin.ai",
+    "location_sensitive": false,
+    "usage_sensitive": true,
+    "cautions": [
+      "Prices are per person, billed yearly. Paying monthly costs more.",
+      "The page shows euros when read from France. It does not say whether VAT is included.",
+      "Each word selected to create a visual uses about one credit."
+    ],
+    "plans": [
+      {
+        "planKey": "free",
+        "detailsSourceUrl": "https://www.napkin.ai/pricing/",
+        "pricingUnit": "account",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Free",
+        "summary": "For an occasional diagram.",
+        "featureHighlights": [
+          "500 credits per week",
+          "Unlimited PNG and PDF export",
+          "Napkin branding on visuals"
+        ]
+      },
+      {
+        "planKey": "plus",
+        "detailsSourceUrl": "https://www.napkin.ai/pricing/",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 9,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Plus",
+        "summary": "For delivering diagrams to clients.",
+        "featureHighlights": [
+          "10,000 credits per month",
+          "PowerPoint and SVG export",
+          "No Napkin branding"
+        ]
+      },
+      {
+        "planKey": "pro",
+        "detailsSourceUrl": "https://www.napkin.ai/pricing/",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 22,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Pro",
+        "summary": "For following several brand guidelines.",
+        "featureHighlights": [
+          "30,000 credits per month",
+          "Unlimited brand styles",
+          "Your own fonts"
+        ]
+      }
+    ]
+  },
+  "websiteUrl": "https://www.napkin.ai/",
+  "affiliateLink": "",
+  "logo": "https://www.napkin.ai/apple-touch-icon.png",
+  "ogImageUrl": "",
+  "pros": [
+    "Part de ton texte, sans longue consigne à écrire.",
+    "Couleurs, icônes et mots se modifient un par un.",
+    "Export PNG et PDF sans limite, même en gratuit.",
+    "Usage commercial autorisé pour les visuels complets."
+  ],
+  "prosEn": [
+    "Starts from your text, with no long prompt to write.",
+    "Colours, icons and words can be edited one by one.",
+    "Unlimited PNG and PDF export, even for free.",
+    "Commercial use allowed for complete visuals."
+  ],
+  "cons": [
+    "PowerPoint et SVG sont réservés aux offres payantes.",
+    "La marque Napkin reste sur les visuels gratuits.",
+    "Le partage pour améliorer l'IA est à couper soi-même.",
+    "Un visuel peut ressembler à celui d'un autre."
+  ],
+  "consEn": [
+    "PowerPoint and SVG are kept for paid plans.",
+    "Napkin branding stays on free visuals.",
+    "Sharing to improve the AI is yours to turn off.",
+    "A visual may look like someone else's."
+  ],
+  "useCases": [
+    "Illustrer une méthode dans une proposition.",
+    "Résumer un article en un schéma pour LinkedIn.",
+    "Expliquer les étapes d'un projet à un client."
+  ],
+  "useCasesEn": [
+    "Illustrate a method in a proposal.",
+    "Sum up an article in one diagram for LinkedIn.",
+    "Explain a project's steps to a client."
+  ],
+  "relevantFor": [
+    "Consultants qui expliquent des méthodes",
+    "Formateurs et coachs",
+    "Créateurs de contenu"
+  ],
+  "relevantForEn": [
+    "Consultants who explain methods",
+    "Trainers and coaches",
+    "Content creators"
+  ],
+  "verdict": {
+    "keepIf": [
+      "Tu expliques souvent un processus par écrit.",
+      "Tu ne sais pas dessiner un schéma propre."
+    ],
+    "avoidIf": [
+      "Tu veux une affiche ou un post très graphique : Canva va mieux.",
+      "Ton équipe dessine à plusieurs sur un tableau blanc."
+    ],
+    "threshold": "Reste en gratuit tant qu'une image suffit. Passe à Plus le jour où un client reçoit le schéma ou veut le modifier."
+  },
+  "verdictEn": {
+    "keepIf": [
+      "You often explain a process in writing.",
+      "You cannot draw a clean diagram."
+    ],
+    "avoidIf": [
+      "You want a poster or a highly visual post: Canva fits better.",
+      "Your team draws together on a whiteboard."
+    ],
+    "threshold": "Stay on the free plan while an image is enough. Move to Plus the day a client receives the diagram or wants to edit it."
+  },
+  "alternatives": [
+    "gamma",
+    "whimsical",
+    "piktochart",
+    "canva"
+  ],
+  "soloRelevance": "high",
+  "teamRelevance": "medium",
+  "tool_type": "ia",
+  "substitutable": true,
+  "verticals": [
+    "consultant-b2b",
+    "createur-contenu"
+  ],
+  "functional_needs": [
+    "presentations",
+    "diagramming",
+    "creation-contenu"
+  ],
+  "prescription_quality": "question",
+  "prescription_output": null,
+  "prescription_block_reasons": [],
+  "prescription_context_questions": [],
+  "substitution_cluster_v2": "presentation-software",
+  "decision_policy_v3": {
+    "auto_cancel_allowed": false,
+    "auto_replace_allowed": false,
+    "auto_downgrade_allowed": true,
+    "requires_context_questions": true,
+    "never_auto_cancel_reason": null,
+    "default_decision_lane": "review_then_prescribe"
+  },
+  "toolTrimRating": {
+    "valeurAjoutee": 4,
+    "simplicite": 5,
+    "utilisation": 4,
+    "puissance": 3,
+    "reversibilite": 4,
+    "notedOn": "2026-12-26",
+    "lastActivityVerifiedOn": "2026-12-26",
+    "evidence": {
+      "valeurAjoutee": "Un texte devient un schéma modifiable ; marque visible en gratuit. Source : napkin.ai/pricing, 26 décembre 2026.",
+      "simplicite": "On colle un texte et on choisit un dessin. Lecture des pages officielles, sans essai du produit. Source : napkin.ai, 26 décembre 2026.",
+      "utilisation": "Import Word, PowerPoint, PDF et Markdown, présentations comprises. Source : help.napkin.ai, 26 décembre 2026.",
+      "puissance": "Schémas, graphiques et cartes mentales ; crédits comptés par mot. Source : napkin.ai/pricing, 26 décembre 2026.",
+      "reversibilite": "PNG et PDF pour tous, PowerPoint et SVG en payant. Source : napkin.ai/pricing, 26 décembre 2026."
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "A text becomes an editable diagram; branding shows on the free plan. Source: napkin.ai/pricing, December 26, 2026.",
+      "simplicite": "Paste a text and pick a drawing. Based on official pages, not on product use. Source: napkin.ai, December 26, 2026.",
+      "utilisation": "Word, PowerPoint, PDF and Markdown import, presentations included. Source: help.napkin.ai, December 26, 2026.",
+      "puissance": "Diagrams, charts and mind maps; credits counted per word. Source: napkin.ai/pricing, December 26, 2026.",
+      "reversibilite": "PNG and PDF for everyone, PowerPoint and SVG on paid plans. Source: napkin.ai/pricing, December 26, 2026."
+    }
+  },
+  "tagline": {
+    "fr": "Un schéma à partir de ton texte",
+    "en": "A diagram from your own text"
+  },
+  "seo": {
+    "metaDescription": "Napkin AI : avis, prix et limites de l'outil qui change ton texte en schéma. Ce que le gratuit exporte, et le réglage à couper.",
+    "metaDescriptionEn": "Napkin AI: review, pricing and limits of the tool that turns text into diagrams. What the free plan exports, and the setting to turn off.",
+    "presentationTitleFr": "Napkin AI : un schéma à partir de ton texte",
+    "presentationTitleEn": "Napkin AI: a diagram from your own text",
+    "idealForFr": "Consultants, formateurs et créateurs qui expliquent des idées par écrit.",
+    "idealForEn": "Consultants, trainers and creators who explain ideas in writing.",
+    "presentationMetaDescriptionFr": "Comment Napkin passe d'un paragraphe à un schéma, ce que tu peux retoucher et dans quel format le récupérer.",
+    "presentationMetaDescriptionEn": "How Napkin goes from a paragraph to a diagram, what you can edit and which format you get it in.",
+    "prixTitleFr": "Prix de Napkin AI : gratuit, Plus à {price}/mois",
+    "prixTitleEn": "Napkin AI pricing: free, Plus at {price}/month",
+    "prixMetaDescriptionFr": "Prix de Napkin AI vérifiés le {verified} : version gratuite, Plus à {price}/mois à l'année, Pro. Crédits et formats d'export par offre.",
+    "prixMetaDescriptionEn": "Napkin AI pricing checked on {verified}: free version, Plus at {price}/month billed yearly, Pro. Credits and export formats per plan.",
+    "altTitleFr": "Alternatives à Napkin AI : Gamma, Whimsical, Canva",
+    "altTitleEn": "Napkin AI alternatives: Gamma, Whimsical, Canva",
+    "altMetaDescriptionFr": "Un schéma, une présentation ou une infographie ? Gamma, Whimsical, Piktochart et Canva comparés à Napkin AI.",
+    "altMetaDescriptionEn": "A diagram, a presentation or an infographic? Gamma, Whimsical, Piktochart and Canva compared with Napkin AI.",
+    "avisTitleFr": "Avis Napkin AI : utile pour expliquer une idée ?",
+    "avisTitleEn": "Napkin AI review: useful to explain an idea?",
+    "avisMetaDescriptionFr": "Avis Napkin AI, noté {rating} : simple pour illustrer un texte, mais PowerPoint et SVG demandent une offre payante.",
+    "avisMetaDescriptionEn": "Napkin AI review, rated {rating}: simple for illustrating a text, but PowerPoint and SVG require a paid plan."
+  },
+  "lifecycle": {
+    "status": "active",
+    "note": null,
+    "checkedOn": "2026-12-26"
+  },
+  "research": {
+    "researchedOn": "2026-12-26",
+    "sources": 4
+  }
+}

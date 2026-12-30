@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — communication
 # Generated from src/data/tools_index.json
-# Family: communication (60 of 1265 canonical tools)
+# Family: communication (63 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -15,23 +15,23 @@
     "website": "https://aircall.io",
     "category": "communication",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 22,50 $/mois, plan Essentials."
+      "free": "Essai proposé ; pas de forfait gratuit permanent annoncé.",
+      "paid": "France : Essentials 30 €/licence/mois et Professional 50 €, en facturation annuelle. Minimum 3 licences : 90 € ou 150 €/mois équivalents, hors options. Enterprise sur devis."
     },
-    "description_fr": "Téléphonie cloud avec routage d'appels, SVI et intégrations CRM pour les équipes vente et support, vendue par poste avec un minimum de 3 postes.",
-    "description_en": "Cloud business phone system with call routing, IVR and CRM integrations for sales and support teams, sold per seat with a 3-seat minimum.",
-    "price_verified_on": "2026-09-25",
+    "description_fr": "Téléphonie cloud avec routage d'appels, SVI et intégrations CRM pour les équipes vente et support, Essentials et Professional à partir de 3 postes.",
+    "description_en": "Cloud business phone system with call routing, IVR and CRM integrations for sales and support teams, Essentials and Professional start at 3 seats.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
       "keep_if": "Tu mets en place une ligne téléphonique partagée pour au moins 3 personnes en vente ou support avec des intégrations CRM",
-      "avoid_if": "Tu es seul ou en équipe de 1 à 2 personnes, car aucune offre Aircall ne peut s'acheter en dessous de 3 postes",
+      "avoid_if": "Tu es seul ou à deux et cherches uniquement une ligne simple : Essentials et Professional imposent 3 licences ; vérifie séparément Starter AI ou une alternative",
       "strengths": [
         "Intégrations CRM et support poussées disponibles dès l'offre d'entrée Essentials",
         "Enterprise inclut les appels internationaux illimités au lieu de facturer les minutes internationales à part"
       ],
       "weaknesses": [
-        "Aucune offre ne peut s'acheter pour un seul utilisateur ; chaque offre impose un minimum de postes",
+        "Essentials et Professional exigent 3 licences ; un indépendant doit vérifier la disponibilité et le tarif du forfait Starter AI (1 utilisateur), plutôt que supposer un accès à Essentials pour un poste",
         "L'analyse de conversation et l'accès API complet exigent l'offre Professional, pas Essentials"
       ]
     },
@@ -39,13 +39,13 @@
       "score": "3.4/5",
       "label": "Good",
       "keep_if": "You are setting up a shared phone line for at least 3 people in sales or support with CRM integrations",
-      "avoid_if": "You are a solo user or a 1-2 person team, since no Aircall plan can be bought below 3 seats",
+      "avoid_if": "You are a solo user or a two-person team seeking a simple line: Essentials and Professional require 3 licenses; check Starter AI separately or consider an alternative",
       "strengths": [
         "Deep CRM and helpdesk integrations available from the entry Essentials tier",
         "Enterprise includes unlimited global calls instead of billing international minutes separately"
       ],
       "weaknesses": [
-        "No plan can be bought for a single user; every tier has a seat minimum",
+        "Essentials and Professional require 3 licenses; solo operators must check availability and pricing of the one-user Starter AI plan rather than assume Essentials can be bought for one seat",
         "Conversation intelligence and full API access require the Professional tier, not Essentials"
       ]
     }
@@ -59,7 +59,7 @@
     "category": "communication",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 30 $/mois, plan iPro + AI."
+      "paid": "Dès 30 $/mois en paiement annuel, plan iPro + AI."
     },
     "description_fr": "Aloware est un centre d'appels cloud avec analyse d'appels par IA et intégrations CRM, facturé par siège avec un minimum de 5 à 10 utilisateurs.",
     "description_en": "Aloware is a cloud call center with AI call analytics and CRM integrations, priced per seat with a minimum of 5 to 10 users.",
@@ -102,7 +102,7 @@
     "category": "communication",
     "pricing": {
       "free": "Plan gratuit : Free plan for 1 user with access to the 240M contact / 30M company database; email sending limited to Gmail only; capped credits.",
-      "paid": "Dès 49 $/mois, plan Basic."
+      "paid": "Dès 49 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Apollo.io associe une base de 240 millions de contacts B2B à des séquences d'e-mails, un enregistrement d'appels et un pipeline commercial pour l'outbound.",
     "description_en": "Apollo.io combines a 240-million-contact B2B database with email sequencing, call recording and a sales pipeline for prospecting and outbound sales.",
@@ -153,8 +153,8 @@
     "description_en": "Corporate event planning and networking service.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous organisez des événements complexes fréquemment",
-      "avoid_if": "Vous organisez des événements très simples ponctuels",
+      "keep_if": "Tu organises des événements complexes fréquemment",
+      "avoid_if": "Tu organises des événements très simples ponctuels",
       "strengths": [
         "Automatisation complète de la logistique d'événement",
         "IA pour messagerie et coordination en temps réel",
@@ -190,7 +190,7 @@
     "category": "communication",
     "pricing": {
       "free": "Plan gratuit : 1 utilisateur, types d'événements et calendriers illimités, plus de 100 intégrations, gratuit à vie.",
-      "paid": "Dès 12 $/mois, plan Teams."
+      "paid": "Dès 12 $/mois en paiement annuel, plan Teams."
     },
     "description_fr": "Cal.com est un outil de planification open source : un plan gratuit pour les individus, des plans payants ajoutant routage d'équipe et conformité.",
     "description_en": "Cal.com is an open-source scheduling tool: a free plan for individuals, paid plans adding team routing and compliance.",
@@ -245,8 +245,8 @@
     ],
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous utilisez régulièrement le workflow central de Calendly",
-      "avoid_if": "Votre besoin est ponctuel et un outil gratuit plus simple suffit",
+      "keep_if": "Tu utilises régulièrement le workflow central de Calendly",
+      "avoid_if": "Ton besoin est ponctuel et un outil gratuit plus simple suffit",
       "strengths": [
         "Workflow produit bien défini",
         "Documentation officielle et développement actif",
@@ -285,8 +285,8 @@
     "description_en": "Cloud telephony with international numbers in over 50 countries.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous gérez des appels clients en volume",
-      "avoid_if": "Vous avez un budget très restreint",
+      "keep_if": "Tu gères des appels clients en volume",
+      "avoid_if": "Tu as un budget très restreint",
       "strengths": [
         "Agents vocaux IA multilingues performants",
         "Boîte de réception omnicanal vraiment unifiée",
@@ -322,7 +322,7 @@
     "category": "communication",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 65 $/mois, plan Marketing Lite."
+      "paid": "Dès 65 $/mois en paiement annuel, plan Marketing Lite."
     },
     "description_fr": "CTM suit les appels, SMS, formulaires et chats sur les canaux marketing, et attribue chaque lead à sa campagne source pour les équipes ventes.",
     "description_en": "CTM tracks calls, SMS, forms and chat across marketing channels and attributes each lead to its source campaign for sales and marketing teams.",
@@ -371,8 +371,8 @@
     "description_en": "Build an AI chatbot trained on your data — website, docs, PDF — in minutes.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous recherchez une solution de support client entièrement automatisée",
-      "avoid_if": "Votre support client demande une expertise humaine très élevée",
+      "keep_if": "Tu recherches une solution de support client entièrement automatisée",
+      "avoid_if": "Ton support client demande une expertise humaine très élevée",
       "strengths": [
         "Agents IA avancés avec modèles GPT dernière génération",
         "Plan gratuit à titre permanent",
@@ -407,15 +407,15 @@
     "website": "https://cision.com",
     "category": "communication",
     "pricing": {
-      "free": "Aucun plan gratuit",
-      "paid": "Sur devis annuel, à partir d'environ 525.6€/mois"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis."
     },
     "description_fr": "Base de données journalistes et veille média entreprise, prix sur devis annuel uniquement.",
     "description_en": "Enterprise journalist database and media monitoring, annual custom-quote pricing only.",
-    "price_verified_on": "2026-06-25",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
-      "keep_if": "Vous gérez les relations médias à l'échelle pour une entreprise ou agence",
-      "avoid_if": "Vous êtes une PME ou startup avec budget communication limité",
+      "keep_if": "Tu gères les relations médias à l'échelle pour une entreprise ou agence",
+      "avoid_if": "Tu es une PME ou startup avec budget communication limité",
       "strengths": [
         "Base de données de journalistes la plus complète de l'industrie",
         "Monitoring de couverture intégré et précis",
@@ -457,8 +457,8 @@
     "description_en": "B2B marketplace for freelance RevOps talent.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de prospecteurs ou d'agences de vente supplémentaires rapidement",
-      "avoid_if": "Vous demandez une solution interne et autonome pour la prospection",
+      "keep_if": "Tu as besoin de prospecteurs ou d'agences de vente supplémentaires rapidement",
+      "avoid_if": "Tu demandes une solution interne et autonome pour la prospection",
       "strengths": [
         "Pas de frais de courtage ou d'abonnement sur de nombreux engagements",
         "Transparence complète dans l'attribution de la rémunération",
@@ -497,8 +497,8 @@
     "description_en": "B2B database with verified mobile numbers, GDPR-compliance-oriented for Europe.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous ciblez principalement les entreprises européennes",
-      "avoid_if": "Vous cherchez une plateforme mondial couvrant aussi l'Asie et l'Amérique",
+      "keep_if": "Tu cibles principalement les entreprises européennes",
+      "avoid_if": "Tu cherches une plateforme mondial couvrant aussi l'Asie et l'Amérique",
       "strengths": [
         "Données européennes hautement vérifiées et complètes",
         "Numéros mobiles vérifiés améliorant les taux de connection",
@@ -544,8 +544,8 @@
     ],
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous cherchez un support client open source à intégrer dans votre React app",
-      "avoid_if": "Vous préférez une solution entièrement hébergée et SaaS prête à l'emploi",
+      "keep_if": "Tu cherches un support client open source à intégrer dans ton React app",
+      "avoid_if": "Tu préfères une solution entièrement hébergée et SaaS prête à l'emploi",
       "strengths": [
         "Open source : contrôle total du code et des données",
         "Plan gratuit permanent avec fonctionnalités réelles",
@@ -586,8 +586,8 @@
     "description_fr": "Chat client avec tarification au workspace (pas par siège) : gratuit puis dès 45€/mois.",
     "description_en": "Customer chat priced per workspace (not per seat): free, then from €45/month.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'un live chat + email + CRM unifié",
-      "avoid_if": "Vous avez des besoins très complexes (ticketing, SLA stricts pour grandes équipes)",
+      "keep_if": "Tu as besoin d'un live chat + email + CRM unifié",
+      "avoid_if": "Tu as des besoins très complexes (ticketing, SLA stricts pour grandes équipes)",
       "strengths": [
         "Plan gratuit permanent et très utilisable",
         "Tarification forfaitaire prévisible (pas de surprise avec le volume)",
@@ -754,7 +754,7 @@
     "category": "communication",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 15 €/mois, plan Starter."
+      "paid": "Dès 15 €/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Plateforme de gestion de service et d'actifs IT avec une grille de prix par agent, du ticketing basique à l'ITSM d'entreprise.",
     "description_en": "IT service and asset management platform with a per-agent pricing ladder from basic ticketing to enterprise ITSM.",
@@ -848,8 +848,8 @@
     "description_en": "Google's video conferencing, integrated with Calendar and Gmail.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous voulez des visioconférences intégrées à Agenda et Gmail",
-      "avoid_if": "Vous avez besoin de webinaires avancés et de nombreuses intégrations",
+      "keep_if": "Tu veux des visioconférences intégrées à Agenda et Gmail",
+      "avoid_if": "Tu as besoin de webinaires avancés et de nombreuses intégrations",
       "strengths": [
         "Lancement d'une réunion en un clic depuis Agenda ou Gmail",
         "Aucune installation requise côté navigateur",
@@ -933,8 +933,8 @@
     "description_fr": "Réseau social visuel gratuit ; les coûts réels viennent de la pub et des outils tiers, pas de la plateforme.",
     "description_en": "Free visual social network; the real costs come from ads and third-party tools, not the platform itself.",
     "verdict_fr": {
-      "keep_if": "Vous êtes un créateur cherchant une plateforme pour générer des revenus via monétisation",
-      "avoid_if": "Vous cherchez une plateforme de business-to-business B2B",
+      "keep_if": "Tu es un créateur cherchant une plateforme pour générer des revenus via monétisation",
+      "avoid_if": "Tu cherches une plateforme de business-to-business B2B",
       "strengths": [
         "Plateforme gratuite avec une audience massive (2 milliards d'utilisateurs)",
         "Options de monétisation natives (abonnements, Reels Bonus) sans appel tiers",
@@ -1022,8 +1022,8 @@
     "description_en": "IP telephony solution for business communications.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'une solution de téléphonie cloud avec appels illimités",
-      "avoid_if": "Votre budget est très limité",
+      "keep_if": "Tu as besoin d'une solution de téléphonie cloud avec appels illimités",
+      "avoid_if": "Ton budget est très limité",
       "strengths": [
         "Appels illimités sans engagement sur les principaux pays",
         "Facturation au prorata (payer seulement ce qu'on utilise)",
@@ -1065,8 +1065,8 @@
     "description_en": "Sales engagement platform with integrated calling and SMS.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous avez une équipe de prospection téléphonique importante",
-      "avoid_if": "Votre budget est limité (Kixie est premium)",
+      "keep_if": "Tu as une équipe de prospection téléphonique importante",
+      "avoid_if": "Ton budget est limité (Kixie est premium)",
       "strengths": [
         "Power dialer automation pour prospection en masse",
         "Local Presence Dialing avec 50 000+ numéros",
@@ -1110,8 +1110,8 @@
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Vous partagez des numéros et devez retrouver les conversations clients en équipe",
-      "avoid_if": "Vous attendez des appels illimités partout au seul prix de l’abonnement",
+      "keep_if": "Tu partages des numéros et dois retrouver les conversations clients en équipe",
+      "avoid_if": "Tu attends des appels illimités partout au seul prix de l’abonnement",
       "strengths": [
         "Appels, SMS, messages vocaux et notes dans une boîte partagée",
         "Routage IVR et intégrations CRM disponibles",
@@ -1155,8 +1155,8 @@
     "description_en": "Sales execution and marketing automation platform.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous gérez une équipe commerciale avec besoins multi-canal (appels, SMS, WhatsApp)",
-      "avoid_if": "Vous cherchez un CRM très simple pour PME léger",
+      "keep_if": "Tu gères une équipe commerciale avec besoins multi-canal (appels, SMS, WhatsApp)",
+      "avoid_if": "Tu cherches un CRM très simple pour PME léger",
       "strengths": [
         "Communication multi-canal nativement intégrée (Email, Chat, WhatsApp, SMS, Phone)",
         "Mobile CRM optimisé pour équipes terrain",
@@ -1201,8 +1201,8 @@
     ],
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous êtes créateur et avez une présence multiplateforme (Instagram, TikTok, etc.)",
-      "avoid_if": "Vous ne crées pas de contenu ou n'avez qu'une plateforme unique",
+      "keep_if": "Tu es créateur et as une présence multiplateforme (Instagram, TikTok, etc.)",
+      "avoid_if": "Tu ne crées pas de contenu ou n'as qu'une plateforme unique",
       "strengths": [
         "Plan gratuit complet et très utilisable",
         "Tarification très accessible",
@@ -1244,8 +1244,8 @@
     "description_en": "Free professional network; Premium Business at $60/month, Sales Navigator from $120/month.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous cherchez à développer un réseau professionnel B2B",
-      "avoid_if": "Vous ne travaillez qu'en B2C ou marketing consumer",
+      "keep_if": "Tu cherches à développer un réseau professionnel B2B",
+      "avoid_if": "Tu ne travailles qu'en B2C ou marketing consumer",
       "strengths": [
         "Plateforme gratuite avec beaucoup de valeur",
         "Réseau professionnel le plus grand et pertinent au monde",
@@ -1281,7 +1281,7 @@
     "category": "communication",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 50 membres d'espace de travail, 25 vidéos par personne, enregistrements d'écran limités à 5 minutes.",
-      "paid": "Dès 15 $/mois, plan Business."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Business."
     },
     "description_fr": "Loom enregistre l'écran, la caméra et la voix, puis partage un lien vidéo immédiatement lisible avec transcription et commentaires.",
     "description_en": "Loom records screen, camera and voice, then shares an instantly playable video link with transcription and comments.",
@@ -1323,15 +1323,15 @@
     "website": "https://meltwater.com",
     "category": "communication",
     "pricing": {
-      "free": "Aucun plan gratuit",
-      "paid": "Sur devis, à partir d'environ 438€/mois (Starter) jusqu'à 10950€+/mois (Enterprise)"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis."
     },
     "description_fr": "Veille média et social listening à l'échelle entreprise, prix entièrement sur devis.",
     "description_en": "Enterprise-scale media monitoring and social listening, fully custom-quoted pricing.",
-    "price_verified_on": "2026-06-25",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
-      "keep_if": "Vous gère la communication/RP pour une marque ou agence",
-      "avoid_if": "Vous cherchez une solution gratuite ou très bon marché",
+      "keep_if": "Tu gères la communication/RP pour une marque ou agence",
+      "avoid_if": "Tu cherches une solution gratuite ou très bon marché",
       "strengths": [
         "Couverture mondiale : 150M+ sources médias et réseaux",
         "Analyse sentiment précise et détection de crises",
@@ -1367,7 +1367,7 @@
     "category": "communication",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 15 $/mois, plan Starter."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Numéros de téléphone professionnels facturés par utilisateur, avec appels, SMS et IA pour petites équipes ; sans plan gratuit, essai de 7 jours seulement.",
     "description_en": "Per-seat business phone numbers with calling, texting and AI call features for small teams, with no free plan and only a 7-day trial.",
@@ -1412,21 +1412,21 @@
       "free": "Pas d'offre gratuite permanente.",
       "paid": "Plan Cloud à 25 € par utilisateur et par mois (2 To de stockage)."
     },
-    "description_fr": "Plateforme de gestion de pipeline de ventes et d’automatisation marketing.",
-    "description_en": "Sales pipeline management and marketing automation platform.",
+    "description_fr": "Suivi de production pour studios d'animation et de VFX : plans, tâches, retours et livraisons.",
+    "description_en": "Production tracking for animation and VFX studios: shots, tasks, reviews and deliveries.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous dirigez un studio d'animation ou VFX avec équipe distribuée",
-      "avoid_if": "Vous êtes freelancer solo",
+      "keep_if": "Tu diriges un studio d'animation ou VFX avec équipe distribuée",
+      "avoid_if": "Tu es freelancer solo",
       "strengths": [
         "Automatisation native des workflows de production créatif",
         "Intégrations API complètes pour une extensibilité maximale",
         "Gestion centralisée des actifs et des versions"
       ],
       "weaknesses": [
-        "Tarification opaque (sur demande)",
-        "Complexité initiale pour la mise en place",
-        "Nécessite une équipe pour maximiser le ROI"
+        "Trop lourd pour un projet mené seul",
+        "La démo gratuite ne sert pas en production",
+        "Demande de mettre en place une méthode commune"
       ]
     },
     "verdict_en": {
@@ -1438,9 +1438,9 @@
         "Centralized asset and version management"
       ],
       "weaknesses": [
-        "Opaque pricing (quote-based)",
-        "Initial setup complexity",
-        "Requires a team to maximize ROI"
+        "Too heavy for a solo project",
+        "The free demo is not for real production",
+        "Needs the team to agree on a shared method"
       ]
     }
   },
@@ -1502,8 +1502,8 @@
     "description_en": "PR software (press releases, journalist database, monitoring) — being absorbed into Semrush.",
     "price_verified_on": "2026-06-25",
     "verdict_fr": {
-      "keep_if": "Vous gérez RP/communications pour PME ou agence",
-      "avoid_if": "Vous publiez très rarement des communiqués de presse",
+      "keep_if": "Tu gères RP/communications pour PME ou agence",
+      "avoid_if": "Tu publies très rarement des communiqués de presse",
       "strengths": [
         "Distribution et tracking press releases en une plateforme",
         "IA pour optimiser et rédiger communiqués automatiquement",
@@ -1545,8 +1545,8 @@
     "description_en": "Call tracking software for marketers.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous avez des campagnes marketing numériques générant des appels entrants",
-      "avoid_if": "Vous avez peu d'appels entrants",
+      "keep_if": "Tu as des campagnes marketing numériques générant des appels entrants",
+      "avoid_if": "Tu as peu d'appels entrants",
       "strengths": [
         "Traçabilité précise des appels vers les sources marketing",
         "Smart Match pour faciliter l'upload des données de vente",
@@ -1582,7 +1582,7 @@
     "category": "communication",
     "pricing": {
       "free": "Plan gratuit : 2 heures d'enregistrement multipiste au total, export vidéo jusqu'à 720p avec filigrane, enregistrement/montage monopiste illimité.",
-      "paid": "Dès 24 $/mois, plan Pro."
+      "paid": "Dès 24 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Riverside enregistre des pistes audio/vidéo locales séparées par participant à distance jusqu'en 4K, avec 2h gratuites puis dès 29 $ par mois.",
     "description_en": "Riverside records separate local audio/video tracks per remote participant in up to 4K, with a free 2-hour plan and paid tiers from $29 per month.",
@@ -1631,8 +1631,8 @@
     "description_en": "Virtual phone system and live chat for businesses.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous recevez beaucoup d'appels entrants que vous ne pouvez pas tous répondre",
-      "avoid_if": "Vous avez très peu d'appels entrants",
+      "keep_if": "Tu reçois beaucoup d'appels entrants que tu ne peux pas tous répondre",
+      "avoid_if": "Tu as très peu d'appels entrants",
       "strengths": [
         "Réceptionnistes réels (humains), pas juste bots",
         "Prise de rendez-vous intégrée et professionnelle",
@@ -1673,8 +1673,8 @@
     "description_fr": "Sondages et Q&A en direct pour réunions et événements, gratuit jusqu'à 100 participants.",
     "description_en": "Live polls and Q&A for meetings and events, free up to 100 participants.",
     "verdict_fr": {
-      "keep_if": "Vous animez des événements, conférences ou formations régulièrement",
-      "avoid_if": "Vous n'animez que des événements ponctuels ou fermés",
+      "keep_if": "Tu animes des événements, conférences ou formations régulièrement",
+      "avoid_if": "Tu n'animes que des événements ponctuels ou fermés",
       "strengths": [
         "Plan gratuit très généreux (100 participants, core features)",
         "Intégration directe PowerPoint et Google Slides",
@@ -1716,8 +1716,8 @@
     "description_en": "Sales automation platform (email search)",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous prospectez par email et avez besoin de trouver des adresses ciblées",
-      "avoid_if": "Vous n'avez que des listes complètes et vous n'avez pas besoin de chercher des emails",
+      "keep_if": "Tu prospectes par email et as besoin de trouver des adresses ciblées",
+      "avoid_if": "Tu n'as que des listes complètes et tu n'as pas besoin de chercher des emails",
       "strengths": [
         "Plan gratuit suffisant pour débuter sans risque",
         "Système de crédits flexible et transparent (réduction progressif par crédit)",
@@ -1759,8 +1759,8 @@
     "description_en": "Overlays, alerts and a merch store for streamers, no subscription required.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous streamez sur Twitch, YouTube ou Facebook et vous voulez des overlays professionnels",
-      "avoid_if": "Vous avez besoin d'une suite plus large (enregistrement, édition, multistream)",
+      "keep_if": "Tu streames sur Twitch, YouTube ou Facebook et tu veux des overlays professionnels",
+      "avoid_if": "Tu as besoin d'une suite plus large (enregistrement, édition, multistream)",
       "strengths": [
         "Complètement gratuit, aucune limitation ni abonnement",
         "Large gamme de thèmes prédéfinis (Super Themes)",
@@ -1802,8 +1802,8 @@
     "description_en": "Free streaming software with alerts and overlays; Prime at $19/month removes branding.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous streamez sur une seule plateforme et vous voulez une solution gratuite et simple",
-      "avoid_if": "Vous avez déjà un workflow complexe et vous n'avez pas envie de migrer",
+      "keep_if": "Tu streames sur une seule plateforme et tu veux une solution gratuite et simple",
+      "avoid_if": "Tu as déjà un workflow complexe et tu n'as pas envie de migrer",
       "strengths": [
         "Desktop software gratuit et complet",
         "Ultra offre multistreaming cloud (avantage décisif sur concurrent)",
@@ -1811,7 +1811,7 @@
       ],
       "weaknesses": [
         "Desktop gratuit limité dans les thèmes et fonctionnalités",
-        "Ultra n'est pas indispensable si vous streamez sur une plateforme unique",
+        "Ultra n'est pas indispensable si tu streames sur une plateforme unique",
         "Concurrence avec OBS (gratuit et entièrement open source)"
       ]
     },
@@ -1839,7 +1839,7 @@
     "category": "communication",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 25 $/mois, plan Starter."
+      "paid": "Dès 25 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Superhuman est un client e-mail assisté par IA qui ajoute brouillons automatiques, tri et intégrations CRM par-dessus une boîte mail connectée.",
     "description_en": "Superhuman is an AI-assisted email client that adds auto drafts, triage and CRM integrations on top of a connected inbox.",
@@ -1893,8 +1893,8 @@
     "verdict_fr": {
       "score": "3.8/5",
       "label": "Très bon",
-      "keep_if": "Vous avez besoin de logique et d’analyses de questionnaires",
-      "avoid_if": "Un formulaire simple couvre votre collecte ponctuelle",
+      "keep_if": "Tu as besoin de logique et d’analyses de questionnaires",
+      "avoid_if": "Un formulaire simple couvre ta collecte ponctuelle",
       "strengths": [
         "Logique et analyse des questionnaires",
         "Rôles et ressources partagés en équipe"
@@ -1982,8 +1982,8 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Vous traitez régulièrement des demandes client répétitives",
-      "avoid_if": "Vous n’avez pas de contenu fiable pour encadrer les réponses IA",
+      "keep_if": "Tu traites régulièrement des demandes client répétitives",
+      "avoid_if": "Tu n’as pas de contenu fiable pour encadrer les réponses IA",
       "strengths": [
         "Chat et tickets réunis",
         "Automatisations et transfert humain"
@@ -2023,8 +2023,8 @@
     "description_en": "Short-form video platform driven by a discovery algorithm: create, edit in-app (sounds, effects, captions) and publish, with strong organic-reach potential. Business side via TikTok for Business / TikTok Ads.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous visez de la portée organique sur de la vidéo courte",
-      "avoid_if": "Votre cible n'est pas présente sur la plateforme",
+      "keep_if": "Tu vises de la portée organique sur de la vidéo courte",
+      "avoid_if": "Ta cible n'est pas présente sur la plateforme",
       "strengths": [
         "Portée organique potentielle très élevée",
         "Outils de création et de montage intégrés",
@@ -2109,8 +2109,8 @@
     "description_en": "Free live streaming; Affiliate from 25 followers, Partner by manual review.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous jouez en live ou vous faites de l'IRL et vous voulez une audience large",
-      "avoid_if": "Vous ne faites que de la production vidéo pré-enregistrée (YouTube plutôt)",
+      "keep_if": "Tu joues en live ou tu fais de l'IRL et tu veux une audience large",
+      "avoid_if": "Tu ne fais que de la production vidéo pré-enregistrée (YouTube plutôt)",
       "strengths": [
         "Plateforme numéro 1 pour le gaming et le streaming live",
         "Communauté massive et culture de streameurs établie",
@@ -2147,8 +2147,8 @@
     "description_fr": "Service de sources originales pour les médias et les journalistes fournissant un accès en continu aux actualités en temps réel, des analyses et des outils de salles de presse. Couvre l'Autriche, l'Allemagne et les domaines internationaux.",
     "description_en": "Original source service for media and journalists providing real-time news stream access, analytics, and newsroom tools. Covers Austria, Germany, international domains.",
     "verdict_fr": {
-      "keep_if": "Vous êtes journaliste ou média couvrant l'Autriche, l'Allemagne ou les domaines internationaux",
-      "avoid_if": "Vous cherchez un outil gratuit ou une version d'essai publique ; uncovr est réservé aux membres",
+      "keep_if": "Tu es journaliste ou média couvrant l'Autriche, l'Allemagne ou les domaines internationaux",
+      "avoid_if": "Tu cherches un outil gratuit ou une version d'essai publique ; uncovr est réservé aux membres",
       "strengths": [
         "L'accès en continu aux textes originaux en temps réel limite la rediffusion secondaire",
         "Les outils de salle de presse (PResstige) centralisent la gestion du contenu éditorial",
@@ -2187,8 +2187,8 @@
     "description_en": "The world's largest freelance marketplace, to find projects or service providers.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous cherchez des freelancers ponctuels pour des projets courts",
-      "avoid_if": "Vous cherchez une collaboration long terme ou une embauche CDI",
+      "keep_if": "Tu cherches des freelancers ponctuels pour des projets courts",
+      "avoid_if": "Tu cherches une collaboration long terme ou une embauche CDI",
       "strengths": [
         "Énorme bassein de freelancers qualifiés de toutes disciplines",
         "Processus rapide et sécurisé (escrow, reviews)",
@@ -2230,8 +2230,8 @@
     "description_en": "Client management platform for SMEs (appointments, CRM, billing).",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous offrez des services (coaching, consulting, legal, etc.) et vous facturez par consultation",
-      "avoid_if": "Vous vendez des produits ou du SaaS (pas un service de consultation)",
+      "keep_if": "Tu offres des services (coaching, consulting, legal, etc.) et tu factures par consultation",
+      "avoid_if": "Tu vends des produits ou du SaaS (pas un service de consultation)",
       "strengths": [
         "Solution complète : calendrier + paiement + CRM + SMS",
         "Intégrations paiements directes (Stripe, etc.)",
@@ -2319,8 +2319,8 @@
     ],
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous cherchez un outil simple et gratuit pour coordonner des réunions",
-      "avoid_if": "Vous avez besoin de gestion complexe de calendrier ou de ressources partagées",
+      "keep_if": "Tu cherches un outil simple et gratuit pour coordonner des réunions",
+      "avoid_if": "Tu as besoin de gestion complexe de calendrier ou de ressources partagées",
       "strengths": [
         "Plan gratuit vraiment complet et illimité",
         "Sondages de dates ultra simples",
@@ -2356,7 +2356,7 @@
     "category": "communication",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 19 $/mois, plan Support Team."
+      "paid": "Dès 19 $/mois en paiement annuel, plan Support Team."
     },
     "description_fr": "Plateforme de support client omnicanal (e-mail, chat, réseaux sociaux, téléphone) avec triage assisté par IA, à partir du ticketing e-mail seul.",
     "description_en": "Omnichannel customer support platform (email, chat, social, phone) with AI-assisted triage, starting from email-only ticketing.",
@@ -2399,7 +2399,7 @@
     "category": "communication",
     "pricing": {
       "free": "Plan gratuit : Limite de 40 minutes par réunion, jusqu'à 100 participants, pas de stockage cloud, fonctions IA limitées (3 résumés/mois, 20 requêtes IA/mois)",
-      "paid": "Dès 14,16 $/mois, plan Pro."
+      "paid": "Dès 14,16 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Plateforme de visioconférence avec enregistrement cloud, tableaux blancs et résumés de réunion par IA, gratuite jusqu'à 40 minutes par réunion de groupe.",
     "description_en": "Video conferencing platform with cloud recording, whiteboards, and AI meeting summaries, free up to 40 minutes per group meeting.",
@@ -2442,7 +2442,7 @@
     "category": "communication",
     "pricing": {
       "free": "Plan gratuit : Réunions limitées à 40 minutes, 100 participants, 3 résumés de réunion IA par mois, 20 requêtes IA par mois, 3 tableaux blancs",
-      "paid": "Dès 14,16 $/mois, plan Pro."
+      "paid": "Dès 14,16 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Plan payant de Zoom qui supprime la limite de 40 minutes, avec enregistrement cloud, résumés IA et clips illimités.",
     "description_en": "Paid Zoom plan removing the 40-minute meeting cap, with cloud recording, AI summaries and unlimited clips.",
@@ -2494,8 +2494,8 @@
     "description_en": "Flat-price email hosting for custom domains with no per-mailbox fee.",
     "price_verified_on": "2026-09-02",
     "verdict_fr": {
-      "keep_if": "Vous possédez votre domaine et cherchez uniquement un hébergement e-mail",
-      "avoid_if": "Vous avez besoin d'un calendrier, d'un drive ou d'une suite collaborative",
+      "keep_if": "Tu possèdes ton domaine et cherches uniquement un hébergement e-mail",
+      "avoid_if": "Tu as besoin d'un calendrier, d'un drive ou d'une suite collaborative",
       "strengths": [
         "Prix fixe de 9 $ par an",
         "Boîtes, domaines et alias illimités",
@@ -2539,8 +2539,8 @@
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Vous voulez conserver les mêmes retouches d’un outil de visioconférence à l’autre",
-      "avoid_if": "Les réglages intégrés de votre application de réunion vous suffisent",
+      "keep_if": "Tu veux conserver les mêmes retouches d’un outil de visioconférence à l’autre",
+      "avoid_if": "Les réglages intégrés de ton application de réunion te suffisent",
       "strengths": [
         "Mêmes réglages via une caméra virtuelle dans plusieurs applications",
         "Traitement vidéo local annoncé par l’éditeur",
@@ -2613,6 +2613,147 @@
         "A badge is part of the free listing flow",
         "Visibility depends on launch activity and does not guarantee traffic",
         "No public data measures the conversions generated"
+      ]
+    }
+  },
+  {
+    "name": "Sendable",
+    "slug": "sendable",
+    "url_fr": "https://tooltrim.com/fr/tool/sendable",
+    "url_en": "https://tooltrim.com/en/tool/sendable",
+    "website": "https://getsendable.io/",
+    "category": "communication",
+    "pricing": {
+      "free": "Essai de sept jours avec carte : vingt prospects qualifiés et trois signaux. Aucun plan gratuit permanent.",
+      "paid": "Pro : 69 $US HT/mois au tarif affiché ou 690 $US HT/an. Offre gérée dès 1 500 $US/mois."
+    },
+    "description_fr": "Repérer des signaux de prospection et suivre les réponses LinkedIn au même endroit.",
+    "description_en": "Find prospecting signals and follow LinkedIn replies in one place.",
+    "price_verified_on": "2026-12-10",
+    "verdict_fr": {
+      "score": "3.6/5",
+      "label": "Très bon",
+      "keep_if": "Ton besoin porte d’abord sur la pertinence du moment de contact",
+      "avoid_if": "Tu ne peux pas risquer de perdre l’accès à ton compte LinkedIn",
+      "strengths": [
+        "Priorisation par signaux d’activité professionnelle",
+        "Boîte de réception partagée",
+        "Intégrations HubSpot et Attio annoncées"
+      ],
+      "weaknesses": [
+        "Risque de restriction du compte LinkedIn",
+        "Limites par compte connecté",
+        "Aucun résultat commercial vérifié indépendamment"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.6/5",
+      "label": "Very good",
+      "keep_if": "Your first bottleneck is timing outreach",
+      "avoid_if": "You cannot risk losing access to your LinkedIn account",
+      "strengths": [
+        "Prioritization by professional activity signals",
+        "Shared inbox",
+        "Documented HubSpot and Attio integrations"
+      ],
+      "weaknesses": [
+        "Risk of a LinkedIn account restriction",
+        "Limits apply per connected account",
+        "No independently verified sales outcomes"
+      ]
+    }
+  },
+  {
+    "name": "Chatyx",
+    "slug": "chatyx",
+    "url_fr": "https://tooltrim.com/fr/tool/chatyx",
+    "url_en": "https://tooltrim.com/en/tool/chatyx",
+    "website": "https://chatyx.fr/",
+    "category": "communication",
+    "pricing": {
+      "free": "Allocation de test : 1 bot, 1 source, 250 000 tokens messages, 10 000 stockage, 100 Mo. Pas un quota mensuel permanent.",
+      "paid": "Démarrage 19 €/mois (3 M tokens), Croissance 39 € (9 M), Scale-Up 79 € (30 M), Entreprise 149 € (80 M)."
+    },
+    "description_fr": "Créer un chatbot de support à partir de tes propres contenus.",
+    "description_en": "Build a support chatbot from your own material.",
+    "price_verified_on": "2026-12-25",
+    "verdict_fr": {
+      "score": "3.4/5",
+      "label": "Bon",
+      "keep_if": "Tu répètes les mêmes réponses et peux fournir des sources fiables",
+      "avoid_if": "Tu veux surtout une boîte de support partagée avec plusieurs agents humains",
+      "strengths": [
+        "Import de documents et de pages web",
+        "Personnalisation du widget et des consignes",
+        "Suivi des conversations et de la consommation"
+      ],
+      "weaknesses": [
+        "Consommation variable selon le contexte",
+        "Des frais WhatsApp peuvent s’ajouter",
+        "L’export de compte est partiel"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.4/5",
+      "label": "Good",
+      "keep_if": "You repeatedly answer questions covered by reliable sources",
+      "avoid_if": "Your main need is a shared human support inbox",
+      "strengths": [
+        "Import website pages and documents",
+        "Control widget appearance and response instructions",
+        "View conversations and token usage"
+      ],
+      "weaknesses": [
+        "Costs vary with context size",
+        "WhatsApp may bring separate platform charges",
+        "Account exports are incomplete"
+      ]
+    }
+  },
+  {
+    "name": "Startup OG",
+    "slug": "startup-og",
+    "url_fr": "https://tooltrim.com/fr/tool/startup-og",
+    "url_en": "https://tooltrim.com/en/tool/startup-og",
+    "website": "https://startupog.com/",
+    "category": "communication",
+    "pricing": {
+      "free": "Consultation gratuite ; fiche vérifiée gratuite avec badge.",
+      "paid": "Fiche vérifiée sans badge : 19 $ une fois. Publicités à la semaine ou au mois, selon emplacement."
+    },
+    "description_fr": "Découvrir des logiciels et référencer ton produit dans un annuaire de startups.",
+    "description_en": "Discover software and list your product in a startup directory.",
+    "price_verified_on": "2026-12-25",
+    "verdict_fr": {
+      "score": "3.4/5",
+      "label": "Bon",
+      "keep_if": "Tu veux une présence durable dans un annuaire pertinent",
+      "avoid_if": "Tu attends une campagne de lancement ou des clients garantis",
+      "strengths": [
+        "Consultation d’annuaire et comparatifs",
+        "Fiche produit revendicable",
+        "Mises à jour de la fiche en libre-service après vérification"
+      ],
+      "weaknesses": [
+        "Le référencement dépend du site tiers",
+        "Trafic et conversions non garantis",
+        "Les publicités ont un coût distinct"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.4/5",
+      "label": "Good",
+      "keep_if": "You need an ongoing directory presence for your product",
+      "avoid_if": "You need a community launch campaign or guaranteed customers",
+      "strengths": [
+        "Browse directory and comparison pages",
+        "Claim an existing product profile",
+        "Self-service profile edits after verification"
+      ],
+      "weaknesses": [
+        "Listings depend on a third-party directory",
+        "Traffic and sales are not guaranteed",
+        "Advertising is sold separately"
       ]
     }
   }

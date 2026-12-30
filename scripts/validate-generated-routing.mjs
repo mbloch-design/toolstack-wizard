@@ -36,8 +36,8 @@ for (const url of urls) {
 // over-broad deployment rules still fail validation. Other App routes retain
 // their existing two-locale reachability check.
 const accountRouteLanguages = new Map([
-  ...['connexion', 'inscription', 'connexion/retour', 'compte/reinitialiser', 'compte/parametres'].map(route => [route, 'fr']),
-  ...['sign-in', 'sign-up', 'sign-in/callback', 'account/reset-password', 'account/settings'].map(route => [route, 'en']),
+  ...['connexion', 'inscription', 'connexion/retour', 'compte/reinitialiser', 'compte/parametres', 'compte/assistant'].map(route => [route, 'fr']),
+  ...['sign-in', 'sign-up', 'sign-in/callback', 'account/reset-password', 'account/settings', 'account/assistant'].map(route => [route, 'en']),
 ]);
 // Derive every explicit App route family; select a valid generated slug for
 // parameterized families, and check both localized direct-request paths.
@@ -63,7 +63,8 @@ for (const lang of ['fr', 'en']) {
       const result = resolveRoute(current);
       chain.push({ pathname: current, ...result });
       if (result.status !== 308) break;
-      current = result.destination;
+      // A redirect may land on a section of its page: the file is found without the anchor.
+      current = result.destination.split('#')[0];
     }
     if (expectedStatus === 404) {
       if (chain[0].status !== 404) failures.push(`${pathname}: wrong-language account alias must return a direct 404`);

@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 export type MailKind = 'internal' | 'confirmation';
 export type MailPayload = {from:string;to:string;replyTo?:string;subject:string;html:string};
 export type MailJob = {key:string;state:'pending'|'sending'|'sent'|'reconcile';payload?:MailPayload;firstAttemptAt?:number;leaseUntil?:number;owner?:string;providerId?:string;sentAt?:number};
-export type SubmissionRecord = {version:1;submissionId:string;fingerprint:string;checkoutId?:string;state:'accepted'|'suspended';acceptedAt:number;jobs:Record<MailKind,MailJob>;archived?:boolean};
+export type SubmissionRecord = {version:1;submissionId:string;fingerprint:string;checkoutId?:string;state:'accepted'|'suspended';acceptedAt:number;jobs:Record<MailKind,MailJob>;archived?:boolean;tool?:{name:string;url:string;lang:'fr'|'en'}};
 export type SubmissionInput = {submissionId:string;checkoutId?:string;paymentReference?:string;paid:boolean;name:string;email:string;subject:string;message:string;toolName:string;toolUrl:string;submitterRole:string;badgeUrl?:string;lang:'fr'|'en'};
 export const validSubmissionId = (id:unknown):id is string => typeof id==='string' && /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(id);
 export function normalizeSubmission(raw:unknown):SubmissionInput {

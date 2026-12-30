@@ -3,18 +3,36 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Brevo (site officiel)", "url": "https://www.brevo.com" }
+    {
+      "label": "Brevo (site officiel)",
+      "url": "https://www.brevo.com"
+    }
   ],
   "facts": {
     "what": "Plateforme all-in-one email, SMS, CRM et automation (rebaptisée Brevo en 2023, anciennement Sendinblue), facturation par emails envoyés plutôt que contacts stockés.",
     "what_en": "All-in-one email, SMS, CRM and automation platform (rebranded as Brevo in 2023, formerly Sendinblue), billing based on emails sent rather than stored contacts.",
     "pricing_model": "Freemium avec abonnements par volume d'emails ; unique : facturation par envois non par contacts",
-    "free_tier": { "exists": true, "detail": "Plan gratuit durable : 300 emails/jour, 2 utilisateurs, CRM limité" },
+    "free_tier": {
+      "exists": true,
+      "detail": "Plan gratuit durable : 300 emails/jour, 2 utilisateurs, CRM limité"
+    },
     "plans": [
-      { "name": "Free", "price": "Gratuit (300 emails/jour)" },
-      { "name": "Starter", "price": "Montants sur la page officielle (selon volume emails)" },
-      { "name": "Business", "price": "Montants sur la page officielle" },
-      { "name": "Enterprise", "price": "Montants sur demande" }
+      {
+        "name": "Free",
+        "price": "Gratuit (300 emails/jour)"
+      },
+      {
+        "name": "Starter",
+        "price": "Montants sur la page officielle (selon volume emails)"
+      },
+      {
+        "name": "Business",
+        "price": "Montants sur la page officielle"
+      },
+      {
+        "name": "Enterprise",
+        "price": "Montants sur demande"
+      }
     ],
     "key_features": [
       "Email marketing avec templates et automation.",
@@ -23,7 +41,69 @@
       "Multi-canal : email, SMS, live chat.",
       "Facturation innovante par emails envoyés (vs contacts).",
       "500k+ businesses utilisateurs."
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-03",
+      "sources": [
+        {
+          "label": "Brevo Developers — Brevo MCP",
+          "url": "https://developers.brevo.com/docs/mcp-protocol"
+        },
+        {
+          "label": "Brevo Developers — connecter ton assistant",
+          "url": "https://developers.brevo.com/docs/integration-guide"
+        },
+        {
+          "label": "Brevo Developers — Brevo skills",
+          "url": "https://developers.brevo.com/docs/brevo-skills"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Brevo MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docs_url": "https://developers.brevo.com/docs/mcp-protocol"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire contacts, listes, campagnes, statistiques de campagne, offres, entreprises et notes",
+          "en": "Read contacts, lists, campaigns, campaign statistics, deals, companies and notes"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et gérer contacts, listes, campagnes e-mail, modèles, offres, tâches et notes",
+          "en": "Create and manage contacts, lists, email campaigns, templates, deals, tasks and notes"
+        },
+        {
+          "kind": "send",
+          "fr": "Créer et envoyer des campagnes SMS et WhatsApp",
+          "en": "Create and send SMS and WhatsApp campaigns"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
+    }
   },
   "fr": {
     "verdict": {

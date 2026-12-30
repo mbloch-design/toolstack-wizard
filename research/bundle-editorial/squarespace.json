@@ -43,7 +43,61 @@
       "Hébergement géré, SSL et bande passante",
       "Vente de produits, services et contenus",
       "Outils SEO, statistiques et visibilité IA"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Squarespace — connecter un assistant IA",
+          "url": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant"
+        },
+        {
+          "label": "Claude — connecteur Squarespace",
+          "url": "https://claude.com/marketplace/plugins/squarespace"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Squarespace MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "none"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docs_url": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher un domaine ; lire les commandes, les produits et les contacts",
+          "en": "Look for a domain; read orders, products and contacts"
+        },
+        {
+          "kind": "write",
+          "fr": "Ajouter un produit ou un contact ; mettre à jour une commande",
+          "en": "Add a product or a contact; update an order"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
   },
   "fr": {
     "verdict": {
@@ -113,4 +167,3 @@
     ]
   }
 }
-

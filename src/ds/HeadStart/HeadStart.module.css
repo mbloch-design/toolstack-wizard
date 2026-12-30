@@ -1,0 +1,123 @@
+/* Two cards on the white sheet (29/12/2026): the slow way on the light grey of cards, the fast one white, ringed in brand blue. */
+
+.offer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-8);
+  min-width: 0;
+}
+
+.ways {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: var(--tt-space-4);
+}
+
+.way {
+  display: grid;
+  gap: var(--tt-space-2);
+  align-content: start;
+  padding: var(--tt-space-6);
+  border: 2px solid transparent;
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+}
+
+.way[data-lead],
+.other[data-lead] {
+  border-color: var(--tt-brand);
+  background: var(--tt-bg);
+}
+
+.label {
+  composes: label from "../atoms.module.css";
+  display: flex;
+  align-items: center;
+  gap: var(--tt-space-2);
+}
+
+.icon {
+  display: grid;
+  flex: none;
+}
+
+.icon svg {
+  width: var(--tt-icon-xl);
+  height: var(--tt-icon-xl);
+}
+
+/* The label names the card: a little more air under it than between the date and its sentence. */
+.way .label,
+.other .label {
+  margin-bottom: var(--tt-space-2);
+}
+
+.way[data-lead] .label,
+.other[data-lead] .label {
+  color: var(--tt-brand);
+}
+
+.when {
+  composes: titleM from "../atoms.module.css";
+}
+
+.text {
+  composes: text from "../atoms.module.css";
+}
+
+.stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-4);
+}
+
+.act {
+  display: grid;
+  gap: var(--tt-space-5);
+  justify-items: start;
+}
+
+.reassure {
+  display: grid;
+  gap: var(--tt-space-1);
+}
+
+.promise {
+  composes: label from "../atoms.module.css";
+}
+
+.terms {
+  composes: note from "../atoms.module.css";
+}
+
+.other {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tt-space-5) var(--tt-space-6);
+  padding: var(--tt-space-6);
+  border: 2px solid transparent;
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+}
+
+.other > :first-child {
+  display: grid;
+  flex: 1 1 260px;
+  gap: var(--tt-space-2);
+}
+
+@media (width <= 600px) {
+  .action,
+  .action > * {
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  /* Full width and centred: the side padding only counts on the narrowest phones, where the long label needs the room. */
+  .offer .action > :is(a, button),
+  .other .action > :is(a, button) {
+    padding-inline: var(--tt-space-3);
+  }
+}

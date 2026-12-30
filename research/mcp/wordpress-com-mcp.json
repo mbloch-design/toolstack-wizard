@@ -1,0 +1,377 @@
+{
+  "slug": "wordpress-com-mcp",
+  "name": "WordPress.com MCP",
+  "publisher": "Automattic",
+  "official": true,
+  "host_tool": "wordpress-com",
+  "category": "nocode-web",
+  "summary": {
+    "fr": "Le serveur officiel de WordPress.com ouvre tes sites à ton assistant : articles, pages, commentaires, médias, réglages et statistiques. Il est inclus partout, même sur un site gratuit. Un site WordPress hébergé ailleurs marche aussi, s'il est relié par Jetpack.",
+    "en": "WordPress.com's official server opens your sites to your assistant: posts, pages, comments, media, settings and stats. It is included everywhere, even on a free site. A WordPress site hosted elsewhere works too, if it is linked through Jetpack."
+  },
+  "card": {
+    "fr": "Un article en brouillon, un site à jour.",
+    "en": "A post drafted, a site kept up to date."
+  },
+  "meta_description": {
+    "fr": "WordPress.com dans Claude ou ChatGPT : articles en brouillon, commentaires triés, pages corrigées. Ce qui part aux abonnés et ce qui s'efface pour de bon.",
+    "en": "WordPress.com in Claude or ChatGPT: posts drafted, comments sorted, pages fixed. What goes out to subscribers, and what gets deleted for good."
+  },
+  "examples": [
+    {
+      "fr": "Écris un brouillon d'article sur le chantier que je viens de finir.",
+      "en": "Write a draft post about the project I just finished."
+    },
+    {
+      "fr": "Quels articles ont été les plus lus ce mois-ci ?",
+      "en": "Which posts were read the most this month?"
+    },
+    {
+      "fr": "Corrige le numéro de téléphone sur ma page Contact.",
+      "en": "Fix the phone number on my Contact page."
+    }
+  ],
+  "for": {
+    "fr": "Tu tiens un site sur WordPress.com, ou relié par Jetpack, et tu repousses les mises à jour.",
+    "en": "You run a site on WordPress.com, or linked through Jetpack, and keep putting off updates."
+  },
+  "not_for": {
+    "fr": "Ton WordPress est installé chez un hébergeur, sans Jetpack : ce serveur ne le voit pas.",
+    "en": "Your WordPress is installed with a host, without Jetpack: this server cannot see it."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Lecture seule possible",
+        "en": "Read only is an option"
+      },
+      "icon": "read",
+      "fr": "À la connexion, choisis « Read only » : l'assistant regarde, sans rien changer.",
+      "en": "When connecting, choose “Read only”: the assistant looks and changes nothing."
+    },
+    {
+      "title": {
+        "fr": "Un site à l'écart",
+        "en": "Keep one site out"
+      },
+      "icon": "limit",
+      "fr": "Dans les réglages, tu peux exclure un site. Pratique pour celui d'un client.",
+      "en": "In the settings, you can exclude a site. Handy for a client's one."
+    },
+    {
+      "title": {
+        "fr": "Un journal des changements",
+        "en": "A log of changes"
+      },
+      "icon": "log",
+      "fr": "Ce que l'assistant modifie s'inscrit dans le journal d'activité du site.",
+      "en": "What the assistant changes is recorded in the site's activity log."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Inclus sur tous les sites WordPress.com, gratuits compris.",
+      "en": "Included on every WordPress.com site, free ones included."
+    },
+    "advanced": {
+      "fr": "Avec Jetpack, aucun forfait Jetpack n'est demandé. Restaurer une sauvegarde demande l'offre Business ou Commerce.",
+      "en": "With Jetpack, no Jetpack plan is required. Restoring a backup requires the Business or Commerce plan."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Liste mes sites WordPress.com.",
+        "en": "List my WordPress.com sites."
+      },
+      {
+        "fr": "Montre mes derniers articles et leur statut.",
+        "en": "Show my latest posts and their status."
+      },
+      {
+        "fr": "Résume les commentaires récents.",
+        "en": "Summarise the recent comments."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un brouillon d'article nommé « Test ToolTrim ». Ne le publie pas.",
+        "en": "Create a draft post called “ToolTrim test”. Do not publish it."
+      },
+      "check": {
+        "fr": "Il apparaît dans tes brouillons WordPress.com. Mets-le ensuite à la corbeille.",
+        "en": "It shows up in your WordPress.com drafts. Then move it to the trash."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "L'assistant ne trouve plus ton site ? Relance-le et ouvre une nouvelle conversation, puis reconnecte WordPress.com.",
+      "en": "The assistant no longer finds your site? Restart it and open a new chat, then reconnect WordPress.com."
+    },
+    {
+      "fr": "Un outil est refusé ? Certains restent coupés tant que tu ne les actives pas un par un dans la page AI and MCP.",
+      "en": "A tool is refused? Some stay off until you turn them on one by one in the AI and MCP page."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://public-api.wordpress.com/wpcom/v2/mcp/v1. Connexion par OAuth.",
+      "en": "Server address: https://public-api.wordpress.com/wpcom/v2/mcp/v1. Sign-in by OAuth."
+    },
+    {
+      "fr": "Les sites reliés par Jetpack passent par la même adresse.",
+      "en": "Jetpack-connected sites use the same address."
+    },
+    {
+      "fr": "L'extension ChatGPT a sa propre liste d'actions, plus courte.",
+      "en": "The ChatGPT plugin has its own, shorter list of actions."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire articles, pages, commentaires, réglages et statistiques",
+      "en": "Read posts, pages, comments, settings and stats"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer et modifier articles, pages, médias et réglages du site",
+      "en": "Create and edit posts, pages, media and site settings"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer pour de bon une image, une catégorie ou une étiquette",
+      "en": "Permanently delete an image, a category or a tag"
+    },
+    {
+      "kind": "send",
+      "fr": "Publier un article, qui part aussi par e-mail aux abonnés",
+      "en": "Publish a post, which also goes out by email to subscribers"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir tes articles, tes commentaires et ton trafic",
+        "en": "see your posts, comments and traffic"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "corriger une page, préparer un brouillon",
+        "en": "fix a page, prepare a draft"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "effacer une image de la médiathèque",
+        "en": "delete an image from the media library"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "publier un article et prévenir tes abonnés",
+        "en": "publish a post and notify your subscribers"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Ouvre la page AI and MCP de ton compte WordPress.com, puis « Add connector » sur la carte Claude. Choisis le niveau d'accès et autorise.",
+        "en": "Open the AI and MCP page of your WordPress.com account, then “Add connector” on the Claude card. Choose the access level and allow."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Sur la même page, clique « Add plugin » sur la carte ChatGPT, puis installe l'extension WordPress.",
+        "en": "On the same page, click “Add plugin” on the ChatGPT card, then install the WordPress plugin."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add --transport http wpcom-mcp https://public-api.wordpress.com/wpcom/v2/mcp/v1"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://public-api.wordpress.com/wpcom/v2/mcp/v1"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "Codex",
+    "vscode",
+    "Grok Build",
+    "Antigravity"
+  ],
+  "docs_url": "https://wordpress.com/support/mcp/",
+  "sources": [
+    {
+      "label": "WordPress.com — connecter un assistant",
+      "url": "https://wordpress.com/support/mcp/"
+    },
+    {
+      "label": "WordPress.com — utiliser Claude",
+      "url": "https://wordpress.com/support/mcp/connect-claude/"
+    },
+    {
+      "label": "WordPress.com — serveur MCP",
+      "url": "https://wordpress.com/support/mcp/mcp-server/"
+    },
+    {
+      "label": "WordPress.com — liste des outils",
+      "url": "https://wordpress.com/support/mcp/tools-reference/"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Ton site WordPress.com dort depuis des mois ? Branche ton assistant et commence en lecture seule. Passe à l'écriture quand tu sais ce que tu veux lui confier.",
+      "en": "Has your WordPress.com site been asleep for months? Plug in your assistant and start in read only. Move to writing once you know what you want to hand over.",
+      "source": "https://wordpress.com/support/mcp/connect-claude/"
+    },
+    "intro": {
+      "fr": "Le site vitrine, c'est le client qu'on sert en dernier. Ici, tu dictes la réalisation du mois et l'article attend en brouillon. Le connecteur, c'est le lien entre ton assistant et ton site. Garde la main sur un mot : « publie ».",
+      "en": "Your own website is the client you serve last. Here, you dictate this month's project and the post waits as a draft. The connector is the link between your assistant and your site. Keep control of one word: “publish”."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "La réalisation du mois",
+          "en": "This month's project"
+        },
+        "ask": {
+          "fr": "Écris un brouillon d'article sur la boutique que je viens de livrer à Studio Martin, dans le style de mes derniers articles.",
+          "en": "Write a draft post about the shop I just delivered to Studio Martin, in the style of my latest posts."
+        },
+        "gain": {
+          "fr": "Un article à relire, pas à écrire.",
+          "en": "A post to review, not to write."
+        },
+        "source": "https://wordpress.com/support/mcp/connect-claude/",
+        "icon": "post"
+      },
+      {
+        "title": {
+          "fr": "La page à corriger",
+          "en": "The page to fix"
+        },
+        "ask": {
+          "fr": "Sur ma page Services, remplace l'ancien tarif par le nouveau. Montre-moi le texte avant de l'enregistrer.",
+          "en": "On my Services page, replace the old rate with the new one. Show me the text before saving it."
+        },
+        "gain": {
+          "fr": "Une page juste, sans ouvrir l'éditeur.",
+          "en": "A correct page, without opening the editor."
+        },
+        "source": "https://wordpress.com/support/mcp/connect-claude/",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Les commentaires en attente",
+          "en": "Pending comments"
+        },
+        "ask": {
+          "fr": "Résume les commentaires en attente et dis-moi lesquels ressemblent à du spam. Ne supprime rien.",
+          "en": "Summarise the pending comments and tell me which look like spam. Delete nothing."
+        },
+        "gain": {
+          "fr": "Le tri fait, la décision à toi.",
+          "en": "Sorting done, the decision is yours."
+        },
+        "source": "https://wordpress.com/support/mcp/connect-claude/",
+        "icon": "chat"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Dis « en brouillon »",
+          "en": "Say “as a draft”"
+        },
+        "source": "https://wordpress.com/support/mcp/tools-reference/",
+        "icon": "draft",
+        "fr": "Un nouvel article reste en brouillon, sauf si la demande dit de le publier. Autant l'écrire noir sur blanc.",
+        "en": "A new post stays a draft unless the request says to publish it. Better to spell it out."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Tes abonnés ont reçu l'article ?",
+          "en": "Your subscribers got the post?"
+        },
+        "fr": "Publier un article l'envoie aussi par e-mail aux abonnés du site, sauf si l'article le refuse.",
+        "en": "Publishing a post also emails it to the site's subscribers, unless the post opts out.",
+        "workaround": {
+          "fr": "Demande un brouillon, puis publie toi-même depuis WordPress.com.",
+          "en": "Ask for a draft, then publish it yourself from WordPress.com."
+        },
+        "source": "https://wordpress.com/support/mcp/tools-reference/",
+        "community": false,
+        "icon": "mail"
+      },
+      {
+        "title": {
+          "fr": "Une image a disparu ?",
+          "en": "An image is gone?"
+        },
+        "fr": "Les articles et les pages passent par la corbeille. Les images, catégories et étiquettes s'effacent pour de bon.",
+        "en": "Posts and pages go through the trash. Images, categories and tags are deleted for good.",
+        "workaround": {
+          "fr": "Garde une copie de tes images et demande la liste avant tout ménage.",
+          "en": "Keep a copy of your images and ask for the list before any clean-up."
+        },
+        "source": "https://wordpress.com/support/mcp/connect-claude/",
+        "community": false,
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "WordPress.com — utiliser Claude",
+        "url": "https://wordpress.com/support/mcp/connect-claude/"
+      },
+      {
+        "label": "WordPress.com — liste des outils",
+        "url": "https://wordpress.com/support/mcp/tools-reference/"
+      }
+    ]
+  }
+}

@@ -84,6 +84,15 @@ export function computeToolTrimScore(tool: any): ToolTrimScoreResult {
   return computeToolTrimScoreV2(tool?.toolTrimRating) ?? computeLegacyToolTrimScore(tool);
 }
 
+/**
+ * The score a visitor or a search engine may see. A number is published only when the five axes have evidence:
+ * the legacy heuristic rewards the tool's type and the length of its listing, so it never leaves the code
+ * (it still orders lists). Same promise as /transparency.
+ */
+export function publishedToolTrimScore(tool: any): ToolTrimScoreResult | null {
+  return computeToolTrimScoreV2(tool?.toolTrimRating);
+}
+
 /** Render 5 star SVGs for a given score (supports half-star) */
 export function starFill(i: number, score: number): string {
   if (i <= Math.floor(score)) return "hsl(var(--primary))";

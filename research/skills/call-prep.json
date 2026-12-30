@@ -1,0 +1,348 @@
+{
+  "slug": "call-prep",
+  "name": "call-prep",
+  "display_name": {
+    "fr": "Préparation d'appel",
+    "en": "Call prep"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "crm",
+  "summary": {
+    "fr": "Préparer un appel client sur une seule page.",
+    "en": "Prepare a client call on a single page."
+  },
+  "use_case": {
+    "fr": "Rassemble l'historique d'un client, les questions à poser et les objections probables avant ton rendez-vous.",
+    "en": "Gathers a client's history, the questions to ask and the likely objections before your meeting."
+  },
+  "example": {
+    "fr": "J'appelle Dupont demain à dix heures. Voici nos derniers e-mails, prépare-moi l'appel.",
+    "en": "I am calling Dupont tomorrow at ten. Here are our latest emails, prepare the call for me."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Anthropic : préparer un appel client sur une page, avec historique, questions et objections. Marche avec tes notes. ZIP à importer.",
+    "en": "Official Anthropic skill: prepare a client call on one page, with history, questions and objections. Works from your notes. Import the ZIP."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
+        "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install sales@knowledge-work-plugins"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : l'exécution de code activée, et tes notes ou e-mails. Agenda et CRM branchés évitent de les coller.",
+    "en": "In Claude: code execution turned on, and your notes or emails. A connected calendar and CRM save you pasting them."
+  },
+  "verified_on": "2026-12-28",
+  "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep",
+  "sources": [
+    {
+      "label": "Anthropic — skill call-prep (plugin sales)",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Arriver préparé en une page, c'est la promesse, et il la tient aussi avec de simples notes collées. Il a été pensé pour des équipes de vente : ignore le vocabulaire commercial en trop.",
+      "en": "Arriving prepared with one page is the promise, and it also works with plain pasted notes. It was designed for sales teams: ignore any surplus sales vocabulary.",
+      "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep"
+    },
+    "what": {
+      "fr": "Il retrouve qui sera là, ce qui a été dit, ce qui reste ouvert, puis propose un plan d'appel.",
+      "en": "It finds who will be there, what was said and what is still open. Then it suggests a plan for the call."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à préparer un rendez-vous client à partir de tes échanges passés.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to prepare a client meeting from your past exchanges."
+    },
+    "tagline": {
+      "fr": "Une page à lire avant de décrocher.",
+      "en": "One page to read before you pick up the phone."
+    },
+    "without": {
+      "fr": "tu relis d'anciens e-mails deux minutes avant l'appel.",
+      "en": "you reread old emails two minutes before the call."
+    },
+    "with": {
+      "fr": "tu ouvres une page : qui, historique, points ouverts, questions à poser.",
+      "en": "you open one page: who, history, open points, questions to ask."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Marche avec des notes collées",
+        "en": "Works with pasted notes"
+      },
+      {
+        "fr": "Import du ZIP dans Claude",
+        "en": "Import the ZIP in Claude"
+      }
+    ],
+    "verify": {
+      "fr": "Colle un échange d'e-mails et annonce un appel : chaque ligne de la page doit dire d'où elle vient.",
+      "en": "Paste an email exchange and announce a call: each line of the page should say where it comes from."
+    },
+    "for": {
+      "fr": "Tu enchaînes les rendez-vous avec des clients et des prospects.",
+      "en": "You go from meeting to meeting with clients and prospects."
+    },
+    "not_for": {
+      "fr": "C'est un premier contact sans aucun échange passé : il aura peu de matière.",
+      "en": "It is a first contact with no past exchange: it will have little to work with."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : plugin sales, call-prep",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep"
+    },
+    "contains": [
+      {
+        "fr": "Qui sera là, et ce qui compte pour chacun.",
+        "en": "Who will be there, and what matters to each."
+      },
+      {
+        "fr": "Le résumé des derniers échanges.",
+        "en": "A summary of the latest exchanges."
+      },
+      {
+        "fr": "Les promesses faites et les questions ouvertes.",
+        "en": "Promises made and open questions."
+      },
+      {
+        "fr": "L'objectif de l'appel et les questions à poser.",
+        "en": "The goal of the call and the questions to ask."
+      },
+      {
+        "fr": "Les objections probables et ce qu'il faut apporter.",
+        "en": "Likely objections and what to bring."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il ne fait que lire : il n'écrit ni dans ton agenda ni dans ton CRM.",
+        "en": "It only reads: it writes neither in your calendar nor in your CRM."
+      },
+      {
+        "fr": "Il ne voit pas les fichiers rangés dans un Drive partagé d'équipe.",
+        "en": "It does not see files kept in a team's shared drive."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Préparer un premier appel",
+          "en": "Prepare a first call"
+        },
+        "ask": {
+          "fr": "J'ai un appel avec Dupont demain. Voici sa demande et son site, prépare mes questions.",
+          "en": "I have a call with Dupont tomorrow. Here is their request and their site, prepare my questions."
+        },
+        "gain": {
+          "fr": "Des questions utiles, déjà prêtes.",
+          "en": "Useful questions, already prepared."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Reprendre un projet en pause",
+          "en": "Resume a paused project"
+        },
+        "ask": {
+          "fr": "Voici nos échanges depuis le début. Résume ce qui a été promis et ce qui reste à décider avant l'appel.",
+          "en": "Here are our exchanges from the start. Sum up what was promised and what is left to decide before the call."
+        },
+        "gain": {
+          "fr": "Rien d'oublié pendant l'appel.",
+          "en": "Nothing forgotten during the call."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep",
+        "icon": "chat"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne l'objectif",
+          "en": "Give the goal"
+        },
+        "fr": "Dis ce que tu veux obtenir : un accord, un budget, une date. Les questions seront plus justes.",
+        "en": "Say what you want to get: an agreement, a budget, a date. The questions will be sharper.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Colle les échanges complets",
+          "en": "Paste the full exchanges"
+        },
+        "fr": "Un extrait donne un résumé faux. Fournis le fil entier, réponses comprises.",
+        "en": "An excerpt gives a wrong summary. Provide the whole thread, replies included.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep",
+        "icon": "copy"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un e-mail contient une consigne ?",
+          "en": "Does an email give it orders?"
+        },
+        "fr": "Il lit des messages écrits par d'autres. Il doit te signaler une consigne cachée, pas la suivre.",
+        "en": "It reads messages written by others. It should report a hidden instruction, not follow it.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep",
+        "icon": "mail",
+        "workaround": {
+          "fr": "Relis la page avant l'appel et ne valide aucune action surprenante.",
+          "en": "Reread the page before the call and approve no surprising action."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill call-prep (plugin sales)",
+        "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 3,
+  "checked_on": "2026-12-28",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il lit tes échanges et rend une page : il n'envoie et ne modifie rien.",
+    "en": "It reads your exchanges and returns a page: it sends and changes nothing."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Vente",
+      "en": "Sales"
+    },
+    {
+      "fr": "Rendez-vous",
+      "en": "Meetings"
+    },
+    {
+      "fr": "Clients",
+      "en": "Clients"
+    }
+  ],
+  "metrics": {
+    "read_on": "2026-12-28",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/call-prep"
+    },
+    "repo": "anthropics/knowledge-work-plugins",
+    "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "installs": 3400,
+    "first_seen": "2026-01-31",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/call-prep/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/call-prep/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/call-prep/security/snyk",
+        "audited_on": "2026-12-22",
+        "level": "medium",
+        "reason": {
+          "fr": "il lit des e-mails et des invitations écrits par d'autres : leur texte peut influencer l'IA",
+          "en": "it reads emails and invitations written by others: their text can steer the AI"
+        }
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il résume l'historique du client et dit d'où vient chaque ligne.",
+      "en": "It sums up the client's history and says where each line comes from."
+    },
+    {
+      "fr": "Il prépare l'objectif, les questions et les objections probables.",
+      "en": "It prepares the goal, the questions and the likely objections."
+    },
+    {
+      "fr": "Il marche avec un agenda et un CRM branchés, ou avec de simples notes.",
+      "en": "It works with a connected calendar and CRM, or with plain notes."
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-28",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 38705,
+    "last_update": "2026-10-21",
+    "read_on": "2026-12-28"
+  },
+  "skill_md": {
+    "path": "/skill-files/call-prep/SKILL.md",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/call-prep/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 113,
+    "zip": {
+      "path": "/skill-files/call-prep/call-prep.zip",
+      "bytes": 9157
+    }
+  }
+}

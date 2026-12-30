@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — storage
 # Generated from src/data/tools_index.json
-# Family: storage (9 of 1265 canonical tools)
+# Family: storage (10 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -16,23 +16,23 @@
     "category": "storage",
     "pricing": {
       "free": "Essai annoncé ; durée et conditions à confirmer.",
-      "paid": "Growth : 29,75 USD/siège/mois équivalent en facturation annuelle, 35 USD affichés comme référence. 500 Go de stockage actif par siège, jusqu’à 15 sièges. Enterprise sur devis. Stockage supplémentaire et taxes à confirmer."
+      "paid": "Growth : 29,75 $US/siège/mois facturés à l’année, ou 35 $US/siège/mois facturés au mois. 500 Go de stockage actif par siège. Enterprise sur devis. Stockage supplémentaire et taxes à confirmer."
     },
     "description_fr": "Bibliothèque de médias partagée, recherche IA et revue pour équipes créatives.",
     "description_en": "Shared media library, AI search and review for creative teams.",
-    "price_verified_on": "2026-09-27",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Votre équipe partage et recherche de nombreux médias de production",
-      "avoid_if": "Un dossier partagé simple couvre votre besoin",
+      "keep_if": "Ton équipe partage et recherche de nombreux médias de production",
+      "avoid_if": "Un dossier partagé simple couvre ton besoin",
       "strengths": [
         "Recherche et revue dans la médiathèque",
         "Lecteurs montés et exports de commentaires"
       ],
       "weaknesses": [
         "Coût par siège et stockage",
-        "Performance à tester sur vos fichiers"
+        "Performance à tester sur tes fichiers"
       ]
     },
     "verdict_en": {
@@ -64,8 +64,8 @@
     "description_fr": "DAM professionnel pour assets de marque, campagnes et équipes créatives.",
     "description_en": "Professional DAM for brand assets, campaigns, and creative teams.",
     "verdict_fr": {
-      "keep_if": "Vous gérez millions d'assets marketing/création",
-      "avoid_if": "Vous êtes startup ou petite équipe",
+      "keep_if": "Tu gères millions d'assets marketing/création",
+      "avoid_if": "Tu es startup ou petite équipe",
       "strengths": [
         "Leader reconnu Gartner Magic Quadrant DAM",
         "Recherche IA puissante (face recognition, OCR)",
@@ -101,7 +101,7 @@
     "category": "storage",
     "pricing": {
       "free": "Plan gratuit : 25 crédits mensuels, 3 utilisateurs, 1 compte.",
-      "paid": "Dès 89 $/mois, plan Plus."
+      "paid": "Dès 89 $/mois en paiement annuel, plan Plus."
     },
     "description_fr": "API développeur pour uploader, transformer et diffuser images et vidéos via un CDN mondial avec optimisation automatique.",
     "description_en": "Developer API for uploading, transforming and delivering images and video through a global CDN with automatic optimization.",
@@ -144,7 +144,7 @@
     "category": "storage",
     "pricing": {
       "free": "Plan gratuit : 15 Go partagés entre Drive, Gmail et Google Photos",
-      "paid": "Dès 1,67 $/mois, plan Google One Basic (100GB)."
+      "paid": "Dès 1,67 $/mois en paiement annuel, plan Google One Basic (100GB)."
     },
     "description_fr": "Le standard du stockage cloud.",
     "description_en": "The standard for cloud storage.",
@@ -241,8 +241,8 @@
     "description_en": "Microsoft cloud storage.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous utilisez écosystème Microsoft (Office, Teams)",
-      "avoid_if": "Vous préférez service non-Microsoft (Google Drive, Dropbox)",
+      "keep_if": "Tu utilises écosystème Microsoft (Office, Teams)",
+      "avoid_if": "Tu préfères service non-Microsoft (Google Drive, Dropbox)",
       "strengths": [
         "Plan gratuit 5 GB (+ 15 GB email) utile",
         "Intégration profonde Microsoft 365 Office",
@@ -287,8 +287,8 @@
     ],
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous avez Google Drive ou S3 avec assets volume",
-      "avoid_if": "Vous cherchez solution DAM standalone native",
+      "keep_if": "Tu as Google Drive ou S3 avec assets volume",
+      "avoid_if": "Tu cherches solution DAM standalone native",
       "strengths": [
         "Essai gratuit 7 jours sans CB",
         "Couche DAM sur infrastructure existante (pas migration)",
@@ -330,8 +330,8 @@
     "description_en": "SharePoint is used to store, share, or sync files across an organization.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous utilisez écosystème Microsoft (Teams, Office)",
-      "avoid_if": "Vous préférez services non-Microsoft",
+      "keep_if": "Tu utilises écosystème Microsoft (Teams, Office)",
+      "avoid_if": "Tu préfères services non-Microsoft",
       "strengths": [
         "Intégration profonde Microsoft 365 Teams/Office",
         "Copilot IA pour design/search pages",
@@ -367,14 +367,14 @@
     "category": "storage",
     "pricing": {
       "free": "Plan gratuit : 3 Go par transfert, plafonné à 10 transferts sur une période glissante de 30 jours, liens valables 3 jours, usage individuel non commercial uniquement, publicités affichées",
-      "paid": "Dès 7 €/mois, plan Starter."
+      "paid": "Dès 7 €/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Envoi de fichiers volumineux par lien, sans compte. Offre gratuite plafonnée depuis 2024.",
     "description_en": "Send large files by link, no account needed. Free tier capped since 2024.",
     "alternatives": [
       "Google Drive"
     ],
-    "price_verified_on": "2026-10-02",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
@@ -403,6 +403,53 @@
         "Free tier caps have tightened since 2024, and the Starter price rose to 8 EUR/month by late 2026",
         "Paying doesn't remove the transfer-count cap or ads until the pricier Ultimate tier",
         "2025 terms-of-service episode briefly granted WeTransfer broad rights over uploaded content for machine-learning uses, later reversed; worth a quick check of current terms before trusting sensitive files"
+      ]
+    }
+  },
+  {
+    "name": "LocalDMS",
+    "slug": "localdms",
+    "url_fr": "https://tooltrim.com/fr/tool/localdms",
+    "url_en": "https://tooltrim.com/en/tool/localdms",
+    "website": "https://localdms.com/",
+    "category": "storage",
+    "pricing": {
+      "free": "Community : gratuit en local jusqu'à 10 utilisateurs simultanés, sans limite de durée.",
+      "paid": "Professional : 750 $ (20 utilisateurs simultanés) ; Business : 3 000 $ (50) ; Corporate : 5 000 $ (100). Licences perpétuelles, maintenance facultative dès la deuxième année. Enterprise et SaaS hébergé sur devis."
+    },
+    "description_fr": "Gérer les documents, les versions et les validations sur ton serveur ou dans le cloud.",
+    "description_en": "Manage documents, revisions and approvals on your own server or in the cloud.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "3.4/5",
+      "label": "Bon",
+      "keep_if": "Tu veux contrôler les révisions et les accès sans dépendre d'une multiplication de fichiers partagés",
+      "avoid_if": "Tu veux seulement synchroniser des fichiers depuis un appareil mobile",
+      "strengths": [
+        "Documents versionnés, recherche plein texte et OCR dans une même interface",
+        "En local, licence gratuite pérenne pour une petite équipe ; licences payantes sans renouvellement obligatoire",
+        "Approbations, droits d'accès et journal d'activité pour les documents sensibles"
+      ],
+      "weaknesses": [
+        "L'auto-hébergement nécessite toujours une machine Windows compatible et le suivi de son infrastructure, même si les sauvegardes sont intégrées",
+        "Tarif hébergé sur devis ; difficile de comparer immédiatement le coût total",
+        "Les signatures sont des validations internes de documents, pas un service de signature contractuelle avec des contreparties"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.4/5",
+      "label": "Good",
+      "keep_if": "You need control over revisions and access without multiplying shared files",
+      "avoid_if": "You only need mobile file sync",
+      "strengths": [
+        "Version-controlled documents with full-text search and OCR",
+        "Permanent free on-premises edition for small teams; paid perpetual licenses without mandatory renewal",
+        "Approval workflows, access controls and activity logs for sensitive documents"
+      ],
+      "weaknesses": [
+        "Self-hosting still needs a supported Windows machine and oversight of its infrastructure, despite built-in backups",
+        "Hosted pricing is quote-based, making total cost harder to compare upfront",
+        "Approval signatures are for internal document sign-off, not a counterparty contract e-signature service"
       ]
     }
   }

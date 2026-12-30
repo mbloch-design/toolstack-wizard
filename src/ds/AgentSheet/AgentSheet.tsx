@@ -341,7 +341,7 @@ function CopyMenu({ sheet, lang, toolName, pageUrl }: { sheet: McpSheet; lang: L
     ...(claudeCode ? [{ label: t("Commande Claude Code", "Claude Code command"), help: t("Ajoute le serveur depuis le terminal", "Adds the server from the terminal"), icon: <Code2 />,
       run: () => copy(claudeCode.value, t("Commande copiée", "Command copied")) }] : []),
     ...(vsCode ? [{ label: t("Brancher à VS Code", "Plug into VS Code"), help: t("Ouvre VS Code et propose l'installation", "Opens VS Code and offers to install"), icon: <ClientMark client="vs-code" size={20} />, href: vsCode }] : []),
-    ...(cursor ? [{ label: t("Brancher à Cursor", "Plug into Cursor"), help: t("Ouvre Cursor et propose l'installation", "Opens Cursor and offers to install"), icon: <ClientMark client="cursor" size={20} />, href: cursor }] : []),
+    ...(cursor ? [{ label: t("Brancher à Grok Build (ex-Cursor)", "Plug into Grok Build (ex-Cursor)"), help: t("Ouvre Grok Build et propose l'installation", "Opens Grok Build and offers to install"), icon: <ClientMark client="cursor" size={20} />, href: cursor }] : []),
   ];
   const items = entries.map((entry) => (
     <li key={entry.label}>
@@ -746,7 +746,7 @@ function SkillFiles({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
         <ClipboardButton variant="raised" value={() => fetch(md.path).then((r) => r.text())} label={t("Copier le SKILL.md", "Copy the SKILL.md")} done={t("Copié", "Copied")} />
         {md.zip && <FileButton variant="raised" href={md.zip.path} label={t("Télécharger le skill", "Download the skill")} meta={`ZIP · ${formatBytes(md.zip.bytes, lang)}`} />}
       </div>
-      <p className={styles.meta}>{t(`Licence ${md.license} : copie et partage permis. Le ZIP contient le dossier entier${hasScripts ? ", scripts compris" : ""} ; pour Claude.ai, importe-le puis active-le dans Personnaliser > Compétences.`, `${md.license} licence: copying and sharing allowed. The ZIP holds the whole folder${hasScripts ? ", scripts included" : ""}; for Claude.ai, import it then turn it on in Customize > Skills.`)}</p>
+      <p className={styles.meta}>{t(`Licence ${md.license} : copie et partage permis.`, `${md.license} licence: copying and sharing allowed.`)}{md.zip && <> {t(`Le ZIP contient le dossier entier${hasScripts ? ", scripts compris" : ""} ; pour Claude.ai, importe-le puis active-le dans Personnaliser > Compétences.`, `The ZIP holds the whole folder${hasScripts ? ", scripts included" : ""}; for Claude.ai, import it then turn it on in Customize > Skills.`)}</>}</p>
     </div>
   );
 }
@@ -836,7 +836,8 @@ function SkillEssentials({ skill, lang, linkedTool }: { skill: SkillSheet; lang:
       : ["Il fabrique le fichier sur ton ordinateur. Relis-le avant de l'envoyer.", "It builds the file on your computer. Read it before you send it."],
     careful: ["Il va sur internet : vérifie avant de l'utiliser.", "It goes on the internet: check before you use it."],
   };
-  const users = m.installs >= MIN_INSTALLS_SHOWN ? Math.round(m.installs / 1000) * 1000 : 0;
+  // Installs, not people, and rounded down: the page never says more than the count we read.
+  const installs = m.installs >= MIN_INSTALLS_SHOWN ? Math.floor(m.installs / 100) * 100 : 0;
   const date = shortDate(checkedOn(skill), lang);
   const yesNo = (on: boolean) => <span className={on ? styles.factWarn : undefined}>{on ? t("Oui", "Yes") : t("Non", "No")}</span>;
   const criteria = a ? [
@@ -850,7 +851,7 @@ function SkillEssentials({ skill, lang, linkedTool }: { skill: SkillSheet; lang:
     // Four questions everywhere: the cost is always answered (free; the note says what the skill needs, when it needs something).
     { key: "cost", question: t("Combien ça coûte ?", "What does it cost?"), answer: <span>{t("Gratuit", "Free")}</span>, support: <p>{!note && skill.cost_note ? say(lang, skill.cost_note) : t("Inclus dans ton forfait Claude.", "Included in your Claude plan.")}</p> },
     { key: "reliable", question: t("Est-ce fiable ?", "Is it reliable?"), answer: <span className={styles.officialLine}><BadgeCheck size={16} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} />{t(`Officiel, publié par ${skill.publisher}`, `Official, published by ${skill.publisher}`)}</span>,
-      support: <><p title={updated.exact}>{updated.text}</p>{users > 0 && <p>{t(`Utilisé par ${users.toLocaleString("fr-FR").replace(/\s/g, "\u00a0")} personnes`, `Used by ${users.toLocaleString("en-GB")} people`)}</p>}</> },
+      support: <><p title={updated.exact}>{updated.text}</p>{installs > 0 && <p>{t(`Installé ${installs.toLocaleString("fr-FR").replace(/\s/g, "\u00a0")} fois`, `Installed ${installs.toLocaleString("en-GB")} times`)}</p>}</> },
   ];
   const marks = (skill.works_with ?? []).map((w) => ({ id: w, name: w === "claude_web" ? t("Claude (web, appli, Desktop)", "Claude (web, app, Desktop)") : WORKS_SHORT[w], node: w === "code_tool" ? <Code2 size={20} strokeWidth={1.5} aria-hidden="true" /> : <ClientMark client={WORKS_MARK[w]} size={20} /> }));
   return (
@@ -907,7 +908,7 @@ function SkillInstallRows({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   const agents = skill.agents.map((a) => (a === "any" ? t("tout assistant", "any assistant") : clientName(a, lang)));
   return (
     <>
-      <p className={styles.reading}>{everyone ? t(`Rien à installer : ${agents.join(", ")} le lit une fois ${skill.publisher} branché.`, `Nothing to install: ${agents.join(", ")} reads it once ${skill.publisher} is plugged in.`) : t(`Avec ${agents.join(", ")}, d'après l'éditeur.`, `With ${agents.join(", ")}, per the vendor.`)}</p>
+      <p className={styles.reading}>{everyone && skill.install.length === 0 ? t(`Rien à installer : ${agents.join(", ")} le lit une fois ${skill.publisher} branché.`, `Nothing to install: ${agents.join(", ")} reads it once ${skill.publisher} is plugged in.`) : t(`Avec ${agents.join(", ")}, d'après l'éditeur.`, `With ${agents.join(", ")}, per the vendor.`)}</p>
       {skill.requires && <p className={styles.reading}><span className={styles.strong}>{t("Il te faut : ", "You need: ")}</span>{lower(say(lang, skill.requires))}</p>}
       {skill.install.length > 0 && (
         <ul className={styles.steps}>
@@ -1187,7 +1188,7 @@ function TipsBlock({ tips, lang }: { tips: McpAdvice["tips"]; lang: Lang }) {
   if (tips.length === 0) return null;
   return (
     <div className={styles.tipsBlock}>
-      <h3 className={styles.adviceHead}>{t(`Mes ${tips.length} astuces`, `My ${tips.length} tips`)}</h3>
+      <h3 className={styles.adviceHead}>{tips.length === 1 ? t("Mon astuce", "My tip") : t(`Mes ${tips.length} astuces`, `My ${tips.length} tips`)}</h3>
       <ul className={styles.tipList}>
         {tips.map((tip) => <li key={tip.fr} className={styles.tipItem}><Check className={styles.tipTick} size={16} strokeWidth={1.5} aria-hidden="true" /><span>{raise(say(lang, tip))}</span></li>)}
       </ul>

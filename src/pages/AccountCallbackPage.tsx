@@ -41,8 +41,8 @@ export default function AccountCallbackPage() {
       {account.enabled && account.user ? (
         <div className="ac-callback-content">
         {!account.pendingDraftChoice && !account.conflict && !["error", "unsaved"].includes(account.syncStatus) && <span className="ac-transition-mark" aria-hidden />}
-        <p className="ac-transition-title" role="status">{account.pendingDraftChoice || account.conflict ? t("Retrouvez la bonne version de votre stack.", "Choose the right version of your stack.") : ["error", "unsaved"].includes(account.syncStatus) ? t("Vous êtes connecté.", "You are signed in.") : t("Un instant, on retrouve votre stack.", "One moment, finding your stack.")}</p>
-        {!waiting && account.syncStatus === "connecting" && <p className="ac-note">{t("Le chargement prend plus de temps que prévu. Vous pouvez ouvrir votre stack et y suivre la synchronisation.", "Loading is taking longer than expected. You can open your stack and follow synchronization there.")} <Link to={returnTo} replace className="ac-text-button">{t("Continuer", "Continue")}</Link></p>}
+        <p className="ac-transition-title" role="status">{account.pendingDraftChoice || account.conflict ? t("Retrouve la bonne version de ta stack.", "Choose the right version of your stack.") : ["error", "unsaved"].includes(account.syncStatus) ? t("Tu es connecté.", "You are signed in.") : t("Un instant, on retrouve ta stack.", "One moment, finding your stack.")}</p>
+        {!waiting && account.syncStatus === "connecting" && <p className="ac-note">{t("Le chargement prend plus de temps que prévu. Tu peux ouvrir ta stack et y suivre la synchronisation.", "Loading is taking longer than expected. You can open your stack and follow synchronization there.")} <Link to={returnTo} replace className="ac-text-button">{t("Continuer", "Continue")}</Link></p>}
         <AccountAuthJourney
           transition
           mode="signin"
@@ -60,16 +60,16 @@ export default function AccountCallbackPage() {
               ? t("Connexion indisponible.", "Sign-in is unavailable.")
               : denied
                 ? t(
-                    "La connexion a été annulée ou refusée. Votre sélection est conservée.",
+                    "La connexion a été annulée ou refusée. Ta sélection est conservée.",
                     "Sign-in was cancelled or denied. Your selection is preserved.",
                   )
                 : waiting
                   ? t(
-                      "Vérification de votre connexion…",
+                      "Vérification de ta connexion…",
                       "Checking your sign-in…",
                     )
                   : t(
-                      "Ce lien n’a pas permis de vous connecter. Réessayez ou demandez un nouveau lien.",
+                      "Ce lien n’a pas permis de te connecter. Réessaye ou demande un nouveau lien.",
                       "This link could not sign you in. Try again or request a new link.",
                     )}
           </p>

@@ -56,7 +56,7 @@ test('local-only Storybook changes skip production, mixed app/CI/test edits fail
       ['real DS component mixed', ['src/ds/Button/Button.stories.tsx','src/ds/Button/Button.tsx'], 1],
       ['app test mixed', ['.storybook/main.ts','src/ds/test/invariants.browser.test.ts'], 1],
       ['app CI mixed', ['visual/__screenshots__/story.png','.github/workflows/preprod-ci.yml'], 1],
-      ['real agents reference mixed', ['visual/__screenshots__/story.png','visual/rubrique/__screenshots__/agents.png'], 1],
+      ['rubrique reference images from the baselines robot', ['visual/__screenshots__/story.png','visual/rubrique/__screenshots__/agents.png'], 0],
       ['non DS application story-like path', ['src/components/Payment.stories.tsx'], 1],
       ['package scripts mixed', ['.storybook/main.ts','package.json'], 1],
       ['non-story DS css mixed', ['src/ds/Button/Button.stories.tsx','src/ds/Button/Button.module.css'], 1],

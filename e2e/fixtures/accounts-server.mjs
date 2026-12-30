@@ -7,7 +7,7 @@ const port = Number(process.env.PLAYWRIGHT_ACCOUNTS_PORT || 8192);
 const origin = `http://127.0.0.1:${port}`;
 const users = new Map(), tokens = new Map(), stacks = new Map(), faults = [], requests = [];
 let oauthDenied = false;
-const passwords = new Map(), profiles = new Map(), mail = [];
+const passwords = new Map(), profiles = new Map(), mail = [], alerts = new Set();
 const emptyProfile = () => ({ displayName: null, avatarUrl: null, providerLocale: null, oauthProfileSource: null, autoFillAllowed: true });
 const profileFor = user => {
   if (!profiles.has(user.id)) profiles.set(user.id, emptyProfile());
@@ -74,6 +74,9 @@ function seed(input) {
   return user;
 }
 const fixture = { name: 'playwright-account-fixture', configureServer(server) {
+  // Node closes idle sockets after 5 s: with a 6 s delayed response the connection could be reset,
+  // and Chromium silently replays the GET, so the request log counted two for one fetch.
+  if (server.httpServer) server.httpServer.keepAliveTimeout = 120_000;
   server.middlewares.use(async (req, res, next) => {
     const url = new URL(req.url, origin), path = url.pathname;
     if (!['/__accounts-test/', '/auth/v1/', '/api/', '/rest/v1/', '/functions/v1/'].some(prefix => path.startsWith(prefix))) return next();
@@ -81,7 +84,7 @@ const fixture = { name: 'playwright-account-fixture', configureServer(server) {
       const input = ['POST', 'PUT', 'DELETE'].includes(req.method) ? await body(req) : {};
       if (typeof input.email === 'string' && !normalizeEmail(input.email).endsWith('@example.invalid')) return fail(res, 400, 'FIXTURE_IDENTITIES_ONLY');
       if (path.startsWith('/__accounts-test/')) {
-        if (path.endsWith('/reset')) { catalog.reset(input); users.clear(); tokens.clear(); stacks.clear(); passwords.clear(); profiles.clear(); mail.length = 0; faults.length = 0; requests.length = 0; oauthDenied = false; for (const item of input.users || []) seed(item); return send(res, 200, {}); }
+        if (path.endsWith('/reset')) { catalog.reset(input); users.clear(); tokens.clear(); stacks.clear(); passwords.clear(); profiles.clear(); mail.length = 0; alerts.clear(); faults.length = 0; requests.length = 0; oauthDenied = false; for (const item of input.users || []) seed(item); return send(res, 200, {}); }
         if (path.endsWith('/catalog-state')) return send(res, 200, catalog.snapshot());
         if (path.endsWith('/mailbox')) {
           res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' });
@@ -157,9 +160,13 @@ const fixture = { name: 'playwright-account-fixture', configureServer(server) {
       }
       if (path === '/auth/v1/logout') { if (url.searchParams.get('scope') !== 'others') tokens.delete(token); return send(res, 204); }
       if (path.startsWith('/rest/v1/')) return send(res, 200, []);
-      if (!path.startsWith('/api/stack-account') && !path.startsWith('/api/backoffice-accounts') && !path.startsWith('/api/backoffice-catalog') && path !== '/api/account-profile') return fail(res, 503, 'LEGACY_ENDPOINT_DISABLED_IN_RECIPE');
+      if (!path.startsWith('/api/stack-account') && !path.startsWith('/api/backoffice-accounts') && !path.startsWith('/api/backoffice-catalog') && path !== '/api/account-profile' && path !== '/api/stack-alerts') return fail(res, 503, 'LEGACY_ENDPOINT_DISABLED_IN_RECIPE');
       if (!user || !users.has(user.email) || !tokens.has(token)) return fail(res, 401, 'ACCOUNT_SESSION_INVALID');
       if (path === '/api/backoffice-catalog') return catalog.handle({ req, url, input, user, server, send, fail, res });
+      if (path === '/api/stack-alerts') {
+        if (req.method === 'PUT') { if (input.enabled) alerts.add(user.id); else alerts.delete(user.id); }
+        return send(res, 200, { enabled: alerts.has(user.id) });
+      }
       if (path === '/api/account-profile') {
         if (user.deleting) return fail(res, 409, 'ACCOUNT_DELETING');
         const profile = req.method === 'PUT' ? profileFor(user) : importOAuthProfile(user);
@@ -208,6 +215,6 @@ const fixture = { name: 'playwright-account-fixture', configureServer(server) {
   });
 } };
 const server = await createServer({ root: process.cwd(), cacheDir: `node_modules/.vite-accounts-${port}`,
-  define: { 'import.meta.env.VITE_STACK_ACCOUNT_ENABLED': '"true"', 'import.meta.env.VITE_ACCOUNT_GOOGLE_ENABLED': '"true"', 'import.meta.env.VITE_ACCOUNT_GITHUB_ENABLED': '"true"', 'import.meta.env.VITE_SUPABASE_URL': JSON.stringify(origin), 'import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY': '"playwright-only-publishable-key"' },
+  define: { 'import.meta.env.VITE_STACK_ACCOUNT_ENABLED': '"true"', 'import.meta.env.VITE_STACK_ALERTS_ENABLED': '"true"', 'import.meta.env.VITE_ACCOUNT_GOOGLE_ENABLED': '"true"', 'import.meta.env.VITE_ACCOUNT_GITHUB_ENABLED': '"true"', 'import.meta.env.VITE_SUPABASE_URL': JSON.stringify(origin), 'import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY': '"playwright-only-publishable-key"' },
   server: { host: '127.0.0.1', port, strictPort: true }, plugins: [fixture] });
 await server.listen(); console.log(`Playwright-only accounts fixture: ${origin}`);

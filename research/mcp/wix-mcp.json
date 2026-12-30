@@ -1,0 +1,341 @@
+{
+  "slug": "wix-mcp",
+  "name": "Wix MCP",
+  "publisher": "Wix",
+  "official": true,
+  "host_tool": "wix",
+  "category": "nocode-web",
+  "summary": {
+    "fr": "Le serveur officiel de Wix laisse ton assistant créer un site, le publier et agir sur tes sites existants. Il touche aussi à la boutique, aux rendez-vous et aux contenus. Commence sur un site d'essai.",
+    "en": "Wix's official server lets your assistant create a site, publish it and act on your existing sites. It also reaches the shop, bookings and content. Start on a test site."
+  },
+  "card": {
+    "fr": "Ton site Wix, modifié en discutant.",
+    "en": "Your Wix site, edited by chatting."
+  },
+  "meta_description": {
+    "fr": "Wix dans Claude ou ChatGPT : créer un site, ajouter un produit, corriger des textes. Ce que l'assistant peut publier, et le site d'essai à prévoir.",
+    "en": "Wix in Claude or ChatGPT: create a site, add a product, correct some copy. What the assistant can publish, and why you should set up a test site."
+  },
+  "examples": [
+    {
+      "fr": "Liste mes sites Wix.",
+      "en": "List my Wix sites."
+    },
+    {
+      "fr": "Ajoute un produit en brouillon dans ma boutique.",
+      "en": "Add a draft product to my shop."
+    },
+    {
+      "fr": "Quels textes de mon accueil sont trop longs ?",
+      "en": "Which texts on my home page are too long?"
+    }
+  ],
+  "for": {
+    "fr": "Tu gères un site Wix et ses petites mises à jour te mangent la semaine.",
+    "en": "You run a Wix site and its small updates eat up your week."
+  },
+  "not_for": {
+    "fr": "Ton site vend tous les jours et tu n'as pas de copie pour essayer.",
+    "en": "Your site sells every day and you have no copy to try on."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Ton compte Wix",
+        "en": "Your Wix account"
+      },
+      "icon": "account",
+      "fr": "L'assistant se connecte avec ton compte. Il peut agir sur les sites que ce compte gère.",
+      "en": "The assistant signs in with your account. It can act on the sites that account manages."
+    },
+    {
+      "title": {
+        "fr": "Un accès qui se coupe",
+        "en": "Access you can cut"
+      },
+      "icon": "cut",
+      "fr": "Déconnecte Wix dans les réglages de ton assistant pour arrêter l'accès.",
+      "en": "Disconnect Wix in your assistant's settings to stop the access."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "La page de Wix ne cite pas d'offre minimale pour se connecter.",
+      "en": "Wix's page names no minimum plan for connecting."
+    },
+    "advanced": {
+      "fr": "Certaines fonctions d'un site, comme la vente, dépendent de ton offre Wix.",
+      "en": "Some site features, such as selling, depend on your Wix plan."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Quels sites sont reliés à mon compte ?",
+        "en": "Which sites are linked to my account?"
+      },
+      {
+        "fr": "Montre les produits de ma boutique.",
+        "en": "Show the products in my shop."
+      },
+      {
+        "fr": "Explique comment relier un domaine à mon site.",
+        "en": "Explain how to link a domain to my site."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un site d'essai à partir d'un modèle, sans le publier.",
+        "en": "Create a test site from a template, without publishing it."
+      },
+      "check": {
+        "fr": "Il apparaît dans ta liste de sites Wix. Supprime-le depuis Wix ensuite.",
+        "en": "It appears in your list of Wix sites. Delete it from Wix afterwards."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Une erreur après avoir changé de compte ? Déconnecte Wix dans ton assistant, puis reconnecte-le.",
+      "en": "An error after switching accounts? Disconnect Wix in your assistant, then connect it again."
+    },
+    {
+      "fr": "L'assistant agit sur le mauvais site ? Donne le nom exact du site dans ta demande.",
+      "en": "The assistant acts on the wrong site? Give the exact site name in your request."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.wix.com/mcp. Connexion avec ton compte Wix, ou par clé d'API.",
+      "en": "Server address: https://mcp.wix.com/mcp. Sign-in with your Wix account, or with an API key."
+    },
+    {
+      "fr": "Pour Claude Code, Cursor, Codex et VS Code, Wix propose un plugin qui ajoute aussi ses skills.",
+      "en": "For Claude Code, Cursor, Codex and VS Code, Wix offers a plugin that also adds its skills."
+    },
+    {
+      "fr": "Le « Wix Site MCP » est un autre serveur, destiné aux visiteurs d'un site.",
+      "en": "The “Wix Site MCP” is another server, meant for a site's visitors."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth",
+    "key"
+  ],
+  "access": "read_write",
+  "plan": "unknown",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire tes sites, leurs contenus et l'aide de Wix",
+      "en": "Read your sites, their content and Wix's help"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer et publier un site, modifier ses contenus et sa boutique",
+      "en": "Create and publish a site, edit its content and shop"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir la liste de tes sites",
+        "en": "see the list of your sites"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "ajouter un produit, publier une page",
+        "en": "add a product, publish a page"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "gemini",
+      "how": "url"
+    },
+    {
+      "assistant": "copilot",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre l'annuaire des connecteurs, cherche Wix et connecte ton compte.",
+        "en": "In Claude, open the connector directory, search for Wix and connect your account."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, ouvre la liste des applications, cherche Wix et connecte ton compte.",
+        "en": "In ChatGPT, open the app directory, search for Wix and connect your account."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.wix.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "Gemini",
+    "Microsoft Copilot",
+    "claude-code",
+    "cursor",
+    "Codex",
+    "vscode"
+  ],
+  "docs_url": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp",
+  "sources": [
+    {
+      "label": "Wix — présentation du serveur MCP",
+      "url": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp"
+    },
+    {
+      "label": "Claude — connecteur Wix",
+      "url": "https://claude.com/marketplace/plugins/wix-connector"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu repousses toujours la mise à jour du site ? Branche Wix et commence par un site d'essai. Le vrai viendra quand tu auras compris ses gestes.",
+      "en": "Do you keep putting off the site update? Plug in Wix and start with a test site. The real one can wait until you understand its moves.",
+      "source": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp"
+    },
+    "intro": {
+      "fr": "« Je change juste un prix », et te voilà une heure plus tard à déplacer des photos. Ici, tu dictes le changement et tu relis. Le connecteur, c'est le lien entre ton assistant et Wix. Il va droit au but, y compris quand le but est mauvais.",
+      "en": "“I'll just change one price”, and an hour later you are moving photos around. Here, you dictate the change and review it. The connector is the link between your assistant and Wix. It goes straight to the point, even when the point is wrong."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "La boutique à remplir",
+          "en": "The shop to fill"
+        },
+        "ask": {
+          "fr": "Ajoute ces cinq bougies en produits masqués, avec le nom, le prix et la description de ma liste.",
+          "en": "Add these five candles as hidden products, with the name, price and description from my list."
+        },
+        "gain": {
+          "fr": "Tu relis cinq produits au lieu de les saisir.",
+          "en": "You review five products instead of typing them."
+        },
+        "source": "https://claude.com/marketplace/plugins/wix-connector",
+        "icon": "shop"
+      },
+      {
+        "title": {
+          "fr": "Le site d'un nouveau client",
+          "en": "A new client's site"
+        },
+        "ask": {
+          "fr": "Crée un site d'essai pour un studio de yoga à partir d'un modèle. Ne le publie pas.",
+          "en": "Create a test site for a yoga studio from a template. Do not publish it."
+        },
+        "gain": {
+          "fr": "Une base à montrer dès le premier rendez-vous.",
+          "en": "A starting point to show at the first meeting."
+        },
+        "source": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "La question technique",
+          "en": "The technical question"
+        },
+        "ask": {
+          "fr": "Cherche dans l'aide de Wix comment relier mon domaine, puis donne-moi les étapes dans l'ordre.",
+          "en": "Search Wix's help for how to link my domain, then give me the steps in order."
+        },
+        "gain": {
+          "fr": "La réponse vient de l'aide officielle.",
+          "en": "The answer comes from the official help."
+        },
+        "source": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp",
+        "icon": "search"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Nomme le site à chaque fois",
+          "en": "Name the site every time"
+        },
+        "source": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp",
+        "icon": "brief",
+        "fr": "Un compte peut contenir plusieurs sites. Commence ta demande par le nom de celui à modifier.",
+        "en": "One account can hold several sites. Start your request with the name of the one to edit."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un changement déjà en ligne ?",
+          "en": "A change already live?"
+        },
+        "fr": "L'assistant peut publier un site, pas seulement préparer un brouillon.",
+        "en": "The assistant can publish a site, not just prepare a draft.",
+        "workaround": {
+          "fr": "Écris « ne publie rien », puis publie toi-même depuis Wix.",
+          "en": "Write “publish nothing”, then publish from Wix yourself."
+        },
+        "source": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp",
+        "community": false,
+        "icon": "confirm"
+      },
+      {
+        "title": {
+          "fr": "Un accès plus large que prévu ?",
+          "en": "Wider access than expected?"
+        },
+        "fr": "Tous les outils sont ouverts au départ, y compris ceux qui agissent sur le compte.",
+        "en": "Every tool is open from the start, including those that act on the account.",
+        "workaround": {
+          "fr": "Règle les outils de Wix sur « demander » dans ton assistant.",
+          "en": "Set Wix's tools to “ask” in your assistant."
+        },
+        "source": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp",
+        "community": false,
+        "icon": "rights"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wix — présentation du serveur MCP",
+        "url": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp"
+      },
+      {
+        "label": "Claude — connecteur Wix",
+        "url": "https://claude.com/marketplace/plugins/wix-connector"
+      }
+    ]
+  }
+}

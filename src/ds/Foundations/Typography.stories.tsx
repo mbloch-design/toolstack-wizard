@@ -21,9 +21,9 @@ const row = (label: string, sample: ReactNode) => <div style={{ display: "grid",
 /** The scale in force (09/11/2026, « délicat »): thin role weights compensated by size, Inter for every interface text. Switch the theme in the toolbar for dark. */
 export const Scale: Story = {
   render: (_args, { globals: { lang } }) => <div style={{ maxWidth: 760 }}>
-    {row("64", <p style={role("title-xl")}>{t(lang, "Votre stack, au clair.", "Your stack, made clear.")}</p>)}
+    {row("64", <p style={role("title-xl")}>{t(lang, "Ta stack, au clair.", "Your stack, made clear.")}</p>)}
     {row("42", <Amount size="figure" value={formatAmount(51, "EUR", lang)} unit={t(lang, "/mois", "/mo")} />)}
-    {row("21", <p style={role("title-m")}>{t(lang, "Quelle formule de Canva avez-vous ?", "Which Canva plan do you have?")}</p>)}
+    {row("21", <p style={role("title-m")}>{t(lang, "Quelle formule de Canva as-tu ?", "Which Canva plan do you have?")}</p>)}
     {row("17", <Amount value={formatAmount(1234.5, "EUR", lang)} unit={t(lang, "/mois", "/mo")} />)}
     {row(t(lang, "16 libellé", "16 label"), <p style={role("label")}>{t(lang, "2 outils sur 5 renseignés", "2 of 5 tools filled in")}</p>)}
     {row(t(lang, "16 texte", "16 text"), <p style={role("text")}><b style={{ fontWeight: "var(--tt-w-em)" }}>{t(lang, "Soit 612 € par an.", "That is €612 a year.")}</b> {t(lang, "Notion pèse plus de la moitié de la note à lui seul.", "Notion alone is more than half the bill.")}</p>)}

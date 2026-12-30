@@ -8,8 +8,8 @@ const owner = "11111111-1111-4111-8111-111111111111";
 const sessionId = "22222222-2222-4222-8222-222222222222";
 const reviewId = "44444444-4444-4444-8444-444444444444";
 const token = `header.${Buffer.from(JSON.stringify({ sub: owner, session_id: sessionId })).toString("base64url")}.signature`;
-const review = { id: reviewId, rating: 4, body: "Très bien pour les notes.", lang: "fr", createdAt: "2026-12-04T09:00:00Z", updatedAt: "2026-12-04T09:00:00Z", hidden: false, author: { name: "Alice", avatarUrl: null } };
-const summary = { count: 1, average: 4, distribution: { 1: 0, 2: 0, 3: 0, 4: 1, 5: 0 }, reviews: [review] };
+const review = { id: reviewId, rating: 4, body: "Très bien pour les notes.", lang: "fr", createdAt: "2026-12-04T09:00:00Z", updatedAt: "2026-12-04T09:00:00Z", hidden: false, writtenBy: "member", author: { name: "Alice", avatarUrl: null } };
+const summary = { assistants: { count: 0, average: null }, count: 1, average: 4, distribution: { 1: 0, 2: 0, 3: 0, 4: 1, 5: 0 }, reviews: [review] };
 
 function call(method: string, query: Record<string, string>, body?: unknown, signedIn = true) {
   const f = httpFixture(body, method);

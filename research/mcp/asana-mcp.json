@@ -1,0 +1,357 @@
+{
+  "slug": "asana-mcp",
+  "name": "Asana MCP",
+  "publisher": "Asana",
+  "official": true,
+  "host_tool": "asana",
+  "category": "organization",
+  "summary": {
+    "fr": "Le serveur officiel d'Asana laisse ton assistant chercher, créer et mettre à jour des tâches et des projets. Il voit ce que ton compte voit. Il peut aussi supprimer une tâche.",
+    "en": "Asana's official server lets your assistant search, create and update tasks and projects. It sees what your account sees. It can also delete a task."
+  },
+  "card": {
+    "fr": "Le point projet, sans ouvrir dix onglets.",
+    "en": "The project update, without ten open tabs."
+  },
+  "meta_description": {
+    "fr": "Asana dans Claude ou ChatGPT : trouver les retards, créer un projet, écrire le point d'avancement. Ce qui part sans aperçu, et comment l'éviter.",
+    "en": "Asana in Claude or ChatGPT: find what is late, create a project, write the status update. What goes out with no preview, and how you can avoid it."
+  },
+  "examples": [
+    {
+      "fr": "Quelles tâches sont en retard chez nous ?",
+      "en": "Which of our tasks are overdue?"
+    },
+    {
+      "fr": "Prépare un projet « Salon de mars » à valider.",
+      "en": "Draft a “March trade show” project for me to approve."
+    },
+    {
+      "fr": "Où en est la refonte du site ?",
+      "en": "Where is the website redesign at?"
+    }
+  ],
+  "for": {
+    "fr": "Ton équipe vit dans Asana et tu écris les points d'avancement.",
+    "en": "Your team lives in Asana and you write the status updates."
+  },
+  "not_for": {
+    "fr": "Tu travailles seul avec une courte liste : Asana suffit sans assistant.",
+    "en": "You work alone with a short list: Asana is enough without an assistant."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Tes droits, pas plus",
+        "en": "Your rights, no more"
+      },
+      "icon": "account",
+      "fr": "L'assistant ne voit pas un projet qui t'est fermé dans Asana.",
+      "en": "The assistant cannot see a project that is closed to you in Asana."
+    },
+    {
+      "title": {
+        "fr": "Un seul espace à la fois",
+        "en": "One workspace at a time"
+      },
+      "icon": "limit",
+      "fr": "À la connexion, tu choisis un espace de travail. Les autres restent hors de portée.",
+      "en": "When connecting, you pick one workspace. The others stay out of reach."
+    },
+    {
+      "title": {
+        "fr": "Le blocage par l'équipe",
+        "en": "Blocking by the team"
+      },
+      "icon": "admin",
+      "fr": "Avec l'offre Enterprise+, un administrateur peut autoriser ou bloquer chaque assistant.",
+      "en": "On the Enterprise+ plan, an admin can allow or block each assistant."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "La page d'Asana ne cite pas d'offre minimale pour se connecter.",
+      "en": "Asana's page names no minimum plan for connecting."
+    },
+    "advanced": {
+      "fr": "La recherche détaillée de tâches demande un compte Asana payant.",
+      "en": "Detailed task search requires a paid Asana account."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Montre mes tâches non terminées.",
+        "en": "Show my incomplete tasks."
+      },
+      {
+        "fr": "Liste les projets actifs de mon équipe.",
+        "en": "List my team's active projects."
+      },
+      {
+        "fr": "Résume les derniers échanges sur cette tâche.",
+        "en": "Summarise the latest comments on this task."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée une tâche « Test ToolTrim » qui m'est assignée, sans autre participant.",
+        "en": "Create a “ToolTrim test” task assigned to me, with nobody else on it."
+      },
+      "check": {
+        "fr": "Elle apparaît dans « Mes tâches ». Supprime-la ensuite dans Asana.",
+        "en": "It appears in “My tasks”. Delete it in Asana afterwards."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "« Client not found » ? Retire Asana de ton assistant, puis ajoute-le de nouveau.",
+      "en": "“Client not found”? Remove Asana from your assistant, then add it again."
+    },
+    {
+      "fr": "La connexion demande une autorisation ? Ton administrateur a bloqué l'application : envoie-lui la demande proposée.",
+      "en": "The sign-in asks for approval? Your admin blocked the app: send them the request offered."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.asana.com/v2/mcp. Connexion par OAuth.",
+      "en": "Server address: https://mcp.asana.com/v2/mcp. Sign-in by OAuth."
+    },
+    {
+      "fr": "Asana n'offre pas d'accès partiel : la connexion ouvre tous les outils disponibles.",
+      "en": "Asana offers no partial access: signing in opens every available tool."
+    },
+    {
+      "fr": "Certains assistants demandent un identifiant d'application créé chez Asana.",
+      "en": "Some assistants need an app ID created at Asana."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "unknown",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire les tâches, les projets, les portefeuilles et les commentaires",
+      "en": "Read tasks, projects, portfolios and comments"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer et modifier des tâches, publier un point d'avancement",
+      "en": "Create and edit tasks, post a status update"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer une tâche et ses sous-tâches",
+      "en": "Delete a task and its subtasks"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir les retards d'un projet",
+        "en": "see what is late in a project"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "assigner une tâche, commenter",
+        "en": "assign a task, comment"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "effacer une tâche en double",
+        "en": "delete a duplicate task"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "admin_controls"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre l'annuaire des connecteurs, cherche Asana et connecte ton compte.",
+        "en": "In Claude, open the connector directory, search for Asana and connect your account."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, ouvre les plugins, cherche Asana et connecte ton compte.",
+        "en": "In ChatGPT, open the plugins, search for Asana and connect your account."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.asana.com/v2/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "Codex",
+    "cursor",
+    "vscode"
+  ],
+  "docs_url": "https://developers.asana.com/docs/using-asanas-mcp-server",
+  "sources": [
+    {
+      "label": "Asana — utiliser le serveur MCP",
+      "url": "https://developers.asana.com/docs/using-asanas-mcp-server"
+    },
+    {
+      "label": "Asana — liste des outils",
+      "url": "https://developers.asana.com/docs/mcp-tools-reference"
+    },
+    {
+      "label": "Claude — connecteur Asana",
+      "url": "https://claude.com/marketplace/plugins/asana-connector"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu passes ton vendredi à écrire où en sont les projets ? Branche Asana et fais préparer le brouillon. Tu gardes la publication.",
+      "en": "Do you spend Fridays writing where projects stand? Plug in Asana and have the draft prepared. You keep the publishing.",
+      "source": "https://developers.asana.com/docs/mcp-tools-reference"
+    },
+    "intro": {
+      "fr": "Dans Asana, tout est à jour, sauf la tâche que tu cherches. Ici, tu poses la question à voix haute et tu obtiens la liste. Le connecteur, c'est le lien entre ton assistant et Asana. Il lit vite, mais il écrit vite aussi.",
+      "en": "In Asana, everything is up to date, except the task you are looking for. Here, you ask the question out loud and get the list. The connector is the link between your assistant and Asana. It reads fast, but it writes fast too."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Le point du vendredi",
+          "en": "The Friday update"
+        },
+        "ask": {
+          "fr": "Résume l'avancement du projet Refonte : fait, en retard, bloqué. Rédige le point, ne le publie pas.",
+          "en": "Summarise progress on the Redesign project: done, late, blocked. Write the update, do not post it."
+        },
+        "gain": {
+          "fr": "Un brouillon à corriger, pas une page blanche.",
+          "en": "A draft to correct, not a blank page."
+        },
+        "source": "https://developers.asana.com/docs/mcp-tools-reference",
+        "icon": "week"
+      },
+      {
+        "title": {
+          "fr": "Après la réunion",
+          "en": "After the meeting"
+        },
+        "ask": {
+          "fr": "Voici mes notes. Montre-moi les tâches que tu créerais, avec un responsable et une date, avant de les ajouter.",
+          "en": "Here are my notes. Show me the tasks you would create, with an owner and a date, before adding them."
+        },
+        "gain": {
+          "fr": "Chaque décision trouve son responsable.",
+          "en": "Every decision finds its owner."
+        },
+        "source": "https://developers.asana.com/docs/mcp-tools-reference",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Le nouveau projet",
+          "en": "The new project"
+        },
+        "ask": {
+          "fr": "Prépare un aperçu de projet pour le salon de mars, avec ses sections et ses tâches.",
+          "en": "Prepare a project preview for the March trade show, with its sections and tasks."
+        },
+        "gain": {
+          "fr": "Un plan à valider avant que l'équipe le voie.",
+          "en": "A plan to approve before the team sees it."
+        },
+        "source": "https://developers.asana.com/docs/mcp-tools-reference",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Demande un aperçu",
+          "en": "Ask for a preview"
+        },
+        "source": "https://developers.asana.com/docs/mcp-tools-reference",
+        "icon": "draft",
+        "fr": "Asana propose des outils d'aperçu pour une tâche ou un projet. Écris « montre-moi l'aperçu avant de créer ».",
+        "en": "Asana offers preview tools for a task or a project. Write “show me the preview before creating”."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Vingt tâches créées d'un coup ?",
+          "en": "Twenty tasks created at once?"
+        },
+        "fr": "L'outil de création groupée n'affiche ni aperçu ni demande d'accord.",
+        "en": "The bulk creation tool shows no preview and asks for no approval.",
+        "workaround": {
+          "fr": "Exige la liste dans la discussion, puis donne ton accord.",
+          "en": "Demand the list in the chat, then give your approval."
+        },
+        "source": "https://developers.asana.com/docs/mcp-tools-reference",
+        "community": false,
+        "icon": "confirm"
+      },
+      {
+        "title": {
+          "fr": "Des sous-tâches ont disparu ?",
+          "en": "Subtasks have gone?"
+        },
+        "fr": "Supprimer une tâche efface aussi ses sous-tâches, sauf celles rangées dans un autre projet.",
+        "en": "Deleting a task also removes its subtasks, except those filed in another project.",
+        "workaround": {
+          "fr": "Fais marquer la tâche comme terminée plutôt que supprimée.",
+          "en": "Have the task marked complete instead of deleted."
+        },
+        "source": "https://developers.asana.com/docs/mcp-tools-reference",
+        "community": false,
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Asana — liste des outils",
+        "url": "https://developers.asana.com/docs/mcp-tools-reference"
+      },
+      {
+        "label": "Asana — utiliser le serveur MCP",
+        "url": "https://developers.asana.com/docs/using-asanas-mcp-server"
+      }
+    ]
+  }
+}

@@ -20,10 +20,10 @@ describe("plugging card (S1 bis)", () => {
     const stripe = servers.find((s) => s.slug === "stripe-mcp")!;
     expect(plugCard(stripe, "claude", "Stripe", "fr").find((s) => s.action)?.action).toMatchObject({ kind: "open", label: "Ouvrir dans Claude" });
     const cursor = plugCard(notion, "cursor", "Notion", "fr");
-    // Cursor documents a direct install link: it is the step's action, the copy goes under it.
-    expect(cursor.find((s) => s.action)?.action).toMatchObject({ kind: "open", label: "Ouvrir dans Cursor" });
+    // Grok Build (ex-Cursor) documents a direct install link: it is the step's action, the copy goes under it.
+    expect(cursor.find((s) => s.action)?.action).toMatchObject({ kind: "open", label: "Ouvrir dans Grok Build (ex-Cursor)" });
     expect(cursor.find((s) => s.secondary)?.secondary).toMatchObject({ kind: "copy", label: "Copier la configuration", type: "config" });
-    // Where to paste comes from Cursor's own documentation.
+    // Where to paste comes from Grok Build's own documentation.
     expect(cursor.map((s) => s.text).join(" ")).toContain("~/.cursor/mcp.json");
     // Gemini documents nothing we could read: the step says so and sends to the vendor's documentation.
     const miro = servers.find((s) => s.slug === "miro-mcp")!;
@@ -80,5 +80,11 @@ describe("the sheet's hook (step 1, 17/11)", () => {
     expect(hookSentence(notion, "Notion", "fr")).toBe("Dans Notion, ton assistant peut lire, modifier et supprimer tes données. Côté forfait : fonctionne sur tous les forfaits Notion. Le branchement se fait en un clic depuis Claude, ChatGPT ou Gemini.");
     expect(hookSentence(sheet("google-analytics-mcp"), "Google Analytics", "fr")).toMatch(/^Dans Google Analytics, ton assistant peut lire tes données, sans rien y modifier\..* Le serveur tourne sur ton ordinateur\.$/);
     expect(hookSentence(sheet("stripe-mcp"), "Stripe", "fr")).toBe("Dans Stripe, ton assistant peut lire et modifier tes données et engager des paiements. Le branchement se fait en un clic depuis Claude ou ChatGPT.");
+  });
+
+  it("gives a local server's own install steps when its publisher wrote them", () => {
+    const card = plugCard(servers.find((s) => s.slug === "microsoft-clarity-mcp")!, "claude", "Microsoft Clarity", "fr").map((step) => step.text).join(" ");
+    expect(card).toContain("Claude pour ordinateur");
+    expect(card).not.toContain("ne détaille pas");
   });
 });

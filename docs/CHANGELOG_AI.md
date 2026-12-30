@@ -1,3 +1,249 @@
+## 2026-12-29 · Soumettre · « 5 critères » sans bande bleue (branche `claude/project-thread-gmdt7o`, local)
+
+- Michael : « bug de couleur de fond ». La bande bleu pâle, reste d'une ancienne version et présente aussi sur tooltrim.com, est retirée : la section est posée sur la feuille blanche.
+- « 3,8 » en français. Le texte de CommuteBar parlait d'appels ; il suit maintenant la fiche (travail sur Mac avant un trajet régulier).
+
+## 2026-12-29 · Soumettre · La page après l'envoi gratuit vend le coupe-file (branche `claude/project-thread-gmdt7o`, local)
+
+- « {outil} est dans la file d’attente. » : deux cartes, file gratuite et coupe-file, avec leurs dates calculées, puis « Accélérer l’examen de ma fiche · 9 $ ». Remboursement, badge, nofollow et publication non garantie sont lisibles avant de payer. FR et EN.
+- La fiche prioritaire à 29 $ a sa propre carte, avec le lien dofollow en titre. La page distingue la date de notre réponse et la publication, qui vient ensuite.
+- Page après le paiement du coupe-file : date de réponse dans une carte, puis la fiche à 29 $ avec son lien dofollow ; le formulaire s’ouvre avec l’outil déjà rempli, à 14,50 $ (code -50 %, essai). 
+- Code du badge : lien direct vers la page de la langue (plus de redirection), texte alternatif qui décrit ToolTrim, largeur déclarée. Les badges déjà posés restent valides.
+- Page Soumettre : les trois offres se comparent d’un regard, sans image (composant `src/ds/Offers`), anciens styles `sp-plan-*` retirés de `src/index.css`. Prix, parcours et paiement inchangés.
+- Étape du badge raccourcie : offre à 29 $ compacte, avec ses arguments concrets (sans badge, lien dofollow DR 43, 5 jours ouvrés au lieu de 4 à 6 semaines), aperçu réduit, bouton « Copier le code », plus d’adresse à redonner ni de case à cocher : le badge est vérifié sur la page soumise.
+- Page Soumettre et emails : la fiche à 29 $ est publiée sous 5 jours ouvrés, sauf outil contraire aux conditions ; la note n’en dépend jamais. Le gratuit et le coupe-file restent soumis à la sélection. Conditions générales mises en accord ; les 29 $ sont des frais de traitement de dossier, sans remboursement annoncé en cas de refus (décision de Michael). Le coupe-file à 9 $ reste remboursé.
+- Quand le paiement est confirmé dans ce navigateur, la page ne propose plus de payer pour la même demande.
+- Le nombre de demandes devant n'est pas affiché : les demandes gratuites traitées ne sont marquées nulle part.
+
+## 2026-12-29 · Accueil · Emplacement « Sponsorisé », invisible sans client (branche `claude/project-thread-pb6o88`, local)
+
+- La page Soumettre vend une mise en avant sur l'accueil (« à partir de 99 $ », par le formulaire Contact, sans paiement en ligne), mais l'accueil n'avait pas d'emplacement. Il vient de `catalogPlacements.ts`, comme Outils et les catégories : `{ placement: "home", slug, sponsored: true, until }`, trois au plus.
+- Sans entrée payée, rien ne s'affiche, ni titre ni espace. Avec une entrée : titre « Sponsorisé », étiquette sur chaque outil, et la phrase qui dit que la note n'en dépend pas. Une entrée sans `sponsored` ou terminée est ignorée.
+- `catalogPlacements` sort du paquet partagé du catalogue, pour ne pas le charger sur l'accueil.
+
+## 2026-12-29 · Confiance · Liens à commission annoncés partout où ils apparaissent (branche `claude/project-thread-pb6o88`, local)
+
+- La fiche outil était seule à le dire. La même phrase (`mentionCommission`) est maintenant sous « Ouvrir … » dans Ma stack, sous les boutons des comparatifs, en tête des guides concernés et à côté de chacun de leurs liens. FR et EN, seulement quand un lien rapporte vraiment.
+- Moteurs : les liens d'un guide passés par un sous-domaine de campagne ou un réseau (`try.gamma.app/…`, `tidd.ly`) sortaient en `nofollow` ; ils sortent en `sponsored`, avec la même détection que la mention.
+- Affirmations inexactes retirées : « sans affiliation » et « outils testés » (description de secours des guides), « 100 % indépendant, sans accord commercial » (page Méthode).
+
+## 2026-12-29 · Agents · Le compte et Ma stack au centre de la connexion (branche `claude/assistant-compte`, fermé par défaut)
+
+- Michael : se connecter permet d'agir sur sa stack, et ToolTrim est là pour gagner de l'argent et apprendre. La fenêtre met « avec Ma stack » en avant dès que l'option est ouverte ; le catalogue sans compte devient un lien discret. Option éteinte : fenêtre inchangée. Publier des avis demande Ma stack et n'est jamais coché d'avance.
+- Mesures avec consentement, jusqu'à la stack connectée. Essai réel préparé sur un projet Supabase de test : `scripts/assistant-essai.mjs`. Étude des changements proposés par l'assistant, sans rien construire. Tout est dans `docs/ASSISTANT_STACK.md`.
+- Le script a tourné contre un faux Supabase local. Restent le vrai projet de test, Storybook et la construction complète.
+
+## 2026-12-29 · Accueil · Titre et textes d'entrée au « tu » (branche `claude/project-thread-pb6o88`, local)
+
+- Décision de Michael : « Oui, tout au tu » pour l'accueil. Titre, sous-titre et textes des visiteurs de retour ou connectés. L'anglais et les boutons ne changent pas.
+- Le titre et la description Google (`HomePageV2`, `vite.config.ts`) restent au « vous » : le référencement est chez Codex. Les phrases qui décrivent les outils viennent du catalogue et ne changent pas.
+
+## 2026-12-29 · Ma stack et comptes · Passage au « tu » (branche `claude/project-thread-pb6o88`, local)
+
+- La charte (`docs/tooltrim-strategy/08-editorial-guidelines.md`) demande « tu ». Ma stack, échéances, e-mail d'alerte et sa page d'arrêt, écrans de compte, accord donné à un assistant et titre des pistes tirées de Ma stack la suivent. L'anglais ne change pas.
+- Restent au « vous » : textes légaux, consentement, formulaires Soumettre et Contact, accueil, autres pages du site, et les modèles d'e-mails Supabase (`supabase/templates/account`), à changer avec le tableau de bord. « Vous êtes combien à l'utiliser ? » est un vrai pluriel.
+- Un seul commit de textes, sans changement de logique : `git revert` suffit pour revenir en arrière.
+- Vérifié : `typecheck`, `npx vitest run` (1 289), `test:api`, `test:ma-stack` (238), `lint:ds`, e2e comptes et Ma stack. 16 essais anciens (`ma-stack`, `pricing-audit-regressions`, `stack-budget`, `stack-usage`) échouent aussi sans ce commit. Construction complète non relancée.
+
+## 2026-12-29 · Soumission · Coupe-file à 9 $ pour l'offre gratuite (branche `claude/project-thread-gmdt7o`, local, éteint)
+
+- Décision de Michael : 9 $, réponse en 10 jours ouvrés, remboursé si l'outil est refusé. Le coupe-file vend la vitesse seulement ; la fiche à 29 $ reste la recommandée.
+- Proposé une fois la demande gratuite enregistrée, et en une ligne sous l'offre gratuite. L'ignorer ne change rien.
+- Paiement relu chez Creem par le serveur (`api/_fast-track.ts`, servi par `verify-payment` : toujours 12 fonctions). Back-office : section « Coupe-file », la plus urgente en premier.
+- Page fermée après le paiement : Creem prévient aussi le serveur (`/api/creem-webhook`, signature vérifiée, paiement relu). Secret à poser par Michael.
+- Produit créé dans Creem et option allumée dans le code le 29/12/2026 : ouverture à la prochaine mise en ligne. Activation : `docs/EXPLOITATION_SOUMISSIONS.md`.
+- Vérifié : `typecheck`, `lint:ds`, tests API avec un vrai Redis local, tests de la page et du back-office, parcours FR et EN avec Creem simulé. Non lancés : construction complète, Storybook, e2e.
+
+## 2026-12-29 · Agents · Guides de connexion complétés (branche `claude/guide-assistant`)
+
+- Après lecture du texte de Toolfolio : l'assistant fait lui-même ce qu'il peut après l'accord, vérifie avec `claude mcp get`, active ToolTrim dans la conversation Claude, et sait quoi faire selon l'erreur. FR et EN, catalogue et Ma stack.
+
+## 2026-12-29 · Accueil · « Connecter mon assistant » devient un vrai bouton (branche `claude/accueil-assistant`)
+
+- Deuxième bouton clair à côté de « Construire ma stack », avec les logos de Claude et ChatGPT en une seule couleur. « Explorer les outils » est retiré à la demande de Michael : les outils restent dans le menu et plus bas sur la page. Sous 1 400 px, les deux boutons passent l'un sous l'autre, à la même largeur.
+- Logos limités aux assistants couverts par le guide : `src/data/assistantGlyphs.ts`.
+
+## 2026-12-29 · Ma stack · Une raison de revenir : échéances, puis alerte par e-mail (branche `claude/project-thread-pb6o88`, local)
+
+- Demande de Michael : des visiteurs qui reviennent et des comptes créés, pour les freelances. Le référencement est confié à Codex.
+- Constat : du 30/10 au 26/12, le catalogue ne montre que trois outils au prix modifié. Xero est une vraie hausse annoncée ; WeTransfer est une correction de source ; DisplaySwitcher n'est pas vérifié. Une alerte de prix seule serait presque muette ; un renouvellement, lui, arrive à coup sûr.
+- Échéances : la fiche d'un outil payant de Ma stack accepte une date (renouvellement annuel ou fin d'essai) et la donne à l'agenda (`.ics`, une semaine avant). Tuile « À venir ». Champ facultatif `renewals` de la stack v4, sans changement du validateur SQL.
+- Alerte par e-mail, éteinte par défaut (`VITE_STACK_ALERTS_ENABLED`, `STACK_ALERTS_ENABLED`) : case jamais cochée d'avance, dans la tuile et dans les paramètres du compte. Une semaine avant une date, ou quand un éditeur annonce un prix. Les prix viennent de `src/lib/priceChanges.ts`, rempli à la main après lecture de la page officielle, jamais d'un écart entre deux relevés.
+- Arrêt en un clic sans connexion ; ouvrir le lien n'arrête rien. Chaque ligne n'est envoyée qu'une fois. Activation : `docs/STACK_ACCOUNT_OPERATIONS.md`, « Alertes de Ma stack ».
+- Migration renumérotée `20261229170000` à la réunion : `20261229150000` était déjà pris par la lecture de Ma stack par un assistant.
+- Données structurées des comparatifs : l'auteur est ToolTrim, sans nom de personne (Michael : « Non, rester anonyme »).
+- Aucun e-mail réel envoyé, aucune migration appliquée, aucun compte créé.
+- Vérifié : `typecheck`, `npx vitest run` (1 268), `test:api`, `test:ma-stack` (236), `test:accounts:db`, `test:alerts:db`, `lint:ds`, e2e Ma stack et barre latérale (16), e2e comptes (53 : « late A response… » échouait déjà sur `7bb25219`, car il cliquait un écran d'accueil qui disparaît aussitôt après la déconnexion ; test corrigé, aucun défaut du site). Non lancé : `test:ds`.
+
+## 2026-12-29 · Agents · Un assistant peut publier des avis (branche `claude/avis-assistant`, fermé par défaut)
+
+- Choix de Michael : l'avis part sans relecture, avec la mention « Écrit par un assistant ». Droit à part de la lecture de Ma stack, décoché au départ, retirable dans les paramètres du compte.
+- Un avis par fiche et par personne, 3 par jour, 20 par mois, ajout seulement. Comptés à part de la note des membres. Détails et limites : `docs/ASSISTANT_STACK.md`.
+- Vérifié en local : base éphémère, tests API et page d'accord. Rien d'appliqué dans le Supabase en ligne ; restent Storybook, le navigateur et un vrai serveur OAuth.
+
+## 2026-12-29 · Agents · « Connecter mon assistant » (branche `claude/copier-ma-stack`)
+
+- Demande de Michael, d'après la fenêtre de Toolfolio, dans le style ToolTrim : trois étapes, un bouton qui copie la ligne, le guide. Bouton secondaire sur l'accueil, principal en haut d'Outils pour l'IA, et dans la page Ma stack. La fenêtre se charge au premier clic. Mesure : `assistant_connect_open`, `assistant_connect_copy`.
+- Guide lu par l'assistant : s'arrêter si ToolTrim répond déjà, ne suivre que sa partie, garder les autres réglages, ne dire « branché » qu'après un vrai appel.
+- « Inclure Ma stack », en lecture seule, construit et fermé : `docs/ASSISTANT_STACK.md`. Rien d'appliqué dans le Supabase en ligne.
+- Vérifié en local : tests API, base éphémère, page d'accord. Restent la construction complète, Storybook, le navigateur et un essai avec un vrai serveur OAuth.
+
+## 2026-12-29 · Coquille · « Ma stack » seulement en haut à droite (branche `claude/copier-ma-stack`)
+
+- Décision de Michael : pas de « Ma stack » dans la barre latérale gauche. Le lien y était, en plus du bouton en haut à droite ; il est retiré. Au téléphone, l'onglet du bas reste.
+- `e2e/sidebar-preference.spec.ts` contrôle l'accès à neuf largeurs, barre ouverte et réduite ; à lancer avec les tests navigateur.
+
+## 2026-12-29 · Ma stack · Copier ma stack pour mon assistant IA (branche `claude/copier-ma-stack`)
+
+- Sous « Mes outils », un bouton copie la stack en texte, en français ou en anglais : outils par coût, montants saisis distingués des prix du catalogue, usage, métier, doublons à revoir, liens vers les fiches. Sans compte ni service ; le tarif journalier et le prénom ne sont pas copiés, et la page le dit avant le clic.
+- `src/lib/stackExport.ts` (texte) et `src/test/ma-stack/stackExport.test.ts`. Mesure : `stack_copy_for_assistant`, avec le nombre d'outils seulement. Contrôle dans le navigateur à faire.
+
+## 2026-12-29 · Agents · Brancher ToolTrim en une ligne (branche `claude/project-thread-bu2174`)
+
+- `/agents/connect` s'ouvre sur une ligne à coller dans l'assistant, qui lit un guide public (`public/<langue>/agents/connect.md`) : demander l'accord, n'ajouter que ce serveur, vérifier, retirer. Les étapes à la main restent dessous.
+- La commande Claude Code passe en `--scope user` : sans cela, ToolTrim n'était branché que dans le dossier courant.
+- `src/test/agents/connectGuide.test.ts` garde le guide et la page d'accord. Construction et tests navigateur restent à passer.
+
+## 2026-12-28 · Référencement · Huitième lot, skills sans code et MCP connus partout (branche `claude/agents-lot-2`, non poussée)
+
+- 9 skills officiels d'Anthropic : invoice-chase, proposal-builder, contract-review, social-content-engine, draft-content, email-sequence, competitive-brief, call-prep, frontend-design. Consignes lues en entier dans les dépôts d'origine, licence Apache-2.0, aucun essai.
+- Les quatre skills du plugin Small Business s'appuient sur des fiches rangées hors de leur dossier : leur page propose le plugin entier, sans ZIP. Les cinq autres ont leur ZIP.
+- 6 fiches MCP : ElevenLabs, HeyGen, Kit, beehiiv, Granola, Squarespace. Documentations officielles lues le 28/12/2026, aucun essai. ElevenLabs, HeyGen et Squarespace ne citent pas d'offre minimale (`plan: unknown`).
+- Kit : sa page pour développeurs dit que l'assistant n'envoie jamais, son aide parle d'un envoi confirmé dans Kit. La fiche retient le point commun : rien ne part sans un clic dans Kit.
+- Reste à faire : construction et tests complets, puis fichiers llms.
+
+## 29/12/2026 : Cursor devient Grok Build
+
+- Vérifié le 29/12/2026 sur les sites officiels : cursor.com affiche « Cursor is now Grok Build », et ses pages de documentation et de prix redirigent vers docs.grok.com et grok.com. Même produit, nouveau nom. La date du 30/11/2026 vient de la presse.
+- Fiche `cursor` : nom « Grok Build (ex-Cursor) », textes et SEO en français et en anglais, adresse inchangée. Prix des nouveaux clients : Plus à 8 $, Premium à 30 $, Super à 100 $, Ultra à 200 $. Les modèles tiers se paient en plus. Les anciens plans continuent sans être vendus.
+- Fiches MCP et skills : nom et source du client mis à jour. `~/.cursor/mcp.json` et le lien `cursor://` restent documentés par l'éditeur ; personne ne les a essayés depuis le changement.
+- Comparatif GitHub Copilot / Grok Build réécrit en français et en anglais, adresse inchangée. L'ancien promettait un remplacement de Claude ou ChatGPT, un prix fixe chez Copilot et un mode 100 % local : tout est retiré.
+- Page dev freelance, stacks et page À propos : nouveau nom, et conseils corrigés sur Copilot, Claude et AGENTS.md. Les budgets des stacks n'ont pas été recalculés.
+- Fiche `grok` : plans Plus, Premium, Super et Ultra relevés sur docs.grok.com et grok.com. Les plans SuperGrok ne sont plus vendus.
+- Logo : cursor.com montre « Grok Build » avec le même cube. Il ne change pas.
+- La date du 30/11/2026 est retirée du site, faute de confirmation officielle.
+- Fiches Copilot, Windsurf, Tabnine, Zed et Replit, et quatre articles : nouveau nom. La fiche Copilot ne dit plus que Cursor intègre Copilot, et ses prix sont relus sur la page officielle.
+- Budget cible de la stack « IA code » : 24 € au lieu de 40 €, d'après les prix actuels de Grok Build et de Claude. Les autres budgets sont des repères larges, inchangés.
+- Reste à faire : seize autres fiches citent encore Cursor sous son ancien nom, sans prix faux.
+
+## 2026-12-28 · Confiance · Ne rien afficher qu'on ne puisse prouver (branche `claude/project-thread-pb6o88`, local)
+
+- Demande de Michael : gagner en notoriété et en sérieux face à Toolfolio, son concurrent principal.
+- Note : seule la note v2, appuyée sur les cinq critères, est publiée (`publishedToolTrimScore`) sur la fiche, les comparatifs, les titres de recherche et les données structurées. La formule héritée ne sert plus qu'à trier. Les 664 fiches publiées concernées affichent « Pas encore noté » et n'envoient plus d'avis à Google.
+- Récits : les Stories aux personnages inventés portent la mention « Récit fictif » ; la rangée des guides devient « Récits fictifs ».
+- Affiliation : une ligne sous les boutons de la fiche outil annonce la commission (`lienAvecCommission`, 63 outils du catalogue). La mention manque encore dans les comparatifs et les guides.
+- À propos, Transparence et métadonnées : retrait des affirmations inexactes (vérification humaine de tous les prix, absence d'affiliation) ; date de révision fixe. Contact garde une date automatique ; les mentions légales restent à compléter.
+- Vérifié : `typecheck`, `lint:ds`, `npx vitest run` (1 243 tests réussis, 1 échec déjà présent sans ces changements : `seoOverridePrices.spec.ts`), build production PASS (15 962 fichiers pour un plafond de 15 972), captures ordinateur et téléphone. Non lancé : `test:ds`, e2e.
+
+## 2026-12-26 · Référencement · Pages IA (MCP, skills), en anglais et en français (branche `claude/seo-pages-ia`, non poussée)
+
+- Constaté : 29 skills sur 72 sans aucun lien depuis le site, 9 serveurs MCP non reliés depuis leur fiche outil, 2 pages de skills (Word/Excel/PowerPoint, Webflow) sans aucun lien, titres qui commençaient par « Brancher » ou « Connect » alors que Google complète « notion mcp ».
+- Titres : « MCP Notion : connecter Notion à Claude ou ChatGPT », « Notion MCP: connect Notion to Claude or ChatGPT ». Google Workspace se présente par « Gmail et Google Drive ». Source unique : `src/lib/agentsSeo.ts`.
+- Liens : les fiches proposées en bas de page sont les plus proches et tournent (`src/lib/agentRelated.ts`) ; `/skills/all` liste les skills pour développeurs dans un volet replié.
+- Fiches outils : sans bloc `facts.agent`, le bloc vient de la fiche MCP (`scripts/project-agent-access.mjs`). Champ `covers` : Gmail et Google Drive mènent à Google Workspace.
+- Données structurées : `CollectionPage` sur les deux guides de skills.
+- Supposé : l'effet sur les positions. À mesurer dans Search Console un mois après la mise en ligne.
+- Fusion avec `claude/agents-lot-2` faite en local dans `integration/essai-2026-12-26-b`.
+
+## 2026-12-26 · Ma stack · Échap ferme la fiche d'un outil même juste après son ouverture (branche `fix/ma-stack-echap`, non poussée)
+
+- Défaut : la touche Échap pressée dans les 20 premières millisecondes de l'ouverture était perdue (Radix n'écoute pas encore). La fiche restait ouverte, une deuxième pression la fermait. Le test `ma-stack-hero` échouait par moments pour cette raison, sur `main` aussi.
+- Réparation dans `src/ds/Drawer` : le panneau traite lui-même la touche quand il a le focus et que personne ne l'a prise. Un champ à l'intérieur garde son propre Échap.
+- Test : « Escape closes the tool sheet even when pressed as it opens », qui échoue à chaque fois sans la réparation.
+
+## 2026-12-26 · Référencement · Septième lot, guide facturation et doublon monday.com (branche `claude/agents-lot-2`, non poussée)
+
+- 6 fiches MCP : PayPal, Linear, Jotform, monday.com, Zoom, GitHub. 2 fiches outil : Synthesia et Manus. Sources officielles lues le 26/12/2026, aucun essai des produits.
+- Le guide `/fr/guide/logiciel-facturation-assistant-ia` et sa version anglaise s'ouvrent à l'international : Stripe et PayPal passent en tête, les six logiciels français restent.
+- Doublon monday.com, à valider par Michael : la fiche `monday`, déjà cachée et redirigée, sort du catalogue. `monday-com` reste seule ; stacks, alternatives et pied de page pointent vers elle.
+- Limites des relevés : prix de Synthesia et de Manus en dollars, montants en euros estimés ; la page de confidentialité de Manus ne se lit pas automatiquement, la fiche invite à la lire.
+
+## 2026-12-26 · Référencement · Les fiches outil mènent à leur fiche MCP (branche `claude/agents-lot-2`, non poussée)
+
+- 26 outils avaient une fiche MCP sans que leur fiche outil y mène. Leur bloc `facts.agent` est ajouté dans `research/bundle-editorial/`, avec les faits déjà sourcés de la fiche MCP.
+- Un test refuse maintenant une fiche MCP dont la fiche outil n'a pas ce bloc (`scripts/lib/agent-access.test.mjs`).
+
+## 2026-12-26 · Référencement · Sixième lot « outils mondiaux » (branche `claude/agents-lot-2`, non poussée)
+
+- Cap donné par Michael : ToolTrim est international, la France n'est pas la priorité. Les lots suivants visent des outils connus partout, l'anglais a le même soin que le français, et aucun nouvel outil propre à la France n'est ajouté.
+- 3 fiches MCP : Semrush, Wix, Cal.com. Sources officielles lues le 26/12/2026, aucun essai des produits. Wix et Cal.com ne citent pas d'offre minimale (`plan: unknown`).
+
+## 2026-12-26 · Référencement · Cinquième lot « réunions, schémas et MCP » (branche `claude/agents-lot-2`, non poussée)
+
+- 2 fiches outil : Fireflies et Napkin AI. 4 fiches MCP : Fireflies, Asana, Typeform, Microsoft Clarity. Sources officielles lues le 26/12/2026, aucun essai des produits.
+- Fireflies devient une alternative de Fathom, Granola et Otter.ai, Napkin de Whimsical.
+- Un serveur qui s'installe sur l'ordinateur affiche maintenant les étapes données par son éditeur (`agentClients.ts`). Avant, la fiche Clarity disait que rien n'était expliqué pour Claude.
+- Limites des relevés : prix de Fireflies en dollars, montant en euros estimé ; Asana ne cite pas d'offre minimale pour son serveur (`plan: unknown`) ; la page de prix de tl;dv ne se lit pas automatiquement, sa fiche attend un relevé à la main.
+
+## 2026-12-26 · Référencement · Quatrième lot « MCP des outils courants » (branche `claude/agents-lot-2`, non poussée)
+
+- 5 fiches MCP : DeepL, Photoroom, Framer, Todoist, MailerLite. Sources officielles lues le 26/12/2026, aucun essai des produits.
+- La fiche MailerLite est reliée au comparatif `/fr/guide/mailchimp-brevo-mailerlite-assistant-ia`, dans les deux sens.
+- Plafond de fichiers du build : une fiche MCP, un skill ou une page « meilleurs outils » de plus ouvre 3 fichiers, comme un outil en ouvre 16. Le deuxième lot dépassait l'ancien plafond de 9 fichiers (16 013 pour 16 004). Plafonds en octets inchangés.
+- Tests du bilan d'assistant : Trello servait d'exemple d'outil jamais vérifié. Il a maintenant sa fiche, Basecamp le remplace.
+
+## 2026-12-26 · Référencement · Troisième lot « outils IA courants » (branche `claude/agents-lot-2`, non poussée)
+
+- 4 fiches outil : DeepL, Claude Code, Codex, Photoroom. Prix, limites et règles d'entraînement lus sur les sites officiels le 26/12/2026, sans essai des produits. Dossiers dans `research/submissions/`.
+- Claude Code et Codex deviennent des alternatives de Cursor et de GitHub Copilot, Photoroom de Remove.bg.
+- À relire par Michael : la note de Claude Code, rédigée par un assistant du même éditeur. Elle est identique à celle de Codex.
+- Limites des relevés : page DeepL affichée en euros pour l'Allemagne ; accès gratuit de Photoroom non chiffré par l'éditeur ; TVA non précisée sur la page de Codex.
+
+## 2026-12-26 · Référencement · Deuxième lot « outils courants et assistants IA » (branche `claude/agents-lot-2`, non poussée)
+
+- 5 fiches MCP : WordPress.com, Mailchimp, Metricool, Trello, n8n. 4 skills officiels : Airtable (marketing, ventes) et HubSpot (nettoyage, bilan des ventes), reliés à leur serveur. Sources officielles lues le 26/12/2026, aucun essai des produits.
+- 2 pages qui répondent à une question : `/fr/guide/make-zapier-n8n-assistant-ia` et `/fr/guide/mailchimp-brevo-mailerlite-assistant-ia` (et leur version anglaise). Mode `compare` de `bestOfGuides.json` : pas de classement ni de note, l'ordre du guide, des questions propres à la page.
+- Liens dans les deux sens : chaque outil d'une page « avec un assistant IA » mène à sa fiche MCP, et la fiche MCP ramène au comparatif (`src/data/agents/comparisons.json`, généré par `gen-best-of-guides-data.mjs`).
+- Fiche outil n8n réécrite : elle disait « entièrement gratuit ». Prix relevés sur n8n.io, licence expliquée.
+- Un outil payant sans relevé de prix vérifié n'est plus affiché « Gratuit » dans ces pages (Make : le site refuse la lecture automatique, prix à relever à la main).
+
+## 2026-12-26 · Référencement · Premier lot « facturation et assistants IA » (branche `claude/project-thread-g5j05j`, non poussée)
+
+- Demande de Michael : compléter les fiches IA, skills et MCP côté référencement, à partir de l'analyse de Toolfolio. Ce lot : 4 fiches MCP (Abby, Shine, Axonaut, Sellsy), 2 fiches outils (Abby, Mistral Vibe, ex-Le Chat) et la page `/fr/guide/logiciel-facturation-assistant-ia` (`/en/guide/invoicing-software-ai-assistant`). Sources officielles lues le 26/12/2026, aucun essai des produits.
+- Axonaut et Sellsy refaites : prix faux (Axonaut est par utilisateur, pas par entreprise), notes ToolTrim ajoutées, promotions signalées comme telles.
+- « Mon astuce » au singulier quand une fiche MCP n'en a qu'une.
+- 4 fiches en double ou mortes retirées avec redirections : `greensock`, `rank-math`, `surfer-ai`, `pixco` (accord de Michael).
+- Suite proposée : WordPress.com, Mailchimp, Metricool, Trello, n8n, skills Airtable et HubSpot, puis un mois de mesure dans Search Console.
+
+## 2026-12-26 · Catalogue · Descriptions passe-partout réécrites et tests de `main` réparés (branche `claude/project-thread-g5j05j`, non poussée)
+
+- 33 fiches outils partageaient une phrase passe-partout (RH, contrats, ERP, risque fournisseur, messagerie) et 4 un slogan (Make, Stripe, Miro, Google Analytics) : textes propres à chaque outil, au « tu », en français et en anglais. Relecture et sources : `research/catalog-descriptions-2026-12-26.md` (17 fiches dont le site refuse la lecture automatique, à relire en priorité).
+- UKG Pro : la version anglaise disait à tort que Dayforce appartenait à UKG ; corrigé.
+- « L'avis ToolTrim » au « tu » sur 722 fiches (4 322 textes de `verdict` : « À garder si », « À éviter si », seuil). Conversion par règles, phrases à risque relues ; une quinzaine de phrases sans verbe ou mal conjuguées corrigées au passage. Puis le reste des textes français des fiches au « tu » : avantages, inconvénients, descriptions courtes et longues, textes pour Google (1 860 textes, 953 fiches). Les articles rattachés aux fiches ne sont pas concernés.
+- Articles du blog au « tu » (30 articles, `posts-fr.json` et sa copie publique), phrases relues une à une.
+- 20 fiches incohérentes réécrites et prix relus sur les sites officiels le 26/12/2026 (Xero, WeTransfer, Claude, Noun Project, Mega HR, Whalesync, Campaigner…) ; les estimations de tiers de Greenhouse, Cision, Meltwater, Docyt et Workday sont retirées. 17 fiches ont un plan gratuit (ou son absence) corrigé.
+- « Dès X/mois » dit « en paiement annuel » quand c'est le prix annuel (177 fiches), et `scripts/research/merge.mjs` l'écrit pour les prochaines.
+- Test des comptes : le serveur de test garde ses connexions ouvertes ; la coupure à 5 s faisait rejouer une requête par le navigateur et le test échouait par moments.
+- Prix : les descriptions Google de `videos-social`, `backlinkgenie` et `unorouter` ne citent plus que des montants de la grille vérifiée (`seoOverridePrices.spec.ts`).
+- Test `account-experience` sur téléphone : il ouvre la ligne « Compte et réglages » de l'écran « Plus » (menu du 04/12).
+- Système : `Checkbox`, `FormGrid` et `FormFull` gardés, délai `@ds-pending` prolongé de 30 jours (jusqu'au 25/01/2027), à confirmer par Michael ; leur page « Soumettre un outil » reste à brancher.
+
+## 2026-12-26 · Ma stack · Revoir une paire gardée une fois tout réglé (branche `claude/project-thread-i0la7t`, non poussée)
+
+- Défaut : « Revoir ce choix » n'existait que pendant une autre question. Il s'affiche maintenant aussi quand il ne reste rien à trancher, une ligne par paire au-dessus de « Mes outils », en lien texte. Aucune règle CSS ajoutée.
+- Annuler la révision garde le choix et rend le focus au lien. Tests : `StackFindings.test.tsx`, `technical-audit-regressions`.
+- Analyse de Toolfolio (IA, skills, MCP) et liste de fiches à créer : `research/agents/toolfolio-analysis-2026-12-26.md`.
+
+## 2026-12-26 · Stacks · Les kits métier rejoignent leurs stacks (branche `claude/project-thread-i0la7t`, non poussée)
+
+- Reliquat de R4 : les kits « graphiste » et « consultant·e » vivaient sur deux pages sans lien. Leur contenu s'affiche maintenant dans une section « Ton assistant IA » de 4 stacks du même métier : un skill pour commencer, deux pour la suite, puis deux ou trois serveurs MCP d'outils déjà dans la stack.
+- Données : `stacks` dans `research/agents/skill-kits.json` ; `scripts/project-agents.mjs` en tire `src/data/agents/stack_kits.json`, léger, pour ne pas charger les index des skills et des serveurs. La garde refuse une stack inconnue, une stack reliée deux fois et un serveur dont l'outil n'est pas dans la stack.
+- Affichage : `src/components/stack/StackAiKit.tsx` reprend les lignes de « Quel outil pour quoi ? », sans nouvelle règle CSS. Une stack sans kit ne change pas.
+- Deux « vous » de la page de stack passent au « tu » (« Selon tes besoins », « Ce qui mérite ton attention »).
+- Les anciennes pages `/skills/kits/graphiste` et `/skills/kits/consultant` redirigent (307) vers la section de leur stack ; page, vue du système, story et `kits.json` retirés. Chaque skill porte la phrase de risque de sa fiche.
+- Tests : `technical-audit-regressions` lit l'état personnel v4 (les anciennes clés ne servent plus qu'à la migration) et ne cherche plus une phrase disparue de Ma stack.
+
+## 2026-12-26 · Agents · ToolTrim interrogeable depuis un assistant (S3, branche `claude/project-thread-bu2174`)
+
+- Demande de Michael : « ouvre les autre chantier pour être meilleur que toolfolio », puis « on est inter, pas que français » : le serveur et sa page existent à égalité en français et en anglais.
+- Serveur : `api/_mcp.ts`, cinq outils en lecture seule (`search_tools`, `get_tool`, `search_mcp_servers`, `get_mcp_server`, `search_skills`). Sans dépendance, sans session, sans compte, aucune question enregistrée. Il parle la révision MCP 2026-07-28 et celles de 2025.
+- `/api/mcp` est réécrit vers `/api/tool-md?resource=mcp` : Vercel Hobby s'arrête à 12 fonctions et le dépôt en a 12.
+- Données : `scripts/emit-mcp-catalogue.mjs` écrit `dist/mcp-catalogue.json` à la fin du build, avec les seules fiches du sitemap. Une nouvelle fiche publiée y entre sans rien faire.
+- Recherche : les deux langues à la fois ; un mot rare pèse plus ; « facturé par siège » n'est pas de la facturation. Sans résultat, le serveur le dit.
+- Page `/agents/connect` (story `Connect`), composants existants seulement ; un lien depuis les questions de `/mcp`.
+- Tests : `tests/api/tooltrim-mcp.test.ts`, sur les vraies données.
+
+
 ## 2026-12-04 · Coquille · Pied de page refait : « La feuille » et « La coupe » (branche `claude/project-thread-u8fs1e`)
 
 - Demande de Michael : une repasse du footer, « digne d'un site d'une entreprise du CAC 40 dans le monde de l'IA, c'est la signature de ToolTrim ». Diagnostic et deux directions dans un Claude Doc ; direction A « La feuille » choisie, twist « La coupe » validé « sur ordinateur, sans animation », badges sur l'accueil seulement. Décisions et bilan gardé / perdu dans `docs/DESIGN_DECISIONS.md` (« Pied de page »).

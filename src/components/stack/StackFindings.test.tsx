@@ -9,7 +9,7 @@ const illustrator=tool('illustrator','Adobe Illustrator'),slack=tool('slack','Sl
 const change=vi.fn();
 function view({pending=false,count=2,other=false,history=false}={}){
  const rows=Array.from({length:count},(_,i)=>({tool:i===0?illustrator:i===1?slack:tool('tool-'+i,'Tool '+i),cost:20,power:i===1?undefined:5,usage:pending&&i===0?undefined:3,setUsage:change,detailHref:'/fr/tool/illustrator',lighter:{alt:canva,cost:9,power:3,href:'/fr/comparatif/illustrator-vs-canva'}}));
- return render(<MemoryRouter><StackFindings lang="fr" total={40} format={n=>`${n} €`} spend={rows.map(row=>({tool:row.tool,amount:row.cost}))} areas={[]} toolCount={count} fit={rows} freeTools={[]} items={other?[{key:'price',kind:'price',tools:[slack],title:'Préciser Slack',detail:'Votre formule',actions:[]}]:[]} history={history ? <span>Baisse estimée : devise inconnue.</span> : undefined} saved={0} toReview={0} resolved={[]} onAddTool={()=>{}} onReviewTools={()=>{}} /></MemoryRouter>);
+ return render(<MemoryRouter><StackFindings lang="fr" total={40} format={n=>`${n} €`} spend={rows.map(row=>({tool:row.tool,amount:row.cost}))} areas={[]} toolCount={count} fit={rows} freeTools={[]} items={other?[{key:'price',kind:'price',tools:[slack],title:'Préciser Slack',detail:'Ta formule',actions:[]}]:[]} history={history ? <span>Baisse estimée : devise inconnue.</span> : undefined} saved={0} toReview={0} resolved={[]} onAddTool={()=>{}} onReviewTools={()=>{}} /></MemoryRouter>);
 }
 // The bento (11/11/2026): a question tile leaves once nothing is left to ask; nothing gathering dust, nothing to show.
 it('lets the usage tile go once the whole cast plays, without a verdict it cannot back',()=>{
@@ -31,6 +31,14 @@ it('asks about usage with named answers and no catalogue power comparison',()=>{
 it('keeps the currency caveat when one tool has no separate usage card',()=>{
  view({count:1,other:true,history:true});
  expect(screen.getByText('Baisse estimée : devise inconnue.')).toBeVisible();
+});
+
+it('keeps past choices reachable once nothing is left to settle, and only then',()=>{
+ const {unmount}=view({history:true});
+ expect(screen.getByText('Baisse estimée : devise inconnue.')).toBeVisible();
+ unmount();
+ view({history:true,other:true});
+ expect(screen.queryByText('Baisse estimée : devise inconnue.')).not.toBeInTheDocument();
 });
 
 it('names the quick invoice amount and currency in USD rather than euros',()=>{

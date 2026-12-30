@@ -295,7 +295,7 @@ it('separates the official site from the paid CTA on the actual public fiche and
   const source=container.querySelector<HTMLAnchorElement>('.td-editorial-official-link');
   expect(hero).toHaveAttribute('href',link); expect(hero).toHaveAttribute('rel','sponsored noopener noreferrer');
   expect(source).toHaveAttribute('href',official); expect(source?.getAttribute('rel')).not.toContain('sponsored');
-  expect(container.querySelector('#tool-affiliate-disclosure')).toHaveTextContent(/may receive a commission/);
+  expect(container.querySelector('#tool-affiliate-disclosure')).toHaveTextContent(/earn a commission/);
   hero?.addEventListener('click',e=>e.preventDefault());source?.addEventListener('click',e=>e.preventDefault());
   fireEvent.click(hero!);fireEvent.click(source!);
   const events=vi.mocked(trackEvent).mock.calls.filter(c=>c[0]==='outbound_tool_click');

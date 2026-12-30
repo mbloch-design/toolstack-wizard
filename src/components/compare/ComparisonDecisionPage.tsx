@@ -15,7 +15,7 @@ import { activeCampaignKlaviyoGuides, chatgptClaudeGuides, type ComparisonDecisi
 import { pilotComparisonGuides } from '@/data/comparisonDecisionGuidesPilot';
 import { useToolSummaries } from '@/hooks/useSupabaseData';
 import { comparisonPriceDisplay, comparisonPriceText } from '@/lib/comparisonPricing';
-import { computeToolTrimScore } from '@/lib/toolTrimScore';
+import { publishedToolTrimScore } from '@/lib/toolTrimScore';
 import { localizePlanName } from '@/lib/planNames';
 import brandColors from '@/data/brandColors.json';
 import StackCompareDecision from '@/components/stack/StackCompareDecision';
@@ -93,7 +93,7 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
             its icon, pitch, price and ToolTrim score, one link per card. */}
         <div className="cp-vs-duel">
           {tools.map((tool) => {
-            const score = computeToolTrimScore(tool);
+            const score = publishedToolTrimScore(tool);
             const pitch = slugPair === 'chatgpt-vs-claude'
               ? t('Application d’assistance au travail : conversations, rédaction et analyse de documents.', 'Work assistant app for conversations, writing and document analysis.')
               : lang === 'en' ? (tool.shortDescriptionEn || tool.shortDescription) : tool.shortDescription;
@@ -141,8 +141,8 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
           </article>)}
         </div>
       </section>
-      {activeCampaignOffers && <ComparisonOfferLinks offers={activeCampaignOffers} tools={tools} lang={lang} slugPair={slugPair} title={t('Essayez sur vos propres campagnes.', 'Try it with your own campaigns.')} />}
-      {offers && <ComparisonOfferLinks offers={offers} tools={tools} lang={lang} slugPair={slugPair} title={t('Passez au test sur votre propre projet.', 'Try it on your own project.')} />}
+      {activeCampaignOffers && <ComparisonOfferLinks offers={activeCampaignOffers} tools={tools} lang={lang} slugPair={slugPair} title={t('Essaie sur tes propres campagnes.', 'Try it with your own campaigns.')} />}
+      {offers && <ComparisonOfferLinks offers={offers} tools={tools} lang={lang} slugPair={slugPair} title={t('Teste sur ton propre projet.', 'Try it on your own project.')} />}
       {/* Spec sheet, Apple "Compare" style: criteria down the left, the two
           tools in aligned columns, so a row reads in one sweep. */}
       {/* Personal follow-up of "Compare" from My stack: decide for my stack

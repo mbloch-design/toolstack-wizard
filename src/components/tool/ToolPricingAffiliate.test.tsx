@@ -24,7 +24,7 @@ it('separates the evidence URL from the dedicated sponsored CTA and click payloa
   expect(source.getAttribute('rel')).not.toContain('sponsored');
   expect(offer).toHaveAttribute('href',pricing);
   expect(offer.getAttribute('rel')).toContain('sponsored');
-  expect(screen.getByText(/ToolTrim may receive a commission/)).toBeVisible();
+  expect(screen.getByText(/we earn a commission/)).toBeVisible();
   source.addEventListener('click',e=>e.preventDefault());offer.addEventListener('click',e=>e.preventDefault());
   fireEvent.click(source);fireEvent.click(offer);
   expect(onOfficialClick).toHaveBeenCalledExactlyOnceWith(official);

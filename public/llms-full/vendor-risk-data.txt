@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — vendor-risk-data
 # Generated from src/data/tools_index.json
-# Family: vendor-risk-data (5 of 1265 canonical tools)
+# Family: vendor-risk-data (5 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -61,12 +61,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "Dun & Bradstreet fournit des données de risque ou de conformité sur les fournisseurs.",
+    "description_fr": "Dun & Bradstreet attribue le numéro D-U-N-S et vend des rapports de solvabilité sur des entreprises du monde entier.",
     "description_en": "Global business data provider offering credit reports, D-U-N-S numbers, supplier monitoring, and company intelligence for compliance and commercial decision-making.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'un D-U-N-S pour partenariats internationaux",
-      "avoid_if": "Vous êtes freelance/micro-entreprise sans partenaires B2B",
+      "keep_if": "Tu as besoin d'un D-U-N-S pour partenariats internationaux",
+      "avoid_if": "Tu es freelance/micro-entreprise sans partenaires B2B",
       "strengths": [
         "Leader historique mondialement reconnu",
         "D-U-N-S (standard mondial d'identité entreprise)",
@@ -104,12 +104,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "EcoVadis fournit des données de risque ou de conformité sur les fournisseurs.",
+    "description_fr": "EcoVadis note la démarche RSE d'une entreprise, et ses clients s'appuient sur cette note pour choisir leurs fournisseurs.",
     "description_en": "ESG sustainability ratings platform for global supply chains, providing standardized supplier assessments aligned with UN Global Compact and GRI standards for buyers and suppliers.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous devez évaluer durabilité ESG de fournisseurs",
-      "avoid_if": "Vous êtes micro-entreprise sans fournisseurs complexes",
+      "keep_if": "Tu dois évaluer durabilité ESG de fournisseurs",
+      "avoid_if": "Tu es micro-entreprise sans fournisseurs complexes",
       "strengths": [
         "Standard commun pour 175 000+ entreprises mondialement",
         "Couverture 180+ pays avec données localisées",
@@ -196,15 +196,15 @@
     "verdict_fr": {
       "score": "3/5",
       "label": "Bon",
-      "keep_if": "Vous avez un besoin technique et autorisé de collecte web",
-      "avoid_if": "Vous cherchez un outil sans configuration ni suivi des volumes",
+      "keep_if": "Tu as un besoin technique et autorisé de collecte web",
+      "avoid_if": "Tu cherches un outil sans configuration ni suivi des volumes",
       "strengths": [
         "Plusieurs familles de proxies",
         "Intégration dans des workflows techniques"
       ],
       "weaknesses": [
         "Tarifs dépendants du volume",
-        "Configuration et conformité à votre charge"
+        "Configuration et conformité à ta charge"
       ]
     },
     "verdict_en": {

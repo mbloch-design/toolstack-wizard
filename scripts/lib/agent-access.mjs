@@ -101,6 +101,33 @@ export function validateAgentBlock(block, { catalogSlugs } = {}) {
   return errors;
 }
 
+/**
+ * A tool without its own block (facts.agent) but with an MCP sheet: the block read from the sheet, so that the tool page
+ * leads to it (26/12/2026: nine tools had a sheet their page did not link). `cover`: the part of a suite's sheet that is
+ * about this tool (Gmail in Google Workspace), its own capabilities only.
+ */
+export function agentBlockFromSheets(sheets, cover) {
+  const [lead] = sheets;
+  if (!lead) return undefined;
+  const capabilities = cover?.capabilities ?? lead.capabilities;
+  return {
+    mcp: "official",
+    verified_on: lead.verified_on,
+    sources: lead.sources.map(({ label, url }) => ({ label, url })),
+    servers: sheets.map((sheet) => ({
+      name: sheet.name,
+      ...(sheet.transport ? { transport: sheet.transport } : {}),
+      ...(sheet.auth?.length ? { auth: sheet.auth } : {}),
+      ...(sheet.access ? { access: sheet.access } : {}),
+      plan: sheet.plan ?? "unknown",
+      ...(sheet.plan_note && sheet.plan !== "unknown" ? { plan_note: sheet.plan_note.fr, plan_note_en: sheet.plan_note.en } : {}),
+      docs_url: sheet.docs_url,
+    })),
+    ...(capabilities?.length ? { capabilities: capabilities.slice(0, 5).map(({ kind, fr, en }) => ({ kind, fr, en })) } : {}),
+    ...(lead.setup?.length ? { setup: lead.setup.map(({ assistant, how }) => ({ assistant, how })) } : {}),
+  };
+}
+
 /** The block as the site reads it (tools_v4.json agentAccess), camelCase, absent fields left out. */
 export function projectAgentAccess(block, { sheetFor } = {}) {
   return {
@@ -212,7 +239,7 @@ export const SITUATION_SCENES = [
 ];
 /** A tip's or a pitfall's own pictogram (19/11, « une variance de picto »), from a closed list drawn in AgentSheet. */
 const ADVICE_ICONS = ["title", "database", "approve", "suggest", "click", "guest", "slow", "limit", "rights", "brief", "refine", "copy", "brand", "settings", "draft", "credits", "link", "admin", "sandbox", "amount", "key", "mail", "invoice", "confirm", "blocked", "session"];
-const SHEET_KEYS = new Set(["slug", "name", "publisher", "official", "host_tool", "category", "summary", "card", "meta_description", "examples", "for", "not_for", "control", "permissions", "tech_notes", "plan_words", "first_requests", "troubleshoot", "verified_on", "status", "transport", "auth", "access", "plan", "plan_note", "capabilities", "setup", "safeguards", "tools", "tools_note", "install", "clients", "skills", "note", "claude_directory", "docs_url", "sources", "advice"]);
+const SHEET_KEYS = new Set(["covers", "slug", "name", "publisher", "official", "host_tool", "category", "summary", "card", "meta_description", "examples", "for", "not_for", "control", "permissions", "tech_notes", "plan_words", "first_requests", "troubleshoot", "verified_on", "status", "transport", "auth", "access", "plan", "plan_note", "capabilities", "setup", "safeguards", "tools", "tools_note", "install", "clients", "skills", "note", "claude_directory", "docs_url", "sources", "advice"]);
 const SKILL_KEYS = new Set(["linked_tool", "slug", "name", "publisher", "official", "host_tool", "server", "category", "summary", "agents", "install", "requires", "verified_on", "status", "docs_url", "sources",
   // Step 9 (18/11/2026), from the vendors' pages: what it does for you, a request to try, the search snippet, a readable name.
   "use_case", "example", "meta_description", "display_name",
@@ -251,6 +278,9 @@ export function validateMcpSheet(sheet, { catalogSlugs, skillSlugs } = {}) {
   if (sheet?.plan_note && !isPair(sheet.plan_note)) errors.push(`${at} : plan_note fr/en`);
   if (sheet?.tools_note && !isPair(sheet.tools_note)) errors.push(`${at} : tools_note fr/en`);
   if (sheet?.note && !isPair(sheet.note)) errors.push(`${at} : note fr/en`);
+  // The other tool pages this suite's sheet also answers for (Gmail in Google Workspace), each with its own capabilities.
+  if ("covers" in (sheet || {}) && (!Array.isArray(sheet.covers) || !sheet.covers.length || !sheet.covers.every((cover) => isText(cover?.tool) && cover.tool !== sheet.host_tool
+    && (!catalogSlugs || catalogSlugs.has(cover.tool)) && Array.isArray(cover.capabilities) && cover.capabilities.length && cover.capabilities.every((c) => AGENT_VOCAB.capability.includes(c?.kind) && isPair(c))))) errors.push(`${at} : covers, [{ tool: slug du catalogue, capabilities [{ kind, fr, en }] }]`);
   // Claude's directory page (S1 bis): the link « Ouvrir dans Claude » and the month added, never the tool list.
   if ("claude_directory" in (sheet || {})) {
     const d = sheet.claude_directory;
@@ -483,8 +513,10 @@ export function validateCardLines(table, servers, skills) {
   return errors;
 }
 
-export function validateSkillKits(table, skills, serverSlugs) {
+/** `context` ({ servers, stacks }) also checks where each kit shows: a known stack, once, and only servers of tools that stack holds. */
+export function validateSkillKits(table, skills, serverSlugs, context) {
   const errors = [];
+  const placed = new Set();
   const bySlug = new Map(skills.map((skill) => [skill.slug, skill]));
   for (const kit of table?.kits ?? []) {
     const at = `kit ${kit?.id ?? "?"}`;
@@ -497,6 +529,21 @@ export function validateSkillKits(table, skills, serverSlugs) {
     if (!kit?.first || !Array.isArray(kit?.next) || kit.next.length > 2) errors.push(`${at} : un premier skill et deux au plus ensuite`);
     for (const slug of listed) if (!bySlug.get(slug)?.advice || !bySlug.get(slug)?.works_with) errors.push(`${at} : ${slug} sans fiche complète ni repères`);
     if (new Set(listed).size !== listed.length) errors.push(`${at} : un skill répété`);
+    for (const place of kit?.stacks ?? []) {
+      const where = `${at}, stack ${place?.slug ?? "?"}`;
+      if (placed.has(place?.slug)) errors.push(`${where} : déjà reliée à un kit`);
+      placed.add(place?.slug);
+      if (!Array.isArray(place?.mcp) || place.mcp.length < 1 || place.mcp.length > 3) errors.push(`${where} : un à trois serveurs MCP`);
+      if (!context) continue;
+      const stack = context.stacks.find((s) => s.slug === place?.slug);
+      if (!stack) { errors.push(`${where} : stack inconnue`); continue; }
+      const held = new Set((stack.tools ?? []).map((tool) => tool.slug));
+      for (const slug of place?.mcp ?? []) {
+        const server = context.servers.find((s) => s.slug === slug);
+        if (!server) errors.push(`${where} : serveur MCP inconnu (${slug})`);
+        else if (!held.has(server.host_tool)) errors.push(`${where} : ${slug} branche un outil absent de la stack (${server.host_tool})`);
+      }
+    }
   }
   return errors;
 }

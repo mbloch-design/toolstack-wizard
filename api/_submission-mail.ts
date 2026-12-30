@@ -16,10 +16,10 @@ export const submissionConfirmationHtml = ({ name, toolName, paid, lang }: { nam
     ? t("Nous préparons la fiche et revenons vers toi pour vérifier les informations factuelles avant sa mise en ligne.", "We’ll prepare the listing and contact you to check the factual information before it goes live.")
     : t("Nous allons maintenant évaluer l’intérêt de l’outil pour les freelances, indépendants et petites équipes.", "We’ll now assess the tool’s relevance for freelancers, solopreneurs, and small teams.");
   const nextStepsBanner = paid
-    ? t("Ta fiche sera publiée sous cinq jours ouvrés. Michael te contactera directement.", "Your listing will be published within five business days. Michael will contact you directly.")
+    ? t("La fiche est publiée sous cinq jours ouvrés, sauf outil contraire à nos conditions. Michael te contactera directement.", "The listing is published within five business days, unless the tool breaches our terms. Michael will contact you directly.")
     : t("Si l’outil est retenu, nous te contacterons dès que sa fiche sera publiée.", "If the tool is selected, we’ll contact you as soon as its listing is published.");
   const footnote = paid
-    ? t("Le paiement garantit le délai de publication. Il n’influence ni la note, ni le verdict, ni le classement.", "Payment guarantees the publication timeline. It never influences the score, verdict, or ranking.")
+    ? t("Le paiement couvre la publication et sa rapidité. Il n’influence ni la note, ni le verdict, ni le classement.", "Payment covers publication and its speed. It never influences the score, verdict, or ranking.")
     : t("Le badge confirme que la soumission est complète. La publication reste soumise à notre sélection éditoriale indépendante.", "The badge confirms that the submission is complete. Publication remains subject to our independent editorial selection.");
   const editorBlock = paid
     ? `<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:0 0 24px;border-collapse:separate;">
@@ -41,8 +41,8 @@ export const submissionConfirmationHtml = ({ name, toolName, paid, lang }: { nam
   const upgradeBlock = paid ? "" : `
             <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:0 0 28px;border-collapse:separate;">
               <tr><td style="padding:22px;background:#F6F5F4;border-radius:10px;">
-                <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#0F0F0F;">${t("Tu préfères un délai garanti ?", "Would you prefer a guaranteed timeline?")}</p>
-                <p style="margin:0 0 16px;font-size:14px;line-height:1.55;color:#6F6F68;">${t("La publication prioritaire à 29 $ lance directement la création de la fiche, sans badge, avec une mise en ligne sous cinq jours ouvrés. La note et le verdict restent indépendants.", "Priority publication at $29 starts the listing creation directly, with no badge and publication within five business days. The score and verdict remain independent.")}</p>
+                <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#0F0F0F;">${t("Tu préfères aller plus vite ?", "Would you rather go faster?")}</p>
+                <p style="margin:0 0 16px;font-size:14px;line-height:1.55;color:#6F6F68;">${t("La publication prioritaire à 29 $ met la fiche en ligne sous cinq jours ouvrés, sans badge, sauf outil contraire à nos conditions. La note et le verdict restent indépendants.", "Priority publication at $29 puts the listing live within five business days, with no badge, unless the tool breaches our terms. The score and verdict remain independent.")}</p>
                 <a href="https://tooltrim.com/${lang}/submit#submit-plans-title" style="color:#1D4ED8;font-size:14px;font-weight:700;text-decoration:none;">${t("Découvrir la publication prioritaire", "Explore priority publication")} →</a>
               </td></tr>
             </table>`;
@@ -100,7 +100,7 @@ export function buildSubmissionJobs(input:SubmissionInput):Record<'internal'|'co
  const isPaidSubmission=input.paid;const requiresBadge=!input.paid;const isToolSubmission=true;
   const submissionLang: "fr" | "en" = lang === "fr" ? "fr" : "en";
   const internalOfferLabel = isPaidSubmission ? "PAYANT 29 $" : "GRATUIT + BADGE";
-  const reviewLane = isPaidSubmission ? "Publication garantie sous 5 jours" : requiresBadge ? "Sélection éditoriale standard — badge vérifié" : "Sélection éditoriale standard";
+  const reviewLane = isPaidSubmission ? "Fiche prioritaire, réponse et mise en ligne sous 5 jours" : requiresBadge ? "Sélection éditoriale standard — badge vérifié" : "Sélection éditoriale standard";
   const safeSubjectToolName = String(toolName ?? "").replace(/[\r\n]/g, " ");
   const toolDetails = isToolSubmission ? `
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:0 0 24px;border-collapse:separate;">

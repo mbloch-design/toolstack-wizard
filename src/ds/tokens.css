@@ -11,6 +11,9 @@
   --tt-ink: #1D1D1F;
   --tt-line: #E6E6E8;
   --tt-meta: #6E6E73;
+  --tt-on-brand: white; /* text on solid blue, in both themes */
+  --tt-figure-strong-font: var(--tt-w-caps) 2.625rem/1 var(--tt-display); /* a price that leads its column (offers) */
+  --tt-ink-soft: color-mix(in oklch, var(--tt-ink) 82%, var(--tt-bg)); /* one tone under the ink, for what comes second; never a grey text */
   --tt-w-text: 400;
   --tt-w-strong: 500;
   /* Graisses par rôle (09/11/2026, « délicat ») : fines, compensées à l'œil. Plus un texte est
@@ -290,6 +293,7 @@
 :root {
   --tt-hairline: 0 0 0 1px var(--tt-line);
   --tt-hairline-ink: 0 0 0 1px var(--tt-ink);
+  --tt-hairline-brand: 0 0 0 1px var(--tt-brand-mark);
   --tt-hairline-overlap: 0 0 0 1px var(--tt-overlap);
   --tt-hairline-inset: inset 0 0 0 1px var(--tt-line);
   --tt-bump-ring: inset 0 0 0 2px var(--tt-ink);

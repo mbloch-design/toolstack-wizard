@@ -19,7 +19,15 @@
         "docx",
         "xlsx",
         "pptx"
-      ]
+      ],
+      "search_title": {
+        "fr": "Skills Word, Excel et PowerPoint pour Claude",
+        "en": "Claude skills for Word, Excel and PowerPoint"
+      },
+      "meta_description": {
+        "fr": "Trois skills officiels d'Anthropic pour que Claude te rende un vrai fichier Word, Excel ou PowerPoint : lequel choisir, comment l'ajouter, son niveau de risque.",
+        "en": "Three official Anthropic skills so Claude hands you a real Word, Excel or PowerPoint file: which one to pick, how to add it and its security level."
+      }
     },
     {
       "id": "design",
@@ -185,7 +193,15 @@
             "webflow-cli-troubleshooter"
           ]
         }
-      ]
+      ],
+      "search_title": {
+        "fr": "Skills Webflow pour Claude Code, triés par usage",
+        "en": "Webflow skills for Claude Code, sorted by use"
+      },
+      "meta_description": {
+        "fr": "Les skills officiels de Webflow, triés par usage : publier sans risque, garder un site propre, construire des composants, et comment ajouter chacun.",
+        "en": "Webflow's official skills, sorted by use: publish safely, keep a site tidy, build components, with what each one does and how to add it."
+      }
     }
   ],
   "howto": {

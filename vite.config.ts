@@ -12,13 +12,13 @@ import { assertSsrRenderers, projectToolBootstrap } from "./scripts/lib/ssr-cont
 import { transformSync } from "esbuild";
 import { STACKS } from "./src/data/stacks";
 import { FEATURED_COMPARISONS } from "./src/data/comparisons";
-import { computeToolTrimScore } from "./src/lib/toolTrimScore";
+import { publishedToolTrimScore } from "./src/lib/toolTrimScore";
 import { hasConfirmedFreeTier, hasGenuineFreeTier, isPriceUndisclosed, resolveMonthlyPrice } from "./src/lib/pricing";
 import { formatToolPrice, nativePriceFromTool, usdFromEur } from "./src/lib/currencyRates";
 import { hasEditorialSubstance } from "./src/lib/editorialSubstance";
 import { isToolSubpageIndexable } from "./src/lib/toolSubpageSeo";
 import { fitBrandedTitle } from "./src/lib/seoTitle";
-import { AGENT_SHEET_JSONLD_ID, AGENTS_JSONLD_ID, agentsIndexSeo, serverSeo, skillGuideSeo, skillSeo, aiToolsGuideSeo, type AgentsSeo } from "./src/lib/agentsSeo";
+import { AGENT_SHEET_JSONLD_ID, AGENTS_JSONLD_ID, agentsIndexSeo, serverSeo, skillGuideSeo, skillSeo, aiToolsGuideSeo, connectSeo, type AgentsSeo } from "./src/lib/agentsSeo";
 import { comparisonJsonLdScript, comparisonMetaDescription } from "./src/lib/comparisonSchema";
 import {
   appCategoryFor,
@@ -733,12 +733,11 @@ function sitemapPlugin(): Plugin {
           // An index changes when one of its sheets does: its lastmod is the latest verification it lists (step 9).
           const latest = (sheets: { verified_on: string }[]) => sheets.map((sheet) => sheet.verified_on).sort().at(-1);
           const indexDates: Record<string, string | undefined> = { agents: latest(agents.servers), mcp: latest(agents.servers), skills: latest(agents.skills) };
-          indexDates["skills/all"] = indexDates.skills; indexDates["agents/start"] = "2026-12-03"; indexDates["mcp/all"] = indexDates.mcp;
-          for (const segment of ["agents", "mcp", "mcp/all", "skills", "skills/all", "agents/start"]) addPair(`${BASE}/fr/${segment}`, `${BASE}/en/${segment}`, "weekly", "0.7", indexDates[segment]);
+          indexDates["skills/all"] = indexDates.skills; indexDates["agents/start"] = "2026-12-03"; indexDates["agents/connect"] = "2026-12-26"; indexDates["mcp/all"] = indexDates.mcp;
+          for (const segment of ["agents", "mcp", "mcp/all", "skills", "skills/all", "agents/start", "agents/connect"]) addPair(`${BASE}/fr/${segment}`, `${BASE}/en/${segment}`, "weekly", "0.7", indexDates[segment]);
           for (const s of agents.servers) addPair(`${BASE}/fr/mcp/${s.slug}`, `${BASE}/en/mcp/${s.slug}`, "monthly", "0.6", s.verified_on);
           const guideDocs = JSON.parse(fs.readFileSync(path.resolve(__dirname, "src/data/agents/guides.json"), "utf-8"));
           for (const n of guideDocs.needs.filter((x: any) => x.status === "ready")) addPair(`${BASE}/fr/skills/needs/${n.id}`, `${BASE}/en/skills/needs/${n.id}`, "monthly", "0.6", indexDates.skills);
-          // The kits by trade are stacks, not skills (03/12/2026): their pages stay reachable, out of the navigation and the sitemap, noindex.
           for (const v of guideDocs.vendors) addPair(`${BASE}/fr/skills/vendors/${v.id}`, `${BASE}/en/skills/vendors/${v.id}`, "monthly", "0.6", indexDates.skills);
           for (const k of agents.skills) addPair(`${BASE}/fr/skills/${k.slug}`, `${BASE}/en/skills/${k.slug}`, "monthly", "0.5", k.verified_on);
         }
@@ -1231,7 +1230,7 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
               };
 
               const subProductUrl = tool.websiteUrl || tool.affiliateLink || tool.website_url || tool.affiliate_link || "";
-              const subScore = computeToolTrimScore(tool);
+              const subScore = publishedToolTrimScore(tool);
 
               // Nœud SoftwareApplication complet (name + offers + review) émis
               // sur /avis et /prix : le rich result Google exige offers ET review
@@ -1701,8 +1700,8 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
           { path: "/en/stacks",     lang: "en", title: "SaaS stack templates for freelancers | ToolTrim",          description: "Lean SaaS stack templates by freelance profile, budget, and maturity. Tool combinations designed to sell, deliver, and pay less." },
           { path: "/fr/comparatifs",lang: "fr", title: "Comparatifs d'outils SaaS 2026 | ToolTrim",              description: "Comparez les meilleurs outils SaaS face à face : fonctionnalités, prix réels et verdict pour chaque profil freelance." },
           { path: "/en/comparatifs",lang: "en", title: "SaaS tool comparisons 2026 | ToolTrim",                  description: "Compare the best SaaS tools head-to-head: features, real pricing and verdict for every freelance profile." },
-          { path: "/fr/about",      lang: "fr", title: "À propos de ToolTrim | Audit SaaS indépendant",           description: "ToolTrim est un comparateur indépendant d'outils SaaS. Prix vérifiés manuellement, aucune affiliation commerciale. Notre mission : vous aider à payer moins." },
-          { path: "/en/about",      lang: "en", title: "About ToolTrim | Independent SaaS auditor",               description: "ToolTrim is an independent SaaS tool comparator. Manually verified pricing, no commercial affiliation. Our mission: help you pay less." },
+          { path: "/fr/about",      lang: "fr", title: "À propos de ToolTrim | Audit SaaS indépendant",           description: "ToolTrim est un comparateur indépendant d'outils SaaS. Avis sourcés, prix datés et financement expliqué. Notre mission : vous aider à payer moins." },
+          { path: "/en/about",      lang: "en", title: "About ToolTrim | Independent SaaS auditor",               description: "ToolTrim is an independent SaaS tool comparator. Sourced verdicts, dated prices and a clear account of how we make money. Our mission: help you pay less." },
           { path: "/fr/contact",    lang: "fr", title: "Contactez ToolTrim | Questions et suggestions",           description: "Vous avez une question sur ToolTrim ou une suggestion d'outil ? Contactez-nous, on répond à tous les messages." },
           { path: "/en/contact",    lang: "en", title: "Contact ToolTrim | Questions and suggestions",            description: "Have a question about ToolTrim or a tool suggestion? Contact us, we reply to every message." },
           { path: "/fr/submit",     lang: "fr", title: "Soumettre un outil SaaS : fiche indépendante en 5 jours | ToolTrim",                         description: "Ta fiche rédigée par l’équipe ToolTrim, vue par les freelances et petites équipes qui choisissent leurs outils. En ligne sous 5 jours, option gratuite." },
@@ -1748,10 +1747,10 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
             SECTION_PAGES.push(
               ...(["all", "mcp", "mcp-all", "skills", "skills-all"] as const).map((view) => page(agentsIndexSeo(view, lang, agents), AGENTS_JSONLD_ID)),
               page(aiToolsGuideSeo(lang), AGENTS_JSONLD_ID),
+              page(connectSeo(lang), AGENTS_JSONLD_ID),
               // R4 (26/11/2026) : les besoins prêts et les guides d'éditeur.
-              ...guides.needs.filter((n: any) => n.status === "ready").map((n: any) => page(skillGuideSeo("need", n, lang), AGENT_SHEET_JSONLD_ID)),
-              ...(JSON.parse(fs.readFileSync(path.resolve(__dirname, "src/data/agents/kits.json"), "utf-8")).kits as any[]).filter((k) => k.status === "ready").map((k) => ({ ...page(skillGuideSeo("kit", k, lang), AGENT_SHEET_JSONLD_ID), noindex: true })),
-              ...guides.vendors.map((v: any) => page(skillGuideSeo("vendor", v, lang), AGENT_SHEET_JSONLD_ID)),
+              ...guides.needs.filter((n: any) => n.status === "ready").map((n: any) => page(skillGuideSeo("need", n, lang, agents.skills), AGENT_SHEET_JSONLD_ID)),
+              ...guides.vendors.map((v: any) => page(skillGuideSeo("vendor", v, lang, agents.skills), AGENT_SHEET_JSONLD_ID)),
               ...agents.servers.map((s: any) => page(serverSeo(s, lang, agents.servers.some((o: any) => o.host_tool === s.host_tool && o.slug !== s.slug)), AGENT_SHEET_JSONLD_ID)),
               ...agents.skills.map((k: any) => page(skillSeo(k, lang), AGENT_SHEET_JSONLD_ID)),
             );
@@ -2613,7 +2612,8 @@ export default defineConfig(({ mode, isSsrBuild }) => {
           if (id.includes("/src/data/posts-en.json")) return "data-posts-en";
           // Catalogue helpers shared by /tools and the category pages: one
           // chunk instead of one per module (the artefact has a file budget).
-          if (/\/src\/(data\/(catalogPlacements|catalogNeeds|toolTaglines)\.ts|data\/tool_demand\.json|lib\/(catalogFilters|categorySeo)\.ts)/.test(id)) return "catalog-shared";
+          // catalogPlacements stays out: the homepage reads it too, and must not load the catalogue for it.
+          if (/\/src\/(data\/(catalogNeeds|toolTaglines)\.ts|data\/tool_demand\.json|lib\/(catalogFilters|categorySeo)\.ts)/.test(id)) return "catalog-shared";
           // The design system (src/ds): one chunk, not one JS + CSS pair per component shared by two pages (file budget, 11/11/2026).
           if (id.includes("/src/ds/") && !/\.(stories|test)\./.test(id)) return "ds";
           return undefined;

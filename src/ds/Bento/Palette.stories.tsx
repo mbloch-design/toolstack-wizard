@@ -25,7 +25,7 @@ export const Tuiles: Story = {
       </FigureCards>
       <Bento compact label="Ma stack en bref">
         <BentoRow>
-          <Tile span={7} palette="bone" label="Vos métiers" statement={<><Key>4</Key> sur 5</>} status={{ text: "Pas de site. Votre portfolio vit sur Instagram, c'est ça ?" }} />
+          <Tile span={7} palette="bone" label="Tes métiers" statement={<><Key>4</Key> sur 5</>} status={{ text: "Pas de site. Ton portfolio vit sur Instagram, c'est ça ?" }} />
           <Tile span={5} palette="night" label="À faire · ça prend forme" statement={<><Key tone="overlap">2</Key> étapes</>}
             footer={<Checkpoints progressLabel="1 étape sur 3 réglée" label="Étapes" steps={[
               { id: "a", name: "Doublons", note: "Notion ou Milanote ?", done: false, icon: <Copy /> },
@@ -34,7 +34,7 @@ export const Tuiles: Story = {
             ]} />} />
         </BentoRow>
         <BentoRow>
-          <Tile span={12} palette="pink-soft" label="Votre assistant IA" statement={<><Key>1</Key> sur 2</>} status={{ text: "1 de vos 2 outils se branche à Claude ; nous n'avons pas encore regardé Asana." }} />
+          <Tile span={12} palette="pink-soft" label="Ton assistant IA" statement={<><Key>1</Key> sur 2</>} status={{ text: "1 de tes 2 outils se branche à Claude ; nous n'avons pas encore regardé Asana." }} />
         </BentoRow>
         <BentoRow>
           {(["blue", "mint-soft"] as Palette[]).map((palette) => <Tile key={palette} span={6} palette={palette} label={palette} statement={<><Key>3</Key> outils</>} status={{ text: "Une phrase sur la tuile, au corps du texte." }} />)}

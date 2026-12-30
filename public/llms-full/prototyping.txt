@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — prototyping
 # Generated from src/data/tools_index.json
-# Family: prototyping (6 of 1265 canonical tools)
+# Family: prototyping (6 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -16,7 +16,7 @@
     "category": "prototyping",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 16 $/mois, plan Starter."
+      "paid": "Dès 16 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Un outil de wireframing rapide et volontairement basse fidélité pour esquisser des parcours d'applications ou de sites avant le design haute fidélité.",
     "description_en": "A fast, intentionally low-fidelity wireframing tool for sketching app and website flows before full-fidelity design.",
@@ -65,8 +65,8 @@
     "description_en": "Prompt-driven Figma tool that turns an idea or an existing design into a functional prototype, interactive interface, or web app. It combines generation, code editing, publishing, and design-system context.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous devez tester rapidement une idée à partir de designs Figma existants",
-      "avoid_if": "Vous attendez une application de production sans revue du code ni de l'architecture",
+      "keep_if": "Tu dois tester rapidement une idée à partir de designs Figma existants",
+      "avoid_if": "Tu attends une application de production sans revue du code ni de l'architecture",
       "strengths": [
         "Démarre depuis les designs et composants existants",
         "Combine génération, édition, données et publication",
@@ -150,8 +150,8 @@
       "framer"
     ],
     "verdict_fr": {
-      "keep_if": "Vous prototypez apps mobiles avec interactions complexes",
-      "avoid_if": "Vous cherchez primarily outil de wireframing simple",
+      "keep_if": "Tu prototypes apps mobiles avec interactions complexes",
+      "avoid_if": "Tu cherches primarily outil de wireframing simple",
       "strengths": [
         "Entièrement gratuit et puissant (par Meta)",
         "Interactions avancées via Patch Editor",
@@ -197,8 +197,8 @@
     ],
     "price_verified_on": "2026-08-28",
     "verdict_fr": {
-      "keep_if": "Vous voulez tester ou enseigner du code sans installation",
-      "avoid_if": "Vous construisez un projet durable avec de nombreuses dépendances",
+      "keep_if": "Tu veux tester ou enseigner du code sans installation",
+      "avoid_if": "Tu construis un projet durable avec de nombreuses dépendances",
       "strengths": [
         "Gratuit",
         "Exécution de plusieurs langages dans le navigateur"
@@ -238,8 +238,8 @@
       "balsamiq"
     ],
     "verdict_fr": {
-      "keep_if": "Vous prototypez rapidement sans expertise design UX approfondie",
-      "avoid_if": "Vous avez besoin d'outils design très avancés et précis",
+      "keep_if": "Tu prototypes rapidement sans expertise design UX approfondie",
+      "avoid_if": "Tu as besoin d'outils design très avancés et précis",
       "strengths": [
         "IA génère UI et wireframes très rapidement",
         "Positionné moins cher que Figma Pro (montants sur la page officielle)",

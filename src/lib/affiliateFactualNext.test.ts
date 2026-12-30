@@ -39,7 +39,7 @@ describe('affiliate factual pricing next lot',()=>{
   expect(affiliateDisclosureText('en','krispcall')).toContain('ToolTrim is a KrispCall affiliate');
   expect(affiliateDisclosureText('fr','krispcall')).toContain('ToolTrim est affilié à KrispCall');
   expect(affiliateDisclosureText('en','b12')).toContain('ToolTrim is a B12 affiliate');
-  expect(affiliateDisclosureText('en','pdf-agile')).toContain('ToolTrim may receive a commission');
+  expect(affiliateDisclosureText('en','pdf-agile')).toContain('we earn a commission');
   expect(relExterne('affilie')).toBe('sponsored noopener noreferrer');
  });
 });

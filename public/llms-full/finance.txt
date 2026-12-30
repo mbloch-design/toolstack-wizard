@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — finance
 # Generated from src/data/tools_index.json
-# Family: finance (63 of 1265 canonical tools)
+# Family: finance (64 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -22,8 +22,8 @@
     "description_en": "Growth funding platform for e-commerce founders.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous vendez sur Amazon ou Shopify et avez besoin de capital d'inventaire",
-      "avoid_if": "Vous avez moins de 6 mois d'antériorité ou moins de 12 k$ de chiffre d'affaires mensuel",
+      "keep_if": "Tu vends sur Amazon ou Shopify et as besoin de capital d'inventaire",
+      "avoid_if": "Tu as moins de 6 mois d'antériorité ou moins de 12 k$ de chiffre d'affaires mensuel",
       "strengths": [
         "Financement rapide (offre en ~24h)",
         "Pas d'équité ni de collatéral requis",
@@ -65,8 +65,8 @@
     "description_en": "Cash-flow forecasting and treasury management for SMEs and companies.",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Vous gérez une PME ou ETI avec flux de trésorerie complexes",
-      "avoid_if": "Vous cherchez un outil gratuit ou très bon marché",
+      "keep_if": "Tu gères une PME ou ETI avec flux de trésorerie complexes",
+      "avoid_if": "Tu cherches un outil gratuit ou très bon marché",
       "strengths": [
         "Agrégation temps réel de tous les flux bancaires",
         "Prévisions sophistiquées basées sur les données historiques",
@@ -101,38 +101,42 @@
     "website": "https://axonaut.com",
     "category": "finance",
     "pricing": {
-      "free": "Essai gratuit de 15 jours ; abonnement requis ensuite.",
-      "paid": "Abonnement (tout inclus): à partir de ~34,99 € HT/mois (annuel), jusqu'à ~69,99 € HT/mois sans engagement - par entreprise, options en plus"
+      "free": "Pas de plan gratuit, essai de 15 jours.",
+      "paid": "97 € HT/mois par utilisateur sans engagement ; de 77,60 € à 58,20 € selon un engagement d'un à trois ans."
     },
-    "description_fr": "ERP français tout-en-un pour TPE/PME : CRM, facturation (conforme facturation électronique), comptabilité, trésorerie, gestion de projet, notes de frais et stock dans une seule plateforme.",
-    "description_en": "All-in-one French ERP for small and medium businesses: CRM, invoicing (compliant with e-invoicing), accounting, cash flow, project management, expense tracking, and inventory in one platform.",
-    "price_verified_on": "2026-08-30",
+    "description_fr": "Logiciel de gestion français pour TPE et PME : clients, devis, factures, trésorerie, projets, notes de frais et stock au même endroit, avec un accès pour ton assistant IA.",
+    "description_en": "French business software for small companies: clients, quotes, invoices, cash flow, projects, expenses and stock in one place, with access for your AI assistant.",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
-      "keep_if": "Vous êtes une TPE/PME française et voulez tout centraliser",
-      "avoid_if": "Vous n'avez besoin que d'un CRM ou que d'une facturation",
+      "score": "3.6/5",
+      "label": "Très bon",
+      "keep_if": "Tu gères une TPE française et tu veux clients, devis, factures et projets au même endroit",
+      "avoid_if": "Tu es seul et tu n'as besoin que de facturer",
       "strengths": [
-        "Tout-en-un CRM + facturation + compta",
-        "Conforme à la facturation électronique",
-        "Tarif par entreprise, pas par utilisateur"
+        "Tous les modules dans une seule offre, du devis au stock",
+        "Plateforme Agréée pour la facturation électronique",
+        "Accès pour assistant IA compris dans l'abonnement"
       ],
       "weaknesses": [
-        "Surtout pertinent sur le marché français",
-        "Pas de palier gratuit permanent",
-        "Tout-en-un moins profond qu'un spécialiste sur chaque brique"
+        "Le prix se compte par utilisateur : chaque personne en plus coûte autant que la première",
+        "Les remises demandent un engagement d'un à trois ans",
+        "Pas de plan gratuit, seulement un essai"
       ]
     },
     "verdict_en": {
-      "keep_if": "You're a French small business and want to centralise everything",
-      "avoid_if": "You only need a CRM or only invoicing",
+      "score": "3.6/5",
+      "label": "Very good",
+      "keep_if": "You run a small French company and want clients, quotes, invoices and projects in one place",
+      "avoid_if": "You work alone and only need to invoice",
       "strengths": [
-        "All-in-one CRM + invoicing + accounting",
-        "Compliant with French e-invoicing",
-        "Per-company pricing, not per-user"
+        "Every module in a single plan, from quotes to stock",
+        "Approved platform for French e-invoicing",
+        "AI assistant access included in the subscription"
       ],
       "weaknesses": [
-        "Mostly relevant to the French market",
-        "No permanent free tier",
-        "All-in-one is shallower than a specialist per module"
+        "Priced per user: each extra person costs as much as the first",
+        "Discounts require a one- to three-year commitment",
+        "No free plan, only a trial"
       ]
     }
   },
@@ -151,8 +155,8 @@
     "description_en": "R&D tax credit claim automation platform.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Votre entreprise investit en R&D et n'a jamais réclamé les crédits R&D fédéraux/étatiques",
-      "avoid_if": "Votre entreprise n'a aucune R&D ou innovation technologique",
+      "keep_if": "Ton entreprise investit en R&D et n'a jamais réclamé les crédits R&D fédéraux/étatiques",
+      "avoid_if": "Ton entreprise n'a aucune R&D ou innovation technologique",
       "strengths": [
         "Modèle contingence : zéro frais si pas de succès",
         "Automation puissante réduit préparation de 60h+ à ~5h",
@@ -234,8 +238,8 @@
     "description_en": "Fuel card and corporate card with spend control for vehicle fleets.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous gérez une flotte de véhicules ou des opérations terrain avec dépenses importantes",
-      "avoid_if": "Votre équipe est peu nombreuse et les dépenses sont minimes",
+      "keep_if": "Tu gères une flotte de véhicules ou des opérations terrain avec dépenses importantes",
+      "avoid_if": "Ton équipe est peu nombreuse et les dépenses sont minimes",
       "strengths": [
         "Modèle de tarification très transparent et prévisible",
         "Cartes spécialisées par type de dépense",
@@ -277,8 +281,8 @@
     "description_en": "Enterprise spend management and procurement platform, from $15,000/year.",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Vous êtes une PME ou entreprise moyenne avec procurement complexe",
-      "avoid_if": "Vous êtes une micro-entreprise ou freelance sans procurement complexe",
+      "keep_if": "Tu es une PME ou entreprise moyenne avec procurement complexe",
+      "avoid_if": "Tu es une micro-entreprise ou freelance sans procurement complexe",
       "strengths": [
         "Plateforme complète couvrant tout le procurement",
         "Automation IA pour achats on-contract",
@@ -313,38 +317,38 @@
     "website": "https://dext.com",
     "category": "finance",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 25,21 $/mois, plan Base plan."
+      "free": "Dext Business : essai de 14 jours, pas de forfait Business gratuit. France : compte Dext Facturation distinct, gratuit pour 1 utilisateur, jusqu’à 5 factures électroniques émises/an ; réception et stockage.",
+      "paid": "France : Dext Business 25 € HT/mois équivalents avec engagement annuel (300 € HT/an), pour 1 à 5 utilisateurs et 250 documents/mois. Options et paliers en plus."
     },
     "description_fr": "Dext capture justificatifs et factures par OCR et les transmet à ton logiciel de comptabilité, avec des options d'extraction vendues séparément.",
     "description_en": "Dext captures receipts and invoices with OCR and pushes them into your accounting software, with extraction add-ons sold separately.",
-    "price_verified_on": "2026-10-01",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
       "keep_if": "Tu veux que la capture de justificatifs et factures aille directement dans ton logiciel de comptabilité et que 250 documents/mois couvrent ton volume",
-      "avoid_if": "Tu as régulièrement besoin d'extraction de lignes, de relevés fournisseurs ou de relevés bancaires, ce qui fait grimper le coût mensuel réel bien au-delà du prix de base",
+      "avoid_if": "Tu as des besoins fréquents d’extraction de lignes, relevés fournisseurs ou bancaires sans budget pour les crédits au-delà de l’allocation incluse",
       "strengths": [
         "La capture OCR transmet directement justificatifs et factures au logiciel de comptabilité connecté",
         "Essai de 14 jours disponible avant que l'abonnement de base ne devienne obligatoire"
       ],
       "weaknesses": [
-        "Pas d'offre gratuite ; l'abonnement de base n'inclut que 250 documents/mois pour 5 utilisateurs",
-        "L'extraction des lignes, des relevés fournisseurs et des relevés bancaires est vendue en options séparées"
+        "Dext Business est payant ; le forfait de base couvre 250 documents/mois et jusqu’à 5 utilisateurs. Dext Facturation gratuit en France est un produit limité, sans automatisation comptable Business",
+        "Les crédits d’extraction de lignes, relevés fournisseurs et relevés bancaires sont limités ; au-delà, options ou facturation à l’usage"
       ]
     },
     "verdict_en": {
       "score": "3.2/5",
       "label": "Good",
       "keep_if": "You want receipt and invoice capture pushed straight into your accounting software and 250 documents/month covers your volume",
-      "avoid_if": "You regularly need line-item, supplier-statement or bank-statement extraction, which pushes the real monthly cost well past the base price",
+      "avoid_if": "You frequently extract lines or supplier/bank statements without budget for credits beyond the included allowance",
       "strengths": [
         "OCR capture pushes receipts and invoices directly into connected accounting software",
         "14-day trial available before the base subscription is required"
       ],
       "weaknesses": [
-        "No free plan; the base subscription includes only 250 documents/month for 5 users",
-        "Line item, supplier statement and bank statement extraction are unbundled, separately priced add-ons"
+        "Dext Business is paid; the US base plan covers 250 documents/month with 5 users included. France has a distinct limited free invoicing offer",
+        "Line-item, supplier-statement and bank-statement extraction have limited included credits; extra usage or bundles cost more"
       ]
     }
   },
@@ -355,22 +359,25 @@
     "url_en": "https://tooltrim.com/en/tool/docyt",
     "website": "https://docyt.com",
     "category": "finance",
-    "pricing": "Impact à 299$/mois minimum ; paliers supérieurs à 499$, 799$ et 999$+ selon le volume de transactions.",
-    "description_fr": "Comptabilité automatisée par IA pour entreprises multi-sites avec rapprochement de revenus.",
-    "description_en": "AI-automated accounting for multi-location businesses with revenue reconciliation.",
-    "price_verified_on": "2026-03-13",
+    "pricing": {
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public : devis par établissement, utilisateurs illimités."
+    },
+    "description_fr": "Comptabilité assistée par IA pour hôtels, restaurants et franchises à plusieurs sites.",
+    "description_en": "AI-assisted accounting for hotels, restaurants and multi-site franchises.",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
-      "keep_if": "Vous êtes un petit business ou cabaret comptable cherchant automation de la clôture mensuelle",
-      "avoid_if": "Vous êtes une micro-entreprise avec très peu de transactions",
+      "keep_if": "Tu es un petit business ou cabinet comptable cherchant automation de la clôture mensuelle",
+      "avoid_if": "Tu es une micro-entreprise avec très peu de transactions",
       "strengths": [
         "Automation IA très puissante de la comptabilité",
         "Intégrations extensives (15k+ banques)",
         "Intelligence reporting avancée basée sur 128B+ données"
       ],
       "weaknesses": [
-        "Pas de tarification publique transparente",
-        "Peut nécessiter onboarding et configuration",
-        "Essai gratuit limité à 7 jours"
+        "Aucun prix public",
+        "Contrat annuel",
+        "Pensé pour le marché américain"
       ]
     },
     "verdict_en": {
@@ -382,9 +389,9 @@
         "Advanced reporting intelligence from 128B+ data points"
       ],
       "weaknesses": [
-        "No transparent public pricing",
-        "May require onboarding and setup",
-        "Free trial limited to 7 days"
+        "No public price",
+        "Annual contract",
+        "Built for the US market"
       ]
     }
   },
@@ -397,7 +404,7 @@
     "category": "finance",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 19,75 $/mois, plan Starter."
+      "paid": "Dès 19,75 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Crée une LLC ou une C Corp américaine pour les fondateurs non-résidents ou solo, avec des offres payantes séparées pour la conformité et la comptabilité.",
     "description_en": "Forms a US LLC or C Corp for non-resident and solo founders, with separate paid plans for compliance and bookkeeping.",
@@ -489,8 +496,8 @@
     "description_en": "Glyphe automates KYC collection, regulatory document generation, and signatures for French wealth management advisers.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous utilisez régulièrement le workflow central de Glyphe",
-      "avoid_if": "Votre besoin est ponctuel et un outil gratuit plus simple suffit",
+      "keep_if": "Tu utilises régulièrement le workflow central de Glyphe",
+      "avoid_if": "Ton besoin est ponctuel et un outil gratuit plus simple suffit",
       "strengths": [
         "Workflow produit bien défini",
         "Documentation officielle et développement actif",
@@ -532,8 +539,8 @@
     "description_en": "Recurring bank-debit payments platform (Direct Debit, SEPA, ACH) built for subscription billing — a bank-based alternative to card payments.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous encaissez des paiements récurrents (abonnements, factures)",
-      "avoid_if": "Vous avez besoin d'un encaissement instantané",
+      "keep_if": "Tu encaisses des paiements récurrents (abonnements, factures)",
+      "avoid_if": "Tu as besoin d'un encaissement instantané",
       "strengths": [
         "Frais souvent plus bas que la carte sur le récurrent",
         "Sans frais mensuels ni engagement",
@@ -575,8 +582,8 @@
     "description_en": "Carbon footprint and ESG reporting platform for SMEs and mid-market companies, quote-based.",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Votre entreprise doit se conformer à CSRD ou autres réglementations ESG",
-      "avoid_if": "Vous êtes une micro-entreprise sans obligations ESG",
+      "keep_if": "Ton entreprise doit se conformer à CSRD ou autres réglementations ESG",
+      "avoid_if": "Tu es une micro-entreprise sans obligations ESG",
       "strengths": [
         "Conforme réglementations ESG (CSRD, SBTi)",
         "Réduction importante du temps passé au reporting",
@@ -614,8 +621,8 @@
     "description_fr": "Vente de produits numériques",
     "description_en": "Digital product sales.",
     "verdict_fr": {
-      "keep_if": "Vous êtes créateur/artisan (vidéo, art digital, musique) et voulez vendre du contenu digital",
-      "avoid_if": "Vous avez un commerce physique ou services complexes",
+      "keep_if": "Tu es créateur/artisan (vidéo, art digital, musique) et veux vendre du contenu digital",
+      "avoid_if": "Tu as un commerce physique ou services complexes",
       "strengths": [
         "Plateforme très simple : upload, price, vendre",
         "Freemium : gratuitement avec commission flexible",
@@ -697,8 +704,8 @@
     "description_en": "Affiliate and partnership network at the scale of major brands, a premium alternative to Rewardful.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous avez une stratégie affiliate/partner marketing active",
-      "avoid_if": "Vous n'avez pas de partenaires ou de stratégie affiliate",
+      "keep_if": "Tu as une stratégie affiliate/partner marketing active",
+      "avoid_if": "Tu n'as pas de partenaires ou de stratégie affiliate",
       "strengths": [
         "Support multiples types de partenaires",
         "Tracking et attribution cross-device précis",
@@ -734,7 +741,7 @@
     "category": "finance",
     "pricing": {
       "free": "Plan gratuit : Facturation électronique illimitée (plateforme agréée DGFiP), devis et factures illimités, comptabilité automatisée ; les déclarations fiscales obligatoires sont exclues",
-      "paid": "Dès 9 €/mois, plan Plus."
+      "paid": "Dès 9 €/mois en paiement annuel, plan Plus."
     },
     "description_fr": "Indy gère la facturation, les devis et la comptabilité des freelances français, avec les déclarations fiscales obligatoires incluses sur le forfait Premium.",
     "description_en": "Indy handles invoicing, quotes and bookkeeping for French freelancers, with mandatory tax declarations added on the Premium plan.",
@@ -789,8 +796,8 @@
     ],
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous êtes une petite entreprise/freelance et voulez facturer gratuitement",
-      "avoid_if": "Vous êtes une entreprise complexe avec besoins comptables avancés",
+      "keep_if": "Tu es une petite entreprise/freelance et veux facturer gratuitement",
+      "avoid_if": "Tu es une entreprise complexe avec besoins comptables avancés",
       "strengths": [
         "Facturation illimitée et entièrement gratuite",
         "Interface simple et intuitive",
@@ -874,8 +881,8 @@
     "description_fr": "Paiement, taxe et merchant of record pour produits numériques.",
     "description_en": "Payments, tax, and merchant of record for digital products.",
     "verdict_fr": {
-      "keep_if": "Vous vendez du contenu numériques/SaaS à l'international",
-      "avoid_if": "Vous avez très haut volume avec marges faibles (commission peut être trop élevée)",
+      "keep_if": "Tu vends du contenu numériques/SaaS à l'international",
+      "avoid_if": "Tu as très haut volume avec marges faibles (commission peut être trop élevée)",
       "strengths": [
         "Merchant of Record : gestion TVA/tax automatique",
         "Commission simple et transparente, annoncée sans surprise",
@@ -917,8 +924,8 @@
     "description_en": "Business loan service with multiple financing options.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de capital pour démarrer ou développer une petite entreprise",
-      "avoid_if": "Vous n'avez pas besoin de financement externe",
+      "keep_if": "Tu as besoin de capital pour démarrer ou développer une petite entreprise",
+      "avoid_if": "Tu n'as pas besoin de financement externe",
       "strengths": [
         "Accès 75+ lenders en une candidature",
         "Process ultra-simple : ~15 min vs. 25h traditionnel",
@@ -950,21 +957,21 @@
     "slug": "megahr",
     "url_fr": "https://tooltrim.com/fr/tool/megahr",
     "url_en": "https://tooltrim.com/en/tool/megahr",
-    "website": "https://try.megahr.com/j41a7b17mmfs",
+    "website": "https://www.megahr.com/",
     "category": "finance",
     "pricing": {
-      "free": "Essai gratuit 15 jours",
-      "paid": "À partir de 4€/salarié/mois"
+      "free": "Pas de plan gratuit permanent affiché.",
+      "paid": "Dès 82 $/mois en paiement annuel, plan Starter ; modules d'IA en plus."
     },
-    "description_fr": "Solution RH et paie pour gérer salariés et congés.",
-    "description_en": "HR and payroll solution to manage employees and leave.",
+    "description_fr": "Assistant IA de recrutement : tri des candidatures, entretiens et synthèses pour décider.",
+    "description_en": "AI hiring assistant: application screening, interviews and summaries to help you decide.",
     "alternatives": [
       "indy"
     ],
-    "price_verified_on": "2026-03-13",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
-      "keep_if": "Vous recrutez beaucoup et avez des équipes RH réduites",
-      "avoid_if": "Vous faites des recrutements très ponctuels (< 5/an)",
+      "keep_if": "Tu recrutes beaucoup et as des équipes RH réduites",
+      "avoid_if": "Tu fais des recrutements très ponctuels (< 5/an)",
       "strengths": [
         "Automatisation complète du pipeline : CV → entretien → décision",
         "Entretiens IA 24/7 sans limites d'horaires",
@@ -1005,8 +1012,8 @@
     "description_fr": "Gestion des dépenses et cartes d'entreprise.",
     "description_en": "Business expense management and corporate cards.",
     "verdict_fr": {
-      "keep_if": "Vous avez des équipes avec nombreuses petites dépenses (trajets, repas, fournitures)",
-      "avoid_if": "Vous n'avez que quelques transactions mensuelles",
+      "keep_if": "Tu as des équipes avec nombreuses petites dépenses (trajets, repas, fournitures)",
+      "avoid_if": "Tu n'as que quelques transactions mensuelles",
       "strengths": [
         "Cartes virtuelles illimitées pour chaque employé et budget",
         "Automatisation complète : capture reçus → codif → sync paie",
@@ -1048,8 +1055,8 @@
     "description_en": "All-in-one travel and expense management solution.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous avez une équipe avec voyages d'affaires fréquents",
-      "avoid_if": "Vous avez peu ou pas de voyages d'affaires",
+      "keep_if": "Tu as une équipe avec voyages d'affaires fréquents",
+      "avoid_if": "Tu as peu ou pas de voyages d'affaires",
       "strengths": [
         "Plateforme complète : booking + dépenses + cartes",
         "AI assistant pour booking (Navan Edge)",
@@ -1091,8 +1098,8 @@
     "description_en": "Provides funding to merchants to support their growth.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous vendez sur Amazon, Shopify ou autre plateforme eCommerce",
-      "avoid_if": "Vous avez moins de 6 mois d'antériorité ou revenu < 10k$/mois",
+      "keep_if": "Tu vends sur Amazon, Shopify ou autre plateforme eCommerce",
+      "avoid_if": "Tu as moins de 6 mois d'antériorité ou revenu < 10k$/mois",
       "strengths": [
         "Financement ultra-rapide (< 24h)",
         "Pas de vérification crédit personnel",
@@ -1133,8 +1140,8 @@
     "description_fr": "Plateforme d’enregistrement et de création d’entreprises (Canada).",
     "description_en": "Business registration and incorporation platform (Canada).",
     "verdict_fr": {
-      "keep_if": "Vous êtes entrepreneur canadien et vous voulez incorporer rapidement",
-      "avoid_if": "Vous êtes un indépendant sans intention d'incorporation",
+      "keep_if": "Tu es entrepreneur canadien et tu veux incorporer rapidement",
+      "avoid_if": "Tu es un indépendant sans intention d'incorporation",
       "strengths": [
         "Spécialisé pour Canada : conformité réglementaire",
         "Services complets : incorporation + gestion ongoing",
@@ -1176,8 +1183,8 @@
     "description_en": "SaaS payment infrastructure with built-in global tax management — commission model.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous êtes éditeur SaaS ou app devs vendant mondialement",
-      "avoid_if": "Vous vendez produits physiques",
+      "keep_if": "Tu es éditeur SaaS ou app devs vendant mondialement",
+      "avoid_if": "Tu vends produits physiques",
       "strengths": [
         "Merchant of Record : zéro tracas tax/compliance",
         "Support complet 300+ marchés",
@@ -1216,8 +1223,8 @@
     "description_en": "Partnership and affiliate management platform for B2B SaaS, more complete than Rewardful.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous êtes B2B SaaS cherchant à scaler via partenaires/affiliates",
-      "avoid_if": "Vous n'avez pas de stratégie partner/affiliate",
+      "keep_if": "Tu es B2B SaaS cherchant à scaler via partenaires/affiliates",
+      "avoid_if": "Tu n'as pas de stratégie partner/affiliate",
       "strengths": [
         "IA-native : prédiction et optimisation smart",
         "Support multiples types partenaires",
@@ -1256,8 +1263,8 @@
     "description_en": "Subscription platform for creators, directly funding their work via a loyal audience.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous êtes créateur et voulez monétiser une audience via des abonnements récurrents",
-      "avoid_if": "Votre modèle repose sur des ventes ponctuelles plutôt que sur l'abonnement récurrent",
+      "keep_if": "Tu es créateur et veux monétiser une audience via des abonnements récurrents",
+      "avoid_if": "Ton modèle repose sur des ventes ponctuelles plutôt que sur l'abonnement récurrent",
       "strengths": [
         "Solution clé en main : abonnements, paiements récurrents et gestion des membres intégrés",
         "Paliers et avantages personnalisables pour structurer son offre",
@@ -1265,7 +1272,7 @@
       ],
       "weaknesses": [
         "Des frais de plateforme et de traitement des paiements sont prélevés sur chaque revenu",
-        "L'audience est liée à Patreon plutôt qu'à un canal que vous contrôlez",
+        "L'audience est liée à Patreon plutôt qu'à un canal que tu contrôles",
         "Moins de contrôle et de personnalisation qu'une solution auto-hébergée"
       ]
     },
@@ -1384,8 +1391,8 @@
     "description_fr": "Paiements en ligne et transferts",
     "description_en": "Online payments and transfers.",
     "verdict_fr": {
-      "keep_if": "Vous vendez en ligne ou en personne et cherchez une solution de paiement établie",
-      "avoid_if": "Les frais de transaction vous semblent élevés (comparer avec Stripe, Razorpay)",
+      "keep_if": "Tu vends en ligne ou en personne et cherches une solution de paiement établie",
+      "avoid_if": "Les frais de transaction te semblent élevés (comparer avec Stripe, Razorpay)",
       "strengths": [
         "Reconnu mondialement, accepté par les clients partout",
         "Protection intégrée vendeur/acheteur",
@@ -1515,8 +1522,8 @@
     "description_en": "Accounts payable and accounts receivable automation solutions.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous traitez un volume élevé de factures fournisseurs (100+/mois)",
-      "avoid_if": "Votre volume de factures est faible",
+      "keep_if": "Tu traites un volume élevé de factures fournisseurs (100+/mois)",
+      "avoid_if": "Ton volume de factures est faible",
       "strengths": [
         "Automatisation complète courrier physique + digital + AP",
         "Intégrations robustes avec les plus grands ERP",
@@ -1600,8 +1607,8 @@
     "description_fr": "Passerelle de paiement et services financiers pour entreprises en Inde.",
     "description_en": "Payment gateway and financial services for businesses in India.",
     "verdict_fr": {
-      "keep_if": "Vous opérez en Inde ou acceptez des paiements indiens",
-      "avoid_if": "Vous êtes basé en Europe (disponibilité limitée)",
+      "keep_if": "Tu opères en Inde ou acceptes des paiements indiens",
+      "avoid_if": "Tu es basé en Europe (disponibilité limitée)",
       "strengths": [
         "Frais de transaction parmi les plus bas du marché",
         "Zéro frais d'inscription ni frais annuels",
@@ -1683,8 +1690,8 @@
     "description_en": "Affiliate management software for SaaS, integrated with Stripe.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous lancez un programme d'affiliation pour votre SaaS/produit",
-      "avoid_if": "Vous avez peu ou pas d'affiliés (< 5)",
+      "keep_if": "Tu lances un programme d'affiliation pour ton SaaS/produit",
+      "avoid_if": "Tu as peu ou pas d'affiliés (< 5)",
       "strengths": [
         "Automatisation complète du calcul et versement des commissions",
         "Portail affilié auto-service (pas de support manuel)",
@@ -1720,7 +1727,7 @@
     "category": "finance",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 8 €/mois, plan Essentials."
+      "paid": "Dès 8 €/mois en paiement annuel, plan Essentials."
     },
     "description_fr": "Rydoo numérise les reçus et automatise l'approbation des notes de frais pour des équipes dans plusieurs pays, vendu par blocs de 5 postes minimum.",
     "description_en": "Rydoo scans receipts and automates expense approval for teams across multiple countries, with plans sold in blocks of at least 5 seats.",
@@ -1767,8 +1774,8 @@
     "description_fr": "Solution de paie complète pour PME.",
     "description_en": "Complete payroll solution for SMEs.",
     "verdict_fr": {
-      "keep_if": "Vous avez une équipe en France (1+ salariés)",
-      "avoid_if": "Vous avez zéro salariés (travailleur indépendant seul)",
+      "keep_if": "Tu as une équipe en France (1+ salariés)",
+      "avoid_if": "Tu as zéro salariés (travailleur indépendant seul)",
       "strengths": [
         "Solution entièrement conforme à la réglementation française (DSN, URSSAF, retraite)",
         "Automatisation complète des salaires et cotisations",
@@ -1804,7 +1811,7 @@
     "category": "finance",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 71,25 $/mois, plan Core."
+      "paid": "Dès 71,25 $/mois en paiement annuel, plan Core."
     },
     "description_fr": "SamCart propose des pages de paiement hébergées, optimisées pour la conversion, pour produits numériques, formations et abonnements, avec IA intégrée et essai de 7 jours.",
     "description_en": "SamCart provides hosted, conversion-focused checkout pages for digital products, courses and subscriptions, with built-in AI optimization tools and a 7-day trial.",
@@ -1815,8 +1822,8 @@
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
-      "keep_if": "Vous vendez des formations, ebooks, ou produits numériques",
-      "avoid_if": "Vous vendez des produits physiques (meilleur avec Shopify)",
+      "keep_if": "Tu vends des formations, ebooks, ou produits numériques",
+      "avoid_if": "Tu vends des produits physiques (meilleur avec Shopify)",
       "strengths": [
         "Checkout ultra-optimisé pour conversion (1-page, upsells, bumps)",
         "SamPay sans frais plateforme (contrairement à 2025)",
@@ -1860,8 +1867,8 @@
     "description_en": "French decarbonization and ESG reporting platform, quote-based (~€75-800/month depending on size).",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Vous êtes une PME/ETI avec obligation CSRD (200-750 emp.)",
-      "avoid_if": "Vous êtes très petite entreprise (<50 emp.) sans obligation CSRD",
+      "keep_if": "Tu es une PME/ETI avec obligation CSRD (200-750 emp.)",
+      "avoid_if": "Tu es très petite entreprise (<50 emp.) sans obligation CSRD",
       "strengths": [
         "Solution française, réputée (#1 en France)",
         "Conformité CSRD/ISSB automatisée",
@@ -1903,8 +1910,8 @@
     "description_en": "Fintech for e-commerce merchants (funding).",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous vendez sur Amazon ou Shopify et besoin capital de travail",
-      "avoid_if": "Vous n'avez pas d'historique de ventes (< 3 mois)",
+      "keep_if": "Tu vends sur Amazon ou Shopify et besoin capital de travail",
+      "avoid_if": "Tu n'as pas d'historique de ventes (< 3 mois)",
       "strengths": [
         "Financement sans collateral ni garantie personnelle",
         "Remboursement flexible (scalé sur revenu)",
@@ -2158,8 +2165,8 @@
     "description_en": "\"Link in bio\" store to sell digital products, coaching, or courses directly from social media.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous vendez formations, ebooks ou produits numériques",
-      "avoid_if": "Vous vendez produits physiques",
+      "keep_if": "Tu vends formations, ebooks ou produits numériques",
+      "avoid_if": "Tu vends produits physiques",
       "strengths": [
         "Aucun frais de plateforme : seuls les frais Stripe s'appliquent",
         "Link-in-bio natif pour créateurs (TikTok/Instagram)",
@@ -2197,15 +2204,15 @@
       "free": "Pas d'abonnement",
       "paid": "Commission par transaction (1.5% + 0.25€ en UE)"
     },
-    "description_fr": "L'infrastructure de paiement d'internet.",
-    "description_en": "The payment infrastructure for the internet.",
+    "description_fr": "Stripe encaisse les paiements en ligne : carte, prélèvement, abonnements, ou simple lien de paiement à envoyer à un client.",
+    "description_en": "Stripe takes online payments: cards, direct debit, subscriptions, or a simple payment link to send to a client.",
     "alternatives": [
       "stripe"
     ],
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous avez une app/site web et besoin paiement intégré",
-      "avoid_if": "Vous voulez les frais absolument les plus bas (Razorpay moins cher)",
+      "keep_if": "Tu as une app/site web et besoin paiement intégré",
+      "avoid_if": "Tu veux les frais absolument les plus bas (Razorpay moins cher)",
       "strengths": [
         "API la plus flexible et robuste du marché",
         "Support 135+ pays et 135+ devises",
@@ -2240,38 +2247,38 @@
     "website": "https://sweep.net",
     "category": "finance",
     "pricing": {
-      "free": "",
-      "paid": "À partir de ~250$/mois (fonctionnalités limitées), niveaux supérieurs sur devis"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis après une démo."
     },
-    "description_fr": "Plateforme de gestion carbone et ESG orientée mid-market, à partir de ~250$/mois.",
-    "description_en": "Carbon and ESG management platform for the mid-market, from ~$250/month.",
-    "price_verified_on": "2026-07-07",
+    "description_fr": "Plateforme de données carbone et ESG pour les entreprises qui doivent publier un reporting.",
+    "description_en": "Carbon and ESG data platform for companies that have to report.",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
-      "keep_if": "Vous cherchez automatisation complète paiements + dépenses",
-      "avoid_if": "Vous avez structure très simple (< 5 pers)",
+      "keep_if": "Tu dois publier un bilan carbone ou un rapport ESG",
+      "avoid_if": "Tu travailles seul ou dans une très petite équipe",
       "strengths": [
-        "Suite paiements + dépenses intégrée",
-        "Automatisation complète workflow trésorerie",
-        "Dashboard temps réel (cash visibility)"
+        "Données carbone et ESG réunies au même endroit",
+        "Une saisie sert à plusieurs rapports (CSRD, CDP, SB 253)",
+        "Collecte des données auprès des fournisseurs"
       ],
       "weaknesses": [
-        "Tarif de base élevé pour de petites structures",
-        "Moins flexible que solution à la carte",
-        "Documentation utilisateur limitée"
+        "Aucun prix public",
+        "Surdimensionné sans obligation de reporting",
+        "Demande une personne pour réunir et contrôler les données"
       ]
     },
     "verdict_en": {
-      "keep_if": "You need complete payment + expense automation",
-      "avoid_if": "You have very simple structure (< 5 people)",
+      "keep_if": "You have to publish a carbon footprint or an ESG report",
+      "avoid_if": "You work alone or in a very small team",
       "strengths": [
-        "Integrated payments + expense suite",
-        "Complete cash workflow automation",
-        "Real-time dashboard (cash visibility)"
+        "Carbon and ESG data in one place",
+        "One upload feeds several reports (CSRD, CDP, SB 253)",
+        "Collects data from suppliers"
       ],
       "weaknesses": [
-        "High base cost for small organisations",
-        "Less flexible than à la carte solutions",
-        "Limited user documentation"
+        "No public price",
+        "Oversized without a reporting duty",
+        "Needs someone to gather and check the data"
       ]
     }
   },
@@ -2285,8 +2292,8 @@
     "description_fr": "Comptabilité automatisée pour indépendants",
     "description_en": "Automated accounting for independents.",
     "verdict_fr": {
-      "keep_if": "Vous êtes indépendant ou micro-entrepreneur en France",
-      "avoid_if": "Vous n'exercez pas en France (contexte réglementaire spécifique)",
+      "keep_if": "Tu es indépendant ou micro-entrepreneur en France",
+      "avoid_if": "Tu n'exerces pas en France (contexte réglementaire spécifique)",
       "strengths": [
         "Offre gratuite réellement utilisable",
         "Facturation électronique incluse sans surcoût",
@@ -2325,8 +2332,8 @@
     "description_en": "Accounting, invoicing, and payments for small businesses in the US and Canada.",
     "price_verified_on": "2026-08-28",
     "verdict_fr": {
-      "keep_if": "Votre entreprise est située aux États-Unis ou au Canada",
-      "avoid_if": "Votre entreprise est basée en France ou ailleurs en Europe",
+      "keep_if": "Ton entreprise est située aux États-Unis ou au Canada",
+      "avoid_if": "Ton entreprise est basée en France ou ailleurs en Europe",
       "strengths": [
         "Plan Starter gratuit pour la comptabilité et la facturation de base",
         "Factures, estimations et écritures comptables illimitées",
@@ -2361,14 +2368,15 @@
     "website": "https://www.workday.com",
     "category": "finance",
     "pricing": {
-      "free": "Aucun plan gratuit",
-      "paid": "Sur devis (à partir de 99$/utilisateur/mois)"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis."
     },
-    "description_fr": "HCM et finance cloud pour grandes entreprises.",
-    "description_en": "Cloud HCM and finance for large enterprises.",
+    "description_fr": "Logiciel RH et finance pour les grandes entreprises.",
+    "description_en": "HR and finance software for large companies.",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
-      "keep_if": "Vous êtes grande entreprise (1000+ employés)",
-      "avoid_if": "Vous êtes PME/ETI (oversize et trop cher)",
+      "keep_if": "Tu es grande entreprise (1000+ employés)",
+      "avoid_if": "Tu es PME/ETI (oversize et trop cher)",
       "strengths": [
         "Suite HCM/ERP unifiée cloud (rare)",
         "Conforme réglementations mondiales (GDPR, etc.)",
@@ -2404,15 +2412,15 @@
     "category": "finance",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 25 $/mois, plan Early."
+      "paid": "Dès 27 $/mois, plan Early."
     },
     "description_fr": "Logiciel de comptabilité en ligne pour la facturation, le rapprochement bancaire et la tenue de livres, avec un essai de 30 jours, sans plan gratuit.",
     "description_en": "Cloud accounting software for invoicing, bank reconciliation and bookkeeping, with a 30-day trial and no free plan.",
-    "price_verified_on": "2026-09-25",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "score": "2.8/5",
       "label": "Correct",
-      "keep_if": "Tu veux un seul outil cloud pour la facturation, le rapprochement et la tenue de livres, et tu peux démarrer sur le forfait Early à 25 $/mois",
+      "keep_if": "Tu veux un seul outil cloud pour la facturation, le rapprochement et la tenue de livres, et tu peux démarrer sur le forfait Early à 27 $/mois",
       "avoid_if": "Tu as besoin de connaître les limites exactes de factures ou d'utilisateurs par forfait avant de t'engager ; elles ne sont pas publiées",
       "strengths": [
         "L'essai gratuit de 30 jours permet de tester la facturation et le rapprochement avant de payer",
@@ -2420,13 +2428,13 @@
       ],
       "weaknesses": [
         "Les limites de fonctionnalités par forfait (factures, utilisateurs, comptes bancaires) ne sont pas publiées, ce qui rend difficile de savoir ce que chaque forfait plafonne réellement",
-        "La facturation aux États-Unis est mensuelle uniquement, sans réduction annuelle actuellement proposée, et les prix doivent augmenter le 1er octobre 2026"
+        "La facturation aux États-Unis est mensuelle uniquement, sans réduction annuelle actuellement proposée, et les prix ont augmenté le 1er octobre 2026"
       ]
     },
     "verdict_en": {
       "score": "2.8/5",
       "label": "Fair",
-      "keep_if": "You want a single cloud tool for invoicing, reconciliation and bookkeeping and can start on the $25/month Early plan",
+      "keep_if": "You want a single cloud tool for invoicing, reconciliation and bookkeeping and can start on the $27/month Early plan",
       "avoid_if": "You need to know exact per-plan invoice or user limits before committing; they aren't published",
       "strengths": [
         "30-day free trial lets you test invoicing and reconciliation before paying",
@@ -2434,7 +2442,7 @@
       ],
       "weaknesses": [
         "Per-plan feature limits (invoices, users, bank accounts) aren't published, so it's hard to know what each tier actually caps",
-        "US billing is monthly only, with no annual discount currently offered there, and prices are set to rise on October 1, 2026"
+        "US billing is monthly only, with no annual discount currently offered there, and prices went up on October 1, 2026"
       ]
     }
   },
@@ -2549,8 +2557,8 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Vous êtes indépendant ou dirigez une petite entreprise en Belgique",
-      "avoid_if": "Votre activité n'a pas besoin des spécificités fiscales et bancaires belges",
+      "keep_if": "Tu es indépendant ou diriges une petite entreprise en Belgique",
+      "avoid_if": "Ton activité n'a pas besoin des spécificités fiscales et bancaires belges",
       "strengths": [
         "Facturation électronique Peppol intégrée à l'environnement de gestion",
         "Import CODA, connexion bancaire et rapprochement des justificatifs",
@@ -2633,12 +2641,12 @@
       "free": "Solo : sans abonnement, pour un contact. Chaque facture électronique coûte 0,01 €.",
       "paid": "Mensuel : 4,99 €/mois. Annuel : 49,99 €/an. Les deux formules incluent les contacts illimités et facturent 0,01 € par facture électronique."
     },
-    "description_fr": "Gérez devis, factures et cotisations URSSAF depuis un outil pensé pour les micro-entrepreneurs en France.",
+    "description_fr": "Gère devis, factures et cotisations URSSAF depuis un outil pensé pour les micro-entrepreneurs en France.",
     "description_en": "Manage quotes, invoices and URSSAF contributions in an app for French micro-entrepreneurs.",
     "price_verified_on": "2026-11-10",
     "verdict_fr": {
-      "keep_if": "Vous exercez en micro-entreprise et gérez vous-même la facturation",
-      "avoid_if": "Vous devez tenir la comptabilité de plusieurs sociétés",
+      "keep_if": "Tu exerces en micro-entreprise et gères toi-même la facturation",
+      "avoid_if": "Tu dois tenir la comptabilité de plusieurs sociétés",
       "strengths": [
         "Devis, factures et encaissements sont liés aux contacts",
         "Le journal de recettes peut être exporté",
@@ -2709,6 +2717,53 @@
         "Beta version: the publisher asks for separate backups and checked results before official use",
         "Windows only, with no Mac, web or mobile version",
         "Receiving e-invoices, required in France since September 2026, is not available yet"
+      ]
+    }
+  },
+  {
+    "name": "Abby",
+    "slug": "abby",
+    "url_fr": "https://tooltrim.com/fr/tool/abby",
+    "url_en": "https://tooltrim.com/en/tool/abby",
+    "website": "https://abby.fr/",
+    "category": "finance",
+    "pricing": {
+      "free": "Basique, gratuit : devis et factures illimités, facturation électronique, livre des recettes. Pas d'envoi par e-mail.",
+      "paid": "Start : 9 € HT/mois ; Plus : 15 € HT/mois ; Premium : 33 € HT/mois. Essai de 14 jours."
+    },
+    "description_fr": "Facturation et comptabilité pour indépendants français : devis, factures, livre des recettes et déclaration Urssaf, avec une offre gratuite et un accès pour ton assistant IA.",
+    "description_en": "Invoicing and accounting for French freelancers: quotes, invoices, income ledger and Urssaf returns, with a free plan and access for your AI assistant.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "3.6/5",
+      "label": "Très bon",
+      "keep_if": "Tu es en micro-entreprise et tu veux factures et Urssaf au même endroit",
+      "avoid_if": "Ton comptable exige un export FEC dès maintenant",
+      "strengths": [
+        "Devis et factures illimités dès l'offre gratuite",
+        "Déclaration Urssaf depuis l'outil, à partir de l'offre Start",
+        "Plateforme Agréée : la facture électronique est comprise dans toutes les offres"
+      ],
+      "weaknesses": [
+        "L'offre gratuite n'envoie pas tes factures par e-mail",
+        "Facturer avec TVA demande l'offre Plus",
+        "L'export comptable FEC est annoncé, pas encore disponible"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.6/5",
+      "label": "Very good",
+      "keep_if": "You run a micro-enterprise and want invoices and Urssaf in one place",
+      "avoid_if": "Your accountant needs a FEC export right now",
+      "strengths": [
+        "Unlimited quotes and invoices from the free plan",
+        "Urssaf returns filed from the tool, starting with Start",
+        "Approved platform: e-invoicing is included in every plan"
+      ],
+      "weaknesses": [
+        "The free plan does not send your invoices by email",
+        "Invoicing with VAT requires the Plus plan",
+        "The FEC accounting export is announced, not available yet"
       ]
     }
   }

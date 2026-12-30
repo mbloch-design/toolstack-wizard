@@ -1,6 +1,10 @@
 {
   "slug": "zapier-build-workflows",
   "name": "zapier:build-workflows",
+  "display_name": {
+    "fr": "Construire un workflow Zapier",
+    "en": "Build a Zapier workflow"
+  },
   "publisher": "Zapier",
   "official": true,
   "host_tool": "zapier",

@@ -65,7 +65,7 @@ import ToolExplorePanel from "@/components/tool/ToolExplorePanel";
 import ToolStackOverlapNote from "@/components/tool/ToolStackOverlapNote";
 import toolAccents from "@/data/toolAccents.json";
 import TapstitchDecision from "@/components/tool/TapstitchDecision";
-import { affiliateDisclosureText, isAffiliateDestination, relPourLienOutil, safeExternalUrl, safeUntrackedSource } from "@/lib/externalLink";
+import { affiliateDisclosureText, isAffiliateDestination, lienAvecCommission, relPourLienOutil, safeExternalUrl, safeUntrackedSource } from "@/lib/externalLink";
 import { splitRatingEvidence, collectRatingSources } from "@/lib/ratingEvidence";
 import { hasEditorialSubstance } from "@/lib/editorialSubstance";
 import { toolPageHeadingSuffix, toolSeoDescription, toolSeoTitle, type ToolSeoPage } from "@/lib/toolSeo";
@@ -460,7 +460,8 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
   const primaryCtaUrl = (privateMode ? safeAffiliateUrl : resolveAwinPlacement({
     slug: tool.slug || tool.id, lang, context: 'fiche', fallback: safeAffiliateUrl,
   })) || safeWebsiteUrl;
-  const primaryIsAffiliate = isAffiliateDestination(primaryCtaUrl, safeAffiliateUrl, safeWebsiteUrl);
+  // lienAvecCommission also catches a sheet whose only recorded site is its referral link (Prezi, Landingi, LearnWorlds).
+  const primaryIsAffiliate = isAffiliateDestination(primaryCtaUrl, safeAffiliateUrl, safeWebsiteUrl) || lienAvecCommission(primaryCtaUrl);
   const earlyAffiliateDisclosure = !privateMode && !authorMode && primaryIsAffiliate && (tool.slug || tool.id) === "getresponse";
   const officialWebsiteUrl = safeUntrackedSource(safeWebsiteUrl, safeAffiliateUrl, safeWebsiteUrl);
   const isFree        = displayPrice === 0 && !tool.pricing?.paid;
@@ -1237,7 +1238,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                         <div className="td-review-rationale">
                           <div>
                             <span className="td-eyebrow td-eyebrow--tight">{t("Pourquoi ce verdict", "Why this verdict")}</span>
-                            <p className="td-review-label">{t(ts.labelFr, ts.labelEn)}</p>
+                            <p className="td-review-label">{t("Pas encore noté", "Not scored yet")}</p>
                           </div>
                           <p className="td-score-text">
                             {t(`${tool.name} est ${scoreReasonFr}.`, `${tool.name} is ${scoreReasonEn}.`)}

@@ -47,6 +47,98 @@
     "checked_on": "2026-12-03"
   },
   {
+    "slug": "airtable-marketing-ops",
+    "name": "marketing-ops",
+    "publisher": "Airtable",
+    "host_tool": "airtable",
+    "server": "airtable-mcp",
+    "category": "project-management",
+    "summary": {
+      "fr": "Construire une base Airtable pour tes campagnes et tes demandes clients.",
+      "en": "Build an Airtable base for your campaigns and client requests."
+    },
+    "agents": [
+      "claude-code",
+      "cursor",
+      "Codex"
+    ],
+    "verified_on": "2026-12-26",
+    "display_name": {
+      "fr": "Organiser ton marketing dans Airtable",
+      "en": "Run your marketing in Airtable"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée des tables dans ton compte Airtable. Si la base reçoit des formulaires, l'assistant lira aussi ce que d'autres y écrivent.",
+      "en": "It creates tables in your Airtable account. If the base receives forms, the assistant will also read what others write there."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu gères le marketing de plusieurs clients et tu veux tout voir au même endroit.",
+      "en": "You run marketing for several clients and want to see it all in one place."
+    },
+    "tagline": {
+      "fr": "Une base marketing pensée avant d'être construite.",
+      "en": "A marketing base thought through before it is built."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-26"
+  },
+  {
+    "slug": "airtable-sales-ops",
+    "name": "sales-ops",
+    "publisher": "Airtable",
+    "host_tool": "airtable",
+    "server": "airtable-mcp",
+    "category": "crm",
+    "summary": {
+      "fr": "Construire un suivi commercial Airtable à ta taille.",
+      "en": "Build an Airtable sales tracker that fits your size."
+    },
+    "agents": [
+      "claude-code",
+      "cursor",
+      "Codex"
+    ],
+    "verified_on": "2026-12-26",
+    "display_name": {
+      "fr": "Suivre tes prospects dans Airtable",
+      "en": "Track your leads in Airtable"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée des tables dans ton compte Airtable et peut lire des pages web pour enrichir tes fiches.",
+      "en": "It creates tables in your Airtable account and may read web pages to enrich your records."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu vends seul ou en petite équipe et tes prospects sont éparpillés.",
+      "en": "You sell alone or in a small team and your leads are scattered."
+    },
+    "tagline": {
+      "fr": "Un suivi commercial qui reste à ta taille.",
+      "en": "A sales tracker that stays your size."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-26"
+  },
+  {
     "slug": "bulk-cms-update",
     "name": "Bulk CMS update",
     "publisher": "Webflow",
@@ -92,6 +184,52 @@
     },
     "recommended": true,
     "checked_on": "2026-12-03"
+  },
+  {
+    "slug": "call-prep",
+    "name": "call-prep",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "crm",
+    "summary": {
+      "fr": "Préparer un appel client sur une seule page.",
+      "en": "Prepare a client call on a single page."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-12-28",
+    "display_name": {
+      "fr": "Préparation d'appel",
+      "en": "Call prep"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit tes échanges et rend une page : il n'envoie et ne modifie rien.",
+      "en": "It reads your exchanges and returns a page: it sends and changes nothing."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu enchaînes les rendez-vous avec des clients et des prospects.",
+      "en": "You go from meeting to meeting with clients and prospects."
+    },
+    "tagline": {
+      "fr": "Une page à lire avant de décrocher.",
+      "en": "One page to read before you pick up the phone."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-28"
   },
   {
     "slug": "canva-create-flyer",
@@ -184,6 +322,52 @@
     },
     "recommended": true,
     "checked_on": "2026-11-26"
+  },
+  {
+    "slug": "competitive-brief",
+    "name": "competitive-brief",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "analytics",
+    "summary": {
+      "fr": "Comparer tes concurrents et trouver ta place.",
+      "en": "Compare your competitors and find your place."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-12-28",
+    "display_name": {
+      "fr": "Étude de concurrents",
+      "en": "Competitor brief"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit des pages publiques et rend un rapport : il ne modifie rien.",
+      "en": "It reads public pages and returns a report: it changes nothing."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu lances une offre, ou tu conseilles des clients sur la leur.",
+      "en": "You are launching an offer, or advising clients on theirs."
+    },
+    "tagline": {
+      "fr": "Tes concurrents côte à côte, et la place qu'ils laissent.",
+      "en": "Your competitors side by side, and the space they leave."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-28"
   },
   {
     "slug": "connect-recommend",
@@ -284,6 +468,52 @@
     "checked_on": "2026-12-03"
   },
   {
+    "slug": "contract-review",
+    "name": "contract-review",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "documents",
+    "summary": {
+      "fr": "Relire un contrat et repérer ce qui mérite une négociation.",
+      "en": "Review a contract and spot what is worth negotiating."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-12-28",
+    "display_name": {
+      "fr": "Relecture de contrat",
+      "en": "Contract review"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit le contrat et propose une version corrigée. Il n'envoie rien à l'autre partie sans ton accord.",
+      "en": "It reads the contract and suggests a corrected version. It sends nothing to the other party without your approval."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu reçois des contrats de clients et tu les signes seul.",
+      "en": "You receive client contracts and sign them on your own."
+    },
+    "tagline": {
+      "fr": "Comprendre un contrat avant de le signer.",
+      "en": "Understand a contract before you sign it."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-28"
+  },
+  {
     "slug": "design-critique",
     "name": "design-critique",
     "publisher": "Anthropic",
@@ -374,6 +604,98 @@
     },
     "recommended": true,
     "checked_on": "2026-11-26"
+  },
+  {
+    "slug": "draft-content",
+    "name": "draft-content",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "creation",
+    "summary": {
+      "fr": "Rédiger un article, un post, une newsletter ou une page de vente.",
+      "en": "Draft an article, a post, a newsletter or a landing page."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-12-28",
+    "display_name": {
+      "fr": "Rédaction de contenu",
+      "en": "Content drafting"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il rédige du texte et ne publie rien : vérifie les faits avant de mettre en ligne.",
+      "en": "It writes text and publishes nothing: check the facts before you put it online."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu écris pour toi ou pour des clients, dans plusieurs formats.",
+      "en": "You write for yourself or for clients, in several formats."
+    },
+    "tagline": {
+      "fr": "Un premier jet bien construit, pour chaque format.",
+      "en": "A well-built first draft, for every format."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-28"
+  },
+  {
+    "slug": "email-sequence",
+    "name": "email-sequence",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "email-productivity",
+    "summary": {
+      "fr": "Écrire une série d'e-mails automatiques, du premier au dernier.",
+      "en": "Write a series of automated emails, from first to last."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-12-28",
+    "display_name": {
+      "fr": "Série d'e-mails",
+      "en": "Email sequence"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il écrit les messages et n'envoie rien : relis tes liens et tes offres avant de programmer.",
+      "en": "It writes the messages and sends nothing: reread your links and offers before scheduling."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu as une liste d'inscrits et aucun message automatique.",
+      "en": "You have a subscriber list and no automated message."
+    },
+    "tagline": {
+      "fr": "Toute ta série d'e-mails, prête à copier dans ton outil.",
+      "en": "Your whole email series, ready to copy into your tool."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-28"
   },
   {
     "slug": "figma-code-connect",
@@ -882,6 +1204,52 @@
     "checked_on": "2026-12-03"
   },
   {
+    "slug": "frontend-design",
+    "name": "frontend-design",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "design-tools",
+    "summary": {
+      "fr": "Créer une page web qui ne ressemble pas aux autres.",
+      "en": "Create a web page that does not look like all the others."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-12-28",
+    "display_name": {
+      "fr": "Design de page web",
+      "en": "Web page design"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il écrit le code d'une page et ne met rien en ligne : relis les textes avant de publier.",
+      "en": "It writes the code of a page and puts nothing online: reread the texts before publishing."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu montres des maquettes ou tu crées des pages simples avec l'IA.",
+      "en": "You show mock-ups or create simple pages with AI."
+    },
+    "tagline": {
+      "fr": "Une page web avec un vrai parti pris.",
+      "en": "A web page with a real point of view."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-28"
+  },
+  {
     "slug": "google-analytics-admin-api-basics",
     "name": "google-analytics-admin-api-basics",
     "publisher": "Google",
@@ -974,6 +1342,144 @@
     },
     "recommended": true,
     "checked_on": "2026-12-03"
+  },
+  {
+    "slug": "hubspot-crm-data-quality",
+    "name": "crm-data-quality",
+    "publisher": "HubSpot",
+    "host_tool": "hubspot",
+    "server": "hubspot-mcp",
+    "category": "crm",
+    "summary": {
+      "fr": "Repérer les fiches incomplètes et les doublons dans HubSpot.",
+      "en": "Find incomplete records and duplicates in HubSpot."
+    },
+    "agents": [
+      "claude-code",
+      "cursor",
+      "Codex"
+    ],
+    "verified_on": "2026-12-26",
+    "display_name": {
+      "fr": "Nettoyer tes contacts HubSpot",
+      "en": "Clean up your HubSpot contacts"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 10,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes qui modifient ton HubSpot. Une fusion est définitive : lis l'aperçu.",
+      "en": "It runs commands that change your HubSpot. A merge is final: read the preview."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu tiens un HubSpot, le tien ou celui d'un client, et tu es à l'aise avec un terminal.",
+      "en": "You look after a HubSpot, yours or a client's, and are comfortable with a terminal."
+    },
+    "tagline": {
+      "fr": "Des contacts propres, avec un aperçu avant chaque retouche.",
+      "en": "Clean contacts, with a preview before every edit."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-26"
+  },
+  {
+    "slug": "hubspot-sales-reporting",
+    "name": "sales-reporting",
+    "publisher": "HubSpot",
+    "host_tool": "hubspot",
+    "server": "hubspot-mcp",
+    "category": "crm",
+    "summary": {
+      "fr": "Résumer les affaires en cours, gagnées et perdues dans HubSpot.",
+      "en": "Sum up open, won and lost deals in HubSpot."
+    },
+    "agents": [
+      "claude-code",
+      "cursor",
+      "Codex"
+    ],
+    "verified_on": "2026-12-26",
+    "display_name": {
+      "fr": "Faire le point sur tes ventes HubSpot",
+      "en": "Review your HubSpot sales"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 10,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes dans ton terminal et lit tes affaires HubSpot. Il sait aussi supprimer un rapport, après un aperçu.",
+      "en": "It runs commands in your terminal and reads your HubSpot deals. It can also delete a report, after a preview."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu suis des ventes dans HubSpot et tu travailles déjà avec un outil de code.",
+      "en": "You follow sales in HubSpot and already work with a coding tool."
+    },
+    "tagline": {
+      "fr": "Où en sont tes ventes, en un résumé.",
+      "en": "Where your sales stand, in one summary."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-26"
+  },
+  {
+    "slug": "invoice-chase",
+    "name": "invoice-chase",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "finance",
+    "summary": {
+      "fr": "Relancer les factures en retard, avec le bon ton.",
+      "en": "Chase overdue invoices, in the right tone."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-12-28",
+    "display_name": {
+      "fr": "Relance de factures",
+      "en": "Invoice chaser"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "network",
+      "fr": "Il peut envoyer une relance par PayPal ou préparer des brouillons, seulement après ton accord.",
+      "en": "It can send a reminder through PayPal or prepare drafts, only after your approval."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu factures des clients et tu relances toujours trop tard.",
+      "en": "You invoice customers and always chase too late."
+    },
+    "tagline": {
+      "fr": "Une relance par client, au bon ton, que tu valides.",
+      "en": "One reminder per customer, in the right tone, that you approve."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-28"
   },
   {
     "slug": "make-credential-requests",
@@ -1690,6 +2196,52 @@
     "checked_on": "2026-11-26"
   },
   {
+    "slug": "proposal-builder",
+    "name": "proposal-builder",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "crm",
+    "summary": {
+      "fr": "Transformer tes notes de rendez-vous en proposition chiffrée.",
+      "en": "Turn your meeting notes into a costed proposal."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-12-28",
+    "display_name": {
+      "fr": "Proposition commerciale",
+      "en": "Proposal builder"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "network",
+      "fr": "Il peut lancer une signature ou créer une facture d'acompte, seulement après ton accord.",
+      "en": "It can start a signature or create a deposit invoice, only after your approval."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu vends des prestations sur mesure et chaque proposition te prend une soirée.",
+      "en": "You sell custom services and each proposal costs you an evening."
+    },
+    "tagline": {
+      "fr": "De tes notes de rendez-vous à une proposition prête à signer.",
+      "en": "From your meeting notes to a proposal ready to sign."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-28"
+  },
+  {
     "slug": "seo-audit",
     "name": "seo-audit",
     "publisher": "Anthropic",
@@ -1875,6 +2427,52 @@
     },
     "recommended": true,
     "checked_on": "2026-12-03"
+  },
+  {
+    "slug": "social-content-engine",
+    "name": "social-content-engine",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "creation",
+    "summary": {
+      "fr": "Tenir un calendrier de posts et rédiger dans ta voix.",
+      "en": "Keep a posting calendar and write in your voice."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-12-28",
+    "display_name": {
+      "fr": "Calendrier de posts",
+      "en": "Social content calendar"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée des visuels dans Canva et peut programmer des posts dans HubSpot : tu valides chaque étape.",
+      "en": "It creates visuals in Canva and can stage posts in HubSpot: you approve each step."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu veux publier régulièrement sans y penser chaque matin.",
+      "en": "You want to post regularly without thinking about it every morning."
+    },
+    "tagline": {
+      "fr": "Des posts prêts pour les semaines à venir, dans ta voix.",
+      "en": "Posts ready for the coming weeks, in your voice."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-28"
   },
   {
     "slug": "status-report",
@@ -3283,6 +3881,10 @@
       "any"
     ],
     "verified_on": "2026-11-16",
+    "display_name": {
+      "fr": "Construire un workflow Zapier",
+      "en": "Build a Zapier workflow"
+    },
     "everyone": true,
     "listed": false,
     "installless": true,
@@ -3303,6 +3905,10 @@
       "any"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Prendre en main Zapier MCP",
+      "en": "Get started with Zapier MCP"
+    },
     "everyone": true,
     "listed": false,
     "installless": true,

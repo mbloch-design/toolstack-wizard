@@ -1,0 +1,319 @@
+{
+  "slug": "cal-com-mcp",
+  "name": "Cal.com MCP",
+  "publisher": "Cal.com",
+  "official": true,
+  "host_tool": "cal-com",
+  "category": "communication",
+  "summary": {
+    "fr": "Le serveur officiel de Cal.com laisse ton assistant voir tes rendez-vous, en créer, les déplacer ou les annuler. Il règle aussi tes horaires et tes absences. Tu peux limiter les outils ouverts dans l'adresse du serveur.",
+    "en": "Cal.com's official server lets your assistant see your bookings, create, move or cancel them. It also sets your hours and time off. You can limit which tools are open in the server address."
+  },
+  "card": {
+    "fr": "Tes rendez-vous, déplacés en une phrase.",
+    "en": "Your bookings, moved in one sentence."
+  },
+  "meta_description": {
+    "fr": "Cal.com dans Claude ou Cursor : trouver un créneau, déplacer un rendez-vous, bloquer tes congés. Et comment n'ouvrir que les outils vraiment utiles.",
+    "en": "Cal.com in Claude or Cursor: find a slot, move a booking, block out your holidays. And how to open only the tools that are really useful to you."
+  },
+  "examples": [
+    {
+      "fr": "Quels rendez-vous ai-je demain ?",
+      "en": "Which bookings do I have tomorrow?"
+    },
+    {
+      "fr": "Trouve un créneau de trente minutes jeudi.",
+      "en": "Find a thirty-minute slot on Thursday."
+    },
+    {
+      "fr": "Note mon absence du 3 au 7 août.",
+      "en": "Set me as away from 3 to 7 August."
+    }
+  ],
+  "for": {
+    "fr": "Tu jongles avec plusieurs types de rendez-vous et tu en déplaces souvent.",
+    "en": "You juggle several types of booking and often move them."
+  },
+  "not_for": {
+    "fr": "Ton lien de réservation tourne seul et tu n'y touches jamais.",
+    "en": "Your booking link runs by itself and you never touch it."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Les outils que tu choisis",
+        "en": "The tools you choose"
+      },
+      "icon": "limit",
+      "fr": "Ajoute « ?toolsets=bookings,availability » à l'adresse : le reste de Cal.com reste presque entièrement fermé.",
+      "en": "Add “?toolsets=bookings,availability” to the address: the rest of Cal.com stays almost entirely closed."
+    },
+    {
+      "title": {
+        "fr": "Tes droits d'équipe",
+        "en": "Your team rights"
+      },
+      "icon": "account",
+      "fr": "Cal.com vérifie ton rôle dans l'équipe à chaque action.",
+      "en": "Cal.com checks your role in the team on every action."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "La page de Cal.com ne cite pas d'offre minimale pour se connecter.",
+      "en": "Cal.com's page names no minimum plan for connecting."
+    },
+    "advanced": {
+      "fr": "Les outils d'équipe et d'organisation demandent les droits correspondants.",
+      "en": "Team and organization tools require the matching rights."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Montre mes rendez-vous de la semaine.",
+        "en": "Show this week's bookings."
+      },
+      {
+        "fr": "Liste mes types de rendez-vous.",
+        "en": "List my event types."
+      },
+      {
+        "fr": "Quels sont mes horaires habituels ?",
+        "en": "What are my usual hours?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un type de rendez-vous « Test ToolTrim » de quinze minutes.",
+        "en": "Create a fifteen-minute “ToolTrim test” event type."
+      },
+      "check": {
+        "fr": "Il apparaît dans tes types de rendez-vous. Supprime-le ensuite.",
+        "en": "It appears in your event types. Delete it afterwards."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Un outil d'équipe ou de contact est refusé ? Déconnecte Cal.com, puis reconnecte-le pour accorder les nouveaux droits.",
+      "en": "A team or contact tool is refused? Disconnect Cal.com, then connect it again to grant the new rights."
+    },
+    {
+      "fr": "L'assistant passe par un autre agenda ? Écris « utilise toujours Cal.com pour mes rendez-vous ».",
+      "en": "The assistant uses another calendar? Write “always use Cal.com for my bookings”."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.cal.com/mcp. Connexion par OAuth, sans clé d'API.",
+      "en": "Server address: https://mcp.cal.com/mcp. Sign-in by OAuth, no API key."
+    },
+    {
+      "fr": "Une version à installer soi-même existe aussi.",
+      "en": "A version to install yourself also exists."
+    },
+    {
+      "fr": "Un nom d'outil inconnu dans l'adresse fait échouer la connexion.",
+      "en": "An unknown tool name in the address makes the connection fail."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "unknown",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire tes rendez-vous, tes horaires et tes contacts",
+      "en": "Read your bookings, hours and contacts"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer, déplacer et annuler un rendez-vous ; noter une absence",
+      "en": "Create, move and cancel a booking; set time off"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer un type de rendez-vous ou un horaire",
+      "en": "Delete an event type or a schedule"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir la journée de demain",
+        "en": "see tomorrow's schedule"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "déplacer un appel client",
+        "en": "move a client call"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "effacer un type de rendez-vous",
+        "en": "delete an event type"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "scoped_keys"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "url",
+      "value": "https://mcp.cal.com/mcp"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.cal.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "cursor",
+    "vscode",
+    "Grok"
+  ],
+  "docs_url": "https://cal.com/docs/mcp-server",
+  "sources": [
+    {
+      "label": "Cal.com — serveur MCP",
+      "url": "https://cal.com/docs/mcp-server"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu déplaces trois rendez-vous par semaine ? Branche Cal.com avec les seuls outils de réservation. Le reste peut attendre.",
+      "en": "Do you move three bookings a week? Plug in Cal.com with only the booking tools. The rest can wait.",
+      "source": "https://cal.com/docs/mcp-server"
+    },
+    "intro": {
+      "fr": "Jeudi ? Plutôt vendredi. Ah non, pas vendredi. Ici, ton assistant regarde tes créneaux avant de répondre. Le connecteur, c'est le lien entre ton assistant et Cal.com. La politesse avec le client, elle, reste ton travail.",
+      "en": "Thursday? Friday would be better. Oh no, not Friday. Here, your assistant checks your slots before answering. The connector is the link between your assistant and Cal.com. Being polite to the client is still your job."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Le client qui veut décaler",
+          "en": "The client who wants to move"
+        },
+        "ask": {
+          "fr": "Trouve trois créneaux la semaine prochaine pour l'appel avec Studio Martin. Ne déplace rien encore.",
+          "en": "Find three slots next week for the call with Studio Martin. Do not move anything yet."
+        },
+        "gain": {
+          "fr": "Une réponse claire dès le premier message.",
+          "en": "A clear answer from the first message."
+        },
+        "source": "https://cal.com/docs/mcp-server",
+        "icon": "calendar"
+      },
+      {
+        "title": {
+          "fr": "Les congés à poser",
+          "en": "Time off to set"
+        },
+        "ask": {
+          "fr": "Note mon absence du 3 au 7 août, puis liste les rendez-vous qui tombent dedans.",
+          "en": "Set me as away from 3 to 7 August, then list the bookings that fall within it."
+        },
+        "gain": {
+          "fr": "Aucun rendez-vous oublié sur la plage.",
+          "en": "No booking forgotten at the beach."
+        },
+        "source": "https://cal.com/docs/mcp-server",
+        "icon": "week"
+      },
+      {
+        "title": {
+          "fr": "La journée à préparer",
+          "en": "The day to prepare"
+        },
+        "ask": {
+          "fr": "Liste mes appels de demain avec les participants et l'heure de chacun.",
+          "en": "List tomorrow's calls with the participants and the time of each."
+        },
+        "gain": {
+          "fr": "Tu sais qui arrive, et quand.",
+          "en": "You know who is coming, and when."
+        },
+        "source": "https://cal.com/docs/mcp-server",
+        "icon": "meeting"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne la durée et le fuseau",
+          "en": "Give the length and the time zone"
+        },
+        "source": "https://cal.com/docs/mcp-server",
+        "icon": "brief",
+        "fr": "Écris « trente minutes, heure de Paris ». L'assistant cherche alors les bons créneaux.",
+        "en": "Write “thirty minutes, Paris time”. The assistant then looks for the right slots."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un rendez-vous annulé trop vite ?",
+          "en": "A booking cancelled too fast?"
+        },
+        "fr": "L'assistant peut annuler ou déplacer un rendez-vous réel, avec un vrai client au bout.",
+        "en": "The assistant can cancel or move a real booking, with a real client at the other end.",
+        "workaround": {
+          "fr": "Règle ces deux actions sur « demander » dans ton assistant.",
+          "en": "Set those two actions to “ask” in your assistant."
+        },
+        "source": "https://cal.com/docs/mcp-server",
+        "community": false,
+        "icon": "confirm"
+      },
+      {
+        "title": {
+          "fr": "Tes contacts sont dans le lot ?",
+          "en": "Your contacts are included?"
+        },
+        "fr": "La connexion demande aussi l'accès à tes contacts et à ton équipe.",
+        "en": "Signing in also asks for access to your contacts and your team.",
+        "workaround": {
+          "fr": "Limite les outils dans l'adresse avant de te connecter.",
+          "en": "Limit the tools in the address before signing in."
+        },
+        "source": "https://cal.com/docs/mcp-server",
+        "community": false,
+        "icon": "rights"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cal.com — serveur MCP",
+        "url": "https://cal.com/docs/mcp-server"
+      }
+    ]
+  }
+}

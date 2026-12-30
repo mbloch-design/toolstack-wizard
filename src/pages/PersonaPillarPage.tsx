@@ -39,25 +39,25 @@ const META: Record<Persona, Record<Lang, Meta>> = {
   THEO: {
     fr: {
       title: "Meilleurs outils pour développeur freelance en 2026",
-      description: "Stack dev freelance : Cursor, Vercel, Supabase, ChatGPT Pro. Les doublons qui coûtent le plus cher, et comment trancher entre deux outils qui font le même travail.",
+      description: "Stack dev freelance : Grok Build (ex-Cursor), Vercel, Supabase, ChatGPT. Les doublons qui coûtent cher, et comment trancher entre deux outils.",
       h1: "Les meilleurs outils SaaS pour développeur freelance en 2026",
       intro: "La stack d'un développeur freelance se construit vite et se nettoie rarement. Les postes qui pèsent le plus : un IDE avec IA, l'hébergement, les abonnements LLM. Le gaspillage vient rarement d'un outil de trop, il vient de deux outils qui font la même chose.",
       slug: "meilleurs-outils-developpeur-freelance",
       faqs: [
         { question: "Combien coûte une stack dev freelance en 2026 ?", answer: "Ça dépend surtout de ton hébergement et du nombre d'abonnements IA que tu cumules. Les postes récurrents sont l'IDE avec IA, l'hébergement, les bases de données et un ou deux LLM. Le tarif de chaque outil est sur sa fiche, avec sa date de vérification." },
-        { question: "Cursor ou Copilot : lequel choisir ?", answer: "Cursor est un IDE complet avec l'IA intégrée, Copilot est un plugin qui se greffe sur VS Code. Payer les deux revient à payer deux fois la même assistance au code. Garder celui qui correspond à ta façon de travailler suffit." },
+        { question: "Grok Build (ex-Cursor) ou Copilot : lequel choisir ?", answer: "Copilot s'ajoute à ton éditeur, et ses crédits inclus servent aussi à Claude et GPT. Grok Build, l'ancien Cursor, est un éditeur entier : son abonnement couvre les modèles Grok, les autres se paient en plus. Un seul des deux suffit." },
         { question: "Faut-il payer ChatGPT Pro ET Claude Pro ?", answer: "C'est le cumul le plus fréquent chez les développeurs. Si tu codes principalement, Claude est plus à l'aise sur le code. Si tu alternes contenu et code, ChatGPT couvre un spectre plus large. Le cas où les deux se justifient est rare." },
       ],
     },
     en: {
       title: "Best tools for freelance developers in 2026",
-      description: "Freelance dev stack: Cursor, Vercel, Supabase, ChatGPT Pro. The duplicates that cost the most, and how to choose between two tools doing the same job.",
+      description: "Freelance dev stack: Grok Build (ex-Cursor), Vercel, Supabase, ChatGPT. The duplicates that cost the most, and how to choose between two tools.",
       h1: "Best SaaS tools for freelance developers in 2026",
       intro: "A freelance developer's stack gets built fast and cleaned rarely. The heaviest line items are an AI-enabled IDE, hosting and LLM subscriptions. Waste rarely comes from one tool too many, it comes from two tools doing the same thing.",
       slug: "best-tools-freelance-developer",
       faqs: [
         { question: "How much does a freelance dev stack cost in 2026?", answer: "It depends mostly on your hosting and how many AI subscriptions you stack. The recurring line items are an AI-enabled IDE, hosting, databases and one or two LLMs. Each tool's price sits on its own page, with the date it was verified." },
-        { question: "Cursor or Copilot: which one?", answer: "Cursor is a full IDE with AI built in, Copilot is a plugin that sits inside VS Code. Paying for both means paying twice for the same coding assistance. Keeping whichever matches how you work is enough." },
+        { question: "Grok Build (ex-Cursor) or Copilot: which one?", answer: "Copilot adds to your editor, and its included credits also cover Claude and GPT. Grok Build, formerly Cursor, is a full editor: its subscription covers Grok models, others are paid on top. One of the two is enough." },
         { question: "Should I pay for both ChatGPT Pro and Claude Pro?", answer: "This is the most common overlap among developers. If you mostly write code, Claude handles code more comfortably. If you alternate between content and code, ChatGPT covers a wider range. Cases where both earn their place are rare." },
       ],
     },

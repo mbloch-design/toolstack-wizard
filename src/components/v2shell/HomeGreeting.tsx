@@ -33,7 +33,7 @@ export default function HomeGreeting() {
   const cost = stackMonthlyCost(selected, plans.isPaid, currency, lang);
   const known = selected.length === count;
   const status = count === 0
-    ? t("Votre stack en deux minutes", "Your stack in two minutes")
+    ? t("Ta stack en deux minutes", "Your stack in two minutes")
     : `${t(`${count} outil${count > 1 ? "s" : ""}`, `${count} tool${count > 1 ? "s" : ""}`)}${known && cost.paid > 0 ? ` · ${formatAmount(Math.round(cost.total), currency, lang)}${t("/mois", "/mo")}` : ""}`;
   return <ShellNote link={RouterLink} to={`${prefix}/ma-stack`}><strong>{hello}</strong><span aria-hidden="true">·</span><span>{status}</span></ShellNote>;
 }

@@ -17,6 +17,8 @@ http.createServer((request, response) => {
       return;
     }
     if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, "index.html");
+    // Creem comes back to /submit, without a language: vercel.json rewrites it to the client-only page.
+    if (pathname === "/submit") file = path.join(root, "client-only.html");
     // Match the app's clean-URL fallback for client-only routes. Asset misses
     // remain 404, and hydration specs still require a real __SSR_TOOL__ seed.
     if (!fs.existsSync(file) && /^\/(fr|en)(\/|$)/.test(pathname) && !path.extname(pathname)

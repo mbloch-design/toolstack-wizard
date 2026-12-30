@@ -1,0 +1,342 @@
+{
+  "slug": "typeform-mcp",
+  "name": "Typeform MCP",
+  "publisher": "Typeform",
+  "official": true,
+  "host_tool": "typeform",
+  "category": "email-productivity",
+  "summary": {
+    "fr": "Le serveur officiel de Typeform laisse ton assistant construire un formulaire, le publier et analyser les réponses. Il gère aussi les contacts et les e-mails automatiques. Une fonction hors de ton offre est refusée au moment de l'utiliser.",
+    "en": "Typeform's official server lets your assistant build a form, publish it and analyse the answers. It also handles contacts and automatic emails. A feature outside your plan is refused when you use it."
+  },
+  "card": {
+    "fr": "Le questionnaire écrit, puis dépouillé.",
+    "en": "The survey written, then analysed."
+  },
+  "meta_description": {
+    "fr": "Typeform dans Claude ou ChatGPT : un formulaire monté en discutant, des réponses résumées, un score suivi. Et le geste qui touche tes pages en ligne.",
+    "en": "Typeform in Claude or ChatGPT: a form built by chatting, answers summed up, a score tracked. And the one action that changes your live forms at once."
+  },
+  "examples": [
+    {
+      "fr": "Crée un questionnaire de satisfaction en cinq questions.",
+      "en": "Create a five-question satisfaction survey."
+    },
+    {
+      "fr": "Que répondent les clients mécontents ?",
+      "en": "What do unhappy clients answer?"
+    },
+    {
+      "fr": "Montre l'aperçu de mon formulaire de contact.",
+      "en": "Show the preview of my contact form."
+    }
+  ],
+  "for": {
+    "fr": "Tu lances souvent des formulaires et tu lis les réponses trop tard.",
+    "en": "You often launch forms and read the answers too late."
+  },
+  "not_for": {
+    "fr": "Ton seul formulaire tourne depuis des mois et tu n'y touches plus.",
+    "en": "Your only form has run for months and you never touch it."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Un brouillon d'abord",
+        "en": "A draft first"
+      },
+      "icon": "confirm",
+      "fr": "Les changements d'un formulaire vont dans un brouillon. La publication est une étape à part.",
+      "en": "Changes to a form go into a draft. Publishing is a separate step."
+    },
+    {
+      "title": {
+        "fr": "Un aperçu sans risque",
+        "en": "A safe preview"
+      },
+      "icon": "read",
+      "fr": "L'assistant peut afficher le formulaire comme tes clients le verront, sans enregistrer de réponse.",
+      "en": "The assistant can show the form as your clients will see it, without recording an answer."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Les outils sont les mêmes pour tous les comptes.",
+      "en": "The tools are the same for every account."
+    },
+    "advanced": {
+      "fr": "Une fonction payante, comme cacher la marque Typeform, est refusée si ton offre ne la comprend pas.",
+      "en": "A paid feature, such as hiding Typeform's branding, is refused if your plan does not include it."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Liste mes formulaires.",
+        "en": "List my forms."
+      },
+      {
+        "fr": "Combien de réponses cette semaine ?",
+        "en": "How many answers this week?"
+      },
+      {
+        "fr": "Quelle question fait décrocher ?",
+        "en": "Which question makes people leave?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un formulaire « Test ToolTrim » avec une question, sans le publier.",
+        "en": "Create a “ToolTrim test” form with one question, without publishing it."
+      },
+      "check": {
+        "fr": "Il apparaît en brouillon dans Typeform. Supprime-le ensuite.",
+        "en": "It appears as a draft in Typeform. Delete it afterwards."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Une erreur « Payment required » ? Ton offre ne comprend pas la fonction demandée.",
+      "en": "A “Payment required” error? Your plan does not include the feature requested."
+    },
+    {
+      "fr": "La connexion échoue tout de suite ? Ton assistant utilise SSE, un mode que Typeform n'accepte pas.",
+      "en": "The connection fails at once? Your assistant uses SSE, a mode Typeform does not accept."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://api.typeform.com/mcp. Connexion par OAuth.",
+      "en": "Server address: https://api.typeform.com/mcp. Sign-in by OAuth."
+    },
+    {
+      "fr": "Un compte hébergé en Europe utilise une autre adresse, donnée dans la documentation.",
+      "en": "An account hosted in Europe uses another address, given in the documentation."
+    },
+    {
+      "fr": "Relier Slack ou HubSpot à une automatisation se termine dans Typeform, pas dans la discussion.",
+      "en": "Linking Slack or HubSpot to an automation is finished in Typeform, not in the chat."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire les formulaires, les réponses et les statistiques",
+      "en": "Read forms, answers and statistics"
+    },
+    {
+      "kind": "write",
+      "fr": "Construire et publier un formulaire, une page ou une automatisation",
+      "en": "Build and publish a form, a page or an automation"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer un formulaire ou une page",
+      "en": "Delete a form or a page"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire les réponses d'un client",
+        "en": "read a client's answers"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "ajouter une question, mettre en ligne",
+        "en": "add a question, go live"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "effacer un formulaire",
+        "en": "delete a form"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre l'annuaire des connecteurs, cherche Typeform et connecte ton compte.",
+        "en": "In Claude, open the connector directory, search for Typeform and connect your account."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, ouvre les plugins, cherche Typeform et connecte ton compte.",
+        "en": "In ChatGPT, open the plugins, search for Typeform and connect your account."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://api.typeform.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt"
+  ],
+  "docs_url": "https://www.typeform.com/developers/mcp/",
+  "sources": [
+    {
+      "label": "Typeform — serveur MCP",
+      "url": "https://www.typeform.com/developers/mcp/"
+    },
+    {
+      "label": "Typeform — liste des outils",
+      "url": "https://www.typeform.com/developers/mcp/tools/"
+    },
+    {
+      "label": "Typeform — offres et accès",
+      "url": "https://www.typeform.com/developers/mcp/plans/"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tes réponses s'empilent sans être lues ? Branche Typeform et commence par une question sur un formulaire existant. La création viendra après.",
+      "en": "Are your answers piling up unread? Plug in Typeform and start with one question about an existing form. Creating can come later.",
+      "source": "https://www.typeform.com/developers/mcp/tools/"
+    },
+    "intro": {
+      "fr": "Le formulaire a pris une heure. Les réponses attendent depuis un mois. Ici, tu demandes ce qu'elles disent, et ton assistant fait le tri. Le connecteur, c'est le lien entre ton assistant et Typeform. Relis quelques réponses toi-même : une moyenne ne raconte pas tout.",
+      "en": "The form took an hour. The answers have been waiting for a month. Here, you ask what they say, and your assistant sorts them. The connector is the link between your assistant and Typeform. Read a few answers yourself: an average does not tell the whole story."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Le retour après mission",
+          "en": "The post-project feedback"
+        },
+        "ask": {
+          "fr": "Crée un formulaire de cinq questions pour mes clients livrés ce mois-ci. Montre l'aperçu, ne publie pas.",
+          "en": "Create a five-question form for the clients I delivered to this month. Show the preview, do not publish."
+        },
+        "gain": {
+          "fr": "Un questionnaire à relire, déjà en place.",
+          "en": "A survey to review, already set up."
+        },
+        "source": "https://www.typeform.com/developers/mcp/tools/",
+        "icon": "form"
+      },
+      {
+        "title": {
+          "fr": "Les réponses à trier",
+          "en": "The answers to sort"
+        },
+        "ask": {
+          "fr": "Regroupe les réponses libres de mon enquête par sujet, avec une citation pour chacun.",
+          "en": "Group the open answers in my survey by topic, with one quote for each."
+        },
+        "gain": {
+          "fr": "Les vrais motifs, avec leurs mots.",
+          "en": "The real reasons, in their words."
+        },
+        "source": "https://www.typeform.com/developers/mcp/tools/",
+        "icon": "feedback"
+      },
+      {
+        "title": {
+          "fr": "La demande de devis",
+          "en": "The quote request"
+        },
+        "ask": {
+          "fr": "Compare les demandes de devis reçues ce trimestre : budget, délai, type de projet.",
+          "en": "Compare the quote requests received this quarter: budget, deadline, type of project."
+        },
+        "gain": {
+          "fr": "Tu sais quels clients viennent vers toi.",
+          "en": "You know which clients come to you."
+        },
+        "source": "https://www.typeform.com/developers/mcp/tools/",
+        "icon": "chart"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Compte avant de lire",
+          "en": "Count before reading"
+        },
+        "source": "https://www.typeform.com/developers/mcp/tools/",
+        "icon": "refine",
+        "fr": "Pour une moyenne ou un classement, demande les statistiques. Lire chaque réponse prend plus de temps.",
+        "en": "For an average or a ranking, ask for the statistics. Reading every answer takes longer."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Tous tes formulaires changent de couleur ?",
+          "en": "All your forms change colour?"
+        },
+        "fr": "Modifier un thème agit tout de suite sur chaque formulaire en ligne qui l'utilise.",
+        "en": "Editing a theme acts at once on every live form that uses it.",
+        "workaround": {
+          "fr": "Fais dupliquer le thème, puis modifie la copie.",
+          "en": "Have the theme duplicated, then edit the copy."
+        },
+        "source": "https://www.typeform.com/developers/mcp/tools/",
+        "community": false,
+        "icon": "brand"
+      },
+      {
+        "title": {
+          "fr": "Une page supprimée par erreur ?",
+          "en": "A page deleted by mistake?"
+        },
+        "fr": "L'assistant peut supprimer une page Typeform, mais il n'a aucun outil pour la restaurer.",
+        "en": "The assistant can delete a Typeform page, but it has no tool to restore it.",
+        "workaround": {
+          "fr": "Garde les suppressions pour toi, dans Typeform.",
+          "en": "Keep deletions for yourself, in Typeform."
+        },
+        "source": "https://www.typeform.com/developers/mcp/tools/",
+        "community": false,
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Typeform — liste des outils",
+        "url": "https://www.typeform.com/developers/mcp/tools/"
+      },
+      {
+        "label": "Typeform — offres et accès",
+        "url": "https://www.typeform.com/developers/mcp/plans/"
+      }
+    ]
+  }
+}

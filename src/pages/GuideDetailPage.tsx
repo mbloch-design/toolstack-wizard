@@ -15,6 +15,7 @@ import ToolLogo from "@/components/ToolLogo";
 import brandColors from "@/data/brandColors.json";
 import GuideCover from "@/components/guide/GuideCover";
 import { smartQuotes } from "@/lib/typography";
+import { Notice, NoticeText } from "@/ds/Notice/Notice";
 import { ChevronRight } from "@/lib/icons";
 
 /**
@@ -75,16 +76,17 @@ const GuideDetailPage = () => {
     post
       ? renderGuideMarkdown(post.content, toc, post.title, {
           isStory,
+          lang,
           storyHero: post.thumbnail,
         })
       : ""
-  ), [isStory, post, toc]);
+  ), [isStory, lang, post, toc]);
 
   useEffect(() => {
     if (!post) return;
     const fallbackDescription = lang === "fr"
-      ? `Guide ToolTrim — ${post.title}. Prix vérifiés, outils testés, sans affiliation.`
-      : `ToolTrim guide — ${post.title}. Verified pricing, tested tools, no affiliate bias.`;
+      ? `Guide ToolTrim — ${post.title}. Des repères et des prix pour choisir tes outils.`
+      : `ToolTrim guide — ${post.title}. Facts and prices to help you choose your tools.`;
     const title = post.seo?.metaTitle || fitBrandedTitle(`${post.title}`);
     const rawDescription = post.seo?.metaDescription || post.excerpt || fallbackDescription;
     const description = rawDescription.length > 155
@@ -244,6 +246,15 @@ const GuideDetailPage = () => {
           <article>
             {!isStory && h2Toc.length > 1 ? (
               <MobileTableOfContents items={h2Toc} label={t("Sur cette page", "On this page") as string} />
+            ) : null}
+
+            {isStory ? (
+              <Notice name="fiction" title={t("Récit fictif", "Fictional story")}>
+                <NoticeText>{t(
+                  "Les personnes, les entreprises et les citations de cette page sont inventées par ToolTrim pour montrer une façon de travailler. Les outils cités existent.",
+                  "The people, companies and quotes on this page are invented by ToolTrim to show a way of working. The tools mentioned are real.",
+                )}</NoticeText>
+              </Notice>
             ) : null}
 
             <div className="ga-content" dangerouslySetInnerHTML={{ __html: htmlContent }} />

@@ -35,7 +35,7 @@ export function AccountPrivacyNotice() {
       )}
       {account.deletionConfirmed && (
         <p className="ac-notice" role="status">
-          {t("Votre compte a été supprimé.", "Your account was deleted.")}
+          {t("Ton compte a été supprimé.", "Your account was deleted.")}
         </p>
       )}
       {account.privacyWarning && (
@@ -46,7 +46,7 @@ export function AccountPrivacyNotice() {
                 "Some local data could not be recovered yet. It remains on this device for another attempt.",
               )
             : t(
-                "Votre vue personnelle a été effacée, mais le navigateur a bloqué une partie du nettoyage. Effacez les données du site ToolTrim dans les réglages de votre navigateur avant de fermer cet appareil partagé.",
+                "Ta vue personnelle a été effacée, mais le navigateur a bloqué une partie du nettoyage. Efface les données du site ToolTrim dans les réglages de ton navigateur avant de fermer cet appareil partagé.",
                 "Your personal view was cleared, but the browser blocked part of the cleanup. Clear ToolTrim site data in your browser settings before leaving this shared device.",
               )}
         </p>
@@ -60,11 +60,11 @@ function stackStatusLabel(
 ) {
   const labels: Record<string, [string, string]> = {
     local: ["Sur cet appareil", "On this device"],
-    connecting: ["Chargement de votre stack…", "Loading your stack…"],
+    connecting: ["Chargement de ta stack…", "Loading your stack…"],
     syncing: ["Enregistrement…", "Saving…"],
     synced: ["Stack enregistrée", "Stack saved"],
     unsaved: ["Modifications non enregistrées", "Unsaved changes"],
-    choice: ["Choisissez votre stack", "Choose your stack"],
+    choice: ["Choisis ta stack", "Choose your stack"],
     conflict: ["Deux versions à départager", "Two versions to resolve"],
     "session-expired": ["Session expirée", "Session expired"],
     error: ["Sauvegarde indisponible", "Saving unavailable"],
@@ -96,13 +96,13 @@ export default function AccountStackStatus() {
         <div className="ac-choice">
           <h3>
             {t(
-              "Vous avez déjà une stack enregistrée",
+              "Tu as déjà une stack enregistrée",
               "You already have a saved stack",
             )}
           </h3>
           <p>
             {t(
-              "Retrouvez-la ou ajoutez votre nouvelle sélection. Vos choix déjà enregistrés restent prioritaires.",
+              "Retrouve-la ou ajoute ta nouvelle sélection. Tes choix déjà enregistrés restent prioritaires.",
               "Load it or add your new selection. Your previously saved choices take priority.",
             )}
           </p>
@@ -134,7 +134,7 @@ export default function AccountStackStatus() {
           </h3>
           <p>
             {t(
-              "Choisissez la version à conserver.",
+              "Choisis la version à conserver.",
               "Choose which version to keep.",
             )}
           </p>
@@ -162,7 +162,7 @@ export default function AccountStackStatus() {
         <>
           <p className="ac-note">
             {t(
-              "Votre sélection reste sur cet appareil. Réessayez pour retrouver la sauvegarde.",
+              "Ta sélection reste sur cet appareil. Réessaye pour retrouver la sauvegarde.",
               "Your selection stays on this device. Try again to restore saving.",
             )}
           </p>

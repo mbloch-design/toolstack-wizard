@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — ui-components
 # Generated from src/data/tools_index.json
-# Family: ui-components (35 of 1265 canonical tools)
+# Family: ui-components (34 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -21,8 +21,8 @@
     "description_fr": "Framework JavaScript léger pour ajouter de l'interactivité au HTML existant.",
     "description_en": "Lightweight JavaScript framework for adding interactivity to existing HTML.",
     "verdict_fr": {
-      "keep_if": "Vous voulez ajouter de l'interactivité sans infrastructure de build",
-      "avoid_if": "Vous construisez une application web complexe et grande",
+      "keep_if": "Tu veux ajouter de l'interactivité sans infrastructure de build",
+      "avoid_if": "Tu construis une application web complexe et grande",
       "strengths": [
         "Très léger — ne charge que 6 kB en minifié",
         "Aucun build step ou configuration webpack requise",
@@ -106,8 +106,8 @@
     "description_fr": "Server-Side Rendering (SSR) pour les applications Angular.",
     "description_en": "Server-Side Rendering (SSR) for Angular applications.",
     "verdict_fr": {
-      "keep_if": "Vous utilisez Angular et vous avez besoin d'améliorer votre SEO",
-      "avoid_if": "Vous utilisez une autre framework que Angular",
+      "keep_if": "Tu utilises Angular et tu as besoin d'améliorer ton SEO",
+      "avoid_if": "Tu utilises une autre framework que Angular",
       "strengths": [
         "Intégré natif dans Angular — pas de dépendance externe",
         "Améliorations SEO immédiates et mesurables",
@@ -228,14 +228,14 @@
     "website": "https://www.chromatic.com",
     "category": "ui-components",
     "pricing": {
-      "free": "",
-      "paid": "Tarif à vérifier selon plan et usage"
+      "free": "Plan gratuit : 5 000 captures facturées par mois, sur Chrome, sans carte bancaire.",
+      "paid": "179 $/mois, plan Starter."
     },
     "description_fr": "Tests visuels et publication Storybook pour design systems et composants.",
     "description_en": "Visual testing and Storybook publishing for design systems and components.",
     "verdict_fr": {
-      "keep_if": "Vous maintenez un design system documenté avec Storybook",
-      "avoid_if": "Vous ne utilisez pas Storybook",
+      "keep_if": "Tu maintiens un design system documenté avec Storybook",
+      "avoid_if": "Tu ne utilises pas Storybook",
       "strengths": [
         "Intégration transparente avec Storybook",
         "Détection automatique de régressions visuelles",
@@ -279,8 +279,8 @@
       "react"
     ],
     "verdict_fr": {
-      "keep_if": "Vous commencez votre apprentissage de React",
-      "avoid_if": "Vous avez besoin d'une configuration très spécifique ou avancée",
+      "keep_if": "Tu commences ton apprentissage de React",
+      "avoid_if": "Tu as besoin d'une configuration très spécifique ou avancée",
       "strengths": [
         "Zéro configuration pour commencer",
         "Structure de projet bien pensée et cohérente",
@@ -324,8 +324,8 @@
       "chartjs"
     ],
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de visualisations hautement personnalisées",
-      "avoid_if": "Vous voulez des graphiques simples rapidement",
+      "keep_if": "Tu as besoin de visualisations hautement personnalisées",
+      "avoid_if": "Tu veux des graphiques simples rapidement",
       "strengths": [
         "Flexibilité extrême dans la création de visualisations",
         "Contrôle total sur le comportement et l'apparence",
@@ -369,8 +369,8 @@
       "tailwind-css"
     ],
     "verdict_fr": {
-      "keep_if": "Vous construisez des applications React avec styles dynamiques",
-      "avoid_if": "Vous utilisez déjà une autre solution CSS-in-JS établie",
+      "keep_if": "Tu construis des applications React avec styles dynamiques",
+      "avoid_if": "Tu utilises déjà une autre solution CSS-in-JS établie",
       "strengths": [
         "Très léger avec performance optimisée",
         "Composition CSS prévisible sans problème de spécificité",
@@ -414,8 +414,8 @@
       "react-hook-form"
     ],
     "verdict_fr": {
-      "keep_if": "Vous construisez des formulaires React complexes avec validation",
-      "avoid_if": "Vous avez besoin d'une gestion d'état ultra-minimale",
+      "keep_if": "Tu construis des formulaires React complexes avec validation",
+      "avoid_if": "Tu as besoin d'une gestion d'état ultra-minimale",
       "strengths": [
         "Gestion d'état de formulaire très simplifie",
         "Validation puissante avec Yup ou Zod",
@@ -456,8 +456,8 @@
     "description_fr": "Librairie d’animation React pour transitions, micro-interactions et motion produit.",
     "description_en": "React animation library for transitions, micro-interactions, and product motion.",
     "verdict_fr": {
-      "keep_if": "Vous créez des interfaces React avec animations fluides",
-      "avoid_if": "Vous avez besoin d'animations très complexes et scientifiques",
+      "keep_if": "Tu crées des interfaces React avec animations fluides",
+      "avoid_if": "Tu as besoin d'animations très complexes et scientifiques",
       "strengths": [
         "Syntaxe simple et déclarative",
         "Animations layout automatiques et intelligentes",
@@ -485,48 +485,6 @@
     }
   },
   {
-    "name": "GreenSock (GSAP)",
-    "slug": "greensock",
-    "url_fr": "https://tooltrim.com/fr/tool/greensock",
-    "url_en": "https://tooltrim.com/en/tool/greensock",
-    "website": "https://gsap.com",
-    "category": "ui-components",
-    "pricing": {
-      "free": "Gratuit pour usage personnel/open source",
-      "paid": "Club GSAP à partir de 99$/an pour plugins avancés"
-    },
-    "description_fr": "Bibliothèque JavaScript d'animation professionnelle pour le web.",
-    "description_en": "Professional JavaScript animation library for the web.",
-    "verdict_fr": {
-      "keep_if": "Vous créez des animations web haute-performance",
-      "avoid_if": "Vous avez seulement besoin de transitions CSS simples",
-      "strengths": [
-        "Performance exceptionnelle (recommandé par Google)",
-        "Contrôle timeline et sequencing avancé",
-        "Plugins riches (ScrollTrigger, Draggable, etc.)"
-      ],
-      "weaknesses": [
-        "Courbe d'apprentissage modérée",
-        "API plus verbeux que Motion pour les cas simples",
-        "Moins populaire que Motion dans l'écosystème React"
-      ]
-    },
-    "verdict_en": {
-      "keep_if": "You create high-performance web animations",
-      "avoid_if": "You only need simple CSS transitions",
-      "strengths": [
-        "Exceptional performance (recommended by Google)",
-        "Advanced timeline and sequencing control",
-        "Rich plugins (ScrollTrigger, Draggable, etc.)"
-      ],
-      "weaknesses": [
-        "Moderate learning curve",
-        "More verbose API than Motion for simple cases",
-        "Less popular than Motion in React ecosystem"
-      ]
-    }
-  },
-  {
     "name": "Headless UI",
     "slug": "headless-ui",
     "url_fr": "https://tooltrim.com/fr/tool/headless-ui",
@@ -543,8 +501,8 @@
       "shadcn-ui"
     ],
     "verdict_fr": {
-      "keep_if": "Vous construisez un design system personnalisé sans constraints styling",
-      "avoid_if": "Vous recherchez des composants avec styling prédéfini",
+      "keep_if": "Tu construis un design system personnalisé sans constraints styling",
+      "avoid_if": "Tu recherches des composants avec styling prédéfini",
       "strengths": [
         "Logique d'accessibilité complète et testée",
         "Zéro styling imposé — totale liberté de design",
@@ -580,7 +538,7 @@
     "category": "ui-components",
     "pricing": {
       "free": "Plan gratuit : Free for non-commercial use only: personal projects, school websites, charitable and non-profit organizations. No trial license required.",
-      "paid": "Dès 30,50 $/mois, plan Highcharts Core."
+      "paid": "Dès 30,50 $/mois en paiement annuel, plan Highcharts Core."
     },
     "description_fr": "Highcharts est une bibliothèque JS de graphiques, cartes et plannings Gantt, gratuite en usage non commercial et dès 366 $/siège développeur par an en usage commercial.",
     "description_en": "Highcharts is a JavaScript charting library for interactive charts, maps and Gantt timelines, free for non-commercial use and from $366 per developer seat per year commercially.",
@@ -634,8 +592,8 @@
       "react"
     ],
     "verdict_fr": {
-      "keep_if": "Vous maintenez du code legacy utilisant jQuery",
-      "avoid_if": "Vous démarrez un nouveau projet web moderne",
+      "keep_if": "Tu maintiens du code legacy utilisant jQuery",
+      "avoid_if": "Tu démarres un nouveau projet web moderne",
       "strengths": [
         "Syntaxe simple et intuitive pour la manipulation DOM",
         "Énorme base installée et ressources disponibles",
@@ -722,8 +680,8 @@
     "description_fr": "Bibliothèque React complète avec 100+ composants et dark mode natif.",
     "description_en": "Full-featured React component library with 100+ components and native dark mode.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'une grande bibliothèque de composants pré-stylisés",
-      "avoid_if": "Vous préférez des composants unstyled (Radix Primitives)",
+      "keep_if": "Tu as besoin d'une grande bibliothèque de composants pré-stylisés",
+      "avoid_if": "Tu préfères des composants unstyled (Radix Primitives)",
       "strengths": [
         "120+ composants pré-construits et stylisés couvrant presque tous les besoins",
         "70+ hooks utiles pour les patterns React courants",
@@ -764,8 +722,8 @@
     "description_fr": "Tests visuels automatisés pour détecter régressions UI.",
     "description_en": "Automated visual testing to catch UI regressions.",
     "verdict_fr": {
-      "keep_if": "Vous développez web ou app avec changements UI réguliers",
-      "avoid_if": "Vous faites uniquement test manuel et peu d'itérations UI",
+      "keep_if": "Tu développes web ou app avec changements UI réguliers",
+      "avoid_if": "Tu fais uniquement test manuel et peu d'itérations UI",
       "strengths": [
         "Gratuit jusqu'à 5 000 screenshots/mois (très accessible)",
         "Automatise entièrement détection visual regressions",
@@ -806,8 +764,8 @@
     "description_fr": "Alternative légère à React (3kb) avec la même API ES6.",
     "description_en": "Fast 3kb alternative to React with the same ES6 API.",
     "verdict_fr": {
-      "keep_if": "Vous construisez une Progressive Web App (PWA) ou une application embarquée",
-      "avoid_if": "Vous avez besoin de beaucoup de bibliothèques React-specific",
+      "keep_if": "Tu construis une Progressive Web App (PWA) ou une application embarquée",
+      "avoid_if": "Tu as besoin de beaucoup de bibliothèques React-specific",
       "strengths": [
         "Extrêmement léger : 3 kB seulement (vs 45 kB pour React)",
         "API quasi-identique à React, facile pour les devs React",
@@ -851,12 +809,12 @@
       "shadcn-ui"
     ],
     "verdict_fr": {
-      "keep_if": "Vous construisez un design system personnalisé",
-      "avoid_if": "Vous voulez des composants immédiatement utilisables et stylisés",
+      "keep_if": "Tu construis un design system personnalisé",
+      "avoid_if": "Tu veux des composants immédiatement utilisables et stylisés",
       "strengths": [
         "Contrôle total sur le styling et l'apparence",
         "Entièrement accessible et WAI-ARIA compliant",
-        "Adoption modulaire — utilisez seulement ce dont vous avez besoin"
+        "Adoption modulaire — utilise seulement ce dont tu as besoin"
       ],
       "weaknesses": [
         "Require building your own styling et composants composites",
@@ -893,8 +851,8 @@
     "description_fr": "Composants React headless pour construire des interfaces accessibles et personnalisables.",
     "description_en": "Headless React components for accessible, customizable interfaces.",
     "verdict_fr": {
-      "keep_if": "Vous voulez des composants UI pré-stylisés et prêts à l'emploi",
-      "avoid_if": "Vous avez besoin de composants très spécialisés (data grids, charts)",
+      "keep_if": "Tu veux des composants UI pré-stylisés et prêts à l'emploi",
+      "avoid_if": "Tu as besoin de composants très spécialisés (data grids, charts)",
       "strengths": [
         "Composants pré-stylisés avec très bon design par défaut",
         "Entièrement accessible et WAI-ARIA compliant",
@@ -978,8 +936,8 @@
     "description_fr": "Gestion de formulaires React performante avec validation intégrée.",
     "description_en": "Performant React form management with built-in validation.",
     "verdict_fr": {
-      "keep_if": "Vous voulez une gestion de formulaires minimaliste sans dépendances externes",
-      "avoid_if": "Vous avez besoin d'une UI formulaires pré-construite (préférez Formik + Material-UI)",
+      "keep_if": "Tu veux une gestion de formulaires minimaliste sans dépendances externes",
+      "avoid_if": "Tu as besoin d'une UI formulaires pré-construite (préfère Formik + Material-UI)",
       "strengths": [
         "Très léger (~3 kB) et sans dépendance externe",
         "Excelente performance même avec des formulaires complexes",
@@ -1020,8 +978,8 @@
     "description_fr": "Récupération, mise en cache et synchronisation des données serveur pour React.",
     "description_en": "Data fetching, caching and synchronization for React applications.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de gérer beaucoup de requêtes asynchrones et du cache côté client",
-      "avoid_if": "Vous gérez principalement du state client (useContext suffit)",
+      "keep_if": "Tu as besoin de gérer beaucoup de requêtes asynchrones et du cache côté client",
+      "avoid_if": "Tu gères principalement du state client (useContext suffit)",
       "strengths": [
         "Élimine le besoin de gérer manuellement le cache et le loading state",
         "Deduplication automatique des requêtes identiques",
@@ -1105,8 +1063,8 @@
     "description_fr": "Framework GraphQL pour React permettant la colocation des données et composants.",
     "description_en": "GraphQL framework for React enabling data and component colocation.",
     "verdict_fr": {
-      "keep_if": "Vous construisez une application React avec une API GraphQL comme backend",
-      "avoid_if": "Vous utilisez une API REST (préférez React Query / TanStack Query)",
+      "keep_if": "Tu construis une application React avec une API GraphQL comme backend",
+      "avoid_if": "Tu utilises une API REST (préfère React Query / TanStack Query)",
       "strengths": [
         "Framework GraphQL complètement optimisé pour React et les fragments déclaratifs",
         "Compilation pré-runtime pour une meilleure performance",
@@ -1147,8 +1105,8 @@
     "description_fr": "Framework UI déclaratif ultra-performant sans virtual DOM.",
     "description_en": "Declarative, ultra-performant UI framework without virtual DOM.",
     "verdict_fr": {
-      "keep_if": "Vous voulez un framework réactif avec performance optimale et petit bundle",
-      "avoid_if": "Vous dépendez fortement de l'écosystème React",
+      "keep_if": "Tu veux un framework réactif avec performance optimale et petit bundle",
+      "avoid_if": "Tu dépends fortement de l'écosystème React",
       "strengths": [
         "Réactivité fine — met à jour seulement le DOM strictement nécessaire",
         "Aucun Virtual DOM, seulement des opérations DOM directes",
@@ -1192,8 +1150,8 @@
       "tailwind-css"
     ],
     "verdict_fr": {
-      "keep_if": "Vous préférez écrire CSS couplé aux composants React",
-      "avoid_if": "Vous préférez CSS files séparées et approche traditionnelle",
+      "keep_if": "Tu préfères écrire CSS couplé aux composants React",
+      "avoid_if": "Tu préfères CSS files séparées et approche traditionnelle",
       "strengths": [
         "CSS écrit directement en JS, couplé aux composants",
         "Styling dynamique facile via interpolation de props React",
@@ -1234,8 +1192,8 @@
     "description_fr": "Framework UI qui compile en JavaScript vanille sans virtual DOM.",
     "description_en": "UI framework that compiles to vanilla JavaScript with no virtual DOM.",
     "verdict_fr": {
-      "keep_if": "Vous voulez un framework compilé pour performance optimale",
-      "avoid_if": "Votre équipe dépend fortement de l'écosystème React",
+      "keep_if": "Tu veux un framework compilé pour performance optimale",
+      "avoid_if": "Ton équipe dépend fortement de l'écosystème React",
       "strengths": [
         "Approche compilée — aucun runtime Virtual DOM, performances exceptionnelles",
         "Syntaxe naturelle et intuitive (HTML, CSS, JS ensemble)",
@@ -1276,10 +1234,10 @@
     "description_fr": "Framework CSS utilitaire pour construire vite des interfaces propres et cohérentes.",
     "description_en": "Utility-first CSS framework for quickly building clean, consistent interfaces.",
     "verdict_fr": {
-      "keep_if": "Vous voulez construire des designs rapidement directement dans le HTML",
-      "avoid_if": "Vous préférez écrire du CSS traditionnel et componente CSS séparés",
+      "keep_if": "Tu veux construire des designs rapidement directement dans le HTML",
+      "avoid_if": "Tu préfères écrire du CSS traditionnel et componente CSS séparés",
       "strengths": [
-        "Développement très rapide — construisez des designs directement dans le HTML",
+        "Développement très rapide — construis des designs directement dans le HTML",
         "Consistent design via système de tokens pré-défini",
         "Responsive design facile avec breakpoints built-in"
       ],
@@ -1318,8 +1276,8 @@
     "description_fr": "Routing React moderne, type-safe et scalable par les créateurs de TanStack Query.",
     "description_en": "Modern, type-safe and scalable routing for React by the TanStack team.",
     "verdict_fr": {
-      "keep_if": "Vous voulez un routeur type-safe avec inférence de type complète",
-      "avoid_if": "Vous avez une base de code importante avec React Router déjà en place",
+      "keep_if": "Tu veux un routeur type-safe avec inférence de type complète",
+      "avoid_if": "Tu as une base de code importante avec React Router déjà en place",
       "strengths": [
         "Type-safe routing avec end-to-end type inference",
         "Search parameters validés et type-safe",
@@ -1360,8 +1318,8 @@
     "description_fr": "Composants React pour dashboards, métriques et dataviz produit.",
     "description_en": "React components for dashboards, metrics, and product dataviz.",
     "verdict_fr": {
-      "keep_if": "Vous construisez des dashboards et applications data-heavy",
-      "avoid_if": "Vous avez besoin de très grande flexibilité pour des charts custom avancés",
+      "keep_if": "Tu construis des dashboards et applications data-heavy",
+      "avoid_if": "Tu as besoin de très grande flexibilité pour des charts custom avancés",
       "strengths": [
         "35+ composants pré-construits et prêts à l'emploi",
         "Développement très rapide de dashboards",
@@ -1402,8 +1360,8 @@
     "description_fr": "Outil de scaffolding officiel pour créer et configurer des projets Vue.js.",
     "description_en": "Official scaffolding tool for creating and configuring Vue.js projects.",
     "verdict_fr": {
-      "keep_if": "Vous maintenez une base de code Vue 2 ou Vue 3 existante",
-      "avoid_if": "Vous démarrez un nouveau projet Vue (préférez create-vue avec Vite)",
+      "keep_if": "Tu maintiens une base de code Vue 2 ou Vue 3 existante",
+      "avoid_if": "Tu démarres un nouveau projet Vue (préfère create-vue avec Vite)",
       "strengths": [
         "Outil officiel et fiable pour projects Vue existants",
         "Support de plugins variés (TypeScript, Router, Vuex, ESLint)",
@@ -1444,8 +1402,8 @@
     "description_fr": "Le router officiel pour les applications Vue.js.",
     "description_en": "The official router for Vue.js applications.",
     "verdict_fr": {
-      "keep_if": "Vous construisez une Single Page Application (SPA) Vue.js",
-      "avoid_if": "Vous utilisez Nuxt.js (Nuxt gère le routage)",
+      "keep_if": "Tu construis une Single Page Application (SPA) Vue.js",
+      "avoid_if": "Tu utilises Nuxt.js (Nuxt gère le routage)",
       "strengths": [
         "Routeur officiel avec support complet de l'équipe Vue",
         "Excellente documentation et examples",
@@ -1489,8 +1447,8 @@
     "verdict_fr": {
       "score": "3.8/5",
       "label": "Très bon",
-      "keep_if": "Vous voulez vérifier des espacements, couleurs et polices sans ouvrir DevTools",
-      "avoid_if": "Vous travaillez déjà à l'aise dans l'inspecteur DevTools natif de Chrome",
+      "keep_if": "Tu veux vérifier des espacements, couleurs et polices sans ouvrir DevTools",
+      "avoid_if": "Tu travailles déjà à l'aise dans l'inspecteur DevTools natif de Chrome",
       "strengths": [
         "Plan gratuit permanent réellement utilisable, sans compte requis pour l'usage local",
         "Inspection CSS complète (espacements, couleurs, typographie) directement au clic",

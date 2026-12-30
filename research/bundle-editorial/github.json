@@ -3,17 +3,32 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "GitHub — Pricing (site officiel)", "url": "https://github.com/pricing" }
+    {
+      "label": "GitHub — Pricing (site officiel)",
+      "url": "https://github.com/pricing"
+    }
   ],
   "facts": {
     "what": "Plateforme collaborative de gestion de code source (Git) et de développement logiciel, avec outils pour issues, pull requests, reviews et intégration continue (GitHub Actions).",
     "what_en": "Collaborative code management platform (Git) and software development, with tools for issues, pull requests, code reviews and continuous integration (GitHub Actions).",
     "pricing_model": "Freemium pour les dépôts publics et privés ; plans payants pour équipes et entreprises.",
-    "free_tier": { "exists": true, "detail": "Free tier offert : dépôts illimités, 2 000 minutes CI/CD/mois, Actions gratuites pour dépôts publics." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Free tier offert : dépôts illimités, 2 000 minutes CI/CD/mois, Actions gratuites pour dépôts publics."
+    },
     "plans": [
-      { "name": "Free", "price": "Gratuit (2 000 minutes Actions/mois)" },
-      { "name": "Team", "price": "4 $/utilisateur/mois pendant 12 mois (3 000 minutes Actions/mois)" },
-      { "name": "Enterprise", "price": "À partir de 21 $/utilisateur/mois (50 000 minutes Actions/mois)" }
+      {
+        "name": "Free",
+        "price": "Gratuit (2 000 minutes Actions/mois)"
+      },
+      {
+        "name": "Team",
+        "price": "4 $/utilisateur/mois pendant 12 mois (3 000 minutes Actions/mois)"
+      },
+      {
+        "name": "Enterprise",
+        "price": "À partir de 21 $/utilisateur/mois (50 000 minutes Actions/mois)"
+      }
     ],
     "key_features": [
       "Gestion de version Git complète et intégrée",
@@ -21,7 +36,76 @@
       "Gestion de projets avec Issues et Projects",
       "Automations CI/CD via GitHub Actions",
       "Code review collaboratif et protections de branche"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "GitHub — dépôt du serveur MCP",
+          "url": "https://github.com/github/github-mcp-server"
+        },
+        {
+          "label": "GitHub Docs — installer le serveur MCP",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server"
+        },
+        {
+          "label": "GitHub — installation dans Claude",
+          "url": "https://github.com/github/github-mcp-server/blob/main/docs/installation-guides/install-claude.md"
+        },
+        {
+          "label": "GitHub — serveur en ligne",
+          "url": "https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md"
+        },
+        {
+          "label": "Claude — plugin GitHub",
+          "url": "https://claude.com/marketplace/plugins/github"
+        }
+      ],
+      "servers": [
+        {
+          "name": "GitHub MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docs_url": "https://github.com/github/github-mcp-server"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire le code, les tickets, les pull requests et les résultats d'Actions",
+          "en": "Read code, issues, pull requests and Actions results"
+        },
+        {
+          "kind": "write",
+          "fr": "Ouvrir un ticket, créer une branche, modifier un fichier, préparer une pull request",
+          "en": "Open an issue, create a branch, edit a file, prepare a pull request"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "plugin"
+        },
+        {
+          "assistant": "copilot",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "scoped_keys",
+        "admin_controls"
+      ]
+    }
   },
   "fr": {
     "verdict": {
@@ -53,7 +137,11 @@
       "Mettre en place une CI/CD pipeline avec Actions.",
       "Collaborer sur une codebase avec reviews et branches protégées."
     ],
-    "relevant_for": ["Développeurs", "Équipes tech", "Projets open source"]
+    "relevant_for": [
+      "Développeurs",
+      "Équipes tech",
+      "Projets open source"
+    ]
   },
   "en": {
     "verdict": {

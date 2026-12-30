@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — erp
 # Generated from src/data/tools_index.json
-# Family: erp (14 of 1265 canonical tools)
+# Family: erp (14 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -22,8 +22,8 @@
     "description_en": "German software suite for accounting, payroll, and personnel management, with ISO 27001 certified cloud solutions (DATEV Unternehmen online) for SMBs and German tax/accounting professionals.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous êtes PME/expert-comptable allemand(e)",
-      "avoid_if": "Vous cherchez solution low-cost ou freemium",
+      "keep_if": "Tu es PME/expert-comptable allemand(e)",
+      "avoid_if": "Tu cherches solution low-cost ou freemium",
       "strengths": [
         "Standard de facto pour comptabilité PME en Allemagne",
         "Déclarations fiscales/VAT entièrement conformes et intégrées",
@@ -104,12 +104,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "Microsoft Dynamics Business Central est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "description_fr": "Business Central est le logiciel de gestion de Microsoft pour les PME : comptabilité, ventes, achats, stock et production.",
     "description_en": "Cloud ERP for SMEs and mid-market companies, integrating accounting, sales, purchasing, and manufacturing in a single platform with AI and automation.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous êtes une PME/ETI en croissance (10–500 collaborateurs)",
-      "avoid_if": "Vous êtes une très petite structure (pas de comptable)",
+      "keep_if": "Tu es une PME/ETI en croissance (10–500 collaborateurs)",
+      "avoid_if": "Tu es une très petite structure (pas de comptable)",
       "strengths": [
         "Intégration native avec Microsoft 365 et Power BI",
         "Implémentation rapide (3–6 mois vs. 12–24 pour un ERP classique)",
@@ -233,12 +233,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "Priority est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "description_fr": "Priority est un ERP cloud pour PME et ETI, avec des versions prévues pour l'industrie, le commerce et l'hôtellerie.",
     "description_en": "Modular cloud ERP for SMEs and mid-market with Finance, Supply Chain, Manufacturing, and HCM, enriched with generative AI and 150+ pre-integrated connectors.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous êtes une PME en croissance cherchant un ERP complet avec IA",
-      "avoid_if": "Vous êtes une micro-entreprise (< 5 personnes)",
+      "keep_if": "Tu es une PME en croissance cherchant un ERP complet avec IA",
+      "avoid_if": "Tu es une micro-entreprise (< 5 personnes)",
       "strengths": [
         "150+ connecteurs préintégrés pour réduire l'intégration custom",
         "IA générative et automations natives",
@@ -276,12 +276,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "Sage est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "description_fr": "Sage édite des logiciels de comptabilité, de paie et de gestion, de la petite entreprise à l'ETI.",
     "description_en": "Sage portfolio of ERP solutions for SMEs and mid-market (Sage 100, Sage X3, Sage Intacct) covering accounting, supply chain, manufacturing, and financials.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous êtes une PME/ETI avec structure comptable classique",
-      "avoid_if": "Vous êtes un micro-freelanceur sans complexité",
+      "keep_if": "Tu es une PME/ETI avec structure comptable classique",
+      "avoid_if": "Tu es un micro-freelanceur sans complexité",
       "strengths": [
         "Solutions progressives de Sage 100 à X3 à Intacct (croissance possible)",
         "Bon support local et couverture en France",
@@ -319,12 +319,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "Sage Intacct est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "description_fr": "Sage Intacct consolide la comptabilité de plusieurs sociétés et automatise la clôture, pour les directions financières.",
     "description_en": "Cloud financial management suite for mid-to-large organizations, specialized in multi-entity consolidation, accounting automation, and revenue recognition.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous avez une structure multi-entités complexe",
-      "avoid_if": "Vous êtes une PME pure avec structure simple et unique",
+      "keep_if": "Tu as une structure multi-entités complexe",
+      "avoid_if": "Tu es une PME pure avec structure simple et unique",
       "strengths": [
         "Consolidation multi-entités et multi-currency très sophistiquée",
         "Accounting automation native (réduction des erreurs)",
@@ -362,12 +362,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "SAP Business ByDesign est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "description_fr": "SAP Business ByDesign est un ERP cloud pour entreprises de taille moyenne : finance, achats, projets, stock et RH.",
     "description_en": "Cloud ERP for SMEs/mid-market (100–500 employees) covering Finance, Supply Chain, HCM, and Manufacturing in all-in-one SaaS model.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous êtes une PME/ETI en croissance (100–500 personnes)",
-      "avoid_if": "Vous êtes une micro-structure sans besoins opérationnels complexes",
+      "keep_if": "Tu es une PME/ETI en croissance (100–500 personnes)",
+      "avoid_if": "Tu es une micro-structure sans besoins opérationnels complexes",
       "strengths": [
         "ERP complet en mode cloud all-in-one",
         "Implémentation plus rapide que SAP classique (6–12 mois)",
@@ -405,12 +405,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "SAP Business One est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "description_fr": "SAP Business One est l'ERP de SAP pour les petites entreprises : comptabilité, ventes, achats, stock et clients.",
     "description_en": "Affordable ERP for SMEs (10–500 employees) integrating accounting, sales, purchasing, inventory, CRM, and analytics in a single system.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous êtes une PME de 20–200 personnes avec structure simple",
-      "avoid_if": "Vous êtes une micro-structure (< 10 personnes)",
+      "keep_if": "Tu es une PME de 20–200 personnes avec structure simple",
+      "avoid_if": "Tu es une micro-structure (< 10 personnes)",
       "strengths": [
         "Coût de licence raisonnable (on-premise ou cloud)",
         "Implémentation rapide (3–6 mois)",
@@ -491,12 +491,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "Unit4 est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "description_fr": "Unit4 est un ERP pour les organisations de services : finance, projets, RH et planification budgétaire.",
     "description_en": "Modular cloud ERP for SMEs/mid-market and service organizations (100–500+ employees), specialized in Financial, HCM, FP&A, and Procurement with generative AI in 2026.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous êtes une PME/ETI moderne cherchant HCM + FP&A intégrés",
-      "avoid_if": "Vous êtes une micro-entreprise (< 10 personnes) ou freelanceur",
+      "keep_if": "Tu es une PME/ETI moderne cherchant HCM + FP&A intégrés",
+      "avoid_if": "Tu es une micro-entreprise (< 10 personnes) ou freelanceur",
       "strengths": [
         "Excellente suite Financial + HCM + FP&A intégrée",
         "IA générative pour automations en 2026",
@@ -534,12 +534,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "Workday Financial Management est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "description_fr": "Workday Financial Management gère comptabilité, clôture, revenus et dépenses des grandes entreprises, avec les données RH de Workday.",
     "description_en": "Cloud-based enterprise financial management platform, integrated within the Workday suite, automating accounting, close & consolidate, revenue management, and expenses with AI (Sana AI) and real-time analytics.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous pilotez la finance d'une grande entreprise avec besoins complexes",
-      "avoid_if": "Vous êtes une PME cherchant une solution simple et abordable",
+      "keep_if": "Tu pilotes la finance d'une grande entreprise avec besoins complexes",
+      "avoid_if": "Tu es une PME cherchant une solution simple et abordable",
       "strengths": [
         "Suite complète et intégrée (HR + Finance)",
         "IA et automation très avancées",
@@ -575,7 +575,7 @@
     "category": "erp",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 90 $/mois, plan Flexible Users."
+      "paid": "Dès 90 $/mois en paiement annuel, plan Flexible Users."
     },
     "description_fr": "Suite de plus de 50 applications Zoho réunies sous un seul abonnement, facturée par employé ou par utilisateur flexible, sans plan gratuit.",
     "description_en": "Bundle of 50+ Zoho business apps under one subscription, priced per employee or per flexible user, with no free plan.",

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import config from "@/data/bestOfGuides.json";
 import data from "@/data/bestOfGuidesData.json";
-import { quickPicks, rankTools, type BestOfTool } from "./bestOfRanking";
+import { listTools, priceOf, quickPicks, rankTools, type BestOfTool } from "./bestOfRanking";
 
 const toolsOf = (id: string) => {
   const guide = config.guides.find((g) => g.id === id)!;
@@ -33,5 +33,13 @@ describe("pages « meilleurs outils »", () => {
       const picks = quickPicks(rankTools(toolsOf(guide.id), "en"));
       if (picks.budget) expect(["recurring", "one_time"]).toContain(picks.budget.priceKind);
     }
+  });
+
+  it("une page « compare » garde l'ordre du guide et ne donne pas « Gratuit » sans prix relevé", () => {
+    for (const guide of config.guides.filter((g) => (g as { compare?: boolean }).compare)) {
+      expect(listTools(toolsOf(guide.id), "fr").map((r) => r.tool.slug)).toEqual(guide.tools);
+      expect((guide as { faqs?: unknown[] }).faqs?.length).toBeGreaterThan(1);
+    }
+    expect(priceOf({ id: "x", slug: "x", name: "X", pricing: { free: "Plan gratuit disponible", paid: "9 $/mois" } }, "fr").kind).toBe("unlisted");
   });
 });

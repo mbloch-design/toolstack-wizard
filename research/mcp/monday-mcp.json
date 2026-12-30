@@ -1,0 +1,349 @@
+{
+  "slug": "monday-mcp",
+  "name": "monday MCP",
+  "publisher": "monday.com",
+  "official": true,
+  "host_tool": "monday-com",
+  "category": "project-management",
+  "summary": {
+    "fr": "Le serveur officiel de monday.com laisse ton assistant lire tes tableaux, créer des éléments et changer un statut. Toutes les offres y ont droit. Un administrateur doit d'abord installer l'application monday MCP.",
+    "en": "monday.com's official server lets your assistant read your boards, create items and change a status. Every plan can use it. An administrator must first install the monday MCP app."
+  },
+  "card": {
+    "fr": "Tes tableaux monday, à jour sans cliquer.",
+    "en": "Your monday boards, updated without clicks."
+  },
+  "meta_description": {
+    "fr": "monday.com dans Claude ou ChatGPT : mettre à jour un tableau, repérer un retard, créer des tâches. L'application à installer, et les accès à limiter.",
+    "en": "monday.com in Claude or ChatGPT: update a board, spot a late task, create items. The app you need to install first, and how to limit the access."
+  },
+  "examples": [
+    {
+      "fr": "Quelles tâches sont en retard ?",
+      "en": "Which tasks are late?"
+    },
+    {
+      "fr": "Passe la maquette en « Validé ».",
+      "en": "Set the mockup to “Approved”."
+    },
+    {
+      "fr": "Crée un tableau pour le projet Martin.",
+      "en": "Create a board for the Martin project."
+    }
+  ],
+  "for": {
+    "fr": "Ton client ou ton équipe travaille dans monday.com, et toi aussi.",
+    "en": "Your client or your team works in monday.com, and so do you."
+  },
+  "not_for": {
+    "fr": "Tu travailles seul avec une petite liste de tâches.",
+    "en": "You work alone with a short task list."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Un espace à la fois",
+        "en": "One workspace at a time"
+      },
+      "icon": "limit",
+      "fr": "L'administrateur peut limiter l'accès à certains espaces de travail.",
+      "en": "The administrator can limit access to certain workspaces."
+    },
+    {
+      "title": {
+        "fr": "Tes droits, pas plus",
+        "en": "Your rights, no more"
+      },
+      "icon": "account",
+      "fr": "L'assistant fait seulement ce que ton compte monday.com a le droit de faire.",
+      "en": "The assistant only does what your monday.com account is allowed to do."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Toutes les offres de monday.com, sans supplément.",
+      "en": "Every monday.com plan, at no extra cost."
+    },
+    "advanced": {
+      "fr": "Un administrateur installe l'application monday MCP depuis la boutique de monday.",
+      "en": "An administrator installs the monday MCP app from the monday marketplace."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Liste mes tableaux.",
+        "en": "List my boards."
+      },
+      {
+        "fr": "Montre les éléments en retard.",
+        "en": "Show late items."
+      },
+      {
+        "fr": "Résume les derniers commentaires du projet.",
+        "en": "Sum up the latest updates on the project."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un élément « Test ToolTrim » dans un tableau que tu choisis.",
+        "en": "Create a “ToolTrim test” item in a board you pick."
+      },
+      "check": {
+        "fr": "Il apparaît dans le tableau. Archive-le depuis monday.com.",
+        "en": "It appears in the board. Archive it from monday.com."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "La connexion est refusée ? Demande à l'administrateur d'installer l'application monday MCP.",
+      "en": "The connection is refused? Ask the administrator to install the monday MCP app."
+    },
+    {
+      "fr": "Un tableau manque ? Vérifie que son espace de travail est ouvert à l'assistant.",
+      "en": "A board is missing? Check that its workspace is open to the assistant."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.monday.com/mcp. Connexion par OAuth.",
+      "en": "Server address: https://mcp.monday.com/mcp. Sign-in by OAuth."
+    },
+    {
+      "fr": "Une version à installer sur l'ordinateur existe aussi, avec un jeton personnel.",
+      "en": "A version to install on your computer also exists, with a personal token."
+    },
+    {
+      "fr": "Un outil encore en bêta peut lancer n'importe quelle commande de monday.com. Laisse-le coupé.",
+      "en": "A tool still in beta can run any monday.com command. Leave it off."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire les tableaux, les éléments, les commentaires et les membres",
+      "en": "Read boards, items, updates and members"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer un tableau ou un élément ; changer un statut, une date, un responsable",
+      "en": "Create a board or an item; change a status, a date, an owner"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer un élément ou une colonne, sans retour possible selon l'éditeur",
+      "en": "Delete an item or a column, permanently according to the publisher"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir les tâches en retard",
+        "en": "see late tasks"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "changer un statut",
+        "en": "change a status"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "effacer un élément",
+        "en": "delete an item"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    },
+    {
+      "assistant": "copilot",
+      "how": "connector"
+    }
+  ],
+  "safeguards": [
+    "admin_controls",
+    "scoped_keys"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre l'annuaire des connecteurs, cherche monday.com et connecte ton compte.",
+        "en": "In Claude, open the connector directory, search for monday.com and connect your account."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.monday.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "cursor",
+    "Microsoft Copilot",
+    "Gemini CLI",
+    "Mistral Vibe"
+  ],
+  "docs_url": "https://monday.com/w/mcp",
+  "sources": [
+    {
+      "label": "monday.com — page du serveur MCP",
+      "url": "https://monday.com/w/mcp"
+    },
+    {
+      "label": "monday.com — dépôt GitHub du serveur",
+      "url": "https://github.com/mondaycom/mcp"
+    },
+    {
+      "label": "Claude — connecteur monday.com",
+      "url": "https://claude.com/marketplace/plugins/monday"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Ton client suit tout dans monday.com ? Branche-le pour lire et mettre à jour. Garde les suppressions pour toi.",
+      "en": "Does your client track everything in monday.com? Plug it in to read and update. Keep deletions for yourself.",
+      "source": "https://monday.com/w/mcp"
+    },
+    "intro": {
+      "fr": "Vingt colonnes, six couleurs, et une question simple : qu'est-ce qui bloque ? Ici, tu la poses. Le connecteur, c'est le lien entre ton assistant et monday.com. Il lit les couleurs mieux que nous, mais il ne sait pas qui est en vacances.",
+      "en": "Twenty columns, six colours and one simple question: what is stuck? Here, you just ask. The connector is the link between your assistant and monday.com. It reads the colours better than we do, but it does not know who is on holiday."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Le point avec le client",
+          "en": "The client check-in"
+        },
+        "ask": {
+          "fr": "Liste les tâches en retard du projet Martin, avec le responsable et la date prévue.",
+          "en": "List the late tasks on the Martin project, with the owner and due date."
+        },
+        "gain": {
+          "fr": "Tu arrives avec la liste, pas avec des excuses.",
+          "en": "You arrive with the list, not with excuses."
+        },
+        "source": "https://claude.com/marketplace/plugins/monday",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Le nouveau projet",
+          "en": "The new project"
+        },
+        "ask": {
+          "fr": "Crée un tableau pour une refonte de site : quatre étapes et une colonne de validation.",
+          "en": "Create a board for a site redesign: four stages and an approval column."
+        },
+        "gain": {
+          "fr": "Le tableau est prêt, tu ajustes le reste.",
+          "en": "The board is ready, you adjust the rest."
+        },
+        "source": "https://claude.com/marketplace/plugins/monday",
+        "icon": "task"
+      },
+      {
+        "title": {
+          "fr": "Les notes à ranger",
+          "en": "The notes to file"
+        },
+        "ask": {
+          "fr": "Transforme ces notes en éléments du tableau Martin. Montre la liste avant de créer.",
+          "en": "Turn these notes into items on the Martin board. Show the list before creating."
+        },
+        "gain": {
+          "fr": "Les notes deviennent des tâches relues.",
+          "en": "Notes become reviewed tasks."
+        },
+        "source": "https://monday.com/w/mcp",
+        "icon": "doc"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Ouvre un seul espace",
+          "en": "Open one workspace"
+        },
+        "source": "https://monday.com/w/mcp",
+        "icon": "settings",
+        "fr": "Commence par l'espace d'un seul projet. Tu verras vite si l'assistant comprend tes colonnes.",
+        "en": "Start with a single project's workspace. You will soon see whether the assistant understands your columns."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un statut change et des e-mails partent ?",
+          "en": "A status changes and emails go out?"
+        },
+        "fr": "Une modification peut déclencher tes automatisations, comme un clic de ta main.",
+        "en": "A change can trigger your automations, just as your own click would.",
+        "workaround": {
+          "fr": "Demande la liste des changements avant de les valider.",
+          "en": "Ask for the list of changes before you approve them."
+        },
+        "source": "https://monday.com/w/mcp",
+        "community": false,
+        "icon": "mail"
+      },
+      {
+        "title": {
+          "fr": "Une colonne supprimée par erreur ?",
+          "en": "A column deleted by mistake?"
+        },
+        "fr": "La liste des outils comprend la suppression d'éléments et de colonnes.",
+        "en": "The tool list includes deleting items and columns.",
+        "workaround": {
+          "fr": "Règle ces deux outils sur « demander » dans ton assistant.",
+          "en": "Set those two tools to “ask” in your assistant."
+        },
+        "source": "https://github.com/mondaycom/mcp",
+        "community": false,
+        "icon": "confirm"
+      }
+    ],
+    "sources": [
+      {
+        "label": "monday.com — page du serveur MCP",
+        "url": "https://monday.com/w/mcp"
+      },
+      {
+        "label": "monday.com — dépôt GitHub du serveur",
+        "url": "https://github.com/mondaycom/mcp"
+      },
+      {
+        "label": "Claude — connecteur monday.com",
+        "url": "https://claude.com/marketplace/plugins/monday"
+      }
+    ]
+  }
+}

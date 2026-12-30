@@ -1,0 +1,349 @@
+{
+  "designer-graphique-pro": {
+    "intro": {
+      "fr": "Un graphiste livre des visuels et des présentations : flyers, déclinaisons pour les réseaux, restitutions. Commence par le skill qui crée un flyer dans Canva, puis ajoute le reste quand tu en as besoin.",
+      "en": "A designer delivers visuals and presentations: flyers, versions for social networks, debriefs. Start with the skill that creates a flyer in Canva, then add the rest when you need it."
+    },
+    "claude_only": true,
+    "skills": [
+      {
+        "slug": "canva-create-flyer",
+        "name": {
+          "fr": "Flyer dans Canva",
+          "en": "Flyer in Canva"
+        },
+        "host_tool": "canva",
+        "line": {
+          "fr": "Un flyer modifiable dans Canva, créé à partir d'un brief.",
+          "en": "An editable flyer in Canva, created from a brief."
+        },
+        "minutes": 5,
+        "care": {
+          "fr": "Il crée un design dans ton compte Canva : relis dates, prix et contacts avant d'imprimer.",
+          "en": "It creates a design in your Canva account: reread dates, prices and contacts before printing."
+        }
+      },
+      {
+        "slug": "canva-resize-for-social-media",
+        "name": {
+          "fr": "Formats réseaux",
+          "en": "Social formats"
+        },
+        "host_tool": "canva",
+        "line": {
+          "fr": "Un visuel, toutes les déclinaisons pour tes réseaux.",
+          "en": "One visual, every version for your networks."
+        },
+        "minutes": 5,
+        "care": {
+          "fr": "Il crée de nouveaux designs dans ton compte Canva à partir du tien : vérifie chaque version.",
+          "en": "It creates new designs in your Canva account from yours: check each version."
+        }
+      },
+      {
+        "slug": "design-critique",
+        "name": {
+          "fr": "Critique de design",
+          "en": "Design critique"
+        },
+        "host_tool": "claude",
+        "line": {
+          "fr": "Un retour de design structuré avant de présenter au client.",
+          "en": "Structured design feedback before you present to the client."
+        },
+        "minutes": 3,
+        "care": {
+          "fr": "Il lit ta maquette et te répond : il ne modifie aucun fichier.",
+          "en": "It reads your mock-up and answers: it changes no file."
+        }
+      }
+    ],
+    "servers": [
+      {
+        "slug": "canva-mcp",
+        "name": "Canva",
+        "host_tool": "canva",
+        "line": {
+          "fr": "Le premier jet sans page blanche. Pas la finition.",
+          "en": "A first draft, no blank page. Not the finish."
+        }
+      },
+      {
+        "slug": "figma-mcp",
+        "name": "Figma",
+        "host_tool": "figma",
+        "line": {
+          "fr": "Une maquette documentée, rien à installer.",
+          "en": "A documented mockup, nothing to install."
+        }
+      }
+    ]
+  },
+  "designer-freelance-solo": {
+    "intro": {
+      "fr": "Un graphiste livre des visuels et des présentations : flyers, déclinaisons pour les réseaux, restitutions. Commence par le skill qui crée un flyer dans Canva, puis ajoute le reste quand tu en as besoin.",
+      "en": "A designer delivers visuals and presentations: flyers, versions for social networks, debriefs. Start with the skill that creates a flyer in Canva, then add the rest when you need it."
+    },
+    "claude_only": true,
+    "skills": [
+      {
+        "slug": "canva-create-flyer",
+        "name": {
+          "fr": "Flyer dans Canva",
+          "en": "Flyer in Canva"
+        },
+        "host_tool": "canva",
+        "line": {
+          "fr": "Un flyer modifiable dans Canva, créé à partir d'un brief.",
+          "en": "An editable flyer in Canva, created from a brief."
+        },
+        "minutes": 5,
+        "care": {
+          "fr": "Il crée un design dans ton compte Canva : relis dates, prix et contacts avant d'imprimer.",
+          "en": "It creates a design in your Canva account: reread dates, prices and contacts before printing."
+        }
+      },
+      {
+        "slug": "canva-resize-for-social-media",
+        "name": {
+          "fr": "Formats réseaux",
+          "en": "Social formats"
+        },
+        "host_tool": "canva",
+        "line": {
+          "fr": "Un visuel, toutes les déclinaisons pour tes réseaux.",
+          "en": "One visual, every version for your networks."
+        },
+        "minutes": 5,
+        "care": {
+          "fr": "Il crée de nouveaux designs dans ton compte Canva à partir du tien : vérifie chaque version.",
+          "en": "It creates new designs in your Canva account from yours: check each version."
+        }
+      },
+      {
+        "slug": "design-critique",
+        "name": {
+          "fr": "Critique de design",
+          "en": "Design critique"
+        },
+        "host_tool": "claude",
+        "line": {
+          "fr": "Un retour de design structuré avant de présenter au client.",
+          "en": "Structured design feedback before you present to the client."
+        },
+        "minutes": 3,
+        "care": {
+          "fr": "Il lit ta maquette et te répond : il ne modifie aucun fichier.",
+          "en": "It reads your mock-up and answers: it changes no file."
+        }
+      }
+    ],
+    "servers": [
+      {
+        "slug": "canva-mcp",
+        "name": "Canva",
+        "host_tool": "canva",
+        "line": {
+          "fr": "Le premier jet sans page blanche. Pas la finition.",
+          "en": "A first draft, no blank page. Not the finish."
+        }
+      },
+      {
+        "slug": "figma-mcp",
+        "name": "Figma",
+        "host_tool": "figma",
+        "line": {
+          "fr": "Une maquette documentée, rien à installer.",
+          "en": "A documented mockup, nothing to install."
+        }
+      },
+      {
+        "slug": "miro-mcp",
+        "name": "Miro",
+        "host_tool": "miro",
+        "line": {
+          "fr": "Le compte rendu d'atelier, sans recopier.",
+          "en": "Workshop minutes, without retyping a thing."
+        }
+      }
+    ]
+  },
+  "consultant-freelance-generaliste-solopreneur": {
+    "intro": {
+      "fr": "Un consultant vit de livrables : la proposition qui décroche la mission, le compte rendu qui la clôt, le tableau qui suit le budget. Commence par le skill Word, puis la présentation et le tableur.",
+      "en": "A consultant lives on deliverables: the proposal that wins the assignment, the report that closes it, the sheet that tracks the budget. Start with the Word skill, then the deck and the spreadsheet."
+    },
+    "claude_only": true,
+    "skills": [
+      {
+        "slug": "docx",
+        "name": {
+          "fr": "Word",
+          "en": "Word"
+        },
+        "host_tool": "claude",
+        "line": {
+          "fr": "Ton assistant livre un vrai fichier Word, pas du texte à mettre en page.",
+          "en": "Your assistant hands you a real Word file, not text to lay out."
+        },
+        "minutes": 2,
+        "care": {
+          "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+          "en": "It runs code to build the file: reread the result before sending it."
+        }
+      },
+      {
+        "slug": "pptx",
+        "name": {
+          "fr": "PowerPoint",
+          "en": "PowerPoint"
+        },
+        "host_tool": "claude",
+        "line": {
+          "fr": "Une présentation PowerPoint montée pour toi, pas un plan à habiller.",
+          "en": "A PowerPoint deck built for you, not an outline to dress up."
+        },
+        "minutes": 2,
+        "care": {
+          "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+          "en": "It runs code to build the file: reread the result before sending it."
+        }
+      },
+      {
+        "slug": "xlsx",
+        "name": {
+          "fr": "Excel",
+          "en": "Excel"
+        },
+        "host_tool": "claude",
+        "line": {
+          "fr": "Des tableaux Excel avec de vraies formules, pas des chiffres collés.",
+          "en": "Excel sheets with real formulas, not pasted numbers."
+        },
+        "minutes": 2,
+        "care": {
+          "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+          "en": "It runs code to build the file: reread the result before sending it."
+        }
+      }
+    ],
+    "servers": [
+      {
+        "slug": "notion-mcp",
+        "name": "Notion",
+        "host_tool": "notion",
+        "line": {
+          "fr": "Ton IA retrouve et résume tes pages Notion.",
+          "en": "Your AI finds and sums up your Notion pages."
+        }
+      },
+      {
+        "slug": "hubspot-mcp",
+        "name": "HubSpot",
+        "host_tool": "hubspot",
+        "line": {
+          "fr": "La relance après l'appel, notée pour toi.",
+          "en": "The follow-up after a call, logged for you."
+        }
+      },
+      {
+        "slug": "calendly-mcp",
+        "name": "Calendly",
+        "host_tool": "calendly",
+        "line": {
+          "fr": "Tes créneaux trouvés en une phrase.",
+          "en": "Your open slots found in one sentence."
+        }
+      }
+    ]
+  },
+  "consultant-b2b-propre": {
+    "intro": {
+      "fr": "Un consultant vit de livrables : la proposition qui décroche la mission, le compte rendu qui la clôt, le tableau qui suit le budget. Commence par le skill Word, puis la présentation et le tableur.",
+      "en": "A consultant lives on deliverables: the proposal that wins the assignment, the report that closes it, the sheet that tracks the budget. Start with the Word skill, then the deck and the spreadsheet."
+    },
+    "claude_only": true,
+    "skills": [
+      {
+        "slug": "docx",
+        "name": {
+          "fr": "Word",
+          "en": "Word"
+        },
+        "host_tool": "claude",
+        "line": {
+          "fr": "Ton assistant livre un vrai fichier Word, pas du texte à mettre en page.",
+          "en": "Your assistant hands you a real Word file, not text to lay out."
+        },
+        "minutes": 2,
+        "care": {
+          "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+          "en": "It runs code to build the file: reread the result before sending it."
+        }
+      },
+      {
+        "slug": "pptx",
+        "name": {
+          "fr": "PowerPoint",
+          "en": "PowerPoint"
+        },
+        "host_tool": "claude",
+        "line": {
+          "fr": "Une présentation PowerPoint montée pour toi, pas un plan à habiller.",
+          "en": "A PowerPoint deck built for you, not an outline to dress up."
+        },
+        "minutes": 2,
+        "care": {
+          "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+          "en": "It runs code to build the file: reread the result before sending it."
+        }
+      },
+      {
+        "slug": "xlsx",
+        "name": {
+          "fr": "Excel",
+          "en": "Excel"
+        },
+        "host_tool": "claude",
+        "line": {
+          "fr": "Des tableaux Excel avec de vraies formules, pas des chiffres collés.",
+          "en": "Excel sheets with real formulas, not pasted numbers."
+        },
+        "minutes": 2,
+        "care": {
+          "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+          "en": "It runs code to build the file: reread the result before sending it."
+        }
+      }
+    ],
+    "servers": [
+      {
+        "slug": "notion-mcp",
+        "name": "Notion",
+        "host_tool": "notion",
+        "line": {
+          "fr": "Ton IA retrouve et résume tes pages Notion.",
+          "en": "Your AI finds and sums up your Notion pages."
+        }
+      },
+      {
+        "slug": "pipedrive-mcp",
+        "name": "Pipedrive",
+        "host_tool": "pipedrive",
+        "line": {
+          "fr": "Tes notes d'appel deviennent des fiches CRM.",
+          "en": "Your call notes become CRM records."
+        }
+      },
+      {
+        "slug": "calendly-mcp",
+        "name": "Calendly",
+        "host_tool": "calendly",
+        "line": {
+          "fr": "Tes créneaux trouvés en une phrase.",
+          "en": "Your open slots found in one sentence."
+        }
+      }
+    ]
+  }
+}

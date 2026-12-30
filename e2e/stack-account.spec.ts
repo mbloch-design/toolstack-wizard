@@ -81,6 +81,10 @@ test('late A response cannot hydrate or save as B after sign out', async ({ page
   await page.goto('/en/ma-stack'); await login(page, 'en', 'a@example.invalid'); await saved(page);
   await control(request, 'fault', { path: '/api/stack-account', method: 'GET', delayMs: 1500 });
   await page.reload(); await expect(page.locator('[data-account-trigger]')).toBeVisible(); await signOut(page);
+  // Signing out leads home, after the welcome screen shows for an instant. Come back without a reload: the late answer must stay in flight.
+  await expect(page).toHaveURL(/\/en$/); await expect(page.getByRole('button', { name: 'I already have an account', exact: true })).toHaveCount(0);
+  await page.locator('[data-shell-topbar]').getByRole('link', { name: /^My stack/ }).click();
+  await expect(page.getByRole('button', { name: 'I already have an account', exact: true })).toBeVisible();
   await login(page, 'en', 'b@example.invalid'); await saved(page);
   // Wait on the delayed transport completion, then check scoped state again.
   await expect.poll(async () => (await control(request, 'state')).requests.filter((r: { method: string; path: string }) => r.path === '/api/stack-account' && r.method === 'GET').length).toBeGreaterThanOrEqual(3);

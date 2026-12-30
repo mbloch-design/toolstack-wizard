@@ -8,7 +8,8 @@
  *   Claude Code                https://code.claude.com/docs/en/mcp
  *   VS Code                    https://code.visualstudio.com/docs/copilot/chat/mcp-servers, https://code.visualstudio.com/api/extension-guides/ai/mcp
  *   Codex                      https://learn.chatgpt.com/docs/extend/mcp?surface=cli
- *   Cursor                     https://cursor.com/docs/context/mcp, https://cursor.com/docs/context/mcp/install-links
+ *   Grok Build (ex-Cursor)     https://docs.grok.com/build/agents-window/mcp, https://docs.grok.com/build/agents-window/mcp/install-links
+ *                              (read on 29/12/2026: renamed, but ~/.cursor/mcp.json and the cursor:// link are kept)
  *   ChatGPT (custom server)    https://developers.openai.com/apps-sdk/deploy/connect-chatgpt
  * Not readable that day: Gemini's help on adding a server, so nothing is said about it. No prefilled-question link
  * is documented by ChatGPT or Claude: the sheet does not offer « open in ChatGPT / Claude with a question ».
@@ -48,12 +49,12 @@ export const CLIENTS: Record<ClientId, ClientEntry> = {
     source: "https://code.claude.com/docs/en/mcp",
   },
   cursor: {
-    name: P("Cursor", "Cursor"), group: "dev",
+    name: P("Grok Build (ex-Cursor)", "Grok Build (ex-Cursor)"), group: "dev",
     paste: {
-      config: P("Colle-la dans le fichier ~/.cursor/mcp.json pour tous tes projets, ou .cursor/mcp.json pour un seul, sous la clé « mcpServers ».", "Paste it in the ~/.cursor/mcp.json file for all your projects, or .cursor/mcp.json for one, under the \u201cmcpServers\u201d key."),
+      config: P("Colle-la dans le fichier ~/.cursor/mcp.json pour tous tes projets, ou .cursor/mcp.json pour un seul, sous la clé « mcpServers ». Le dossier garde l'ancien nom, Cursor.", "Paste it in the ~/.cursor/mcp.json file for all your projects, or .cursor/mcp.json for one, under the \u201cmcpServers\u201d key. The folder keeps the old name, Cursor."),
       command: P("Colle-la dans ton terminal et valide.", "Paste it in your terminal and run it."),
     },
-    source: "https://cursor.com/docs/context/mcp",
+    source: "https://docs.grok.com/build/agents-window/mcp",
   },
   "vs-code": {
     name: P("VS Code", "VS Code"), group: "dev",
@@ -88,7 +89,7 @@ export const CLIENT_MARKS: Partial<Record<ClientId, { name: string; slug: string
   chatgpt: { name: "ChatGPT", slug: "chatgpt", websiteUrl: "https://chatgpt.com" },
   gemini: { name: "Gemini", slug: "gemini", websiteUrl: "https://gemini.google.com" },
   copilot: { name: "Copilot", slug: "copilot", websiteUrl: "https://copilot.microsoft.com" },
-  cursor: { name: "Cursor", slug: "cursor", websiteUrl: "https://cursor.com" },
+  cursor: { name: "Grok Build", slug: "cursor", websiteUrl: "https://grok.com/product/build" },
   "vs-code": { name: "VS Code", slug: "vs-code", websiteUrl: "https://code.visualstudio.com" },
   // Codex is OpenAI's: it takes OpenAI's mark, the one ChatGPT carries (a local file).
   codex: { name: "Codex", slug: "chatgpt", websiteUrl: "https://chatgpt.com" },
@@ -105,7 +106,7 @@ export function vsCodeInstallLink(sheet: Pick<McpSheet, "slug" | "transport" | "
   return `vscode:mcp/install?${encodeURIComponent(JSON.stringify({ name, type: "http", url: address }))}`;
 }
 
-/** Cursor's documented install link: name, and the server entry as base64 JSON (install-links page, 17/11/2026). */
+/** Grok Build's documented install link, still on the cursor:// scheme (install-links page, 29/12/2026): name, and the server entry as base64 JSON. */
 export function cursorInstallLink(sheet: Pick<McpSheet, "slug" | "transport" | "install">) {
   const address = sheet.install.find((row) => row.client === "any" && row.type === "url")?.value;
   if (sheet.transport !== "remote" || !address) return null;
@@ -149,6 +150,8 @@ export function plugCard(sheet: McpSheet, client: ClientId, toolName: string, la
   const rows = sheet.install.filter(isCopyRow).filter((row) => row.client === client);
   const row = PRIMARY.map((type) => rows.find((r) => r.type === type)).find(Boolean);
   const way = sheet.setup?.find((w) => w.assistant === (client === "any" ? "other" : client));
+  // A local server's own install steps for this client (Clarity in Claude for desktop, 26/12): said by its publisher, so they win over the generic line.
+  const written = sheet.transport === "local" && !row ? sheet.install.find((r) => r.client === client && r.type === "steps") : undefined;
   const steps: PlugStep[] = [];
 
   // 1. A prerequisite, in one line.
@@ -156,6 +159,7 @@ export function plugCard(sheet: McpSheet, client: ClientId, toolName: string, la
   if (sheet.plan === "paid") steps.push({ text: t(`Il faut un forfait payant ${toolName}.`, `You need a paid ${toolName} plan.`) });
   else if (sheet.plan === "specific") steps.push({ text: t(`Il faut un forfait ${toolName} qui l'inclut (détail plus bas).`, `You need a ${toolName} plan that includes it (details below).`) });
   else if (/\bnpx\b/.test(anyValue)) steps.push({ text: t("Node.js doit être installé sur ton ordinateur.", "Node.js must be installed on your computer.") });
+  else if (written) steps.push({ text: t("Il s'installe sur ton ordinateur, pas dans le navigateur.", "It installs on your computer, not in the browser.") });
   else if (sheet.transport === "local") steps.push({ text: t(`Il fonctionne sur ton ordinateur : garde ${toolName} ouvert pendant que tu l'utilises.`, `It runs on your computer: keep ${toolName} open while you use it.`) });
 
   // 2. The action, and 3. where it goes.
@@ -165,11 +169,13 @@ export function plugCard(sheet: McpSheet, client: ClientId, toolName: string, la
     steps.push({ text: t(`Dans Claude, ouvre la fiche ${toolName} des connecteurs et lance la connexion. Le connecteur, c'est le lien entre ton assistant et ${toolName}.`, `In Claude, open the ${toolName} page in the connectors and start the connection. The connector is the link between your assistant and ${toolName}.`), action: { kind: "open", href: sheet.claude_directory.url, label: t("Ouvrir dans Claude", "Open in Claude") } });
   } else if (row?.type === "url" && !(client === "any" || (client === "claude" && isAddress(row.value)))) {
     steps.push({ text: t(`Ouvre la page de ${toolName} dans ${who} et accepte l'ajout.`, `Open ${toolName}'s page in ${who} and accept.`), action: { kind: "open", href: row.value, label: t(`Ouvrir dans ${who}`, `Open in ${who}`) } });
+  } else if (written && typeof written.value !== "string") {
+    steps.push({ text: say(written.value, lang) });
   } else if (row) {
     const label = { url: t("Copier l'adresse", "Copy the address"), command: t("Copier la commande", "Copy the command"), config: t("Copier la configuration", "Copy the configuration"), steps: "" }[row.type];
     const what = { url: t("l'adresse du serveur", "the server address"), command: t("la commande", "the command"), config: t("la configuration", "the configuration"), steps: "" }[row.type];
     const copy: CopyAction = { kind: "copy", value: row.value, label, type: row.type };
-    // A direct install link documented by the client (VS Code, Cursor) is the step's main action; the copy goes under it.
+    // A direct install link documented by the client (VS Code, Grok Build) is the step's main action; the copy goes under it.
     const direct = client === "vs-code" ? vsCodeInstallLink(sheet) : client === "cursor" ? cursorInstallLink(sheet) : null;
     steps.push(direct
       ? { text: t(`Ouvre le lien dans ${who} et confirme l'installation de ${toolName}.`, `Open the link in ${who} and confirm installing ${toolName}.`), action: { kind: "open", href: direct, label: t(`Ouvrir dans ${who}`, `Open in ${who}`) }, secondary: copy }
@@ -180,7 +186,7 @@ export function plugCard(sheet: McpSheet, client: ClientId, toolName: string, la
       : docs ? { text: t(`Pour savoir où la coller, ouvre la documentation de ${who}.`, `To know where to paste it, open ${who}'s documentation.`), action: { kind: "open", href: docs, label: t(`Documentation de ${who}`, `${who} documentation`) } }
       : { text: t(`${who} ne documente pas où la coller : suis la documentation de ${toolName}, en lien dans les sources.`, `${who} does not document where to paste it: follow ${toolName}'s documentation, linked in the sources.`) });
   } else if (client === "cursor" && cursorInstallLink(sheet)) {
-    steps.push({ text: t(`Ouvre le lien dans Cursor et confirme l'installation de ${toolName}.`, `Open the link in Cursor and confirm installing ${toolName}.`), action: { kind: "open", href: cursorInstallLink(sheet)!, label: t("Ouvrir dans Cursor", "Open in Cursor") } });
+    steps.push({ text: t(`Ouvre le lien dans Grok Build et confirme l'installation de ${toolName}.`, `Open the link in Grok Build and confirm installing ${toolName}.`), action: { kind: "open", href: cursorInstallLink(sheet)!, label: t("Ouvrir dans Grok Build (ex-Cursor)", "Open in Grok Build (ex-Cursor)") } });
   } else if (client === "vs-code" && vsCodeInstallLink(sheet)) {
     steps.push({ text: t(`Ouvre le lien dans VS Code et confirme l'installation de ${toolName}.`, `Open the link in VS Code and confirm installing ${toolName}.`), action: { kind: "open", href: vsCodeInstallLink(sheet)!, label: t("Ouvrir dans VS Code", "Open in VS Code") } });
   } else if (way && (way.how === "connector" || way.how === "plugin")) {

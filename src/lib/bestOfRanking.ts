@@ -44,9 +44,11 @@ export interface BestOfTool {
   researchedOn?: string | null;
   /** Impressions Google mesurées (tool_demand.json), pour départager deux notes égales. */
   demand?: number;
+  /** Fiche MCP officielle de l'outil, pour les pages « avec un assistant IA ». */
+  mcp?: string;
 }
 
-export type PriceKind = "free" | "one_time" | "recurring" | "usage" | "quote";
+export type PriceKind = "free" | "one_time" | "recurring" | "usage" | "quote" | "unlisted";
 
 export interface RankedTool {
   rank: number;
@@ -91,6 +93,8 @@ export function priceOf(tool: BestOfTool, lang: Lang): { kind: PriceKind; text: 
   if (!plan || plan.nativeAmount == null) {
     const paid = (lang === "en" ? tool.pricingEn?.paid : tool.pricing?.paid) || "";
     if (/devis|quote|non public|not public|promot/i.test(paid)) return { kind: "quote", text: null, sortEur: 0 };
+    // Un prix existe, mais nous n'en avons pas de relevé vérifié : ne pas dire « Gratuit ».
+    if (/\d/.test(paid)) return { kind: "unlisted", text: null, sortEur: 0 };
     return { kind: "free", text: null, sortEur: 0 };
   }
   if (plan.isFree || plan.nativeAmount === 0) return { kind: "free", text: null, sortEur: 0 };
@@ -128,6 +132,14 @@ export function rankTools(tools: BestOfTool[], lang: Lang): RankedTool[] {
       };
     })
     .sort((a, b) => (b.score ?? 0) - (a.score ?? 0) || (b.tool.demand ?? 0) - (a.tool.demand ?? 0) || a.tool.name.localeCompare(b.tool.name))
+    .map((row, index) => ({ ...row, rank: index + 1 }));
+}
+
+/** Comparaison sans classement (guide.compare) : l'ordre du guide, quand la question n'est pas « lequel est le meilleur ». */
+export function listTools(tools: BestOfTool[], lang: Lang): RankedTool[] {
+  const order = new Map(tools.map((tool, index) => [tool.slug, index]));
+  return rankTools(tools, lang)
+    .sort((a, b) => order.get(a.tool.slug)! - order.get(b.tool.slug)!)
     .map((row, index) => ({ ...row, rank: index + 1 }));
 }
 

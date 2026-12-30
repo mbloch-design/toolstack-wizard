@@ -22,7 +22,7 @@
     "model": "subscription",
     "currency": "USD",
     "pricingUrl": "https://www.xero.com/us/pricing-plans/update/",
-    "verifiedOn": "2026-09-25",
+    "verifiedOn": "2026-12-26",
     "region": "US",
     "taxIncluded": false,
     "freePlan": { "exists": false, "limits": null, "sourceIds": ["s1"] },
@@ -33,7 +33,7 @@
         "name": "Early",
         "unit": "account",
         "minSeats": 1,
-        "price": { "monthly": 25, "annualPerMonth": null, "oneTime": null },
+        "price": { "monthly": 27, "annualPerMonth": null, "oneTime": null },
         "onQuote": false,
         "keyLimits": [
           {
@@ -48,7 +48,7 @@
         "name": "Growing",
         "unit": "account",
         "minSeats": 1,
-        "price": { "monthly": 55, "annualPerMonth": null, "oneTime": null },
+        "price": { "monthly": 59, "annualPerMonth": null, "oneTime": null },
         "onQuote": false,
         "keyLimits": [
           {
@@ -63,7 +63,7 @@
         "name": "Established",
         "unit": "account",
         "minSeats": 1,
-        "price": { "monthly": 90, "annualPerMonth": null, "oneTime": null },
+        "price": { "monthly": 97, "annualPerMonth": null, "oneTime": null },
         "onQuote": false,
         "keyLimits": [
           {
@@ -137,8 +137,8 @@
       "fr": "Usage : un chef de petite entreprise rapproche les transactions bancaires chaque semaine dans Xero, au lieu de faire correspondre manuellement une feuille de calcul au relevé bancaire."
     },
     {
-      "en": "Usage: a freelancer sends and tracks client invoices from the $25/month Early plan during the 30-day trial before deciding to subscribe.",
-      "fr": "Usage : un indépendant envoie et suit ses factures clients depuis le forfait Early à 25 $/mois pendant l'essai de 30 jours, avant de décider de s'abonner."
+      "en": "Usage: a freelancer sends and tracks client invoices from the $27/month Early plan during the 30-day trial before deciding to subscribe.",
+      "fr": "Usage : un indépendant envoie et suit ses factures clients depuis le forfait Early à 27 $/mois pendant l'essai de 30 jours, avant de décider de s'abonner."
     }
   ],
   "alternatives": [
@@ -180,8 +180,8 @@
     "reversibilite": 3,
     "evidence": {
       "valeurAjoutee": {
-        "en": "US prices are set to rise 8-13% on October 1, 2026 and multi-organization discounts are being phased out, while per-plan feature limits stay unpublished, making the value hard to judge confidently.",
-        "fr": "Les tarifs américains vont augmenter de 8 à 13 % le 1er octobre 2026 et les réductions multi-organisations seront supprimées, tandis que les limites de fonctionnalités par forfait restent non publiées, ce qui rend la valeur difficile à juger avec confiance.",
+        "en": "US prices went up on October 1, 2026, while per-plan feature limits stay unpublished, making the value hard to judge confidently.",
+        "fr": "Les tarifs américains ont augmenté le 1er octobre 2026, tandis que les limites de fonctionnalités par forfait restent non publiées, ce qui rend la valeur difficile à juger avec confiance.",
         "sourceIds": ["s1"]
       },
       "simplicite": {
@@ -214,8 +214,8 @@
       "fr": "Logiciel de comptabilité en ligne pour la facturation, le rapprochement bancaire et la tenue de livres, avec un essai de 30 jours, sans plan gratuit."
     },
     "longDescription": {
-      "en": "Xero handles invoicing, bank reconciliation and day-to-day bookkeeping in a single cloud platform, with a 30-day free trial before you commit to a paid plan.\n\nUS pricing starts at $25/month (Early), rising to $55/month (Growing) and $90/month (Established); per-plan feature limits like invoice counts or user seats aren't detailed on the public pricing page. Billing in the US is monthly only, with no annual discount currently offered there. A limited-time 90% off promotion for the first 6 months ran through September 30, 2026, and shouldn't be treated as the regular price. It suits a small business handling its own bookkeeping rather than one already committed to a competing platform.",
-      "fr": "Xero gère la facturation, le rapprochement bancaire et la tenue de livres au quotidien dans une seule plateforme cloud, avec un essai gratuit de 30 jours avant de s'engager sur un forfait payant.\n\nLes tarifs américains démarrent à 25 $/mois (Early), montent à 55 $/mois (Growing) et 90 $/mois (Established) ; les limites de fonctionnalités par forfait (factures, sièges) ne sont pas détaillées sur la page publique. La facturation US est mensuelle uniquement, sans réduction annuelle actuellement. Une promotion de 90 % sur les 6 premiers mois a couru jusqu'au 30 septembre 2026 : ce n'est pas le prix habituel. L'outil convient à une petite entreprise qui gère elle-même sa comptabilité."
+      "en": "Xero handles invoicing, bank reconciliation and day-to-day bookkeeping in a single cloud platform, with a 30-day free trial before you commit to a paid plan.\n\nUS pricing starts at $27/month (Early), rising to $59/month (Growing) and $97/month (Established); per-plan feature limits like invoice counts or user seats aren't detailed on the public pricing page. Billing in the US is monthly only, with no annual discount currently offered there. A discount on the first months is often shown; it is not the regular price. It suits a small business handling its own bookkeeping rather than one already committed to a competing platform.",
+      "fr": "Xero gère la facturation, le rapprochement bancaire et la tenue de livres au quotidien dans une seule plateforme cloud, avec un essai gratuit de 30 jours avant de s'engager sur un forfait payant.\n\nLes tarifs américains démarrent à 27 $/mois (Early), montent à 59 $/mois (Growing) et 97 $/mois (Established) ; les limites de fonctionnalités par forfait (factures, sièges) ne sont pas détaillées sur la page publique. La facturation US est mensuelle uniquement, sans réduction annuelle actuellement. Une remise sur les premiers mois est souvent affichée : ce n'est pas le prix habituel. L'outil convient à une petite entreprise qui gère elle-même sa comptabilité."
     },
     "pros": [
       {
@@ -233,26 +233,26 @@
         "fr": "Les limites de fonctionnalités par forfait (factures, utilisateurs, comptes bancaires) ne sont pas publiées, ce qui rend difficile de savoir ce que chaque forfait plafonne réellement."
       },
       {
-        "en": "US billing is monthly only, with no annual discount currently offered there, and prices are set to rise on October 1, 2026.",
-        "fr": "La facturation aux États-Unis est mensuelle uniquement, sans réduction annuelle actuellement proposée, et les prix doivent augmenter le 1er octobre 2026."
+        "en": "US billing is monthly only, with no annual discount currently offered there, and prices went up on October 1, 2026.",
+        "fr": "La facturation aux États-Unis est mensuelle uniquement, sans réduction annuelle actuellement proposée, et les prix ont augmenté le 1er octobre 2026."
       }
     ],
     "verdict": {
       "keepIf": {
-        "en": "You want a single cloud tool for invoicing, reconciliation and bookkeeping and can start on the $25/month Early plan.",
-        "fr": "Tu veux un seul outil cloud pour la facturation, le rapprochement et la tenue de livres, et tu peux démarrer sur le forfait Early à 25 $/mois."
+        "en": "You want a single cloud tool for invoicing, reconciliation and bookkeeping and can start on the $27/month Early plan.",
+        "fr": "Tu veux un seul outil cloud pour la facturation, le rapprochement et la tenue de livres, et tu peux démarrer sur le forfait Early à 27 $/mois."
       },
       "avoidIf": {
         "en": "You need to know exact per-plan invoice or user limits before committing; they aren't published.",
         "fr": "Tu as besoin de connaître les limites exactes de factures ou d'utilisateurs par forfait avant de t'engager ; elles ne sont pas publiées."
       },
       "threshold": {
-        "en": "Budget at least $25/month (Early plan, US pricing) as the entry cost, rising to $27/month from October 1, 2026.",
-        "fr": "Prévois au moins 25 $/mois (forfait Early, tarifs US) comme coût d'entrée, qui passera à 27 $/mois à partir du 1er octobre 2026."
+        "en": "Budget at least $27/month (Early plan, US pricing) as the entry cost.",
+        "fr": "Prévois au moins 27 $/mois (forfait Early, tarifs US) comme coût d'entrée."
       },
       "billingTraps": {
-        "en": "US prices rise to $27/$59/$97 on October 1, 2026, and multi-organization discounts are being phased out from that date; the visible 90% first-6-months offer is promotional, not the regular price.",
-        "fr": "Les prix américains passeront à 27 $/59 $/97 $ le 1er octobre 2026, et les réductions multi-organisations seront supprimées à cette date ; l'offre visible de 90 % sur les 6 premiers mois est promotionnelle, pas le prix habituel."
+        "en": "US prices went up on October 1, 2026 ($27, $59 and $97/month). The discount shown on the first months is a promotion, not the regular price.",
+        "fr": "Les prix américains ont augmenté le 1er octobre 2026 (27, 59 et 97 $/mois). La remise affichée sur les premiers mois est une promotion, pas le prix habituel."
       }
     }
   },

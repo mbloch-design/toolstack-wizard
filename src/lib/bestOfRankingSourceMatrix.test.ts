@@ -8,8 +8,8 @@ const raw = JSON.parse(readFileSync("src/data/tools_v4.json", "utf8")) as BestOf
 const bySlug = new Map(raw.map(tool => [tool.slug, tool]));
 
 describe("best-of titles reflect actual comparable reference prices", () => {
-  it("checks all nine guides in both languages and keeps the lowest price even when already picked", () => {
-    expect(guides.guides).toHaveLength(9);
+  it("checks all twelve guides in both languages and keeps the lowest price even when already picked", () => {
+    expect(guides.guides).toHaveLength(12);
     for (const guide of guides.guides) for (const lang of ["fr", "en"] as const) {
       const rows = rankTools(guide.tools.map(slug => bySlug.get(slug)!), lang);
       expect(rows).toHaveLength(guide.tools.length);

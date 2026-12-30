@@ -1,4 +1,36 @@
 {
+  "abby-mcp": {
+    "examples": [
+      {
+        "fr": "Quelles factures sont en retard de paiement ?",
+        "en": "Which invoices are overdue?"
+      }
+    ],
+    "for": {
+      "fr": "Tu es indépendant en France et tu factures déjà dans Abby.",
+      "en": "You freelance in France and already invoice in Abby."
+    },
+    "verdict": {
+      "fr": "Tu es indépendant et tout passe par Abby ? Branche-le. C'est le seul de nos serveurs français qui va jusqu'à la déclaration Urssaf.",
+      "en": "You freelance and everything goes through Abby? Plug it in. It is the only French server we list that goes all the way to the Urssaf return."
+    },
+    "situation": {
+      "title": {
+        "fr": "La facture de fin de mission",
+        "en": "The end-of-project invoice"
+      },
+      "ask": {
+        "fr": "Crée une facture pour Dupont, deux jours de conseil au tarif de mon catalogue. Montre-moi l'aperçu avant de la finaliser.",
+        "en": "Create an invoice for Dupont, two days of consulting at my catalogue rate. Show me the preview before finalising it."
+      },
+      "gain": {
+        "fr": "Ta facture prête, contrôlée par toi.",
+        "en": "Your invoice ready, checked by you."
+      },
+      "source": "https://docs.abby.fr/mcp/flux-de-travail",
+      "icon": "invoice"
+    }
+  },
   "ahrefs-mcp": {
     "examples": [
       {
@@ -65,6 +97,102 @@
       "scene": "airtable-followup"
     }
   },
+  "asana-mcp": {
+    "examples": [
+      {
+        "fr": "Quelles tâches sont en retard chez nous ?",
+        "en": "Which of our tasks are overdue?"
+      }
+    ],
+    "for": {
+      "fr": "Ton équipe vit dans Asana et tu écris les points d'avancement.",
+      "en": "Your team lives in Asana and you write the status updates."
+    },
+    "verdict": {
+      "fr": "Tu passes ton vendredi à écrire où en sont les projets ? Branche Asana et fais préparer le brouillon. Tu gardes la publication.",
+      "en": "Do you spend Fridays writing where projects stand? Plug in Asana and have the draft prepared. You keep the publishing."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le point du vendredi",
+        "en": "The Friday update"
+      },
+      "ask": {
+        "fr": "Résume l'avancement du projet Refonte : fait, en retard, bloqué. Rédige le point, ne le publie pas.",
+        "en": "Summarise progress on the Redesign project: done, late, blocked. Write the update, do not post it."
+      },
+      "gain": {
+        "fr": "Un brouillon à corriger, pas une page blanche.",
+        "en": "A draft to correct, not a blank page."
+      },
+      "source": "https://developers.asana.com/docs/mcp-tools-reference",
+      "icon": "week"
+    }
+  },
+  "axonaut-mcp": {
+    "examples": [
+      {
+        "fr": "Liste les factures impayées de plus de trente jours.",
+        "en": "List the invoices unpaid for more than thirty days."
+      }
+    ],
+    "for": {
+      "fr": "Tu gères déjà clients, devis et factures dans Axonaut, seul ou en petite équipe.",
+      "en": "You already run clients, quotes and invoices in Axonaut, alone or in a small team."
+    },
+    "verdict": {
+      "fr": "Toute ta gestion est dans Axonaut ? Branche-le : c'est le plus large de nos serveurs français. Relis chaque création, car elle est réelle.",
+      "en": "Is your whole back office in Axonaut? Plug it in: it is the broadest French server we list. Read every creation, because it is real."
+    },
+    "situation": {
+      "title": {
+        "fr": "Les impayés du mois",
+        "en": "This month's unpaid bills"
+      },
+      "ask": {
+        "fr": "Dans Axonaut, liste les factures impayées de plus de trente jours et rédige une relance pour chaque client.",
+        "en": "In Axonaut, list the invoices unpaid for over thirty days and write a follow-up for each client."
+      },
+      "gain": {
+        "fr": "Tes relances prêtes à partir.",
+        "en": "Follow-ups ready to go."
+      },
+      "source": "https://axonaut.com/fonctionnalites/api/mcp",
+      "icon": "unpaid"
+    }
+  },
+  "beehiiv-mcp": {
+    "examples": [
+      {
+        "fr": "Quels numéros ont le mieux marché ?",
+        "en": "Which issues did best?"
+      }
+    ],
+    "for": {
+      "fr": "Tu publies ta newsletter, ou celle d'un client, sur beehiiv.",
+      "en": "You publish your newsletter, or a client's, on beehiiv."
+    },
+    "verdict": {
+      "fr": "L'offre gratuite suffit pour interroger tes chiffres, alors essaie. Pour écrire depuis l'assistant, compte une offre payante. Garde l'envoi dans beehiiv au début.",
+      "en": "The free plan is enough to question your figures, so try it. To write from the assistant, count on a paid plan. Keep sending inside beehiiv at first."
+    },
+    "situation": {
+      "title": {
+        "fr": "Comprendre ce qui plaît",
+        "en": "Understand what readers like"
+      },
+      "ask": {
+        "fr": "Analyse mes dix derniers numéros. Quels sujets et quels objets ont le mieux marché ?",
+        "en": "Analyse my last ten issues. Which topics and subject lines did best?"
+      },
+      "gain": {
+        "fr": "Les sujets à garder, chiffres à l'appui.",
+        "en": "The topics to keep, with figures."
+      },
+      "source": "https://www.beehiiv.com/features/mcp",
+      "icon": "data"
+    }
+  },
   "brevo-mcp": {
     "examples": [
       {
@@ -128,6 +256,38 @@
       "source": "https://buffer.com/mcp",
       "icon": "post",
       "scene": "buffer-draft"
+    }
+  },
+  "cal-com-mcp": {
+    "examples": [
+      {
+        "fr": "Quels rendez-vous ai-je demain ?",
+        "en": "Which bookings do I have tomorrow?"
+      }
+    ],
+    "for": {
+      "fr": "Tu jongles avec plusieurs types de rendez-vous et tu en déplaces souvent.",
+      "en": "You juggle several types of booking and often move them."
+    },
+    "verdict": {
+      "fr": "Tu déplaces trois rendez-vous par semaine ? Branche Cal.com avec les seuls outils de réservation. Le reste peut attendre.",
+      "en": "Do you move three bookings a week? Plug in Cal.com with only the booking tools. The rest can wait."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le client qui veut décaler",
+        "en": "The client who wants to move"
+      },
+      "ask": {
+        "fr": "Trouve trois créneaux la semaine prochaine pour l'appel avec Studio Martin. Ne déplace rien encore.",
+        "en": "Find three slots next week for the call with Studio Martin. Do not move anything yet."
+      },
+      "gain": {
+        "fr": "Une réponse claire dès le premier message.",
+        "en": "A clear answer from the first message."
+      },
+      "source": "https://cal.com/docs/mcp-server",
+      "icon": "calendar"
     }
   },
   "calendly-mcp": {
@@ -229,6 +389,70 @@
       "scene": "notion-week"
     }
   },
+  "deepl-mcp": {
+    "examples": [
+      {
+        "fr": "Traduis cet e-mail en allemand.",
+        "en": "Translate this email into German."
+      }
+    ],
+    "for": {
+      "fr": "Tu écris à des clients étrangers et tu tiens à la qualité de DeepL.",
+      "en": "You write to clients abroad and care about DeepL's quality."
+    },
+    "verdict": {
+      "fr": "Tu traduis des fichiers pour tes clients ? Branche DeepL, même en gratuit, et juge sur un vrai document. Pour deux phrases, ton assistant seul suffit.",
+      "en": "Do you translate files for clients? Plug in DeepL, even on the free plan, and judge on a real document. For two sentences, your assistant alone is enough."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le devis à traduire",
+        "en": "The quote to translate"
+      },
+      "ask": {
+        "fr": "Traduis ce devis Word en anglais avec DeepL et rends-moi le fichier.",
+        "en": "Translate this Word quote into English with DeepL and give me the file back."
+      },
+      "gain": {
+        "fr": "Un fichier à relire, pas à recopier.",
+        "en": "A file to review, not to retype."
+      },
+      "source": "https://developers.deepl.com/docs/mcp",
+      "icon": "doc"
+    }
+  },
+  "elevenlabs-mcp": {
+    "examples": [
+      {
+        "fr": "Lis ce texte avec une voix posée.",
+        "en": "Read this text in a calm voice."
+      }
+    ],
+    "for": {
+      "fr": "Tu produis des voix off, des podcasts ou des vidéos pour des clients.",
+      "en": "You produce voiceovers, podcasts or videos for clients."
+    },
+    "verdict": {
+      "fr": "Tu fais déjà tes voix off avec ElevenLabs ? Branche-le pour enchaîner les prises sans changer d'onglet. Fixe le texte avant de lancer, car chaque essai coûte des crédits.",
+      "en": "Do you already make voiceovers with ElevenLabs? Plug it in to run takes without switching tabs. Settle the text before you start, because every try costs credits."
+    },
+    "situation": {
+      "title": {
+        "fr": "La voix off d'une vidéo",
+        "en": "A video voiceover"
+      },
+      "ask": {
+        "fr": "Écris une voix off courte pour cette vidéo, puis lis-la avec une voix chaleureuse.",
+        "en": "Write a short voiceover for this video, then read it in a warm voice."
+      },
+      "gain": {
+        "fr": "Une voix à poser sur le montage.",
+        "en": "A voice ready to lay over the edit."
+      },
+      "source": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+      "icon": "design"
+    }
+  },
   "figma-mcp-desktop": {
     "examples": [
       {
@@ -293,6 +517,102 @@
       "source": "https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/",
       "icon": "doc",
       "scene": "figma-spec"
+    }
+  },
+  "fireflies-mcp": {
+    "examples": [
+      {
+        "fr": "Qu'a dit Studio Martin sur le budget ?",
+        "en": "What did Studio Martin say about the budget?"
+      }
+    ],
+    "for": {
+      "fr": "Tu enregistres tes appels avec Fireflies et tu ne les relis jamais.",
+      "en": "You record your calls with Fireflies and never read them again."
+    },
+    "verdict": {
+      "fr": "Tu as des mois d'appels en réserve ? Branche Fireflies et pose une vraie question. Tu verras vite si l'archive sert.",
+      "en": "Do you have months of calls in store? Plug in Fireflies and ask a real question. You will soon see whether the archive is useful."
+    },
+    "situation": {
+      "title": {
+        "fr": "Avant de rappeler un client",
+        "en": "Before calling a client back"
+      },
+      "ask": {
+        "fr": "Relis mes échanges avec Studio Martin. Donne leurs demandes, leurs doutes et ce que j'ai promis.",
+        "en": "Go through my meetings with Studio Martin. Give me their requests, their doubts and what I promised."
+      },
+      "gain": {
+        "fr": "Tu arrives en sachant où ça coince.",
+        "en": "You arrive knowing where it hurts."
+      },
+      "source": "https://docs.fireflies.ai/mcp-tools/overview",
+      "icon": "meeting"
+    }
+  },
+  "framer-mcp": {
+    "examples": [
+      {
+        "fr": "Liste les collections CMS de ce projet.",
+        "en": "List the CMS collections in this project."
+      }
+    ],
+    "for": {
+      "fr": "Tu as un site Framer avec des styles propres et du contenu à tenir à jour.",
+      "en": "You have a Framer site with clean styles and content to keep up to date."
+    },
+    "verdict": {
+      "fr": "Ton site Framer a déjà ses styles et ses composants ? Confie-lui les pages répétitives et le CMS. Fais-le travailler dans une branche.",
+      "en": "Does your Framer site already have its styles and components? Hand over the repetitive pages and the CMS. Have it work in a branch."
+    },
+    "situation": {
+      "title": {
+        "fr": "Les études de cas à saisir",
+        "en": "The case studies to enter"
+      },
+      "ask": {
+        "fr": "Ajoute ces trois études de cas à la collection Projets, dans une branche. Ne publie pas.",
+        "en": "Add these three case studies to the Projects collection, in a branch. Do not publish."
+      },
+      "gain": {
+        "fr": "Le contenu en place, la relecture pour toi.",
+        "en": "Content in place, the review for you."
+      },
+      "source": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/",
+      "icon": "data"
+    }
+  },
+  "github-mcp": {
+    "examples": [
+      {
+        "fr": "Explique ce que fait ce projet.",
+        "en": "Explain what this project does."
+      }
+    ],
+    "for": {
+      "fr": "Tu codes un peu, ou tu suis le travail d'un développeur.",
+      "en": "You code a little, or you follow a developer's work."
+    },
+    "verdict": {
+      "fr": "Tu codes avec un assistant ? Branche GitHub, en lecture seule d'abord. Sinon, demande un résumé à ton développeur.",
+      "en": "Do you code with an assistant? Plug in GitHub, read-only first. If not, ask your developer for a summary."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le projet repris",
+        "en": "The project you inherit"
+      },
+      "ask": {
+        "fr": "Explique ce projet simplement : à quoi il sert, comment le lancer, ce qui semble cassé.",
+        "en": "Explain this project simply: what it does, how to run it, what looks broken."
+      },
+      "gain": {
+        "fr": "Tu chiffres la reprise avec des faits.",
+        "en": "You quote the job based on facts."
+      },
+      "source": "https://claude.com/marketplace/plugins/github",
+      "icon": "search"
     }
   },
   "google-analytics-mcp": {
@@ -360,6 +680,70 @@
       "icon": "email"
     }
   },
+  "granola-mcp": {
+    "examples": [
+      {
+        "fr": "Qu'a-t-on décidé sur les prix ?",
+        "en": "What did we decide about pricing?"
+      }
+    ],
+    "for": {
+      "fr": "Tu prends déjà tes notes de réunion avec Granola.",
+      "en": "You already take your meeting notes with Granola."
+    },
+    "verdict": {
+      "fr": "Si tes réunions sont déjà dans Granola, branche-le : une question remplace dix notes à ouvrir. Commence avec l'offre gratuite. Passe à la payante si les citations exactes te manquent.",
+      "en": "If your meetings are already in Granola, plug it in: one question replaces ten notes to open. Start with the free plan. Move to a paid one if you miss exact quotes."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le suivi après l'appel",
+        "en": "The follow-up after the call"
+      },
+      "ask": {
+        "fr": "À partir de l'appel d'aujourd'hui avec Studio Martin, écris l'e-mail de suivi. Je le relis avant de l'envoyer.",
+        "en": "From today's call with Studio Martin, write the follow-up email. I will review it before sending."
+      },
+      "gain": {
+        "fr": "Le suivi part pendant que c'est frais.",
+        "en": "The follow-up goes out while it is fresh."
+      },
+      "source": "https://claude.com/marketplace/plugins/granola",
+      "icon": "email"
+    }
+  },
+  "heygen-mcp": {
+    "examples": [
+      {
+        "fr": "Fais une courte vidéo sur mon offre.",
+        "en": "Make a short video about my offer."
+      }
+    ],
+    "for": {
+      "fr": "Tu fais des vidéos d'explication ou de formation, parfois en plusieurs langues.",
+      "en": "You make explainer or training videos, sometimes in several languages."
+    },
+    "verdict": {
+      "fr": "Pour des vidéos d'explication ou des traductions, HeyGen dans l'assistant t'évite bien des clics. Fais valider le script avant de lancer le rendu. Demande toujours l'accord de la personne filmée.",
+      "en": "For explainer videos or translations, HeyGen inside your assistant saves you many clicks. Get the script approved before you start rendering. Always ask for the consent of the person filmed."
+    },
+    "situation": {
+      "title": {
+        "fr": "Présenter une offre",
+        "en": "Present an offer"
+      },
+      "ask": {
+        "fr": "Écris un script court sur mon offre de refonte de site. Après mon accord, fais la vidéo.",
+        "en": "Write a short script about my website redesign offer. Once I approve, make the video."
+      },
+      "gain": {
+        "fr": "Une vidéo à mettre sur ta page.",
+        "en": "A video to put on your page."
+      },
+      "source": "https://developers.heygen.com/docs/mcp/claude",
+      "icon": "web"
+    }
+  },
   "hubspot-mcp": {
     "examples": [
       {
@@ -391,6 +775,166 @@
       "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
       "icon": "meeting",
       "scene": "hubspot-call"
+    }
+  },
+  "jotform-mcp": {
+    "examples": [
+      {
+        "fr": "Crée un formulaire de demande de devis.",
+        "en": "Create a quote request form."
+      }
+    ],
+    "for": {
+      "fr": "Tu refais souvent des formulaires de brief, d'avis ou d'inscription.",
+      "en": "You often rebuild brief, feedback or sign-up forms."
+    },
+    "verdict": {
+      "fr": "Tu refais un formulaire par projet ? Branche Jotform, l'offre gratuite suffit pour essayer. Relis chaque question avant de partager.",
+      "en": "Do you rebuild a form for each project? Plug in Jotform, the free plan is enough to try. Read every question before sharing."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le brief d'un nouveau client",
+        "en": "A new client's brief"
+      },
+      "ask": {
+        "fr": "Crée un formulaire de brief pour un site vitrine. Huit questions courtes, une seule obligatoire.",
+        "en": "Create a brief form for a small business site. Eight short questions, only one required."
+      },
+      "gain": {
+        "fr": "Un brief que les clients terminent.",
+        "en": "A brief that clients actually finish."
+      },
+      "source": "https://claude.com/marketplace/plugins/jotform",
+      "icon": "form"
+    }
+  },
+  "kit-mcp": {
+    "examples": [
+      {
+        "fr": "Quels objets ont le mieux marché ?",
+        "en": "Which subject lines worked best?"
+      }
+    ],
+    "for": {
+      "fr": "Tu envoies ta newsletter avec Kit, sur une offre payante.",
+      "en": "You send your newsletter with Kit, on a paid plan."
+    },
+    "verdict": {
+      "fr": "Avec une offre Kit payante, branche-le d'abord pour comprendre ta liste. Les brouillons viennent ensuite. Relis chaque tri d'abonnés, car il change ta vraie liste.",
+      "en": "On a paid Kit plan, plug it in first to understand your list. Drafts come next. Review every subscriber change, because it alters your real list."
+    },
+    "situation": {
+      "title": {
+        "fr": "Trouver le bon objet",
+        "en": "Find the right subject line"
+      },
+      "ask": {
+        "fr": "Compare mes derniers envois. Quels types d'objet marchent le mieux ? Propose trois idées pour mardi.",
+        "en": "Compare my latest broadcasts. Which kinds of subject line work best? Suggest three ideas for Tuesday."
+      },
+      "gain": {
+        "fr": "Des idées tirées de tes propres chiffres.",
+        "en": "Ideas drawn from your own figures."
+      },
+      "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+      "icon": "email"
+    }
+  },
+  "linear-mcp": {
+    "examples": [
+      {
+        "fr": "Quels tickets me sont assignés ?",
+        "en": "Which issues are assigned to me?"
+      }
+    ],
+    "for": {
+      "fr": "Tu suis des projets de site ou d'application dans Linear.",
+      "en": "You track website or app projects in Linear."
+    },
+    "verdict": {
+      "fr": "Tes notes de réunion deviennent des tickets à la main ? Branche Linear. Demande toujours la liste avant la création.",
+      "en": "Do you turn meeting notes into issues by hand? Plug in Linear. Always ask for the list before anything is created."
+    },
+    "situation": {
+      "title": {
+        "fr": "Après la réunion client",
+        "en": "After the client meeting"
+      },
+      "ask": {
+        "fr": "Voici mes notes. Propose des tickets avec un titre clair, puis attends mon accord.",
+        "en": "Here are my notes. Suggest issues with a clear title, then wait for my approval."
+      },
+      "gain": {
+        "fr": "Les demandes du client ont chacune leur ticket.",
+        "en": "Every client request has its own issue."
+      },
+      "source": "https://linear.app/docs/mcp",
+      "icon": "task"
+    }
+  },
+  "mailchimp-mcp": {
+    "examples": [
+      {
+        "fr": "Compare les ouvertures et les clics de mes trois dernières campagnes.",
+        "en": "Compare opens and clicks for my last three campaigns."
+      }
+    ],
+    "for": {
+      "fr": "Tu envoies déjà ta newsletter, ou celle d'un client, avec Mailchimp.",
+      "en": "You already send your newsletter, or a client's, with Mailchimp."
+    },
+    "verdict": {
+      "fr": "Tu regardes tes résultats Mailchimp sans savoir quoi en faire ? Commence par là, en lecture seule. C'est l'un des accès les mieux bridés que nous ayons lus : trois niveaux, et un aperçu à chaque changement.",
+      "en": "You look at your Mailchimp results and don't know what to do with them? Start there, in read only. It is one of the best guarded accesses we have read about: three levels, and a preview for every change."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le bilan d'un envoi",
+        "en": "Reviewing a send"
+      },
+      "ask": {
+        "fr": "Comment s'est passée ma dernière campagne, et quels liens ont le plus intéressé ?",
+        "en": "How did my last campaign do, and which links got the most interest?"
+      },
+      "gain": {
+        "fr": "Une réponse claire, sans tableau.",
+        "en": "A clear answer, no table."
+      },
+      "source": "https://mailchimp.com/developer/mcp/",
+      "icon": "chart"
+    }
+  },
+  "mailerlite-mcp": {
+    "examples": [
+      {
+        "fr": "Quelles newsletters ont eu le plus de clics ?",
+        "en": "Which newsletters got the most clicks?"
+      }
+    ],
+    "for": {
+      "fr": "Tu écris une newsletter avec MailerLite et tu regardes rarement les chiffres.",
+      "en": "You write a newsletter with MailerLite and rarely look at the numbers."
+    },
+    "verdict": {
+      "fr": "Tu as des mois de newsletters jamais analysées ? Commence par là. Laisse-lui ensuite préparer la prochaine, et garde l'envoi.",
+      "en": "Months of newsletters you never analysed? Start there. Then let it prepare the next one, and keep the sending."
+    },
+    "situation": {
+      "title": {
+        "fr": "Ce qui a vraiment plu",
+        "en": "What people really liked"
+      },
+      "ask": {
+        "fr": "Classe mes dix dernières newsletters par clics et dis-moi ce que les meilleures ont en commun.",
+        "en": "Rank my last ten newsletters by clicks and tell me what the best ones have in common."
+      },
+      "gain": {
+        "fr": "Un sujet choisi sur des faits.",
+        "en": "A topic chosen on facts."
+      },
+      "source": "https://developers.mailerlite.com/mcp/examples",
+      "icon": "chart"
     }
   },
   "make-mcp": {
@@ -426,6 +970,70 @@
       "scene": "make-invoice"
     }
   },
+  "metricool-mcp": {
+    "examples": [
+      {
+        "fr": "Quels posts Instagram ont le mieux marché le mois dernier ?",
+        "en": "Which Instagram posts did best last month?"
+      }
+    ],
+    "for": {
+      "fr": "Tu gères plusieurs réseaux, les tiens ou ceux de clients, dans Metricool.",
+      "en": "You run several networks, yours or your clients', in Metricool."
+    },
+    "verdict": {
+      "fr": "Tu fais déjà tes bilans de réseaux dans Metricool ? Branche-le d'abord pour les chiffres. La programmation vient après, avec l'étape de relecture.",
+      "en": "Already doing your social reports in Metricool? Plug it in for the numbers first. Scheduling comes next, with the review step."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le bilan d'un client",
+        "en": "A client's report"
+      },
+      "ask": {
+        "fr": "Résume les résultats Instagram et LinkedIn de Studio Martin le mois dernier, avec trois posts à refaire.",
+        "en": "Summarise Studio Martin's Instagram and LinkedIn results last month, with three posts worth repeating."
+      },
+      "gain": {
+        "fr": "Un bilan à relire, pas à monter.",
+        "en": "A report to review, not to build."
+      },
+      "source": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0",
+      "icon": "chart"
+    }
+  },
+  "microsoft-clarity-mcp": {
+    "examples": [
+      {
+        "fr": "Jusqu'où les visiteurs lisent-ils sur mobile ?",
+        "en": "How far do mobile visitors read?"
+      }
+    ],
+    "for": {
+      "fr": "Clarity tourne sur ton site et tu n'ouvres jamais les enregistrements.",
+      "en": "Clarity runs on your site and you never open the recordings."
+    },
+    "verdict": {
+      "fr": "Clarity est posé sur ton site et tu ne l'ouvres plus ? Installe le serveur et pose une seule question par semaine.",
+      "en": "Is Clarity on your site and you no longer open it? Install the server and ask just one question a week."
+    },
+    "situation": {
+      "title": {
+        "fr": "La page qui ne convertit pas",
+        "en": "The page that does not convert"
+      },
+      "ask": {
+        "fr": "Compare la profondeur de lecture de ma page Tarifs sur mobile et sur ordinateur, sur sept jours.",
+        "en": "Compare scroll depth on my Pricing page on mobile and desktop, over seven days."
+      },
+      "gain": {
+        "fr": "Tu sais où les gens s'arrêtent.",
+        "en": "You know where people stop."
+      },
+      "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+      "icon": "chart"
+    }
+  },
   "miro-mcp": {
     "examples": [
       {
@@ -457,6 +1065,70 @@
       "source": "https://developers.miro.com/docs/miro-mcp",
       "icon": "feedback",
       "scene": "miro-recap"
+    }
+  },
+  "monday-mcp": {
+    "examples": [
+      {
+        "fr": "Quelles tâches sont en retard ?",
+        "en": "Which tasks are late?"
+      }
+    ],
+    "for": {
+      "fr": "Ton client ou ton équipe travaille dans monday.com, et toi aussi.",
+      "en": "Your client or your team works in monday.com, and so do you."
+    },
+    "verdict": {
+      "fr": "Ton client suit tout dans monday.com ? Branche-le pour lire et mettre à jour. Garde les suppressions pour toi.",
+      "en": "Does your client track everything in monday.com? Plug it in to read and update. Keep deletions for yourself."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le point avec le client",
+        "en": "The client check-in"
+      },
+      "ask": {
+        "fr": "Liste les tâches en retard du projet Martin, avec le responsable et la date prévue.",
+        "en": "List the late tasks on the Martin project, with the owner and due date."
+      },
+      "gain": {
+        "fr": "Tu arrives avec la liste, pas avec des excuses.",
+        "en": "You arrive with the list, not with excuses."
+      },
+      "source": "https://claude.com/marketplace/plugins/monday",
+      "icon": "meeting"
+    }
+  },
+  "n8n-mcp": {
+    "examples": [
+      {
+        "fr": "Quelles automatisations ont échoué cette semaine, et pourquoi ?",
+        "en": "Which automations failed this week, and why?"
+      }
+    ],
+    "for": {
+      "fr": "Tu as déjà un n8n, en ligne ou sur ton serveur, et tu veux construire plus vite.",
+      "en": "You already have an n8n, online or on your own server, and want to build faster."
+    },
+    "verdict": {
+      "fr": "Tu as n8n et une liste d'automatisations jamais construites ? C'est le bon moment. Décris, relis, et garde pour toi le bouton de publication.",
+      "en": "You have n8n and a list of automations you never built? Now is the time. Describe, review, and keep the publish button for yourself."
+    },
+    "situation": {
+      "title": {
+        "fr": "L'automatisation repoussée",
+        "en": "The one you kept postponing"
+      },
+      "ask": {
+        "fr": "Construis un workflow qui ajoute chaque demande de contact à mon tableau et me prévient. Laisse-le en brouillon.",
+        "en": "Build a workflow that adds each contact request to my table and lets me know. Leave it as a draft."
+      },
+      "gain": {
+        "fr": "Un premier jet à relire dans n8n.",
+        "en": "A first version to review in n8n."
+      },
+      "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+      "icon": "automation"
     }
   },
   "notion-mcp": {
@@ -492,6 +1164,38 @@
       "scene": "notion-meeting"
     }
   },
+  "paypal-mcp": {
+    "examples": [
+      {
+        "fr": "Quelles factures attendent un paiement ?",
+        "en": "Which invoices are waiting for payment?"
+      }
+    ],
+    "for": {
+      "fr": "Tes clients te paient par PayPal, souvent depuis l'étranger.",
+      "en": "Your clients pay you through PayPal, often from abroad."
+    },
+    "verdict": {
+      "fr": "Tu factures déjà avec PayPal ? Branche-le pour préparer et relancer. Les remboursements, fais-les toi-même.",
+      "en": "Do you already invoice with PayPal? Plug it in to prepare and chase. Refunds, do them yourself."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le client à l'étranger",
+        "en": "The client abroad"
+      },
+      "ask": {
+        "fr": "Prépare une facture en dollars pour le logo de Studio Martin. Montre-la avant de l'envoyer.",
+        "en": "Prepare an invoice in dollars for Studio Martin's logo. Show it to me before sending."
+      },
+      "gain": {
+        "fr": "Une facture juste, relue avant de partir.",
+        "en": "A correct invoice, checked before it leaves."
+      },
+      "source": "https://developer.paypal.com/ai-tools/mcp-server",
+      "icon": "invoice"
+    }
+  },
   "pennylane-mcp": {
     "examples": [
       {
@@ -522,6 +1226,38 @@
       },
       "source": "https://www.pennylane.com/fr/mcp",
       "icon": "unpaid"
+    }
+  },
+  "photoroom-mcp": {
+    "examples": [
+      {
+        "fr": "Retire le fond de cette photo de tasse.",
+        "en": "Remove the background from this photo of a mug."
+      }
+    ],
+    "for": {
+      "fr": "Tu vends en ligne, tu paies déjà Photoroom et tu prépares souvent des photos.",
+      "en": "You sell online, already pay for Photoroom and often prepare photos."
+    },
+    "verdict": {
+      "fr": "Tu paies déjà Photoroom et tu vis dans ton assistant ? Branche-le pour les petites séries. Garde l'application pour les réglages fins.",
+      "en": "Already paying for Photoroom and living in your assistant? Plug it in for small series. Keep the app for fine adjustments."
+    },
+    "situation": {
+      "title": {
+        "fr": "La nouvelle collection",
+        "en": "The new collection"
+      },
+      "ask": {
+        "fr": "Retire le fond de ces cinq photos avec Photoroom et mets-les sur blanc.",
+        "en": "Remove the background from these five photos with Photoroom and put them on white."
+      },
+      "gain": {
+        "fr": "Cinq images prêtes pour la boutique.",
+        "en": "Five images ready for the shop."
+      },
+      "source": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp",
+      "icon": "shop"
     }
   },
   "pipedrive-mcp": {
@@ -586,6 +1322,102 @@
       },
       "source": "https://docs.qonto.com/mcp/tools/invoices",
       "icon": "unpaid"
+    }
+  },
+  "sellsy-mcp": {
+    "examples": [
+      {
+        "fr": "Prépare mon rendez-vous avec la société Dupont.",
+        "en": "Prepare my meeting with Dupont."
+      }
+    ],
+    "for": {
+      "fr": "Tu suis tes prospects et tes devis dans Sellsy, et tu prépares souvent des rendez-vous.",
+      "en": "You track leads and quotes in Sellsy, and often prepare meetings."
+    },
+    "verdict": {
+      "fr": "Tu vends avec Sellsy et tu enchaînes les rendez-vous ? Branche-le pour les préparer. Il ajoute, mais n'abîme rien.",
+      "en": "You sell with Sellsy and run from meeting to meeting? Plug it in to prepare them. It adds, but breaks nothing."
+    },
+    "situation": {
+      "title": {
+        "fr": "Avant le rendez-vous",
+        "en": "Before the meeting"
+      },
+      "ask": {
+        "fr": "Prépare mon rendez-vous avec Dupont : contacts, devis en cours, derniers échanges, factures en retard.",
+        "en": "Prepare my meeting with Dupont: contacts, open quotes, latest exchanges, overdue invoices."
+      },
+      "gain": {
+        "fr": "Tout le dossier client, en une réponse.",
+        "en": "The whole client file, in one answer."
+      },
+      "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+      "icon": "meeting"
+    }
+  },
+  "semrush-mcp": {
+    "examples": [
+      {
+        "fr": "Sur quels mots-clés mon site a-t-il reculé ?",
+        "en": "Which keywords has my site dropped on?"
+      }
+    ],
+    "for": {
+      "fr": "Tu paies déjà Semrush et tu passes ton temps à exporter des tableaux.",
+      "en": "You already pay for Semrush and spend your time exporting tables."
+    },
+    "verdict": {
+      "fr": "Ton offre comprend déjà des unités ? Branche Semrush et compare un concurrent. Sinon, ne change pas d'abonnement pour ça.",
+      "en": "Does your plan already include units? Plug in Semrush and compare one competitor. If not, do not change plans for this."
+    },
+    "situation": {
+      "title": {
+        "fr": "Avant un rendez-vous",
+        "en": "Before a sales meeting"
+      },
+      "ask": {
+        "fr": "Donne trois forces et trois faiblesses SEO du site de ce prospect, avec le chiffre qui les montre.",
+        "en": "Give three SEO strengths and three weaknesses of this prospect's site, with the figure behind each."
+      },
+      "gain": {
+        "fr": "Tu arrives avec des preuves, pas des impressions.",
+        "en": "You arrive with evidence, not impressions."
+      },
+      "source": "https://developer.semrush.com/api/introduction/semrush-mcp/",
+      "icon": "search"
+    }
+  },
+  "shine-mcp": {
+    "examples": [
+      {
+        "fr": "Qui me doit de l'argent en ce moment ?",
+        "en": "Who owes me money right now?"
+      }
+    ],
+    "for": {
+      "fr": "Tu factures dans Shine Facture et tu veux gagner du temps sur les brouillons et les relances.",
+      "en": "You invoice in Shine Facture and want to save time on drafts and follow-ups."
+    },
+    "verdict": {
+      "fr": "Tu factures avec Shine ? Branche-le sans trop hésiter. L'assistant prépare, et c'est toujours toi qui envoies.",
+      "en": "Do you invoice with Shine? Plug it in without much worry. The assistant prepares, and you are always the one who sends."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le devis après l'appel",
+        "en": "The quote after the call"
+      },
+      "ask": {
+        "fr": "Crée un brouillon de devis pour Acme : trois jours de conseil, au prix de mon produit « Conseil ».",
+        "en": "Create a quote draft for Acme: three days of consulting, at the price of my “Consulting” product."
+      },
+      "gain": {
+        "fr": "Un devis à relire, pas à saisir.",
+        "en": "A quote to review, not to type."
+      },
+      "source": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp",
+      "icon": "invoice"
     }
   },
   "shopify-mcp": {
@@ -654,6 +1486,38 @@
       "scene": "slack-catchup"
     }
   },
+  "squarespace-mcp": {
+    "examples": [
+      {
+        "fr": "Ce nom de domaine est-il libre ?",
+        "en": "Is this domain name available?"
+      }
+    ],
+    "for": {
+      "fr": "Tu vends en ligne avec Squarespace, ou tu cherches un nom de domaine.",
+      "en": "You sell online with Squarespace, or you are looking for a domain name."
+    },
+    "verdict": {
+      "fr": "Pour une boutique Squarespace, il est pratique au quotidien : commandes, contacts, produits. Pour les pages du site, reste dans l'éditeur. La recherche de domaine s'essaie sans compte.",
+      "en": "For a Squarespace store, it is handy day to day: orders, contacts, products. For the site's pages, stay in the editor. You can try the domain search without an account."
+    },
+    "situation": {
+      "title": {
+        "fr": "Nommer un nouveau projet",
+        "en": "Name a new project"
+      },
+      "ask": {
+        "fr": "Propose des noms pour un atelier de céramique et vérifie quels domaines sont libres.",
+        "en": "Suggest names for a ceramics studio and check which domains are free."
+      },
+      "gain": {
+        "fr": "Des noms que tu peux vraiment prendre.",
+        "en": "Names you can actually take."
+      },
+      "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+      "icon": "web"
+    }
+  },
   "stripe-mcp": {
     "examples": [
       {
@@ -720,6 +1584,102 @@
       "scene": "tally-form"
     }
   },
+  "todoist-mcp": {
+    "examples": [
+      {
+        "fr": "Qu'est-ce qui est en retard dans mes projets ?",
+        "en": "What is overdue across my projects?"
+      }
+    ],
+    "for": {
+      "fr": "Tu notes tout dans Todoist, et ta boîte de réception déborde.",
+      "en": "You put everything in Todoist, and your inbox is overflowing."
+    },
+    "verdict": {
+      "fr": "Ta liste te fait peur le lundi matin ? Branche Todoist et demande un tri. Décide toi-même de ce qui saute.",
+      "en": "Does your list scare you on Monday morning? Plug in Todoist and ask for a sort. Decide for yourself what goes."
+    },
+    "situation": {
+      "title": {
+        "fr": "Après l'appel client",
+        "en": "After the client call"
+      },
+      "ask": {
+        "fr": "Voici mes notes. Transforme-les en tâches dans le projet Studio Martin, avec les dates citées.",
+        "en": "Here are my notes. Turn them into tasks in the Studio Martin project, with the dates mentioned."
+      },
+      "gain": {
+        "fr": "Rien ne reste dans le carnet.",
+        "en": "Nothing stays in the notebook."
+      },
+      "source": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q",
+      "icon": "meeting"
+    }
+  },
+  "trello-mcp": {
+    "examples": [
+      {
+        "fr": "Qu'est-ce qui est en retard sur mes tableaux ?",
+        "en": "What is overdue across my boards?"
+      }
+    ],
+    "for": {
+      "fr": "Tu suis tes projets dans Trello et tes tableaux débordent.",
+      "en": "You track your projects in Trello and your boards are overflowing."
+    },
+    "verdict": {
+      "fr": "Tes tableaux Trello servent de grenier ? Branche ton assistant et fais le ménage à deux. Il ne sait qu'archiver, donc une erreur se rattrape.",
+      "en": "Your Trello boards have turned into an attic? Plug in your assistant and tidy up together. It can only archive, so a mistake can be undone."
+    },
+    "situation": {
+      "title": {
+        "fr": "Après la réunion",
+        "en": "After the meeting"
+      },
+      "ask": {
+        "fr": "Voici mes notes. Crée une carte par tâche dans le tableau Studio Martin, avec une date quand elle est donnée.",
+        "en": "Here are my notes. Create one card per task on the Studio Martin board, with a date when there is one."
+      },
+      "gain": {
+        "fr": "Les notes deviennent des tâches.",
+        "en": "Notes become tasks."
+      },
+      "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+      "icon": "meeting"
+    }
+  },
+  "typeform-mcp": {
+    "examples": [
+      {
+        "fr": "Crée un questionnaire de satisfaction en cinq questions.",
+        "en": "Create a five-question satisfaction survey."
+      }
+    ],
+    "for": {
+      "fr": "Tu lances souvent des formulaires et tu lis les réponses trop tard.",
+      "en": "You often launch forms and read the answers too late."
+    },
+    "verdict": {
+      "fr": "Tes réponses s'empilent sans être lues ? Branche Typeform et commence par une question sur un formulaire existant. La création viendra après.",
+      "en": "Are your answers piling up unread? Plug in Typeform and start with one question about an existing form. Creating can come later."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le retour après mission",
+        "en": "The post-project feedback"
+      },
+      "ask": {
+        "fr": "Crée un formulaire de cinq questions pour mes clients livrés ce mois-ci. Montre l'aperçu, ne publie pas.",
+        "en": "Create a five-question form for the clients I delivered to this month. Show the preview, do not publish."
+      },
+      "gain": {
+        "fr": "Un questionnaire à relire, déjà en place.",
+        "en": "A survey to review, already set up."
+      },
+      "source": "https://www.typeform.com/developers/mcp/tools/",
+      "icon": "form"
+    }
+  },
   "webflow-mcp": {
     "examples": [
       {
@@ -753,6 +1713,70 @@
       "scene": "webflow-draft"
     }
   },
+  "wix-mcp": {
+    "examples": [
+      {
+        "fr": "Liste mes sites Wix.",
+        "en": "List my Wix sites."
+      }
+    ],
+    "for": {
+      "fr": "Tu gères un site Wix et ses petites mises à jour te mangent la semaine.",
+      "en": "You run a Wix site and its small updates eat up your week."
+    },
+    "verdict": {
+      "fr": "Tu repousses toujours la mise à jour du site ? Branche Wix et commence par un site d'essai. Le vrai viendra quand tu auras compris ses gestes.",
+      "en": "Do you keep putting off the site update? Plug in Wix and start with a test site. The real one can wait until you understand its moves."
+    },
+    "situation": {
+      "title": {
+        "fr": "La boutique à remplir",
+        "en": "The shop to fill"
+      },
+      "ask": {
+        "fr": "Ajoute ces cinq bougies en produits masqués, avec le nom, le prix et la description de ma liste.",
+        "en": "Add these five candles as hidden products, with the name, price and description from my list."
+      },
+      "gain": {
+        "fr": "Tu relis cinq produits au lieu de les saisir.",
+        "en": "You review five products instead of typing them."
+      },
+      "source": "https://claude.com/marketplace/plugins/wix-connector",
+      "icon": "shop"
+    }
+  },
+  "wordpress-com-mcp": {
+    "examples": [
+      {
+        "fr": "Écris un brouillon d'article sur le chantier que je viens de finir.",
+        "en": "Write a draft post about the project I just finished."
+      }
+    ],
+    "for": {
+      "fr": "Tu tiens un site sur WordPress.com, ou relié par Jetpack, et tu repousses les mises à jour.",
+      "en": "You run a site on WordPress.com, or linked through Jetpack, and keep putting off updates."
+    },
+    "verdict": {
+      "fr": "Ton site WordPress.com dort depuis des mois ? Branche ton assistant et commence en lecture seule. Passe à l'écriture quand tu sais ce que tu veux lui confier.",
+      "en": "Has your WordPress.com site been asleep for months? Plug in your assistant and start in read only. Move to writing once you know what you want to hand over."
+    },
+    "situation": {
+      "title": {
+        "fr": "La réalisation du mois",
+        "en": "This month's project"
+      },
+      "ask": {
+        "fr": "Écris un brouillon d'article sur la boutique que je viens de livrer à Studio Martin, dans le style de mes derniers articles.",
+        "en": "Write a draft post about the shop I just delivered to Studio Martin, in the style of my latest posts."
+      },
+      "gain": {
+        "fr": "Un article à relire, pas à écrire.",
+        "en": "A post to review, not to write."
+      },
+      "source": "https://wordpress.com/support/mcp/connect-claude/",
+      "icon": "post"
+    }
+  },
   "zapier-mcp": {
     "examples": [
       {
@@ -784,6 +1808,38 @@
       "source": "https://docs.zapier.com/mcp/get-started/connect/claude",
       "icon": "email",
       "scene": "zapier-followup"
+    }
+  },
+  "zoom-mcp": {
+    "examples": [
+      {
+        "fr": "Qu'a-t-on décidé sur le budget ?",
+        "en": "What did we decide about the budget?"
+      }
+    ],
+    "for": {
+      "fr": "Tu enchaînes les appels Zoom et tu perds des décisions en route.",
+      "en": "You have back-to-back Zoom calls and lose decisions along the way."
+    },
+    "verdict": {
+      "fr": "Tu as déjà Zoom Pro ? Active les résumés, puis branche-le. Sinon, un outil de prise de notes gratuit peut suffire.",
+      "en": "Do you already have Zoom Pro? Turn on summaries, then plug it in. If not, a free note-taking tool may be enough."
+    },
+    "situation": {
+      "title": {
+        "fr": "L'appel vient de finir",
+        "en": "The call has just ended"
+      },
+      "ask": {
+        "fr": "Résume mon appel avec Studio Martin : décisions, actions et personne chargée de chacune.",
+        "en": "Sum up my call with Studio Martin: decisions, actions and who handles each."
+      },
+      "gain": {
+        "fr": "Le compte rendu part le jour même.",
+        "en": "The write-up leaves the same day."
+      },
+      "source": "https://developers.zoom.us/docs/mcp/llms-full.txt",
+      "icon": "meeting"
     }
   }
 }

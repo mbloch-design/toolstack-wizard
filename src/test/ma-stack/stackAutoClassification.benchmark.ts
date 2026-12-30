@@ -20,7 +20,7 @@ export const STACK_CLASSIFICATION_BENCHMARK: StackClassificationBenchmarkCase[] 
     "runway", "ideogram", "leonardo-ai", "stable-diffusion", "jasper", "elevenlabs",
   ]),
   ...cases("organisation", [
-    "notion", "asana", "clickup", "monday", "trello", "coda", "slack", "google-drive",
+    "notion", "asana", "clickup", "monday-com", "trello", "coda", "slack", "google-drive",
     "dropbox", "loom", "calendly", "confluence", "box",
   ]),
   ...cases("design", [

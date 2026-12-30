@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — creation
 # Generated from src/data/tools_index.json
-# Family: creation (355 of 1265 canonical tools)
+# Family: creation (360 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -24,8 +24,8 @@
     "verdict_fr": {
       "score": "2.8/5",
       "label": "Correct",
-      "keep_if": "Vous voulez tester une collection sans constituer de stock",
-      "avoid_if": "Vous avez besoin d’un contrôle direct sur chaque expédition",
+      "keep_if": "Tu veux tester une collection sans constituer de stock",
+      "avoid_if": "Tu as besoin d’un contrôle direct sur chaque expédition",
       "strengths": [
         "Commande possible dès une pièce",
         "Production et expédition intégrées"
@@ -68,8 +68,8 @@
     ],
     "price_verified_on": "2026-06-17",
     "verdict_fr": {
-      "keep_if": "Vous travaillez en archviz, jeu vidéo ou VFX sur Windows",
-      "avoid_if": "Vous cherchez un outil 3D gratuit ou open source",
+      "keep_if": "Tu travailles en archviz, jeu vidéo ou VFX sur Windows",
+      "avoid_if": "Tu cherches un outil 3D gratuit ou open source",
       "strengths": [
         "Standard de l'industrie en archviz et jeu vidéo",
         "Rendu Arnold inclus et pipeline mature",
@@ -148,7 +148,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : 1 émission, 5 épisodes (épisodes illimités une fois l'émission monétisée par la publicité).",
-      "paid": "Dès 14,99 $/mois, plan Essential."
+      "paid": "Dès 14,99 $/mois en paiement annuel, plan Essential."
     },
     "description_fr": "Plateforme d'hébergement de podcast avec distribution RSS, monétisation publicitaire intégrée et publication de podcasts vidéo sur les plans supérieurs.",
     "description_en": "Podcast hosting platform with RSS distribution, built-in ad and sponsorship monetization, and video podcast publishing on higher plans.",
@@ -191,17 +191,17 @@
     "category": "creation",
     "pricing": {
       "free": "Essai de 7 jours avec 10 crédits annoncés.",
-      "paid": "Starter : 39 $US/mois en paiement mensuel, pour 10 crédits et 1 marque. L’offre annuelle affiche 20 $US/mois, facturés annuellement. Vérifiez le total, les options et le renouvellement à l’inscription."
+      "paid": "Starter : 39 $US/mois en paiement mensuel, pour 10 crédits et 1 marque. L’offre annuelle affiche 20 $US/mois, facturés annuellement. Vérifie le total, les options et le renouvellement à l’inscription."
     },
-    "description_fr": "Création de visuels publicitaires par IA, avec variantes de marque et scoring pour préparer vos tests.",
+    "description_fr": "Création de visuels publicitaires par IA, avec variantes de marque et scoring pour préparer tes tests.",
     "description_en": "AI ad creative generation, with brand variants and scoring to prepare campaign tests.",
     "alternatives": [
       "canva"
     ],
     "price_verified_on": "2026-09-26",
     "verdict_fr": {
-      "keep_if": "Vous produisez régulièrement des variantes pour des campagnes payantes",
-      "avoid_if": "Vous cherchez seulement quelques publications occasionnelles",
+      "keep_if": "Tu produis régulièrement des variantes pour des campagnes payantes",
+      "avoid_if": "Tu cherches seulement quelques publications occasionnelles",
       "strengths": [
         "Déclinaisons publicitaires à partir des éléments de marque",
         "Sélection des variantes avant téléchargement",
@@ -242,8 +242,8 @@
     "description_fr": "Nettoyage audio, mixage, voix off et postproduction sonore dans l’écosystème Adobe.",
     "description_en": "Audio cleanup, mixing, voiceover, and sound post-production in the Adobe ecosystem.",
     "verdict_fr": {
-      "keep_if": "Vous éditez, nettoyez et mixez de l'audio de façon professionnelle",
-      "avoid_if": "Vos besoins audio sont ponctuels",
+      "keep_if": "Tu édites, nettoies et mixes de l'audio de façon professionnelle",
+      "avoid_if": "Tes besoins audio sont ponctuels",
       "strengths": [
         "Multipiste et édition de forme d'onde réunis",
         "Édition spectrale précise et restauration audio",
@@ -284,8 +284,8 @@
     "description_fr": "Création rapide de supports de marque, formats sociaux et déclinaisons visuelles.",
     "description_en": "Fast creation of branded assets, social formats, and visual variations.",
     "verdict_fr": {
-      "keep_if": "Vous créez rapidement des visuels pour les réseaux sociaux ou le marketing",
-      "avoid_if": "Vous avez besoin du contrôle fin de Photoshop ou Illustrator",
+      "keep_if": "Tu crées rapidement des visuels pour les réseaux sociaux ou le marketing",
+      "avoid_if": "Tu as besoin du contrôle fin de Photoshop ou Illustrator",
       "strengths": [
         "Création rapide multi-formats à base de modèles",
         "IA générative intégrée (Firefly)",
@@ -363,15 +363,15 @@
     "website": "https://stock.adobe.com/",
     "category": "creation",
     "pricing": {
-      "free": "Vendu par abonnement ou à crédits ; offre « Toutes les apps + Adobe Stock » ou accès autonome (voir la fiche de la suite).",
+      "free": "Non communiqué",
       "paid": "Vendu par abonnement ou à crédits ; offre « Toutes les apps + Adobe Stock » ou accès autonome (voir la fiche de la suite)."
     },
     "description_fr": "Banque d'assets sous licence (photos, vidéos, vecteurs, modèles) intégrée aux applications Creative Cloud.",
     "description_en": "Licensed asset library (photos, videos, vectors, templates) integrated into Adobe Creative Cloud applications.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de photos, vidéos ou vecteurs sous licence pour vos projets",
-      "avoid_if": "Vous utilisez surtout des banques gratuites",
+      "keep_if": "Tu as besoin de photos, vidéos ou vecteurs sous licence pour tes projets",
+      "avoid_if": "Tu utilises surtout des banques gratuites",
       "strengths": [
         "Large choix d'assets sous licence (photo, vidéo, vecteur, modèles)",
         "Intégration directe dans les apps Adobe",
@@ -456,8 +456,8 @@
     "description_en": "Vector design alternative for logos, identities, illustrations and brand visuals.",
     "price_verified_on": "2026-07-08",
     "verdict_fr": {
-      "keep_if": "Vous recherchez un logiciel de design sans abonnement mensuel",
-      "avoid_if": "Vous avez besoin d'une intégration complète avec Adobe Suite",
+      "keep_if": "Tu recherches un logiciel de design sans abonnement mensuel",
+      "avoid_if": "Tu as besoin d'une intégration complète avec Adobe Suite",
       "strengths": [
         "Achat unique — pas d'abonnement perpétuel",
         "Interface intuitive et peu de courbe d'apprentissage",
@@ -499,8 +499,8 @@
     "description_en": "Layout tool for brochures, publications, print documents and PDFs.",
     "price_verified_on": "2026-07-08",
     "verdict_fr": {
-      "keep_if": "Vous créez des livres, magazines ou brochures sans abonnement",
-      "avoid_if": "Vous avez besoin d'une intégration profonde avec Creative Cloud",
+      "keep_if": "Tu crées des livres, magazines ou brochures sans abonnement",
+      "avoid_if": "Tu as besoin d'une intégration profonde avec Creative Cloud",
       "strengths": [
         "Achat unique — pas d'abonnement perpétuel",
         "Gestion multipage fluide et intuitive",
@@ -536,7 +536,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 24,92 €/mois, plan Music & SFX Pro."
+      "paid": "Dès 24,92 €/mois en paiement annuel, plan Music & SFX Pro."
     },
     "description_fr": "Artlist est un abonnement de musique, effets sonores et images libres de droits pour créateurs vidéo, dès 9,99 euros/mois, avec un palier pour l'usage commercial.",
     "description_en": "Artlist is a royalty-free music, sound effects and footage subscription for video creators, from 9.99 EUR/month with a separate commercial-use license tier.",
@@ -579,7 +579,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Portfolio gratuit et accès à la communauté avec des fonctions de base.",
-      "paid": "Dès 9,95 $/mois, plan Pro."
+      "paid": "Dès 9,95 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "ArtStation héberge des portfolios et une marketplace pour artistes concept, 3D et jeu vidéo, avec un plan gratuit avec pub et une offre Pro payante.",
     "description_en": "ArtStation hosts searchable online portfolios and a marketplace for concept, 3D and game artists, with a free ad-supported tier and a paid Pro tier.",
@@ -587,8 +587,8 @@
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
-      "keep_if": "Vous êtes artiste 3D, concept ou jeu vidéo et cherchez de la visibilité",
-      "avoid_if": "Votre travail n'est pas lié aux arts visuels / 3D",
+      "keep_if": "Tu es artiste 3D, concept ou jeu vidéo et cherches de la visibilité",
+      "avoid_if": "Ton travail n'est pas lié aux arts visuels / 3D",
       "strengths": [
         "Audience professionnelle très ciblée (studios, recruteurs)",
         "Portfolio gratuit pour démarrer",
@@ -677,8 +677,8 @@
     "description_en": "Automatic cleanup, leveling, and mastering for podcast and audio.",
     "price_verified_on": "2026-08-29",
     "verdict_fr": {
-      "keep_if": "Vous voulez automatiser la finition audio de vos podcasts",
-      "avoid_if": "Vous voulez un contrôle manuel fin du mixage",
+      "keep_if": "Tu veux automatiser la finition audio de tes podcasts",
+      "avoid_if": "Tu veux un contrôle manuel fin du mixage",
       "strengths": [
         "Finition audio automatique aux normes",
         "Réduction de bruit et de réverbération",
@@ -719,8 +719,8 @@
     "description_fr": "Hébergement, distribution et promotion de podcasts.",
     "description_en": "Podcast hosting, distribution, and promotion.",
     "verdict_fr": {
-      "keep_if": "Vous voulez héberger et promouvoir un podcast au même endroit",
-      "avoid_if": "Vous cherchez un hébergement strictement gratuit",
+      "keep_if": "Tu veux héberger et promouvoir un podcast au même endroit",
+      "avoid_if": "Tu cherches un hébergement strictement gratuit",
       "strengths": [
         "Suite tout-en-un (hébergement, analytics, marketing)",
         "Analytics détaillés et certifiés",
@@ -759,8 +759,8 @@
     "description_en": "LinkedIn post writing and scheduling tool with formatting preview.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous publiez régulièrement sur LinkedIn et voulez soigner la mise en forme",
-      "avoid_if": "Vous cherchez un générateur de contenu par IA",
+      "keep_if": "Tu publies régulièrement sur LinkedIn et veux soigner la mise en forme",
+      "avoid_if": "Tu cherches un générateur de contenu par IA",
       "strengths": [
         "Mise en forme et aperçu fidèles pour LinkedIn",
         "Analytics bien plus détaillés que la plateforme native",
@@ -801,8 +801,8 @@
     "description_fr": "Moteur 3D web pour applications, jeux et expériences WebXR.",
     "description_en": "Web 3D engine for apps, games, and WebXR experiences.",
     "verdict_fr": {
-      "keep_if": "Vous développez des expériences 3D ou des jeux pour le web",
-      "avoid_if": "Vous ne codez pas et cherchez un outil sans programmation",
+      "keep_if": "Tu développes des expériences 3D ou des jeux pour le web",
+      "avoid_if": "Tu ne codes pas et cherches un outil sans programmation",
       "strengths": [
         "Entièrement gratuit et open source",
         "Fonctionnalités riches (physique, animation, WebXR)",
@@ -843,8 +843,8 @@
     "description_fr": "Création de présentations assistée par IA avec templates structurés.",
     "description_en": "AI-assisted presentation creation with structured templates.",
     "verdict_fr": {
-      "keep_if": "Vous créez souvent des présentations et voulez gagner du temps sur la mise en page",
-      "avoid_if": "Vous voulez un contrôle total et créatif du design",
+      "keep_if": "Tu crées souvent des présentations et veux gagner du temps sur la mise en page",
+      "avoid_if": "Tu veux un contrôle total et créatif du design",
       "strengths": [
         "Mise en page automatique qui garde des slides propres",
         "Génération de deck et de contenu par IA",
@@ -883,8 +883,8 @@
     "description_en": "UGC creator marketplace to produce authentic ad videos on demand.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous êtes une marque e-commerce et avez besoin de vidéos UGC régulières",
-      "avoid_if": "Vous n'avez besoin que d'une seule vidéo ponctuelle",
+      "keep_if": "Tu es une marque e-commerce et as besoin de vidéos UGC régulières",
+      "avoid_if": "Tu n'as besoin que d'une seule vidéo ponctuelle",
       "strengths": [
         "Accès rapide à un réseau de créateurs UGC",
         "Paiement à la vidéo, sans abonnement obligatoire",
@@ -926,8 +926,8 @@
     "description_en": "Professional node-based 2D/3D compositing software used in VFX, motion graphics, and post-production to composite and process complex visual elements.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous pratiquez la post-production vidéo ou VFX à niveau professionnel",
-      "avoid_if": "Vous débutez en compositing (la courbe d'apprentissage est raide)",
+      "keep_if": "Tu pratiques la post-production vidéo ou VFX à niveau professionnel",
+      "avoid_if": "Tu débutes en compositing (la courbe d'apprentissage est raide)",
       "strengths": [
         "Version gratuite robuste incluse dans Resolve Free",
         "Architecture node-based extrêmement flexible et puissante",
@@ -969,8 +969,8 @@
     "description_en": "Brand identity platform (Stylebase) to define, evolve and share brand guidelines and design systems.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous voulez centraliser et partager votre charte de marque",
-      "avoid_if": "Un simple document partagé suffit à votre équipe",
+      "keep_if": "Tu veux centraliser et partager ta charte de marque",
+      "avoid_if": "Un simple document partagé suffit à ton équipe",
       "strengths": [
         "Centralise les brand guidelines",
         "Documente un design system",
@@ -1006,7 +1006,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 62,50 $/mois, plan Freelancer."
+      "paid": "Dès 62,50 $/mois en paiement annuel, plan Freelancer."
     },
     "description_fr": "Browzwear est un logiciel de prototypage 3D de vêtements (VStitcher) pour la mode, avec des forfaits Freelancer et Teams en libre-service et un tarif Enterprise sur devis au-delà.",
     "description_en": "Browzwear is 3D garment prototyping software (VStitcher) for fashion, with self-serve Freelancer and Teams plans and quote-based Enterprise pricing above them.",
@@ -1049,7 +1049,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 3 canaux, 10 publications programmées par canal, 1 utilisateur, 100 idées enregistrées, 30 jours d'historique analytique.",
-      "paid": "Dès 5 $/mois, plan Essentials."
+      "paid": "Dès 5 $/mois en paiement annuel, plan Essentials."
     },
     "description_fr": "Programme et publie des posts sociaux depuis un calendrier unique, gratuit jusqu'à 3 canaux puis facturé par canal connecté.",
     "description_en": "Schedules and publishes social posts from one calendar, free for 3 channels and priced per connected channel beyond that.",
@@ -1092,7 +1092,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : 2 heures d'upload par mois, episodes heberges seulement 90 jours, pas de distribution video.",
-      "paid": "Dès 15 $/mois, plan Audio Podcast."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Audio Podcast."
     },
     "description_fr": "Hebergement de podcast avec distribution automatique vers plus de 18 plateformes et analytique certifiee IAB, gratuit pendant 90 jours ou a partir de 15 $/mois.",
     "description_en": "Podcast hosting with automatic distribution to 18+ platforms and IAB-certified analytics, free for 90 days or from $15/month.",
@@ -1138,7 +1138,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Plus de 1,6 million de templates, 5 Go de stockage, crédits IA limités",
-      "paid": "Dès 9,17 €/mois, plan Canva Pro."
+      "paid": "Dès 9,17 €/mois en paiement annuel, plan Canva Pro."
     },
     "description_fr": "Un outil de design glisser-déposer avec templates, outils IA image et vidéo, et kits de marque pour réseaux sociaux, présentations et impression.",
     "description_en": "A drag-and-drop design tool with templates, AI image and video tools, and brand kits for social posts, presentations and print.",
@@ -1181,7 +1181,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Plan Canva gratuit disponible avec des modèles limités et sans accès aux fonctions IA Magic Studio ; Canva Pro est le palier payant supérieur.",
-      "paid": "Dès 9,17 €/mois, plan Canva Pro."
+      "paid": "Dès 9,17 €/mois en paiement annuel, plan Canva Pro."
     },
     "description_fr": "Palier payant de Canva : outils IA Magic Studio, modèles premium et kit de marque, à partir de 9,17 €/mois facturé à l'année.",
     "description_en": "Paid Canva tier unlocking Magic Studio AI tools, premium templates and a brand kit, from €9.17/month billed annually.",
@@ -1227,8 +1227,8 @@
     "description_en": "Mobile and desktop video editing for content creators.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous produisez beaucoup de vidéos courtes pour les réseaux",
-      "avoid_if": "Vous faites du montage cinéma/broadcast exigeant",
+      "keep_if": "Tu produis beaucoup de vidéos courtes pour les réseaux",
+      "avoid_if": "Tu fais du montage cinéma/broadcast exigeant",
       "strengths": [
         "Version gratuite très complète",
         "Sous-titres automatiques rapides et fiables",
@@ -1267,8 +1267,8 @@
     "description_en": "AI-native video editing app: automatic captions, dubbing, and eye-contact correction.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous voulez des sous-titres animés soignés et multilingues",
-      "avoid_if": "Vous n'avez besoin que de sous-titres simples",
+      "keep_if": "Tu veux des sous-titres animés soignés et multilingues",
+      "avoid_if": "Tu n'as besoin que de sous-titres simples",
       "strengths": [
         "Sous-titres animés très soignés en 100+ langues",
         "Avatars IA et texte-vers-vidéo intégrés",
@@ -1310,8 +1310,8 @@
     "description_en": "A tool for quickly transforming any audio format into content.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous publiez un podcast ou beaucoup de contenu audio/vidéo",
-      "avoid_if": "Vous produisez peu de contenu audio",
+      "keep_if": "Tu publies un podcast ou beaucoup de contenu audio/vidéo",
+      "avoid_if": "Tu produis peu de contenu audio",
       "strengths": [
         "Transcription et génération de contenus en une passe",
         "Nombreux formats dérivés à partir d'un enregistrement",
@@ -1352,8 +1352,8 @@
     "description_fr": "Animation 2D procédurale et motion design rapide, utile pour systèmes graphiques animés.",
     "description_en": "Procedural 2D animation and fast motion design for animated graphic systems.",
     "verdict_fr": {
-      "keep_if": "Vous faites du motion design 2D procédural",
-      "avoid_if": "Vous faites surtout de l'animation image par image classique",
+      "keep_if": "Tu fais du motion design 2D procédural",
+      "avoid_if": "Tu fais surtout de l'animation image par image classique",
       "strengths": [
         "Version gratuite très capable",
         "Approche procédurale et data-driven puissante",
@@ -1389,7 +1389,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 69,92 $/mois, plan Cinema 4D (annual billing)."
+      "paid": "Dès 69,92 $/mois en paiement annuel, plan Cinema 4D (annual billing)."
     },
     "description_fr": "Cinema 4D est une suite de modélisation, animation et rendu 3D pour le motion design, avec le moteur GPU Redshift inclus dans chaque abonnement.",
     "description_en": "Cinema 4D is a 3D modeling, animation and rendering suite for motion design, bundling the Redshift GPU renderer in every subscription.",
@@ -1441,8 +1441,8 @@
     "description_en": "AI podcast cleanup for noise, silences, filler words, breaths, and mouth sounds.",
     "price_verified_on": "2026-08-29",
     "verdict_fr": {
-      "keep_if": "Vous montez régulièrement des podcasts ou des voix off",
-      "avoid_if": "Vous éditez très peu d'audio",
+      "keep_if": "Tu montes régulièrement des podcasts ou des voix off",
+      "avoid_if": "Tu édites très peu d'audio",
       "strengths": [
         "Nettoyage automatique très efficace des mots parasites",
         "Mode de révision pour garder le contrôle",
@@ -1486,8 +1486,8 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Vous créez de la BD, du manga ou de l'illustration digitale",
-      "avoid_if": "Vous faites surtout de la retouche photo non créative",
+      "keep_if": "Tu crées de la BD, du manga ou de l'illustration digitale",
+      "avoid_if": "Tu fais surtout de la retouche photo non créative",
       "strengths": [
         "Outils spécialisés pour le manga et la bande dessinée",
         "Modèle de licence flexible (achat unique OU abonnement)",
@@ -1527,15 +1527,15 @@
       "free": "3 clips gratuits",
       "paid": "Starter 25$/mois"
     },
-    "description_fr": "Transforme vos longs vidéos en clips courts pour TikTok, Reels et Shorts avec l'IA.",
+    "description_fr": "Transforme tes longs vidéos en clips courts pour TikTok, Reels et Shorts avec l'IA.",
     "description_en": "Turns long videos into short clips for TikTok, Reels and Shorts using AI.",
     "alternatives": [
       "opus-clip"
     ],
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous transformez de longues vidéos en clips courts",
-      "avoid_if": "Vous ne produisez pas de vidéos longues à recycler",
+      "keep_if": "Tu transformes de longues vidéos en clips courts",
+      "avoid_if": "Tu ne produis pas de vidéos longues à recycler",
       "strengths": [
         "Découpe automatique rapide en clips courts",
         "Plan gratuit pour tester sans engagement",
@@ -1571,7 +1571,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 37,50 $/mois, plan Individual."
+      "paid": "Dès 37,50 $/mois en paiement annuel, plan Individual."
     },
     "description_fr": "CLO est un logiciel de simulation 3D de vêtements et de patronage, reliant un patron 2D en direct à un échantillon simulé.",
     "description_en": "CLO is 3D garment simulation and pattern-making software for fashion design, linking a 2D pattern live to a simulated 3D sample to cut physical prototyping.",
@@ -1620,8 +1620,8 @@
     "description_en": "Vector illustration and production suite often used for print, signage and illustration workflows.",
     "price_verified_on": "2026-07-08",
     "verdict_fr": {
-      "keep_if": "Vous créez des designs polyvalents (logos, mise en page, retouche)",
-      "avoid_if": "Vous travaillez principalement dans l'écosystème Adobe",
+      "keep_if": "Tu crées des designs polyvalents (logos, mise en page, retouche)",
+      "avoid_if": "Tu travailles principalement dans l'écosystème Adobe",
       "strengths": [
         "Outils vectoriels et raster puissants et intégrés",
         "Modèle de licence flexible (abonnement ou achat perpétuel)",
@@ -1657,7 +1657,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 34,50 $/mois, plan Corona Solo."
+      "paid": "Dès 34,50 $/mois en paiement annuel, plan Corona Solo."
     },
     "description_fr": "Un moteur de rendu photoréaliste pour 3ds Max et Cinema 4D, réputé plus facile à prendre en main pour la visualisation architecturale.",
     "description_en": "A photorealistic render engine for 3ds Max and Cinema 4D, known for being easier to use in architectural visualization work.",
@@ -1713,8 +1713,8 @@
     ],
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous devez extraire des données web à grande échelle de façon fiable",
-      "avoid_if": "Vous n'avez qu'un besoin de scraping ponctuel et minime",
+      "keep_if": "Tu dois extraire des données web à grande échelle de façon fiable",
+      "avoid_if": "Tu n'as qu'un besoin de scraping ponctuel et minime",
       "strengths": [
         "Facturation à la requête réussie, sans gaspillage",
         "Rendu JavaScript et proxies intégrés",
@@ -1723,7 +1723,7 @@
       "weaknesses": [
         "Nécessite des compétences techniques pour l'intégration",
         "Coûts qui grimpent vite à fort volume",
-        "Dépendance à un service tiers pour vos données"
+        "Dépendance à un service tiers pour tes données"
       ]
     },
     "verdict_en": {
@@ -1799,8 +1799,8 @@
     "description_en": "Enterprise creator/influencer marketing platform: creator discovery, campaign management, relationship workflows, analytics and reporting.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous pilotez de gros programmes d'influence (grand compte)",
-      "avoid_if": "Vous êtes une marque DTC ou mid-market qui démarre",
+      "keep_if": "Tu pilotes de gros programmes d'influence (grand compte)",
+      "avoid_if": "Tu es une marque DTC ou mid-market qui démarre",
       "strengths": [
         "Découverte sur une très large base de créateurs",
         "Gestion de campagnes de bout en bout",
@@ -1842,8 +1842,8 @@
     "description_en": "Blender-integrated render engine for physically based 3D rendering.",
     "price_verified_on": "2026-08-26",
     "verdict_fr": {
-      "keep_if": "Vous cherchez un rendu réaliste sans coût logiciel",
-      "avoid_if": "Vous avez besoin de rendus ultra-rapides (comparé à des engines GPU commerciaux)",
+      "keep_if": "Tu cherches un rendu réaliste sans coût logiciel",
+      "avoid_if": "Tu as besoin de rendus ultra-rapides (comparé à des engines GPU commerciaux)",
       "strengths": [
         "Totalement gratuit et sans abonnement",
         "Intégré nativement dans Blender, aucune installation supplémentaire",
@@ -2013,8 +2013,8 @@
     "description_en": "Professional streaming hardware: Stream Deck, capture, lighting, and microphones.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous streamez ou enregistrez du contenu régulièrement",
-      "avoid_if": "Vous cherchez une solution logicielle seule, sans matériel",
+      "keep_if": "Tu streames ou enregistres du contenu régulièrement",
+      "avoid_if": "Tu cherches une solution logicielle seule, sans matériel",
       "strengths": [
         "Écosystème matériel complet pour créateurs",
         "Stream Deck très personnalisable via plugins",
@@ -2101,8 +2101,8 @@
     "description_fr": "Bibliothèque de musique et effets sonores pour créateurs, marques et vidéos clients.",
     "description_en": "Music and sound effects library for creators, brands, and client videos.",
     "verdict_fr": {
-      "keep_if": "Vous publiez régulièrement des vidéos ou podcasts monétisés",
-      "avoid_if": "Vous n'avez besoin que d'une seule piste ponctuelle",
+      "keep_if": "Tu publies régulièrement des vidéos ou podcasts monétisés",
+      "avoid_if": "Tu n'as besoin que d'une seule piste ponctuelle",
       "strengths": [
         "Catalogue vaste et régulièrement enrichi",
         "Pas de revendication de droits tant que l'abonnement est actif",
@@ -2144,8 +2144,8 @@
     "description_en": "Font and creative asset management platform.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous gérez de très nombreuses polices au quotidien",
-      "avoid_if": "Vous n'utilisez qu'une poignée de polices système",
+      "keep_if": "Tu gères de très nombreuses polices au quotidien",
+      "avoid_if": "Tu n'utilises qu'une poignée de polices système",
       "strengths": [
         "Organisation et activation efficaces de larges bibliothèques",
         "Synchronisation des polices en équipe",
@@ -2187,8 +2187,8 @@
     "description_en": "Open-beta animation mode built into the Figma canvas. It adds a timeline, keyframes, motion systems, and exports for design and development handoff.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vos animations partent déjà de composants Figma",
-      "avoid_if": "Vous avez besoin d'une suite de compositing ou de montage avancée",
+      "keep_if": "Tes animations partent déjà de composants Figma",
+      "avoid_if": "Tu as besoin d'une suite de compositing ou de montage avancée",
       "strengths": [
         "Anime directement les composants et variables existants",
         "Associe contrôle manuel, styles rapides et assistance par agent",
@@ -2226,8 +2226,8 @@
     "description_fr": "Montage vidéo professionnel Apple (achat unique)",
     "description_en": "Professional Apple video editing (one-time purchase).",
     "verdict_fr": {
-      "keep_if": "Vous montez sur Mac et voulez un outil professionnel rapide",
-      "avoid_if": "Vous travaillez sur Windows ou en équipe multi-OS",
+      "keep_if": "Tu montes sur Mac et veux un outil professionnel rapide",
+      "avoid_if": "Tu travailles sur Windows ou en équipe multi-OS",
       "strengths": [
         "Achat unique, sans abonnement obligatoire",
         "Performances excellentes sur Apple Silicon",
@@ -2269,8 +2269,8 @@
     "description_en": "The freelance marketplace built around fixed-price \"gigs\".",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous devez déléguer rapidement une tâche ponctuelle",
-      "avoid_if": "Vous cherchez une relation freelance longue et intégrée",
+      "keep_if": "Tu dois déléguer rapidement une tâche ponctuelle",
+      "avoid_if": "Tu cherches une relation freelance longue et intégrée",
       "strengths": [
         "Large choix de prestataires et de services",
         "Paiement sécurisé et à l'avance",
@@ -2312,8 +2312,8 @@
     "description_en": "Custom quiz generator with LMS features.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous créez régulièrement des quiz, tests ou examens",
-      "avoid_if": "Vous n'avez besoin que d'un formulaire simple ponctuel",
+      "keep_if": "Tu crées régulièrement des quiz, tests ou examens",
+      "avoid_if": "Tu n'as besoin que d'un formulaire simple ponctuel",
       "strengths": [
         "Notation et correction automatiques",
         "Rapports d'analyse par répondant et par quiz",
@@ -2348,14 +2348,14 @@
     "website": "https://blackforestlabs.ai",
     "category": "creation",
     "pricing": {
-      "free": "Variable selon l’interface ou le fournisseur utilisé",
+      "free": "Non communiqué",
       "paid": "Crédits ou abonnement selon plateforme"
     },
     "description_fr": "Modèle et écosystème de génération d’images utilisé pour l’exploration visuelle et la production créative.",
     "description_en": "Image generation model and ecosystem used for visual exploration and creative production.",
     "verdict_fr": {
-      "keep_if": "Vous intégrez la génération d'images IA dans un produit ou un pipeline",
-      "avoid_if": "Vous cherchez un outil grand public clé en main sans code",
+      "keep_if": "Tu intègres la génération d'images IA dans un produit ou un pipeline",
+      "avoid_if": "Tu cherches un outil grand public clé en main sans code",
       "strengths": [
         "Qualité de rendu parmi les meilleures du marché",
         "Édition contextuelle puissante (Kontext)",
@@ -2396,8 +2396,8 @@
     "description_fr": "Middleware audio interactif pour jeux et expériences temps réel.",
     "description_en": "Interactive audio middleware for games and real-time experiences.",
     "verdict_fr": {
-      "keep_if": "Vous concevez l'audio d'un jeu et voulez un mixage interactif",
-      "avoid_if": "Vous n'avez pas besoin d'audio adaptatif temps réel",
+      "keep_if": "Tu conçois l'audio d'un jeu et veux un mixage interactif",
+      "avoid_if": "Tu n'as pas besoin d'audio adaptatif temps réel",
       "strengths": [
         "Standard reconnu du sound design de jeu",
         "Gratuit pour les studios indés éligibles",
@@ -2528,14 +2528,14 @@
       "free": "Free : 400 crédits à l’inscription, non renouvelables ; jusqu’à 10 diapositives par invite.",
       "paid": "Prix EUR observés : Plus 10 €/utilisateur/mois, Pro 24 €, Ultra 86 € en mensuel. En annuel : Plus 96 €/an (8 €/mois), Pro 216 €/an (18 €/mois), Ultra 928 €/an. Taxes selon localisation."
     },
-    "description_fr": "Créez des présentations, documents et pages web à partir d’un plan, avec l’aide de l’IA.",
+    "description_fr": "Crée des présentations, documents et pages web à partir d’un plan, avec l’aide de l’IA.",
     "description_en": "Create presentations, documents and web pages from an outline with AI assistance.",
     "price_verified_on": "2026-09-26",
     "verdict_fr": {
       "score": "3.8/5",
       "label": "Très bon",
-      "keep_if": "Vous partez régulièrement d’un plan à transformer en support visuel",
-      "avoid_if": "Votre client exige un fichier source parfaitement fidèle dans un autre éditeur",
+      "keep_if": "Tu pars régulièrement d’un plan à transformer en support visuel",
+      "avoid_if": "Ton client exige un fichier source parfaitement fidèle dans un autre éditeur",
       "strengths": [
         "Présentation et mise en forme assistées par IA",
         "Partage en ligne et plusieurs formats d’export",
@@ -2576,8 +2576,8 @@
     "description_en": "Drag-and-drop page builder for Shopify, designed for conversion.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous gérez une boutique Shopify et voulez dépasser les limites du thème",
-      "avoid_if": "Vous n'êtes pas sur Shopify",
+      "keep_if": "Tu gères une boutique Shopify et veux dépasser les limites du thème",
+      "avoid_if": "Tu n'es pas sur Shopify",
       "strengths": [
         "Éditeur visuel sans code puissant",
         "Templates orientés conversion",
@@ -2619,8 +2619,8 @@
     "description_en": "The reference library for finding and sharing GIFs.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous voulez trouver et partager des GIF rapidement",
-      "avoid_if": "Vous avez besoin d'un fort volume d'API sans négociation",
+      "keep_if": "Tu veux trouver et partager des GIF rapidement",
+      "avoid_if": "Tu as besoin d'un fort volume d'API sans négociation",
       "strengths": [
         "Immense catalogue de GIF et stickers",
         "Recherche rapide et pertinente",
@@ -2661,8 +2661,8 @@
     "description_fr": "Moteur de jeu open source pour 2D, 3D et prototypes indépendants.",
     "description_en": "Open-source game engine for 2D, 3D, and indie prototypes.",
     "verdict_fr": {
-      "keep_if": "Vous voulez un moteur de jeu gratuit et sans royalties",
-      "avoid_if": "Vous visez du AAA très exigeant en rendu 3D de pointe",
+      "keep_if": "Tu veux un moteur de jeu gratuit et sans royalties",
+      "avoid_if": "Tu vises du AAA très exigeant en rendu 3D de pointe",
       "strengths": [
         "Entièrement gratuit et sans royalties",
         "Léger, rapide à prendre en main",
@@ -2702,11 +2702,11 @@
     },
     "description_fr": "Un outil gratuit dans le navigateur qui transforme l'imagerie satellite et 3D de Google Earth en animations de caméra par images clés pour la vidéo.",
     "description_en": "A free browser-based tool that turns Google Earth's satellite and 3D imagery into keyframed camera animations for video production.",
-    "price_verified_on": "2026-09-25",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Tu as besoin d'un survol de carte ou satellite pour une vidéo et tu travailles déjà avec Adobe After Effects",
+      "keep_if": "Tu veux un survol réaliste pour un usage autorisé par Google, avec attribution visible",
       "avoid_if": "Tu dois travailler hors de Chrome sur ordinateur, ou tu veux un accès immédiat sans étape de demande",
       "strengths": [
         "Entièrement gratuit, sans aucune offre payante",
@@ -2714,13 +2714,14 @@
       ],
       "weaknesses": [
         "Fonctionne uniquement sur Chrome ordinateur, sans application native ni support mobile",
-        "L'accès demande une requête et une approbation avant utilisation, pas d'accès immédiat en libre-service"
+        "L'accès demande une requête et une approbation avant utilisation, pas d'accès immédiat en libre-service",
+        "Films promotionnels et publicités exclus par les règles de Google ; attribution à conserver à l'écran"
       ]
     },
     "verdict_en": {
       "score": "3.4/5",
       "label": "Good",
-      "keep_if": "You need a map or satellite flythrough for a video and already work in Adobe After Effects",
+      "keep_if": "You need a realistic flythrough for a use permitted by Google, with visible attribution",
       "avoid_if": "You need to work outside Chrome desktop, or want instant access without a request step",
       "strengths": [
         "Entirely free, with no paid tier at all",
@@ -2728,7 +2729,8 @@
       ],
       "weaknesses": [
         "Runs only in desktop Chrome, with no native app or mobile support",
-        "Access requires a request and approval before use, not instant self-serve"
+        "Access requires a request and approval before use, not instant self-serve",
+        "Google's guidelines exclude promotional films and advertising; on-screen attribution must remain"
       ]
     }
   },
@@ -2744,8 +2746,8 @@
     "description_en": "Mapping, navigation, and place search, free with a paid API for developers.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de cartes et d'itinéraires fiables au quotidien",
-      "avoid_if": "Vous voulez éviter toute dépendance à un service payant à l'usage",
+      "keep_if": "Tu as besoin de cartes et d'itinéraires fiables au quotidien",
+      "avoid_if": "Tu veux éviter toute dépendance à un service payant à l'usage",
       "strengths": [
         "Couverture mondiale et données à jour",
         "APIs complètes et bien documentées",
@@ -2782,8 +2784,8 @@
     "description_fr": "Présentations collaboratives Google",
     "description_en": "Collaborative Google presentations.",
     "verdict_fr": {
-      "keep_if": "Vous créez des présentations à plusieurs, en ligne",
-      "avoid_if": "Vous avez besoin d'animations et d'un design très avancés",
+      "keep_if": "Tu crées des présentations à plusieurs, en ligne",
+      "avoid_if": "Tu as besoin d'animations et d'un design très avancés",
       "strengths": [
         "Collaboration temps réel sur les présentations",
         "Partage et diffusion faciles via un lien",
@@ -2868,8 +2870,8 @@
     "description_en": "Turns an audio file (podcast) into a video with captions for social media.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous produisez un podcast et voulez le promouvoir en vidéo",
-      "avoid_if": "Vous faites du montage vidéo complexe (préférez un éditeur dédié)",
+      "keep_if": "Tu produis un podcast et veux le promouvoir en vidéo",
+      "avoid_if": "Tu fais du montage vidéo complexe (préfère un éditeur dédié)",
       "strengths": [
         "Création rapide d'audiograms et de clips",
         "Transcription et sous-titres automatiques",
@@ -2905,7 +2907,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Houdini Apprentice : usage non commercial uniquement, accès quasi complet aux fonctionnalités, rendus filigranés et format de fichier limité aux fichiers Apprentice.",
-      "paid": "Dès 24,92 $/mois, plan Houdini Indie."
+      "paid": "Dès 24,92 $/mois en paiement annuel, plan Houdini Indie."
     },
     "description_fr": "Houdini est une application 3D et VFX procédurale à nœuds, gratuite en usage non commercial et à 299 $/an via l'offre Indie.",
     "description_en": "Houdini is a node-based procedural 3D and VFX application, free for non-commercial use and $299/year for eligible small studios via the Indie tier.",
@@ -2954,8 +2956,8 @@
     "description_en": "Influencer marketing platform to collaborate with creators and manage UGC campaigns.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous êtes une marque e-commerce ou DTC en croissance",
-      "avoid_if": "Vous êtes freelance ou avez un budget marketing serré",
+      "keep_if": "Tu es une marque e-commerce ou DTC en croissance",
+      "avoid_if": "Tu es freelance ou as un budget marketing serré",
       "strengths": [
         "Accès à un large vivier de créateurs vérifiés",
         "Whitelisting intégré pour les publicités sociales",
@@ -3079,8 +3081,8 @@
     "description_en": "Customer review app for Shopify, an affordable alternative to premium solutions.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous tenez une boutique Shopify et voulez des avis produits",
-      "avoid_if": "Votre plateforme e-commerce n'est pas prise en charge",
+      "keep_if": "Tu tiens une boutique Shopify et veux des avis produits",
+      "avoid_if": "Ta plateforme e-commerce n'est pas prise en charge",
       "strengths": [
         "Plan gratuit très généreux",
         "Avis photo et vidéo inclus",
@@ -3121,8 +3123,8 @@
     "description_fr": "Outil Apple pour présentations visuelles, pitchs créatifs et dossiers clients.",
     "description_en": "Apple presentation tool for visual decks, creative pitches, and client dossiers.",
     "verdict_fr": {
-      "keep_if": "Vous êtes dans l'écosystème Apple (Mac/iPhone/iPad)",
-      "avoid_if": "Votre équipe est majoritairement sur Windows",
+      "keep_if": "Tu es dans l'écosystème Apple (Mac/iPhone/iPad)",
+      "avoid_if": "Ton équipe est majoritairement sur Windows",
       "strengths": [
         "Entièrement gratuit sur les appareils Apple",
         "Rendu et animations très soignés",
@@ -3167,8 +3169,8 @@
     ],
     "price_verified_on": "2026-06-17",
     "verdict_fr": {
-      "keep_if": "Vous faites de la visualisation produit à partir de fichiers CAO",
-      "avoid_if": "Vous cherchez une solution gratuite",
+      "keep_if": "Tu fais de la visualisation produit à partir de fichiers CAO",
+      "avoid_if": "Tu cherches une solution gratuite",
       "strengths": [
         "Prise en main rapide et rendu véloce",
         "Matériaux et éclairage réalistes",
@@ -3210,8 +3212,8 @@
     "description_en": "AI video generator (text-to-video and image-to-video) by Kuaishou: high-motion clips, physics simulation, character consistency, native 4K and a developer API.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous générez des clips vidéo courts par IA",
-      "avoid_if": "Vous avez besoin de vidéos longues et montées classiquement",
+      "keep_if": "Tu génères des clips vidéo courts par IA",
+      "avoid_if": "Tu as besoin de vidéos longues et montées classiquement",
       "strengths": [
         "Clips très dynamiques et cohérents",
         "4K natif et contrôle de caméra",
@@ -3253,8 +3255,8 @@
     "description_en": "Open-source application for digital painting, illustration and concept art.",
     "price_verified_on": "2026-07-08",
     "verdict_fr": {
-      "keep_if": "Vous faites de la peinture numérique sans budget",
-      "avoid_if": "Vous avez besoin d'une intégration complète Adobe Suite",
+      "keep_if": "Tu fais de la peinture numérique sans budget",
+      "avoid_if": "Tu as besoin d'une intégration complète Adobe Suite",
       "strengths": [
         "Entièrement gratuit sans limitations",
         "Outils de peinture très complets et professionnels",
@@ -3290,7 +3292,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Lightroom for mobile is a free iOS/Android app for capturing, editing and sharing photos, with in-app upgrade to premium features.",
-      "paid": "Dès 11,99 $/mois, plan Lightroom (Individual)."
+      "paid": "Dès 11,99 $/mois en paiement annuel, plan Lightroom (Individual)."
     },
     "description_fr": "Une application mobile de retouche photo non destructive avec synchronisation cloud, gratuite, avec des offres payantes optionnelles pour le stockage et le desktop.",
     "description_en": "A mobile app for non-destructive photo editing and cloud sync, free to use with optional paid plans for storage and desktop tools.",
@@ -3336,8 +3338,8 @@
     "description_en": "WordPress plugin that suggests relevant internal links while writing.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous gérez un site WordPress avec beaucoup de contenu",
-      "avoid_if": "Votre site n'est pas sous WordPress",
+      "keep_if": "Tu gères un site WordPress avec beaucoup de contenu",
+      "avoid_if": "Ton site n'est pas sous WordPress",
       "strengths": [
         "Suggestions de liens internes rapides",
         "Détection des liens cassés et pages orphelines",
@@ -3373,7 +3375,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Liens illimités, options d'apparence de base, statistiques simples",
-      "paid": "Dès 6 €/mois, plan Starter."
+      "paid": "Dès 6 €/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Une page link in bio qui centralise les liens importants d'un créateur, avec des statistiques gratuites basiques et des fonctions de monétisation payantes.",
     "description_en": "A link-in-bio landing page that centralizes a creator's important links, with basic free analytics and paid monetization features.",
@@ -3422,8 +3424,8 @@
     "description_en": "Apple DAW for composition, mixing, and post-production.",
     "price_verified_on": "2026-10-19",
     "verdict_fr": {
-      "keep_if": "Vous produisez de la musique sur Mac ou iPad",
-      "avoid_if": "Vous travaillez sur Windows ou Linux",
+      "keep_if": "Tu produis de la musique sur Mac ou iPad",
+      "avoid_if": "Tu travailles sur Windows ou Linux",
       "strengths": [
         "Achat unique sur Mac, sans abonnement",
         "Bibliothèque d'instruments et de boucles très fournie",
@@ -3462,8 +3464,8 @@
     "description_en": "AI logo generator with full brand kit, one-time purchase or subscription.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous voulez un logo correct rapidement, sans designer",
-      "avoid_if": "Vous cherchez une identité sur-mesure et distinctive",
+      "keep_if": "Tu veux un logo correct rapidement, sans designer",
+      "avoid_if": "Tu cherches une identité sur-mesure et distinctive",
       "strengths": [
         "Résultats rapides, sans compétence en design",
         "Fichiers vectoriels disponibles pour l'impression",
@@ -3502,8 +3504,8 @@
     "description_en": "Photo-based customer review app, specialized for visual Shopify stores.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous vendez sur Shopify et voulez des avis visuels",
-      "avoid_if": "Vous n'êtes pas sur Shopify",
+      "keep_if": "Tu vends sur Shopify et veux des avis visuels",
+      "avoid_if": "Tu n'es pas sur Shopify",
       "strengths": [
         "Avis photo et vidéo qui renforcent la conversion",
         "Collecte automatisée après achat",
@@ -3542,8 +3544,8 @@
     "description_en": "Affiliate link platform for fashion and lifestyle influencers, with a dedicated shopping app.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous êtes créateur mode/beauté/lifestyle et voulez monétiser vos recommandations",
-      "avoid_if": "Votre niche a peu de marques partenaires sur la plateforme",
+      "keep_if": "Tu es créateur mode/beauté/lifestyle et veux monétiser tes recommandations",
+      "avoid_if": "Ta niche a peu de marques partenaires sur la plateforme",
       "strengths": [
         "Gratuit pour créateurs et acheteurs",
         "Contenus shoppables même hors plateformes ouvertes",
@@ -3585,8 +3587,8 @@
     "description_en": "Intelligent diagramming and online whiteboard solutions.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous cartographiez des processus, systèmes ou architectures en équipe",
-      "avoid_if": "Un simple tableau blanc gratuit vous suffit",
+      "keep_if": "Tu cartographies des processus, systèmes ou architectures en équipe",
+      "avoid_if": "Un simple tableau blanc gratuit te suffit",
       "strengths": [
         "Diagrammes et tableau blanc dans un même écosystème",
         "Collaboration en temps réel",
@@ -3712,40 +3714,42 @@
     "website": "https://www.magnific.com",
     "category": "creation",
     "pricing": {
-      "free": "Pas d'offre gratuite dans la grille publiée (seuls des médias de stock gratuits sont proposés).",
-      "paid": "Premium dès 12 €/mois facturés à l'année (16 € en mensuel), 240 000 crédits par an ; Premium+ 27 €, Pro Starter 66 €. Prix HT, usage décompté en crédits."
+      "free": "Free : accès IA et stock limité, usage personnel avec attribution ; pas de licence commerciale.",
+      "paid": "Grille publique USD HT (mensuel) : Premium 20 $, Plus 45 $, Pro dès 110 $. Prix annuels variables selon l'offre et le marché."
     },
-    "description_fr": "Magnific (ex-Freepik) réunit l'agrandisseur d'images Magnific, des modèles IA image, vidéo et audio et 250 millions de médias, payés en crédits.",
-    "description_en": "Magnific (formerly Freepik) combines the Magnific image upscaler, AI image, video and audio models and 250M stock assets, paid in credits.",
-    "price_verified_on": "2026-10-20",
+    "description_fr": "Magnific (ex-Freepik) rassemble l'image, la vidéo, l'audio, l'agrandissement et les médias de stock ; magnific.ai reste réservé aux abonnés existants.",
+    "description_en": "Magnific (formerly Freepik) combines image, video, audio, upscaling and stock; magnific.ai remains available to existing subscribers.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Tu veux de l'upscaling d'image par IA regroupé avec des outils de génération image, vidéo et audio plus larges sur un seul abonnement",
-      "avoid_if": "Tu as seulement besoin d'upscaling dédié et tu ne veux pas payer pour un pool de crédits partagé avec d'autres outils IA",
+      "keep_if": "Tu enchaînes génération, retouche et agrandissement régulièrement et veux centraliser ces étapes",
+      "avoid_if": "Un agrandisseur seul ou les outils déjà disponibles répondent au besoin, ou le brief exige une fidélité impossible à garantir par génération",
       "strengths": [
-        "Agrandisseur Magnific réputé (créativité, ressemblance, HDR, mode Precision) dans le même abonnement qu'une trentaine de modèles image, vidéo et audio",
-        "Coût par action publié pour chaque modèle (par exemple 90 crédits par agrandissement 2K), ce qui permet d'estimer sa consommation",
-        "S'intègre à d'autres outils : MCP pour Claude et ChatGPT, ComfyUI, API, plugins"
+        "Image, vidéo, édition et agrandissement dans un seul environnement",
+        "Canevas Spaces pour connecter plusieurs étapes de production",
+        "Coût en crédits affiché avant les actions IA ; plan gratuit pour se familiariser"
       ],
       "weaknesses": [
-        "Pas d'offre gratuite dans la grille publiée ; tester l'outil suppose un abonnement",
-        "Facturation en crédits partagés entre image, vidéo, audio et agrandissement : le coût réel dépend de l'usage, et la vidéo épuise vite le pool"
+        "Le plan gratuit est limité à l'usage personnel avec attribution selon la documentation",
+        "Les crédits IA sont partagés ; les essais vidéo et les modèles coûteux peuvent consommer le budget rapidement",
+        "Les détails générés ne sont pas toujours fidèles à l'original : vérifier textes, logos et textures"
       ]
     },
     "verdict_en": {
       "score": "3.6/5",
       "label": "Very good",
-      "keep_if": "You want AI image upscaling bundled with broader image, video and audio generation tools on one subscription",
-      "avoid_if": "You only need dedicated upscaling and don't want to pay for a shared credit pool covering other AI tools",
+      "keep_if": "You regularly combine generation, editing and upscaling and want to centralize those stages",
+      "avoid_if": "A standalone upscaler or your existing tools meet the need, or the brief requires fidelity that generation cannot guarantee",
       "strengths": [
-        "The well-known Magnific upscaler (creativity, resemblance, HDR, Precision mode) on the same plan as about thirty image, video and audio models",
-        "Published per-action cost for each model (for example 90 credits per 2K upscale), so usage can be estimated",
-        "Plugs into other tools: MCP for Claude and ChatGPT, ComfyUI, API, plugins"
+        "Image, video, editing and upscaling in one workspace",
+        "Spaces canvas connects multiple production stages",
+        "AI actions show their credit cost; Free lets you explore the basics"
       ],
       "weaknesses": [
-        "No free plan in the published grid; trying it means subscribing",
-        "Credits are shared across image, video, audio and upscaling: real cost depends on usage, and video drains the pool fast"
+        "The documented Free plan is limited to personal use with attribution",
+        "AI credits are shared; video retries and expensive models may consume the budget quickly",
+        "Generated details may not match the original: check lettering, logos and textures"
       ]
     }
   },
@@ -3767,8 +3771,8 @@
     ],
     "price_verified_on": "2026-06-17",
     "verdict_fr": {
-      "keep_if": "Vous peignez des textures sur des assets 3D complexes et détaillés",
-      "avoid_if": "Vous débutez en texturing sur des modèles simples",
+      "keep_if": "Tu peins des textures sur des assets 3D complexes et détaillés",
+      "avoid_if": "Tu débutes en texturing sur des modèles simples",
       "strengths": [
         "Gère des textures et modèles très lourds",
         "Standard reconnu en VFX et cinéma",
@@ -3859,8 +3863,8 @@
     ],
     "price_verified_on": "2026-06-17",
     "verdict_fr": {
-      "keep_if": "Vous créez des vêtements 3D pour le cinéma, le jeu ou la mode",
-      "avoid_if": "Vous cherchez un outil gratuit",
+      "keep_if": "Tu crées des vêtements 3D pour le cinéma, le jeu ou la mode",
+      "avoid_if": "Tu cherches un outil gratuit",
       "strengths": [
         "Référence pour la simulation de tissu réaliste",
         "Patronage 2D intuitif lié au 3D",
@@ -3901,8 +3905,8 @@
     "description_fr": "Service de transfert de fichiers volumineux pour vidéastes et médias.",
     "description_en": "Large file transfer service for videographers and media professionals.",
     "verdict_fr": {
-      "keep_if": "Vous envoyez régulièrement des fichiers vidéo très volumineux",
-      "avoid_if": "Vos fichiers sont légers et occasionnels",
+      "keep_if": "Tu envoies régulièrement des fichiers vidéo très volumineux",
+      "avoid_if": "Tes fichiers sont légers et occasionnels",
       "strengths": [
         "Aucune limite de taille de fichier",
         "Vitesse de transfert élevée",
@@ -3941,8 +3945,8 @@
     "description_en": "Live online course platform, taught by experts rather than pre-recorded.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous voulez lancer une formation live en cohorte",
-      "avoid_if": "Vous voulez des cours à la demande automatisés",
+      "keep_if": "Tu veux lancer une formation live en cohorte",
+      "avoid_if": "Tu veux des cours à la demande automatisés",
       "strengths": [
         "Aucun coût fixe pour démarrer",
         "Le formateur garde la majorité des revenus",
@@ -3978,7 +3982,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 105,42 $/mois, plan Maxon One."
+      "paid": "Dès 105,42 $/mois en paiement annuel, plan Maxon One."
     },
     "description_fr": "Bundle par abonnement qui réunit modélisation 3D, sculpture, rendu GPU et plugins VFX/motion design en une licence.",
     "description_en": "Subscription bundle covering 3D modeling, sculpting, GPU rendering, and VFX/motion graphics plugins in one license.",
@@ -4024,7 +4028,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 168 $/mois, plan Annual subscription."
+      "paid": "Dès 168 $/mois en paiement annuel, plan Annual subscription."
     },
     "description_fr": "Autodesk Maya est une suite 3D professionnelle de modélisation, rigging, animation de personnages, effets et rendu, utilisée par de grands studios.",
     "description_en": "Autodesk Maya is a professional 3D suite for modeling, rigging, character animation, effects and rendering used by major studios.",
@@ -4073,12 +4077,12 @@
     "description_en": "Subscription and membership platform to monetize exclusive content, integrated with WordPress.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous vendez des adhésions depuis votre propre site",
-      "avoid_if": "Vous voulez une plateforme tout-en-un hébergée",
+      "keep_if": "Tu vends des adhésions depuis ton propre site",
+      "avoid_if": "Tu veux une plateforme tout-en-un hébergée",
       "strengths": [
         "Plan gratuit pour démarrer sans coût fixe",
-        "S'intègre à votre site existant",
-        "Vous restez propriétaire de votre audience"
+        "S'intègre à ton site existant",
+        "Tu restes propriétaire de ton audience"
       ],
       "weaknesses": [
         "Commission sur chaque transaction",
@@ -4115,8 +4119,8 @@
     "description_fr": "Outils développeur pour apps et expériences Meta Quest.",
     "description_en": "Developer tools for Meta Quest apps and experiences.",
     "verdict_fr": {
-      "keep_if": "Vous développez des apps VR/MR pour Meta Quest",
-      "avoid_if": "Vous ne ciblez pas l'écosystème Meta Quest",
+      "keep_if": "Tu développes des apps VR/MR pour Meta Quest",
+      "avoid_if": "Tu ne cibles pas l'écosystème Meta Quest",
       "strengths": [
         "Entièrement gratuits",
         "Officiels et bien intégrés à Unity",
@@ -4157,8 +4161,8 @@
     "description_fr": "Standard des présentations business, commerciales et institutionnelles.",
     "description_en": "Standard for business, sales, and institutional presentations.",
     "verdict_fr": {
-      "keep_if": "Vous créez régulièrement des présentations professionnelles",
-      "avoid_if": "Vous ne faites que de rares présentations très simples",
+      "keep_if": "Tu crées régulièrement des présentations professionnelles",
+      "avoid_if": "Tu ne fais que de rares présentations très simples",
       "strengths": [
         "Standard de fait, format universellement compatible",
         "Modèles, animations et outils riches",
@@ -4194,7 +4198,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 8 $/mois, plan Basic."
+      "paid": "Dès 8 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Outil IA par abonnement qui génère des images à partir de texte, facturé en heures de GPU rapide mensuelles, sans offre gratuite.",
     "description_en": "Subscription AI tool that generates images from text prompts, billed by monthly fast GPU hours, with no free plan.",
@@ -4243,8 +4247,8 @@
     "description_en": "Mobile app to create animated stories and reels for social networks (Instagram, TikTok, YouTube Shorts) with templates, text styles, stickers and video effects.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous créez des stories et reels animés depuis votre mobile",
-      "avoid_if": "Vous montez surtout sur ordinateur avec un éditeur pro",
+      "keep_if": "Tu crées des stories et reels animés depuis ton mobile",
+      "avoid_if": "Tu montes surtout sur ordinateur avec un éditeur pro",
       "strengths": [
         "Modèles animés prêts à l'emploi",
         "Simple et mobile-first",
@@ -4286,8 +4290,8 @@
     "description_en": "Cloud chatbot for Twitch: automates chat moderation, scheduled messages, custom commands, polls, giveaways and song requests. No download.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous streamez sur Twitch et voulez automatiser votre chat",
-      "avoid_if": "Vous ne streamez pas sur Twitch",
+      "keep_if": "Tu streames sur Twitch et veux automatiser ton chat",
+      "avoid_if": "Tu ne streames pas sur Twitch",
       "strengths": [
         "Modération et anti-spam automatiques",
         "Commandes et messages programmés",
@@ -4326,8 +4330,8 @@
     "description_en": "AI-assisted task planner that automatically organizes your calendar based on priorities.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous jonglez avec de nombreuses tâches et un agenda chargé",
-      "avoid_if": "Vous cherchez un gestionnaire de tâches gratuit",
+      "keep_if": "Tu jongles avec de nombreuses tâches et un agenda chargé",
+      "avoid_if": "Tu cherches un gestionnaire de tâches gratuit",
       "strengths": [
         "Planification automatique intelligente du travail",
         "Calendrier, tâches et projets réunis",
@@ -4414,8 +4418,8 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Vous produisez régulièrement des voix off",
-      "avoid_if": "Vous cherchez seulement un export gratuit",
+      "keep_if": "Tu produis régulièrement des voix off",
+      "avoid_if": "Tu cherches seulement un export gratuit",
       "strengths": [
         "Réglages de voix et prononciation",
         "Téléchargements sur les plans payants"
@@ -4452,8 +4456,8 @@
     "description_en": "Moderation and automated command bot for Twitch and YouTube Live chats.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous streamez sur Twitch ou YouTube et voulez modérer le chat",
-      "avoid_if": "Vous ne diffusez pas en direct",
+      "keep_if": "Tu streames sur Twitch ou YouTube et veux modérer le chat",
+      "avoid_if": "Tu ne diffuses pas en direct",
       "strengths": [
         "Entièrement cloud, aucune installation",
         "Fonctions principales gratuites",
@@ -4488,45 +4492,45 @@
     "website": "https://nomadsculpt.com",
     "category": "creation",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 15 $ (licence à vie), plan Mobile license (iPad/iPhone/Android, per platform)."
+      "free": "Pas de plan gratuit complet ; démo ordinateur avec outils d’édition limités.",
+      "paid": "iPhone/iPad : 22,99 € sur l’App Store France, achat unique. Ordinateur : environ 35 $ US pour deux postes. Android : montant à vérifier dans la boutique ; chaque plateforme est achetée séparément."
     },
-    "description_fr": "Nomad Sculpt est une appli de sculpture et peinture 3D avec sculpture multirésolution, tessellation dynamique et matériaux PBR, vendue à l'achat unique par plateforme.",
-    "description_en": "Nomad Sculpt is a 3D sculpting and painting app with multires sculpting, dynamic tessellation and PBR materials, sold as a one-time purchase per platform.",
+    "description_fr": "Sculpture et peinture 3D sur iPad, iPhone, Android, Windows et macOS, avec achat séparé par plateforme.",
+    "description_en": "3D sculpting and painting for iPad, iPhone, Android, Windows and macOS, purchased separately by platform.",
     "alternatives": [
       "blender"
     ],
-    "price_verified_on": "2026-09-25",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Vous sculptez en 3D sur iPad ou tablette Android au stylet",
-      "avoid_if": "Vous travaillez uniquement sur desktop avec un pipeline lourd",
+      "keep_if": "Tu veux sculpter au stylet ou au bureau sans abonnement",
+      "avoid_if": "Tu dois animer et rigger des personnages dans le même logiciel",
       "strengths": [
-        "Achat unique, sans abonnement",
-        "Très abordable pour un outil pro",
-        "Système de couches et PBR complets"
+        "Achat unique plutôt qu’un abonnement",
+        "Calques de sculpture et peinture, multirésolution et matériaux PBR",
+        "Export STL pour l’impression et glTF/GLB pour la suite du pipeline"
       ],
       "weaknesses": [
-        "Limité aux appareils mobiles compatibles",
-        "Moins puissant qu'un logiciel desktop haut de gamme",
-        "Pas de version d'essai gratuite permanente"
+        "Nouvel achat en changeant de boutique ou de plateforme",
+        "Sur iPhone/iPad, Quad Remesher est un achat intégré distinct",
+        "Les scènes denses peuvent ralentir selon la mémoire et le matériel"
       ]
     },
     "verdict_en": {
       "score": "3.6/5",
       "label": "Very good",
-      "keep_if": "You sculpt in 3D on an iPad or Android tablet with a stylus",
-      "avoid_if": "You work only on desktop with a heavy pipeline",
+      "keep_if": "You want to sculpt with a stylus or at a desk without a subscription",
+      "avoid_if": "You need to animate and rig characters in the same software",
       "strengths": [
-        "One-time purchase, no subscription",
-        "Very affordable for a pro tool",
-        "Full layer system and PBR"
+        "One-time purchase rather than a subscription",
+        "Sculpting and painting layers, multiresolution and PBR materials",
+        "STL export for printing and glTF/GLB for the next stage of production"
       ],
       "weaknesses": [
-        "Limited to compatible mobile devices",
-        "Less powerful than high-end desktop software",
-        "No permanent free trial version"
+        "A new purchase when switching store or platform",
+        "On iPhone/iPad, Quad Remesher is a separate in-app purchase",
+        "Dense scenes can slow down depending on device memory and hardware"
       ]
     }
   },
@@ -4544,8 +4548,8 @@
     "description_fr": "Outil temps réel pour motion graphics, VFX live et expériences immersives.",
     "description_en": "Real-time tool for motion graphics, live VFX, and immersive experiences.",
     "verdict_fr": {
-      "keep_if": "Vous créez des visuels temps réel pour la scène ou l'événementiel",
-      "avoid_if": "Vous faites du motion design classique non temps réel",
+      "keep_if": "Tu crées des visuels temps réel pour la scène ou l'événementiel",
+      "avoid_if": "Tu fais du motion design classique non temps réel",
       "strengths": [
         "Rendu temps réel puissant (GPU)",
         "Éditions adaptées au rendu vidéo ou au live",
@@ -4590,8 +4594,8 @@
     ],
     "price_verified_on": "2026-06-17",
     "verdict_fr": {
-      "keep_if": "Vous faites du compositing VFX professionnel pour le film ou la pub",
-      "avoid_if": "Vous voulez seulement du montage vidéo simple",
+      "keep_if": "Tu fais du compositing VFX professionnel pour le film ou la pub",
+      "avoid_if": "Tu veux seulement du montage vidéo simple",
       "strengths": [
         "Standard de l'industrie VFX",
         "Compositing nodal très puissant",
@@ -4630,8 +4634,8 @@
     "description_en": "Free open-source live video capture and broadcasting software, the streaming reference.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous voulez streamer ou enregistrer votre écran gratuitement",
-      "avoid_if": "Vous cherchez une solution ultra-simple sans configuration",
+      "keep_if": "Tu veux streamer ou enregistrer ton écran gratuitement",
+      "avoid_if": "Tu cherches une solution ultra-simple sans configuration",
       "strengths": [
         "Entièrement gratuit et open source",
         "Sans filigrane ni limite, usage commercial autorisé",
@@ -4666,41 +4670,41 @@
     "website": "https://home.otoy.com/render/octane-render/",
     "category": "creation",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 19,99 €/mois, plan Octane Studio+."
+      "free": "Prime : licence gratuite à renouvellement automatique, un GPU, certains plugins uniquement, sans rendu réseau ni Standalone CUDA.",
+      "paid": "Studio+ : 19,99 €/mois facturés à l’année, ou 23,95 €/mois facturés au mois."
     },
-    "description_fr": "OctaneRender est un moteur de rendu GPU spectral avec support RTX, en abonnement Studio+ dès 23,95 €/mois, essai de 30 jours, sans plan gratuit.",
-    "description_en": "OctaneRender is a GPU-accelerated spectral renderer with RTX support, sold as one Studio+ subscription from €23.95/month, with a 30-day trial and no free plan.",
+    "description_fr": "OctaneRender est un moteur de rendu GPU spectral. Studio+ coûte 19,99 €/mois en équivalent annuel ou 23,95 €/mois en facturation mensuelle.",
+    "description_en": "OctaneRender is a spectral GPU renderer. Studio+ costs €19.99/month billed annually or €23.95/month billed monthly.",
     "alternatives": [
       "blender"
     ],
-    "price_verified_on": "2026-10-02",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Tu rends déjà sur des GPU NVIDIA et tu veux un seul abonnement couvrant le rendu spectral, le débruitage par IA et le rendu réseau illimité",
-      "avoid_if": "Tu rends principalement sur du matériel non NVIDIA, car les gains d'accélération RTX ne s'appliqueront pas",
+      "keep_if": "Tu disposes d’un GPU compatible et veux du rendu spectral avec débruitage IA et jusqu’à dix nœuds de rendu réseau natif par défaut",
+      "avoid_if": "Ton poste ne répond pas aux exigences matérielles d’Octane ou tu recherches une licence perpétuelle",
       "strengths": [
-        "L'accélération RTX offre un gain mesuré de 2 à 5x sur les GPU NVIDIA, plutôt qu'une promesse de performance vague",
-        "Un seul abonnement Studio+ inclut le rendu réseau illimité sur 10+ nœuds, au lieu d'une licence par nœud"
+        "Accélération GPU avec RTX sur les cartes NVIDIA compatibles ; Octane X sur Apple Silicon",
+        "Studio+ inclut dix nœuds de rendu réseau natif par défaut, sans limite de GPU par machine ; au-delà, contacter OTOY"
       ],
       "weaknesses": [
-        "Les gains de vitesse RTX dépendent de posséder des GPU NVIDIA ; le moteur est moins avantageux sur un autre matériel",
-        "Les pages marketing ne détaillent pas les applications hôtes prises en charge (3ds Max, Cinema 4D, Blender), donc la compatibilité des plugins doit être vérifiée séparément"
+        "Sous Windows et Linux, le rendu exige une carte NVIDIA compatible CUDA ; Octane X a ses propres exigences matérielles",
+        "Deadline et Team Render nécessitent une licence Studio+ par nœud. Vérifie la compatibilité avec la version de ton logiciel 3D"
       ]
     },
     "verdict_en": {
       "score": "3.4/5",
       "label": "Good",
-      "keep_if": "You already render on NVIDIA GPUs and want one subscription covering spectral rendering, AI denoising and unlimited network rendering",
-      "avoid_if": "You render mainly on non-NVIDIA hardware, since the RTX-accelerated speedups will not apply",
+      "keep_if": "You have a compatible GPU and want spectral rendering with AI denoising and up to ten native network render nodes by default",
+      "avoid_if": "Your workstation does not meet Octane’s hardware requirements or you need a perpetual licence",
       "strengths": [
-        "RTX acceleration gives a measured 2-5x speedup on NVIDIA GPUs instead of a vague performance claim",
-        "One Studio+ subscription includes unlimited network rendering across 10+ nodes instead of per-node licensing"
+        "GPU acceleration with RTX on supported NVIDIA cards; Octane X on Apple Silicon",
+        "Studio+ includes ten native network render nodes by default, with no GPU limit per machine; contact OTOY for more"
       ],
       "weaknesses": [
-        "RTX speed gains depend on owning NVIDIA GPUs; the renderer is less advantageous on other hardware",
-        "The marketing pages do not detail which host applications (3ds Max, Cinema 4D, Blender) are supported, so plugin compatibility needs checking separately"
+        "On Windows and Linux, rendering requires a compatible NVIDIA CUDA card; Octane X has separate hardware requirements",
+        "Deadline and Team Render require a Studio+ licence per node. Check compatibility with your 3D software version"
       ]
     }
   },
@@ -4761,8 +4765,8 @@
     "description_fr": "Librairie JavaScript créative pour dessin, interaction et apprentissage code.",
     "description_en": "Creative JavaScript library for drawing, interaction, and code learning.",
     "verdict_fr": {
-      "keep_if": "Vous faites du creative coding ou de l'art génératif",
-      "avoid_if": "Vous cherchez un outil no-code sans programmation",
+      "keep_if": "Tu fais du creative coding ou de l'art génératif",
+      "avoid_if": "Tu cherches un outil no-code sans programmation",
       "strengths": [
         "Entièrement gratuit et open source",
         "Très accessible aux débutants",
@@ -4801,8 +4805,8 @@
     "description_en": "Drag-and-drop page builder for Shopify, an alternative to GemPages with a free plan.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous gérez une boutique Shopify et voulez des pages personnalisées",
-      "avoid_if": "Vous n'êtes pas sur Shopify",
+      "keep_if": "Tu gères une boutique Shopify et veux des pages personnalisées",
+      "avoid_if": "Tu n'es pas sur Shopify",
       "strengths": [
         "Intégration native et fluide avec Shopify",
         "Éditeur visuel accessible aux non-développeurs",
@@ -4884,8 +4888,8 @@
     "description_en": "Visual search engine and long-tail traffic channel for creative content and products.",
     "price_verified_on": "2026-05-10",
     "verdict_fr": {
-      "keep_if": "Votre audience cherche de l'inspiration visuelle (déco, mode, food, DIY)",
-      "avoid_if": "Votre offre est très technique ou B2B de niche",
+      "keep_if": "Ton audience cherche de l'inspiration visuelle (déco, mode, food, DIY)",
+      "avoid_if": "Ton offre est très technique ou B2B de niche",
       "strengths": [
         "Accès et compte business entièrement gratuits",
         "Fort potentiel de trafic durable via la recherche visuelle",
@@ -4913,53 +4917,6 @@
     }
   },
   {
-    "name": "Pixco",
-    "slug": "pixco",
-    "url_fr": "https://tooltrim.com/fr/tool/pixco",
-    "url_en": "https://tooltrim.com/en/tool/pixco",
-    "website": "https://pixco.io",
-    "category": "creation",
-    "pricing": {
-      "free": "Crédits gratuits",
-      "paid": "Pro 59$/mois"
-    },
-    "description_fr": "Éditeur photo IA en ligne pour retouche, suppression de fond et amélioration d'images.",
-    "description_en": "Online AI photo editor for retouching, background removal and image enhancement.",
-    "alternatives": [
-      "Remove.bg",
-      "canva"
-    ],
-    "price_verified_on": "2026-05-08",
-    "verdict_fr": {
-      "keep_if": "Vous travaillez dans Framer et cherchez à accélérer la conception de sites clients",
-      "avoid_if": "Vous avez besoin d'un accès illimité à de nombreux templates et préférez un modèle d'abonnement",
-      "strengths": [
-        "Templates de haute qualité pensés pour la conversion et l'expérience utilisateur",
-        "Achat à l'unité, sans engagement long terme ni abonnement",
-        "Guides complets fournis avec chaque template"
-      ],
-      "weaknesses": [
-        "La somme s'élève rapidement si vous travaillez sur plusieurs projets variés",
-        "Chaque template partagé par d'autres acheteurs : demande du travail de différenciation",
-        "Tarification éclatée : le prix varie selon le template, sans offre d'accès global"
-      ]
-    },
-    "verdict_en": {
-      "keep_if": "You work in Framer and want to speed up client website design",
-      "avoid_if": "You need unlimited access to many templates and prefer a subscription model",
-      "strengths": [
-        "High-quality templates built with conversion and UX in mind",
-        "Buy individual templates without subscription or long-term commitment",
-        "Complete implementation guides included with each template"
-      ],
-      "weaknesses": [
-        "Costs add up quickly if working on multiple varied projects",
-        "Each template is shared by other buyers: requires differentiation work",
-        "Pricing not centralized: costs vary by template with no global access bundle"
-      ]
-    }
-  },
-  {
     "name": "Pixelmator Pro",
     "slug": "pixelmator-pro",
     "url_fr": "https://tooltrim.com/fr/tool/pixelmator-pro",
@@ -4974,8 +4931,8 @@
     "description_en": "Apple-native photo editing and composition app for Mac and iPad.",
     "price_verified_on": "2026-08-29",
     "verdict_fr": {
-      "keep_if": "Vous travaillez surtout sur Mac et voulez un éditeur photo et graphique rapide sans abonnement",
-      "avoid_if": "Votre flux doit fonctionner sur Windows, Linux ou dans un navigateur",
+      "keep_if": "Tu travailles surtout sur Mac et veux un éditeur photo et graphique rapide sans abonnement",
+      "avoid_if": "Ton flux doit fonctionner sur Windows, Linux ou dans un navigateur",
       "strengths": [
         "Achat unique disponible pour la version Mac",
         "Perfs excellentes sur Apple Silicon (très fluide)",
@@ -5011,7 +4968,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : 3 Go de stockage, galeries illimitées, jusqu'à 3 applications mobiles, commission de 15 % sur les ventes en boutique",
-      "paid": "Dès 8 $/mois, plan Basic."
+      "paid": "Dès 8 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Livraison de galeries photo client, site portfolio et vente de tirages numériques pour photographes, avec un plan gratuit qui prélève 15% de commission sur les ventes.",
     "description_en": "Client photo gallery delivery, portfolio website and print/digital sales for photographers, with a free plan that takes a 15% sales commission.",
@@ -5057,8 +5014,8 @@
     "description_en": "Planning and scheduling for Instagram and other social media posts.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous soignez l'esthétique de votre feed Instagram ou Pinterest",
-      "avoid_if": "Vous n'avez qu'un seul réseau et peu de publications",
+      "keep_if": "Tu soignes l'esthétique de ton feed Instagram ou Pinterest",
+      "avoid_if": "Tu n'as qu'un seul réseau et peu de publications",
       "strengths": [
         "Aperçu visuel du feed avant publication",
         "Programmation multi-réseaux centralisée",
@@ -5094,7 +5051,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Basic free account with limited storage and features, cannot be downgraded back to after subscribing",
-      "paid": "Dès 12 $/mois, plan Unlimited Audio."
+      "paid": "Dès 12 $/mois en paiement annuel, plan Unlimited Audio."
     },
     "description_fr": "Podbean héberge des podcasts et les distribue vers les principaux annuaires, avec insertion publicitaire et abonnements auditeurs intégrés sur les plans payants.",
     "description_en": "Podbean hosts podcasts and distributes them to major directories, with built-in ad insertion and listener subscriptions on paid plans.",
@@ -5146,8 +5103,8 @@
     "description_en": "All-in-one audio and video studio, formerly Podcastle, with Magic Dust, transcription, and text-based editing.",
     "price_verified_on": "2026-08-29",
     "verdict_fr": {
-      "keep_if": "Vous enregistrez des podcasts à distance avec des invités",
-      "avoid_if": "Vous avez déjà une chaîne d'édition audio professionnelle",
+      "keep_if": "Tu enregistres des podcasts à distance avec des invités",
+      "avoid_if": "Tu as déjà une chaîne d'édition audio professionnelle",
       "strengths": [
         "Enregistrement à distance simple et multipiste",
         "Outils d'édition et de transcription par IA",
@@ -5189,8 +5146,8 @@
     "description_en": "Social media scheduler with AI content and AI videos for creators and agencies.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous publiez sur de nombreux réseaux à la fois",
-      "avoid_if": "Vous ne gérez qu'un seul réseau",
+      "keep_if": "Tu publies sur de nombreux réseaux à la fois",
+      "avoid_if": "Tu ne gères qu'un seul réseau",
       "strengths": [
         "Large couverture de réseaux sociaux",
         "Accès équipe illimité sans surcoût par siège",
@@ -5232,8 +5189,8 @@
     "description_en": "Productivity add-in for PowerPoint, Excel and Word: thousands of templates, vector icons, editable maps and diagrams (Gantt, Mekko, waterfall) and HD images.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous produisez beaucoup de slides et de documents Office",
-      "avoid_if": "Vous créez rarement des présentations",
+      "keep_if": "Tu produis beaucoup de slides et de documents Office",
+      "avoid_if": "Tu crées rarement des présentations",
       "strengths": [
         "Énorme bibliothèque de modèles et d'éléments",
         "Diagrammes avancés (Gantt, Mekko, waterfall)",
@@ -5272,8 +5229,8 @@
     "description_en": "WordPress link shortening and tracking plugin, with cloaking for affiliate use.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous gérez beaucoup de liens d'affiliation sur WordPress",
-      "avoid_if": "Votre site n'est pas sous WordPress",
+      "keep_if": "Tu gères beaucoup de liens d'affiliation sur WordPress",
+      "avoid_if": "Ton site n'est pas sous WordPress",
       "strengths": [
         "Intégration native à WordPress",
         "Masquage et redirections avancées",
@@ -5309,7 +5266,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Offre Basic, confirmée comme l'un des onglets officiels (Basic / Individuel / Étudiants et enseignants / Entreprises) ; présentations publiques uniquement, limite de stockage exacte selon une étude tarifaire tierce.",
-      "paid": "Dès 5 €/mois, plan Standard."
+      "paid": "Dès 5 €/mois en paiement annuel, plan Standard."
     },
     "description_fr": "Prezi conçoit des présentations non linéaires en zoom, qui se déplacent sur une toile plutôt que d'enchaîner des diapositives statiques.",
     "description_en": "Prezi builds zooming, non-linear presentations that move around a canvas instead of flipping through static slides.",
@@ -5357,8 +5314,8 @@
     "description_fr": "DAW standard studio pour audio professionnel, mixage et postproduction.",
     "description_en": "Studio-standard DAW for professional audio, mixing, and post-production.",
     "verdict_fr": {
-      "keep_if": "Vous travaillez en studio pro ou visez ce milieu",
-      "avoid_if": "Vous débutez et cherchez surtout à produire des beats",
+      "keep_if": "Tu travailles en studio pro ou vises ce milieu",
+      "avoid_if": "Tu débutes et cherches surtout à produire des beats",
       "strengths": [
         "Standard reconnu des studios professionnels",
         "Montage et mixage audio d'une grande précision",
@@ -5399,8 +5356,8 @@
     "description_fr": "Environnement creative coding pour arts visuels et prototypage.",
     "description_en": "Creative coding environment for visual arts and prototyping.",
     "verdict_fr": {
-      "keep_if": "Vous voulez apprendre à coder par le visuel",
-      "avoid_if": "Vous voulez créer des visuels sans écrire de code",
+      "keep_if": "Tu veux apprendre à coder par le visuel",
+      "avoid_if": "Tu veux créer des visuels sans écrire de code",
       "strengths": [
         "Entièrement gratuit et open source",
         "Excellente porte d'entrée vers le code créatif",
@@ -5528,8 +5485,8 @@
     "description_en": "Video creation platform for businesses and agencies.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous produisez souvent de courtes vidéos marketing",
-      "avoid_if": "Vous faites du montage vidéo créatif et sur mesure",
+      "keep_if": "Tu produis souvent de courtes vidéos marketing",
+      "avoid_if": "Tu fais du montage vidéo créatif et sur mesure",
       "strengths": [
         "Banque de médias sous licence intégrée",
         "Modèles pour produire vite",
@@ -5571,8 +5528,8 @@
     "description_en": "Writing assistant to improve style, grammar and clarity.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous écrivez de longs textes en anglais et voulez soigner le style",
-      "avoid_if": "Vous écrivez surtout dans une autre langue que l'anglais",
+      "keep_if": "Tu écris de longs textes en anglais et veux soigner le style",
+      "avoid_if": "Tu écris surtout dans une autre langue que l'anglais",
       "strengths": [
         "Analyse de style bien plus poussée que la seule grammaire",
         "Rapports utiles pour l'écriture longue et la fiction",
@@ -5608,7 +5565,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 23,25 $/mois, plan Prepaid Annual Subscription."
+      "paid": "Dès 23,25 $/mois en paiement annuel, plan Prepaid Annual Subscription."
     },
     "description_fr": "QuarkXPress est un logiciel de PAO professionnel pour brochures, magazines et livres, vendu en abonnement annuel ou en licence perpétuelle à l'achat unique.",
     "description_en": "QuarkXPress is professional desktop publishing software for brochures, magazines and books, sold either as an annual subscription or a one-time perpetual license.",
@@ -5697,8 +5654,8 @@
     "description_en": "WordPress SEO plugin, an alternative to Yoast with more free features.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Votre site tourne sous WordPress et vous soignez le SEO",
-      "avoid_if": "Votre site n'est pas sous WordPress",
+      "keep_if": "Ton site tourne sous WordPress et tu soignes le SEO",
+      "avoid_if": "Ton site n'est pas sous WordPress",
       "strengths": [
         "Version gratuite très complète",
         "Gestion fine des schémas et redirections",
@@ -5776,45 +5733,45 @@
     "website": "https://www.maxon.net/en/red-giant",
     "category": "creation",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 53 $/mois, plan Red Giant (complet, avec Universe)."
+      "free": "Pas de plan gratuit permanent ; essai Maxon One de 14 jours.",
+      "paid": "Boutique France : 59,90 €/mois équivalent annuel (718,80 €/an), ou 94,80 €/mois en facturation mensuelle. TVA potentielle incluse."
     },
-    "description_fr": "Red Giant est une suite professionnelle complète de plus de 50 plugins VFX et motion design créés par Maxon pour After Effects, Premiere Pro, et autres applications vidéo. Inclut Trapcode (particules, éclats lens, lumières), Universe (transitions, effets), effets de couleur, et toolsets spécialisés. Livré avec mises à jour mensuelles et accès à Maxon Studio (templates).",
-    "description_en": "Red Giant is a professional suite of 50+ VFX and motion design plugins created by Maxon for After Effects, Premiere Pro, and video apps. Includes Trapcode (particles, lens flares, lights), Universe (transitions, effects), color tools, and specialized toolsets. Ships with monthly updates and Maxon Studio (templates).",
+    "description_fr": "La suite Maxon réunit Trapcode, Universe, Magic Bullet, VFX et Maxon Studio pour le motion design, le montage et la postproduction.",
+    "description_en": "Maxon's suite combines Trapcode, Universe, Magic Bullet, VFX and Maxon Studio for motion design, editing and postproduction.",
     "alternatives": [
       "DaVinci Resolve"
     ],
-    "price_verified_on": "2026-09-25",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
-      "keep_if": "Tu travailles déjà quotidiennement dans After Effects ou Premiere Pro et utilises régulièrement des effets d'au moins deux ou trois des quatre suites (particules, transitions, couleur, VFX)",
-      "avoid_if": "Tu n'as besoin que d'un seul type d'effet précis (par ex. juste des transitions, ou juste l'étalonnage) ou tu n'utilises pas déjà une application Adobe hôte compatible",
+      "keep_if": "Plusieurs familles d'effets reviennent régulièrement dans tes projets et sont compatibles avec tes hôtes",
+      "avoid_if": "Tu n'utilises que les transitions ou l'étalonnage, et une solution ciblée ou native suffit",
       "strengths": [
         "Couverture très large des besoins VFX/motion design (particules, transitions, couleur, incrustation) dans un seul pack",
         "Intégration profonde et native dans le panneau d'effets d'After Effects et Premiere Pro",
         "Installeur unique et mises à jour régulières qui gardent les quatre suites à jour ensemble"
       ],
       "weaknesses": [
-        "Tarification uniquement par abonnement, sans option de licence perpétuelle, contrairement à certains concurrents",
-        "Nécessite une application hôte compatible pour fonctionner ; inutilisable en tant que logiciel autonome",
-        "Mauvais rapport qualité-prix pour quelqu'un qui n'a besoin que d'une seule catégorie d'effets restreinte, car le prix couvre tout le pack de plus de 50 plugins"
+        "Abonnement récurrent ; coût élevé si une seule famille d'effets suffit",
+        "Chaque plugin exige un hôte compatible, pas un logiciel autonome",
+        "Rendu et modifications des effets dépendants de la disponibilité du plugin et de sa licence"
       ]
     },
     "verdict_en": {
       "score": "3.2/5",
       "label": "Good",
-      "keep_if": "You already work daily in After Effects or Premiere Pro and regularly use effects from at least two or three of the four suites (particles, transitions, color, VFX)",
-      "avoid_if": "You only need one specific effect type (e.g. just transitions, or just color grading) or don't already use a compatible Adobe host app",
+      "keep_if": "You regularly use several effect categories and they are compatible with your host apps",
+      "avoid_if": "You only need transitions or color grading, and a focused or built-in solution is sufficient",
       "strengths": [
         "Very wide coverage of VFX/motion design needs (particles, transitions, color, keying) in one bundle",
         "Deep, native-feeling integration inside After Effects and Premiere Pro's own effects panel",
         "Single unified installer and regular version updates keep all four suites current together"
       ],
       "weaknesses": [
-        "Subscription-only pricing with no perpetual license option, unlike some competitors",
-        "Requires a compatible host app to function at all; it is not usable as standalone software",
-        "Poor value for someone who only needs one narrow effect category, since the price covers the whole 50+ plugin bundle"
+        "Recurring subscription; expensive if only one kind of effect is needed",
+        "Each plugin requires a compatible host, not a standalone app",
+        "Rendering or editing plugin effects depends on plugin availability and licensing"
       ]
     }
   },
@@ -5835,10 +5792,12 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Bibliothèque de plugins de transitions, effets vidéo et animation graphique",
-      "avoid_if": "Ton outil actuel couvre déjà ce besoin sans étape supplémentaire",
+      "keep_if": "Tu montes des vidéos avec des titres et des transitions chaque semaine",
+      "avoid_if": "Les effets de ton logiciel te suffisent",
       "strengths": [
-        "Bibliothèque de plugins de transitions, effets vidéo et animation graphique"
+        "Effets de texte, transitions, halos et rendus rétro dans une seule collection",
+        "Aperçu en temps réel grâce à la carte graphique",
+        "Fonctionne dans Premiere Pro, After Effects et Final Cut Pro"
       ],
       "weaknesses": [
         "Compatibilité et licences à vérifier selon le poste et le workflow",
@@ -5848,10 +5807,12 @@
     "verdict_en": {
       "score": "3.6/5",
       "label": "Very good",
-      "keep_if": "A plugin library for transitions, video effects and motion graphics",
-      "avoid_if": "Your existing tool already covers this need without another step",
+      "keep_if": "You edit videos with titles and transitions every week",
+      "avoid_if": "Your software's own effects are enough",
       "strengths": [
-        "A plugin library for transitions, video effects and motion graphics"
+        "Text effects, transitions, glows and retro looks in one collection",
+        "Real-time preview through the graphics card",
+        "Works in Premiere Pro, After Effects and Final Cut Pro"
       ],
       "weaknesses": [
         "Check compatibility and licensing for your workstation and workflow",
@@ -5868,7 +5829,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 24,08 $/mois, plan Redshift standalone (annual billing)."
+      "paid": "Dès 24,08 $/mois en paiement annuel, plan Redshift standalone (annual billing)."
     },
     "description_fr": "Redshift est un moteur de rendu GPU qui se connecte à Houdini, Maya, 3ds Max, Blender et d'autres applications 3D pour un rendu rapide.",
     "description_en": "Redshift is a GPU-accelerated renderer that plugs into Houdini, Maya, 3ds Max, Blender and other 3D applications for fast photorealistic rendering.",
@@ -5880,28 +5841,28 @@
       "score": "3.4/5",
       "label": "Bon",
       "keep_if": "Tu utilises déjà Houdini, Maya, 3ds Max ou Blender et as besoin d'un rendu GPU rapide sans passer à Cinema 4D",
-      "avoid_if": "Tu as déjà un abonnement Cinema 4D ou Maxon One, puisque Redshift est déjà inclus sans coût supplémentaire",
+      "avoid_if": "Tu as déjà Cinema 4D ou Maxon One et ne rends que sur ton poste principal : un abonnement Redshift séparé n’est pas nécessaire",
       "strengths": [
         "Se connecte à la plupart des grandes applications 3D (Houdini, Maya, 3ds Max, Blender), donc un studio n'a pas besoin de changer de logiciel principal pour obtenir le rendu GPU",
-        "Déjà inclus gratuitement avec Cinema 4D et Maxon One, donc les clients Maxon existants l'obtiennent sans abonnement supplémentaire"
+        "Redshift GPU est inclus avec Cinema 4D et Maxon One sur le poste licencié"
       ],
       "weaknesses": [
         "Aucun palier gratuit pour une utilisation autonome, contrairement à certaines alternatives open source",
-        "Seul, il ne sert à rien sans une application 3D hôte compatible et un GPU, donc il s'ajoute à une facture logicielle existante plutôt que d'en remplacer une"
+        "Nécessite un hôte 3D compatible ; peut utiliser le CPU ou un GPU compatible. Les nœuds de rendu GPU supplémentaires nécessitent leur propre licence"
       ]
     },
     "verdict_en": {
       "score": "3.4/5",
       "label": "Good",
       "keep_if": "You already use Houdini, Maya, 3ds Max or Blender and need fast GPU rendering without switching to Cinema 4D",
-      "avoid_if": "You already have a Cinema 4D or Maxon One subscription, since Redshift is already included at no extra cost",
+      "avoid_if": "You already subscribe to Cinema 4D or Maxon One and render only on your primary workstation: no separate Redshift subscription is needed",
       "strengths": [
         "Plugs into most major 3D applications (Houdini, Maya, 3ds Max, Blender), so a studio does not need to switch its main software to get GPU rendering",
-        "Already included free with Cinema 4D and Maxon One, so existing Maxon customers get it without an extra subscription"
+        "Redshift GPU is included with Cinema 4D and Maxon One on the licensed workstation"
       ],
       "weaknesses": [
         "No free tier at all for standalone use, unlike some open-source alternatives",
-        "On its own it does nothing without a compatible host 3D application and a GPU, so it adds to an existing software bill rather than replacing one"
+        "Requires a compatible 3D host; can render using the CPU or a supported GPU. Additional GPU render nodes need their own licence"
       ]
     }
   },
@@ -5916,8 +5877,8 @@
     "description_en": "Instant background removal from any image. Free and API available.",
     "price_verified_on": "2026-06-15",
     "verdict_fr": {
-      "keep_if": "Vous détourez régulièrement des visuels produits ou portraits",
-      "avoid_if": "Vous ne détourez qu'une image de temps en temps",
+      "keep_if": "Tu détoures régulièrement des visuels produits ou portraits",
+      "avoid_if": "Tu ne détoures qu'une image de temps en temps",
       "strengths": [
         "Détourage automatique très rapide",
         "Qualité solide sur portraits et produits",
@@ -5956,8 +5917,8 @@
     "description_en": "Automates republishing content from one format to other social platforms.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous publiez le même contenu sur plusieurs plateformes",
-      "avoid_if": "Vous publiez sur une seule plateforme",
+      "keep_if": "Tu publies le même contenu sur plusieurs plateformes",
+      "avoid_if": "Tu publies sur une seule plateforme",
       "strengths": [
         "Automatise la distribution multi-plateformes",
         "Convertit vidéo et audio entre formats",
@@ -5998,8 +5959,8 @@
     "description_fr": "VJing, vidéo live, mapping et performance audiovisuelle.",
     "description_en": "VJing, live video, mapping, and audiovisual performance.",
     "verdict_fr": {
-      "keep_if": "Vous faites du VJing ou pilotez des visuels en concert ou en club",
-      "avoid_if": "Vous cherchez un logiciel de montage vidéo linéaire",
+      "keep_if": "Tu fais du VJing ou pilotes des visuels en concert ou en club",
+      "avoid_if": "Tu cherches un logiciel de montage vidéo linéaire",
       "strengths": [
         "Référence du VJing et des visuels live",
         "Mapping de projection puissant (Arena)",
@@ -6081,8 +6042,8 @@
     "description_en": "AI and professional human transcription and captioning, your choice.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de transcriptions ou de sous-titres fiables régulièrement",
-      "avoid_if": "Un simple export IA gratuit d'un autre outil vous suffit",
+      "keep_if": "Tu as besoin de transcriptions ou de sous-titres fiables régulièrement",
+      "avoid_if": "Un simple export IA gratuit d'un autre outil te suffit",
       "strengths": [
         "Transcription humaine très précise disponible",
         "Option IA rapide pour les volumes",
@@ -6117,15 +6078,15 @@
     "website": "https://screen.studio",
     "category": "creation",
     "pricing": {
-      "free": "Gratuit pour enregistrer et prévisualiser",
+      "free": "Pas de plan gratuit.",
       "paid": "Annuel 9$/mois ($108/an) · Mensuel 29$/mois"
     },
     "description_fr": "Enregistreur d'écran Mac avec effets cinématiques automatiques — pour des démos pro.",
     "description_en": "Mac screen recorder with automatic cinematic effects — for pro demos.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous êtes sur Mac et créez des démos ou tutoriels produits",
-      "avoid_if": "Vous êtes sous Windows ou Linux",
+      "keep_if": "Tu es sur Mac et crées des démos ou tutoriels produits",
+      "avoid_if": "Tu es sous Windows ou Linux",
       "strengths": [
         "Rendu professionnel automatique (zooms, caméra)",
         "Gain de temps face à un montage manuel",
@@ -6171,8 +6132,8 @@
     ],
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous êtes sur Mac et créez des démos ou tutoriels",
-      "avoid_if": "Vous êtes sous Windows ou Linux",
+      "keep_if": "Tu es sur Mac et crées des démos ou tutoriels",
+      "avoid_if": "Tu es sous Windows ou Linux",
       "strengths": [
         "Zoom et suivi automatiques pratiques",
         "Effets de caméra 3D pour un rendu soigné",
@@ -6211,8 +6172,8 @@
     "description_en": "Shoppable link platform for fashion, beauty, and lifestyle influencers, an alternative to LTK.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous êtes créateur mode/beauté/lifestyle et voulez monétiser vos recommandations",
-      "avoid_if": "Vous ne recommandez pas de produits à votre audience",
+      "keep_if": "Tu es créateur mode/beauté/lifestyle et veux monétiser tes recommandations",
+      "avoid_if": "Tu ne recommandes pas de produits à ton audience",
       "strengths": [
         "Gratuit et simple à démarrer pour les créateurs",
         "Vitrine de liens et suivi des commissions",
@@ -6251,8 +6212,8 @@
     "description_en": "WordPress image compression plugin to speed up site loading.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous gérez un ou plusieurs sites où la vitesse d'affichage compte",
-      "avoid_if": "Vous n'avez que quelques images à compresser une fois",
+      "keep_if": "Tu gères un ou plusieurs sites où la vitesse d'affichage compte",
+      "avoid_if": "Tu n'as que quelques images à compresser une fois",
       "strengths": [
         "Bonne compression avec formats modernes (WebP, AVIF)",
         "Plugin WordPress simple à mettre en place",
@@ -6293,8 +6254,8 @@
     "description_fr": "Base de références cinématographiques pour moodboards, cadrages, lumière et direction image.",
     "description_en": "Cinematic reference database for moodboards, framing, lighting, and art direction.",
     "verdict_fr": {
-      "keep_if": "Vous préparez des tournages et cherchez des références visuelles",
-      "avoid_if": "Vous cherchez des images libres de droits à réutiliser commercialement",
+      "keep_if": "Tu prépares des tournages et cherches des références visuelles",
+      "avoid_if": "Tu cherches des images libres de droits à réutiliser commercialement",
       "strengths": [
         "Immense bibliothèque de plans en HD",
         "Recherche très fine par critères techniques",
@@ -6333,8 +6294,8 @@
     "description_en": "Newsletter cross-recommendation program to grow your subscriber list.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous voulez faire croître votre infolettre par le parrainage",
-      "avoid_if": "Votre audience est trop petite pour intéresser des partenaires",
+      "keep_if": "Tu veux faire croître ton infolettre par le parrainage",
+      "avoid_if": "Ton audience est trop petite pour intéresser des partenaires",
       "strengths": [
         "Réseau de partenaires pour monétiser chaque abonné recommandé",
         "Système de recommandations croisées bien rodé",
@@ -6413,7 +6374,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 79 $/mois, plan Essentials."
+      "paid": "Dès 79 $/mois en paiement annuel, plan Essentials."
     },
     "description_fr": "Une plateforme de gestion des réseaux sociaux par siège : planification, boîte de réception unifiée, veille et reporting, dès 99 $/siège/mois.",
     "description_en": "A per-seat social media management platform: scheduling, unified inbox, listening, and reporting, starting at $99 per seat monthly.",
@@ -6502,7 +6463,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 21 $/mois, plan Essentials."
+      "paid": "Dès 21 $/mois en paiement annuel, plan Essentials."
     },
     "description_fr": "Bibliothèque de stock par abonnement avec téléchargements illimités de vidéos, photos et illustrations, plus des outils de génération par IA.",
     "description_en": "Subscription stock library with unlimited downloads of video, photos, and illustrations, plus AI generation tools.",
@@ -6551,8 +6512,8 @@
     "description_en": "Mobile app to create social stories: 700+ photo/video templates (film, paper, collage, neon), vintage film filters, designer fonts and backdrops.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous créez des stories soignées depuis votre mobile",
-      "avoid_if": "Vous montez surtout sur ordinateur",
+      "keep_if": "Tu crées des stories soignées depuis ton mobile",
+      "avoid_if": "Tu montes surtout sur ordinateur",
       "strengths": [
         "Très large choix de modèles",
         "Rendu esthétique film/vintage",
@@ -6591,8 +6552,8 @@
     "description_en": "Automatically generates animated, styled captions for short videos.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous produisez beaucoup de vidéos courtes",
-      "avoid_if": "Vous montez surtout des vidéos longues et complexes",
+      "keep_if": "Tu produis beaucoup de vidéos courtes",
+      "avoid_if": "Tu montes surtout des vidéos longues et complexes",
       "strengths": [
         "Sous-titres animés rapides et multilingues",
         "B-rolls et effets générés automatiquement",
@@ -6716,22 +6677,22 @@
     "slug": "superdev-pro",
     "url_fr": "https://tooltrim.com/fr/tool/superdev-pro",
     "url_en": "https://tooltrim.com/en/tool/superdev-pro",
-    "website": "https://superdev.pro",
+    "website": "https://superdevpro.com/",
     "category": "creation",
     "pricing": {
-      "free": "Plan gratuit",
-      "paid": "Pro 59$/mois"
+      "free": "Extension gratuite à installer, avec des outils limités.",
+      "paid": "Licence à vie : 79 $ (19 $ en promotion le 26/12/2026)."
     },
-    "description_fr": "Suite d'outils IA pour développeurs : génération de code, revue et documentation.",
-    "description_en": "AI toolkit for developers: code generation, review and documentation.",
+    "description_fr": "Extension de navigateur qui réunit plus de 50 outils pour inspecter et retoucher une page web.",
+    "description_en": "Browser extension with 50+ tools to inspect and tweak a web page.",
     "alternatives": [
       "GitHub Copilot free",
       "cursor"
     ],
-    "price_verified_on": "2026-05-08",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
-      "keep_if": "Vous travaillez le front-end ou le design dans le navigateur",
-      "avoid_if": "Les DevTools du navigateur vous suffisent déjà",
+      "keep_if": "Tu travailles le front-end ou le design dans le navigateur",
+      "avoid_if": "Les DevTools du navigateur te suffisent déjà",
       "strengths": [
         "Nombreux outils front réunis dans une extension",
         "Édition CSS et texte en direct pratique",
@@ -6759,46 +6720,6 @@
     }
   },
   {
-    "name": "Surfer AI",
-    "slug": "surfer-ai",
-    "url_fr": "https://tooltrim.com/fr/tool/surfer-ai",
-    "url_en": "https://tooltrim.com/en/tool/surfer-ai",
-    "website": "https://surferai.com",
-    "category": "creation",
-    "pricing": "À partir de ~89$/mois selon le volume d'articles générés.",
-    "description_fr": "Génère des articles optimisés SEO en analysant les pages déjà bien classées sur un mot-clé.",
-    "description_en": "Generates SEO-optimized articles by analyzing already well-ranked pages for a keyword.",
-    "price_verified_on": "2026-05-11",
-    "verdict_fr": {
-      "keep_if": "Vous produisez du contenu SEO régulièrement",
-      "avoid_if": "Vous publiez très peu d'articles",
-      "strengths": [
-        "Score d'optimisation clair pour cadrer la rédaction",
-        "Génération d'articles optimisés avec Surfer AI",
-        "Analyse des SERP et suggestions de mots-clés"
-      ],
-      "weaknesses": [
-        "Coût qui grimpe vite avec le volume",
-        "Articles IA facturés au crédit au-delà de l'inclus",
-        "Risque de sur-optimisation si suivi aveuglément"
-      ]
-    },
-    "verdict_en": {
-      "keep_if": "You produce SEO content regularly",
-      "avoid_if": "You publish very few articles",
-      "strengths": [
-        "Clear optimization score to frame writing",
-        "Optimized article generation with Surfer AI",
-        "SERP analysis and keyword suggestions"
-      ],
-      "weaknesses": [
-        "Cost climbs quickly with volume",
-        "AI articles billed per credit beyond the included amount",
-        "Risk of over-optimization if followed blindly"
-      ]
-    }
-  },
-  {
     "name": "systeme.io",
     "slug": "systeme-io",
     "url_fr": "https://tooltrim.com/fr/tool/systeme-io",
@@ -6810,8 +6731,8 @@
     "description_en": "All-in-one platform to sell online: sales funnels, email marketing, and courses.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous voulez regrouper tunnels, emails et cours en un seul outil",
-      "avoid_if": "Vous avez besoin de personnalisation ou de design très poussé",
+      "keep_if": "Tu veux regrouper tunnels, emails et cours en un seul outil",
+      "avoid_if": "Tu as besoin de personnalisation ou de design très poussé",
       "strengths": [
         "Tout-en-un : tunnels, emails, cours, affiliation",
         "Plan gratuit réellement utilisable",
@@ -6845,13 +6766,16 @@
     "url_en": "https://tooltrim.com/en/tool/tablepress",
     "website": "https://tablepress.com",
     "category": "creation",
-    "pricing": "Gratuit, fonctionnalités premium optionnelles disponibles.",
+    "pricing": {
+      "free": "Extension gratuite, fonctions de base sans limite de durée.",
+      "paid": "Versions Pro et Max payantes, avec des fonctions en plus."
+    },
     "description_fr": "Plugin WordPress gratuit pour créer et gérer des tableaux de données sur un site.",
     "description_en": "Free WordPress plugin to create and manage data tables on a site.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous gérez des tableaux de données sur un site WordPress",
-      "avoid_if": "Votre site n'est pas sous WordPress",
+      "keep_if": "Tu gères des tableaux de données sur un site WordPress",
+      "avoid_if": "Ton site n'est pas sous WordPress",
       "strengths": [
         "Version gratuite couvrant l'essentiel",
         "Éditeur simple, sans code",
@@ -6890,8 +6814,8 @@
     "description_en": "AI tool to create LinkedIn content and grow your professional presence.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous publiez régulièrement sur LinkedIn pour votre marque personnelle",
-      "avoid_if": "Vous publiez rarement sur LinkedIn",
+      "keep_if": "Tu publies régulièrement sur LinkedIn pour ta marque personnelle",
+      "avoid_if": "Tu publies rarement sur LinkedIn",
       "strengths": [
         "Génération et planification de posts au même endroit",
         "Banque d'inspiration pour trouver des angles",
@@ -6933,8 +6857,8 @@
     "description_en": "Teleprompter app (iPhone, iPad, macOS): read scripts, speeches and lyrics with auto or voice-driven scrolling, mirroring, speed control and built-in video recording.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous filmez face caméra et voulez lire un script fluidement",
-      "avoid_if": "Vous filmez rarement face caméra",
+      "keep_if": "Tu filmes face caméra et veux lire un script fluidement",
+      "avoid_if": "Tu filmes rarement face caméra",
       "strengths": [
         "Défilement auto et piloté par la voix",
         "Enregistrement vidéo intégré (4K en Pro)",
@@ -6969,18 +6893,18 @@
     "website": "https://www.tella.tv",
     "category": "creation",
     "pricing": {
-      "free": "Plan gratuit limité",
-      "paid": "Pro 12$/mois"
+      "free": "Pas de plan gratuit permanent, essai de 7 jours.",
+      "paid": "Dès 16 $ par utilisateur et par mois, plan Pro."
     },
     "description_fr": "Enregistrement et montage vidéo simple pour démos, tutoriels et cours en ligne.",
     "description_en": "Simple screen and camera recording with editing for demos, tutorials and courses.",
     "alternatives": [
       "Loom"
     ],
-    "price_verified_on": "2026-06-15",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
-      "keep_if": "Vous créez des vidéos de démonstration ou tutoriels soignés",
-      "avoid_if": "Vous cherchez un enregistreur totalement gratuit",
+      "keep_if": "Tu crées des vidéos de démonstration ou tutoriels soignés",
+      "avoid_if": "Tu cherches un enregistreur totalement gratuit",
       "strengths": [
         "Rendu soigné avec arrière-plans et mises en page",
         "Édition rapide directement dans le navigateur",
@@ -7019,8 +6943,8 @@
     "description_en": "Free GIF library, natively integrated into many messaging apps.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous voulez ajouter des GIF à vos conversations ou contenus",
-      "avoid_if": "Vous avez besoin de médias sous licence commerciale exclusive",
+      "keep_if": "Tu veux ajouter des GIF à tes conversations ou contenus",
+      "avoid_if": "Tu as besoin de médias sous licence commerciale exclusive",
       "strengths": [
         "Vaste catalogue de GIF animés",
         "Intégration native dans de nombreuses apps",
@@ -7062,8 +6986,8 @@
     "description_en": "Photo and video editing app (iOS/Android) for creators, focused on film-inspired aesthetics: presets, video effects, story templates, collages, feed planner and batch editing.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous voulez un rendu photo esthétique et cohérent",
-      "avoid_if": "Vous cherchez un éditeur pro sur ordinateur",
+      "keep_if": "Tu veux un rendu photo esthétique et cohérent",
+      "avoid_if": "Tu cherches un éditeur pro sur ordinateur",
       "strengths": [
         "Presets film au rendu soigné",
         "Photo, vidéo, collages et feed planner",
@@ -7102,8 +7026,8 @@
     "description_en": "WordPress plugin to manage and cloak affiliate links, with click tracking.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous gérez de nombreux liens d'affiliation sur WordPress",
-      "avoid_if": "Vous n'utilisez pas WordPress",
+      "keep_if": "Tu gères de nombreux liens d'affiliation sur WordPress",
+      "avoid_if": "Tu n'utilises pas WordPress",
       "strengths": [
         "Masquage et organisation des liens efficaces",
         "Suivi des clics intégré",
@@ -7144,8 +7068,8 @@
     "description_fr": "Librairie JavaScript 3D/WebGL pour expériences web immersives.",
     "description_en": "JavaScript 3D/WebGL library for immersive web experiences.",
     "verdict_fr": {
-      "keep_if": "Vous développez des expériences 3D pour le web",
-      "avoid_if": "Vous ne codez pas en JavaScript",
+      "keep_if": "Tu développes des expériences 3D pour le web",
+      "avoid_if": "Tu ne codes pas en JavaScript",
       "strengths": [
         "Entièrement gratuit et open source",
         "Bibliothèque mature et très utilisée",
@@ -7184,8 +7108,8 @@
     "description_en": "Optimized checkout and sales page to maximize conversion and average order value.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous vendez des produits digitaux ou des services",
-      "avoid_if": "Vous voulez tester gratuitement avant d'acheter",
+      "keep_if": "Tu vends des produits digitaux ou des services",
+      "avoid_if": "Tu veux tester gratuitement avant d'acheter",
       "strengths": [
         "Paiement unique, sans abonnement mensuel",
         "Aucun frais de transaction de plateforme",
@@ -7227,8 +7151,8 @@
     "description_en": "Maker of Topaz Labs' AI enhancement software: Photo AI (denoise, sharpen), Video AI (video enhancement) and Gigapixel (upscaling up to 6x, runs locally on your GPU).",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous améliorez photos ou vidéos avec des modèles IA de référence",
-      "avoid_if": "Un enhancer gratuit basique vous suffit",
+      "keep_if": "Tu améliores photos ou vidéos avec des modèles IA de référence",
+      "avoid_if": "Un enhancer gratuit basique te suffit",
       "strengths": [
         "Qualité d'amélioration parmi les meilleures",
         "Agrandissement jusqu'à 6× (Gigapixel)",
@@ -7264,7 +7188,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 16,58 $/mois, plan Photo (annual)."
+      "paid": "Dès 16,58 $/mois en paiement annuel, plan Photo (annual)."
     },
     "description_fr": "Une app de bureau pour l'agrandissement, le débruitage, l'affinage et la correction de lumière par IA, avec des fonctions cloud limitées par des crédits mensuels.",
     "description_en": "A desktop app for AI photo upscaling, denoising, sharpening and lighting correction, with cloud features capped by monthly credits.",
@@ -7350,7 +7274,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : 1 chart per tab, 2 indicators per chart, 5,000 historical bars, 3 price alerts.",
-      "paid": "Dès 12,95 €/mois, plan Essential."
+      "paid": "Dès 12,95 €/mois en paiement annuel, plan Essential."
     },
     "description_fr": "Plateforme de graphiques et d'analyse technique en temps réel pour actions, crypto et forex, avec un plan gratuit limité et cinq formules payantes.",
     "description_en": "Real-time charting and technical analysis platform for stocks, crypto and forex, with a capped free plan and five paid tiers.",
@@ -7480,8 +7404,8 @@
     "description_en": "Remote fitness coaching app, an alternative to Trainerize.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous êtes coach indépendant et gérez du coaching à distance",
-      "avoid_if": "Vous coachez uniquement en présentiel sans suivi digital",
+      "keep_if": "Tu es coach indépendant et gères du coaching à distance",
+      "avoid_if": "Tu coaches uniquement en présentiel sans suivi digital",
       "strengths": [
         "Bibliothèque de vidéos d'exercices intégrée",
         "Suivi client et données d'objets connectés",
@@ -7517,7 +7441,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : 10 publications par mois, 1 social set, 1 utilisateur, uploads de médias limités.",
-      "paid": "Dès 8,25 $/mois, plan Creator."
+      "paid": "Dès 8,25 $/mois en paiement annuel, plan Creator."
     },
     "description_fr": "Typefully est un éditeur sans distraction pour rédiger, planifier et publier en croisé du contenu X, LinkedIn et d'autres réseaux sociaux.",
     "description_en": "Typefully is a distraction-free editor for writing, scheduling and cross-posting X, LinkedIn and other social content.",
@@ -7563,8 +7487,8 @@
     "description_en": "Minimalist-design Instagram story template app for creators and brands.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous créez souvent des stories Instagram ou des Reels",
-      "avoid_if": "Vous avez besoin d'un éditeur graphique complet sur desktop",
+      "keep_if": "Tu crées souvent des stories Instagram ou des Reels",
+      "avoid_if": "Tu as besoin d'un éditeur graphique complet sur desktop",
       "strengths": [
         "Modèles élégants et minimalistes",
         "Prise en main immédiate sur mobile",
@@ -7600,7 +7524,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Unity Personal : gratuit pour les particuliers, créateurs individuels et petites équipes sous 200 000 $ de revenus ou de financement sur les 12 derniers mois ; publication web, bureau, AR/VR et mobile ; 1 000 crédits IA mensuels.",
-      "paid": "Dès 192,50 $/mois, plan Unity Pro."
+      "paid": "Dès 192,50 $/mois en paiement annuel, plan Unity Pro."
     },
     "description_fr": "Unity est un moteur temps réel pour créer des jeux et des apps 3D/AR/VR, gratuit sous un seuil de revenus ou de financement.",
     "description_en": "Unity is a real-time engine for building games and interactive 3D/AR/VR apps, free until a project crosses a revenue or funding threshold.",
@@ -7648,8 +7572,8 @@
     "description_fr": "Le moteur temps réel d'Epic, gratuit, du jeu vidéo à l'archviz et au virtual production.",
     "description_en": "Epic's free real-time engine, from games to archviz and virtual production.",
     "verdict_fr": {
-      "keep_if": "Vous visez un rendu graphique haut de gamme",
-      "avoid_if": "Vous ciblez surtout le mobile léger 2D",
+      "keep_if": "Tu vises un rendu graphique haut de gamme",
+      "avoid_if": "Tu cibles surtout le mobile léger 2D",
       "strengths": [
         "Qualité de rendu temps réel de référence",
         "Gratuit tant que le CA reste sous le seuil",
@@ -7726,7 +7650,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : 150 crédits IA par mois ; statistiques YouTube essentielles via l'extension navigateur",
-      "paid": "Dès 16,58 €/mois, plan Boost."
+      "paid": "Dès 16,58 €/mois en paiement annuel, plan Boost."
     },
     "description_fr": "Recherche de mots-clés YouTube et titres, descriptions et miniatures générés par IA, avec des analyses concurrentielles au-delà de YouTube Studio, via une extension gratuite ou payante.",
     "description_en": "YouTube keyword research and AI-generated titles, descriptions and thumbnails, plus competitor analytics beyond YouTube Studio, via a free or paid browser extension.",
@@ -7772,8 +7696,8 @@
     "description_en": "Video hosting for sales teams, with per-prospect engagement tracking.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous utilisez la vidéo pour la prospection commerciale",
-      "avoid_if": "Vous cherchez un simple hébergeur public type Vimeo/YouTube",
+      "keep_if": "Tu utilises la vidéo pour la prospection commerciale",
+      "avoid_if": "Tu cherches un simple hébergeur public type Vimeo/YouTube",
       "strengths": [
         "Enregistrement écran/webcam intégré et rapide",
         "Analytics de visionnage orientés vente",
@@ -7815,8 +7739,8 @@
     "description_en": "Professional video hosting and sharing platform.",
     "price_verified_on": "2026-06-15",
     "verdict_fr": {
-      "keep_if": "Vous voulez héberger des vidéos avec un rendu pro et sans publicité",
-      "avoid_if": "Vous cherchez la portée d'audience gratuite de YouTube",
+      "keep_if": "Tu veux héberger des vidéos avec un rendu pro et sans publicité",
+      "avoid_if": "Tu cherches la portée d'audience gratuite de YouTube",
       "strengths": [
         "Lecture sans publicité et lecteur personnalisable",
         "Contrôles de confidentialité avancés",
@@ -7858,8 +7782,8 @@
     "description_en": "Visual content creation platform (presentations, infographics).",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous créez présentations, infographies et rapports régulièrement",
-      "avoid_if": "Vous avez besoin d'un outil de design vectoriel avancé",
+      "keep_if": "Tu crées présentations, infographies et rapports régulièrement",
+      "avoid_if": "Tu as besoin d'un outil de design vectoriel avancé",
       "strengths": [
         "Large éventail de types de contenus (présentations, infographies…)",
         "Modèles et assets nombreux",
@@ -7945,8 +7869,8 @@
     "description_en": "Professional video hosting for B2B marketing, with detailed engagement analytics.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous utilisez la vidéo pour générer et qualifier des leads",
-      "avoid_if": "Vous cherchez seulement un hébergement vidéo gratuit et illimité",
+      "keep_if": "Tu utilises la vidéo pour générer et qualifier des leads",
+      "avoid_if": "Tu cherches seulement un hébergement vidéo gratuit et illimité",
       "strengths": [
         "Analytics d'engagement parmi les plus fines du marché",
         "Lecteur personnalisable sans publicité",
@@ -7987,8 +7911,8 @@
     "description_fr": "Middleware audio professionnel pour jeux vidéo et expériences interactives.",
     "description_en": "Professional audio middleware for video games and interactive experiences.",
     "verdict_fr": {
-      "keep_if": "Vous développez un jeu avec de l'audio interactif complexe",
-      "avoid_if": "Votre projet n'a besoin que de simples lectures de sons",
+      "keep_if": "Tu développes un jeu avec de l'audio interactif complexe",
+      "avoid_if": "Ton projet n'a besoin que de simples lectures de sons",
       "strengths": [
         "Standard de l'industrie pour l'audio de jeu",
         "Licence Indie gratuite pour petits budgets",
@@ -8027,8 +7951,8 @@
     "description_en": "Real-time public conversation social network, free, with an optional Premium subscription.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous construisez une audience professionnelle en temps réel",
-      "avoid_if": "Votre audience cible n'est pas présente sur X",
+      "keep_if": "Tu construis une audience professionnelle en temps réel",
+      "avoid_if": "Ton audience cible n'est pas présente sur X",
       "strengths": [
         "Diffusion en temps réel très rapide",
         "Fort potentiel de personal branding",
@@ -8067,8 +7991,8 @@
     "description_en": "The most widely used SEO plugin on WordPress to optimize titles, meta tags, and content structure.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous gérez le SEO d'un site WordPress",
-      "avoid_if": "Votre site n'est pas sous WordPress ou Shopify",
+      "keep_if": "Tu gères le SEO d'un site WordPress",
+      "avoid_if": "Ton site n'est pas sous WordPress ou Shopify",
       "strengths": [
         "Analyse on-page claire et pédagogique",
         "Version gratuite déjà très complète",
@@ -8104,7 +8028,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Offre gratuite de ZBrush pour iPad : 28 brosses, Dynamesh/SculptrisPro/ZSpheres/ZRemesher limités, maximum 20 millions de polygones par maillage. Pas de version bureau gratuite.",
-      "paid": "Dès 35,90 $/mois, plan ZBrush (desktop + iPad)."
+      "paid": "Dès 35,90 $/mois en paiement annuel, plan ZBrush (desktop + iPad)."
     },
     "description_fr": "ZBrush est le logiciel de sculpture numérique professionnel de Maxon pour personnages, créatures et modèles hard-surface, vendu uniquement en abonnement dès 54 $/mois ou 35,90 $/mois facturé annuellement.",
     "description_en": "ZBrush is Maxon's professional digital sculpting software for characters, creatures and hard-surface models, sold only as a subscription from $54/month or $35.90/month billed annually.",
@@ -8158,8 +8082,8 @@
     "verdict_fr": {
       "score": "3.8/5",
       "label": "Très bon",
-      "keep_if": "Vous produisez régulièrement des vidéos marketing ou promotionnelles courtes",
-      "avoid_if": "Vous faites du montage professionnel exigeant (broadcast, cinéma, étalonnage fin)",
+      "keep_if": "Tu produis régulièrement des vidéos marketing ou promotionnelles courtes",
+      "avoid_if": "Tu fais du montage professionnel exigeant (broadcast, cinéma, étalonnage fin)",
       "strengths": [
         "Édition dans le navigateur avec modèles et médias intégrés",
         "Plan gratuit pour vérifier le rendu avant de payer",
@@ -8205,7 +8129,7 @@
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Vous voulez générer une application ou un site à partir d'une description en langage naturel, sans écrire de code",
+      "keep_if": "Tu veux générer une application ou un site à partir d'une description en langage naturel, sans écrire de code",
       "avoid_if": "L’export complet du code et le réhébergement indépendant sont indispensables sans validation préalable",
       "strengths": [
         "Création et itération par conversation",
@@ -8349,8 +8273,8 @@
     "verdict_fr": {
       "score": "3.8/5",
       "label": "Très bon",
-      "keep_if": "Vous devez expliquer régulièrement des informations complexes",
-      "avoid_if": "Votre outil actuel couvre déjà ces livrables",
+      "keep_if": "Tu dois expliquer régulièrement des informations complexes",
+      "avoid_if": "Ton outil actuel couvre déjà ces livrables",
       "strengths": [
         "Supports centrés sur l'explication d'informations",
         "Modèles, graphiques et diagrammes réunis",
@@ -8396,8 +8320,8 @@
     "verdict_fr": {
       "score": "3.8/5",
       "label": "Très bon",
-      "keep_if": "Vous faites des retouches régulières dans le navigateur",
-      "avoid_if": "Votre chaîne de production exige une compatibilité non vérifiée",
+      "keep_if": "Tu fais des retouches régulières dans le navigateur",
+      "avoid_if": "Ta chaîne de production exige une compatibilité non vérifiée",
       "strengths": [
         "Retouche accessible sans installation",
         "Corrections photo et outils IA dans la même suite",
@@ -9084,37 +9008,39 @@
       "free": "Essai de la suite, pas une version gratuite permanente.",
       "paid": "Inclus dans Red Giant. Licence de suite requise ; pas de tarif autonome confirmé."
     },
-    "description_fr": "Déformer une image à partir d'un autre calque tout en séparant ses couleurs.",
-    "description_en": "Displace an image using another layer while separating its colours.",
-    "price_verified_on": "2026-09-28",
+    "description_fr": "Effet Red Giant qui déforme un calque selon le relief d’un autre et dissocie les couleurs pour simuler une réfraction.",
+    "description_en": "Red Giant effect that distorts a layer using another as a height map, with adjustable colour separation for refraction.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
-      "keep_if": "Déformer une image à partir d'un autre calque tout en séparant ses couleurs",
-      "avoid_if": "Un effet natif répond déjà au besoin",
+      "keep_if": "Tu réalises régulièrement des effets de réfraction colorée",
+      "avoid_if": "Tu cherches seulement un déplacement géométrique simple ou travailles exclusivement dans Resolve",
       "strengths": [
-        "Déformer une image à partir d'un autre calque tout en séparant ses couleurs",
-        "Intégration au workflow du logiciel hôte compatible"
+        "Le calque de déplacement pilote à la fois le relief et la réfraction",
+        "Réglages indépendants de dispersion chromatique et d’adoucissement",
+        "Aucun achat supplémentaire si la licence Red Giant ou Maxon One le couvre"
       ],
       "weaknesses": [
-        "Licence de suite nécessaire ; aucun prix individuel confirmé",
-        "Compatibilité variable selon le plugin et le logiciel hôte",
-        "Projet éditable dépendant de la disponibilité du plugin"
+        "Licence de suite requise ; pas de prix autonome confirmé",
+        "Pas de compatibilité listée pour DaVinci Resolve",
+        "Un effet natif peut suffire pour une simple distorsion"
       ]
     },
     "verdict_en": {
       "score": "3.2/5",
       "label": "Good",
-      "keep_if": "Displace an image using another layer while separating its colours",
-      "avoid_if": "A native effect already meets the need",
+      "keep_if": "You regularly create coloured refraction effects",
+      "avoid_if": "You only need basic geometric displacement or work exclusively in Resolve",
       "strengths": [
-        "Displace an image using another layer while separating its colours",
-        "Works within a compatible host workflow"
+        "The map layer drives relief and refraction",
+        "Separate controls for chroma spread and softening",
+        "No additional purchase if your Red Giant or Maxon One licence includes it"
       ],
       "weaknesses": [
-        "Suite licence required; no individual price confirmed",
-        "Compatibility varies by plugin and host application",
-        "Editable projects depend on plugin availability"
+        "Suite licence required; no confirmed standalone price",
+        "Not listed as compatible with DaVinci Resolve",
+        "A native effect may suffice for simple distortion"
       ]
     }
   },
@@ -10254,17 +10180,17 @@
       "free": "Essai de la suite, pas une version gratuite permanente.",
       "paid": "Inclus dans Red Giant. Licence de suite requise ; pas de tarif autonome confirmé."
     },
-    "description_fr": "Construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables.",
-    "description_en": "Build a colour treatment by combining correction tools and customisable looks.",
-    "price_verified_on": "2026-09-28",
+    "description_fr": "Plugin d'étalonnage créatif Red Giant : plus de 300 looks personnalisables et outils à combiner dans un logiciel hôte compatible.",
+    "description_en": "Red Giant creative grading plugin: 300+ customizable looks and stackable tools in a compatible host.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
       "keep_if": "Construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables",
       "avoid_if": "Un effet natif répond déjà au besoin",
       "strengths": [
-        "Construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables",
-        "Intégration au workflow du logiciel hôte compatible"
+        "Plus de 300 looks personnalisables, combinables avec les outils de traitement",
+        "Gestion ACES/OCIO et scopes documentés"
       ],
       "weaknesses": [
         "Licence de suite nécessaire ; aucun prix individuel confirmé",
@@ -10278,8 +10204,8 @@
       "keep_if": "Build a colour treatment by combining correction tools and customisable looks",
       "avoid_if": "A native effect already meets the need",
       "strengths": [
-        "Build a colour treatment by combining correction tools and customisable looks",
-        "Works within a compatible host workflow"
+        "300+ customizable looks alongside stackable processing tools",
+        "Documented ACES/OCIO support and scopes"
       ],
       "weaknesses": [
         "Suite licence required; no individual price confirmed",
@@ -15274,7 +15200,7 @@
       "free": "Free : 0 $US/mois, avec 3 crédits par mois et des exports standard.",
       "paid": "Team : 39 $US/mois pour 60 crédits ; Scale : 99 $US/mois pour 200 crédits. Crédits renouvelés chaque mois ; annulation possible à tout moment selon la page tarifaire."
     },
-    "description_fr": "Transformez vos ressources produit en angles, scripts et variations vidéo pour tester des publicités e-commerce.",
+    "description_fr": "Transforme tes ressources produit en angles, scripts et variations vidéo pour tester des publicités e-commerce.",
     "description_en": "Turn product assets into angles, scripts, and video variations for ecommerce ad testing.",
     "price_verified_on": "2026-10-15",
     "verdict_fr": {
@@ -15321,12 +15247,12 @@
       "free": "Inscription sans abonnement, sans carte bancaire.",
       "paid": "Vidéo UGC : tarif du créateur + 10 % pour la marque. Influence rémunérée : 10 % prélevés sur la rémunération de l’influenceur. Collaboration en nature : 10 € par opération pour la marque."
     },
-    "description_fr": "Commandez une vidéo UGC ou organisez une publication avec un influenceur, avec contrat et paiement sur la plateforme.",
+    "description_fr": "Commande une vidéo UGC ou organise une publication avec un influenceur, avec contrat et paiement sur la plateforme.",
     "description_en": "Order a UGC video or arrange an influencer post, with contracts and payment handled on the platform.",
     "price_verified_on": "2026-11-10",
     "verdict_fr": {
-      "keep_if": "Vous voulez encadrer le brief, les droits et le paiement au même endroit",
-      "avoid_if": "Vous cherchez à gérer vos campagnes publicitaires ou à mesurer leur rentabilité",
+      "keep_if": "Tu veux encadrer le brief, les droits et le paiement au même endroit",
+      "avoid_if": "Tu cherches à gérer tes campagnes publicitaires ou à mesurer leur rentabilité",
       "strengths": [
         "Les droits d’utilisation sont précisés dans le contrat",
         "Le tarif de la prestation UGC est affiché par le créateur",
@@ -15334,8 +15260,8 @@
       ],
       "weaknesses": [
         "Les droits et le coût varient selon la prestation",
-        "Le choix dépend des profils disponibles dans votre niche",
-        "La validation du contenu et la mesure de la campagne restent à votre charge"
+        "Le choix dépend des profils disponibles dans ta niche",
+        "La validation du contenu et la mesure de la campagne restent à ta charge"
       ]
     },
     "verdict_en": {
@@ -15518,6 +15444,335 @@
         "Chrome only: other Chromium browsers are neither supported nor tested",
         "What stays free after the trial is unclear: the terms and the FAQ contradict each other",
         "A daily cap on assisted comments, even on the most expensive plan"
+      ]
+    }
+  },
+  {
+    "name": "LocalBG",
+    "slug": "localbg",
+    "url_fr": "https://tooltrim.com/fr/tool/localbg",
+    "url_en": "https://tooltrim.com/en/tool/localbg",
+    "website": "https://localbg.app/",
+    "category": "creation",
+    "pricing": {
+      "free": "Détourage local d’images à l’unité et accès CLI.",
+      "paid": "Pro : 8 € HT/mois ou 81,60 € par an selon la grille ; Lifetime : 199 € pour un appareil."
+    },
+    "description_fr": "Détourer des images sur ton ordinateur, sans les téléverser.",
+    "description_en": "Remove image backgrounds on your own computer, without uploading them.",
+    "price_verified_on": "2026-12-10",
+    "verdict_fr": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "Tu veux éviter d’envoyer des images à un service distant",
+      "avoid_if": "La retouche manuelle fait déjà partie de chaque image",
+      "strengths": [
+        "Le modèle tourne sur l’ordinateur, sans téléversement des fichiers",
+        "Le plan Free suffit pour traiter une image à la fois",
+        "Le Pro propose les lots, la vidéo et le PSD calqué"
+      ],
+      "weaknesses": [
+        "Le flux ne remplace pas un éditeur de retouche pour les finitions",
+        "Les fichiers exportés restent réutilisables ; le PSD calqué est réservé aux offres qui l’incluent",
+        "La qualité des contours et les performances n’ont pas été testées ici"
+      ]
+    },
+    "verdict_en": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "You want to avoid sending images to a remote service",
+      "avoid_if": "Manual retouching is part of every image anyway",
+      "strengths": [
+        "The model runs on your computer without uploading files",
+        "Free is sufficient to process one image at a time",
+        "Pro adds batches, video and layered PSD"
+      ],
+      "weaknesses": [
+        "It does not replace an image editor for final cleanup",
+        "Exports can be reused; layered PSD is limited to tiers that include it",
+        "Edge quality and speed were not tested here"
+      ]
+    }
+  },
+  {
+    "name": "ConceptViz",
+    "slug": "conceptviz",
+    "url_fr": "https://tooltrim.com/fr/tool/conceptviz",
+    "url_en": "https://tooltrim.com/en/tool/conceptviz",
+    "website": "https://conceptviz.app/",
+    "category": "creation",
+    "pricing": {
+      "free": "L’essai à l’inscription produit des images filigranées ; les montants annuels sont facturés pour l’année.",
+      "paid": "Grille française : pack de 28 crédits à 9,99 € ; Researcher 99,90 €/an, Lab 199,90 €/an, Pro 299,90 €/an. Offre Lifetime 189 € dans la limite annoncée."
+    },
+    "description_fr": "Préparer une première figure scientifique ou un schéma de cours.",
+    "description_en": "Draft a scientific figure or teaching diagram.",
+    "price_verified_on": "2026-12-10",
+    "verdict_fr": {
+      "score": "3.6/5",
+      "label": "Très bon",
+      "keep_if": "Tu as besoin d’une première composition à corriger",
+      "avoid_if": "Tu as besoin de données validées ou d’un vecteur retouchable caractère par caractère",
+      "strengths": [
+        "Transforme une consigne en première composition",
+        "La génération et ses crédits sont présentés avant la dépense",
+        "Les formats SVG et PowerPoint sont proposés"
+      ],
+      "weaknesses": [
+        "Une image générée ne vérifie ni les données ni les conclusions",
+        "Le SVG issu d’une image peut être un tracé, avec texte converti en contours",
+        "Les crédits de forfait ne se reportent pas"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.6/5",
+      "label": "Very good",
+      "keep_if": "You need a first composition to refine",
+      "avoid_if": "You need validated data or character-level editing",
+      "strengths": [
+        "Turns a brief into an initial layout",
+        "Generation and its credit cost are shown up front",
+        "SVG and PowerPoint formats are available"
+      ],
+      "weaknesses": [
+        "Generated imagery verifies neither the data nor the conclusions",
+        "Image-derived SVG can be a trace with outlined text",
+        "Plan credits do not roll over"
+      ]
+    }
+  },
+  {
+    "name": "Photoroom",
+    "slug": "photoroom",
+    "url_fr": "https://tooltrim.com/fr/tool/photoroom",
+    "url_en": "https://tooltrim.com/en/tool/photoroom",
+    "website": "https://www.photoroom.com/fr",
+    "category": "creation",
+    "pricing": {
+      "free": "Démarrage gratuit possible. Les limites ne sont pas chiffrées sur la page des prix.",
+      "paid": "Pro : 7,50 $/mois ; Max : 20,99 $/mois ; Ultra : 82,50 $/mois. TVA comprise, facturé à l'année."
+    },
+    "description_fr": "L'application française qui détoure tes photos de produits et change le fond. Elle les prépare pour ta boutique, sur mobile et ordinateur.",
+    "description_en": "The French app that cuts out your product photos and changes the background. It gets them ready for your shop, on mobile and desktop.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "4.2/5",
+      "label": "Excellent",
+      "keep_if": "Tu publies de nouvelles photos de produits chaque mois",
+      "avoid_if": "Tu détoures deux images par an",
+      "strengths": [
+        "Détourage sans crédits, sur mobile comme sur ordinateur",
+        "Traite une série de photos d'un coup",
+        "Envoie les images vers une boutique Shopify"
+      ],
+      "weaknesses": [
+        "Tes images servent à l'entraînement tant que tu ne l'as pas refusé",
+        "La vidéo demande l'offre Max",
+        "Les exports s'arrêtent une fois la limite du mois atteinte"
+      ]
+    },
+    "verdict_en": {
+      "score": "4.2/5",
+      "label": "Excellent",
+      "keep_if": "You publish new product photos every month",
+      "avoid_if": "You cut out two images a year",
+      "strengths": [
+        "Cut-outs without credits, on mobile and desktop",
+        "Processes a series of photos in one go",
+        "Sends images to a Shopify shop"
+      ],
+      "weaknesses": [
+        "Your images are used for training until you opt out",
+        "Video requires the Max plan",
+        "Exports stop once the monthly limit is reached"
+      ]
+    }
+  },
+  {
+    "name": "Napkin AI",
+    "slug": "napkin",
+    "url_fr": "https://tooltrim.com/fr/tool/napkin",
+    "url_en": "https://tooltrim.com/en/tool/napkin",
+    "website": "https://www.napkin.ai/",
+    "category": "creation",
+    "pricing": {
+      "free": "Version gratuite : 500 crédits par semaine, export PNG et PDF, avec la marque Napkin.",
+      "paid": "Plus : 9 €/mois ; Pro : 22 €/mois. Par personne, facturé à l'année."
+    },
+    "description_fr": "Tu colles un texte, Napkin te propose des schémas, des graphiques ou des cartes mentales à retoucher.",
+    "description_en": "Paste a text and Napkin suggests diagrams, charts or mind maps for you to edit.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "Tu expliques souvent un processus par écrit",
+      "avoid_if": "Tu veux une affiche ou un post très graphique : Canva va mieux",
+      "strengths": [
+        "Part de ton texte, sans longue consigne à écrire",
+        "Couleurs, icônes et mots se modifient un par un",
+        "Export PNG et PDF sans limite, même en gratuit"
+      ],
+      "weaknesses": [
+        "PowerPoint et SVG sont réservés aux offres payantes",
+        "La marque Napkin reste sur les visuels gratuits",
+        "Le partage pour améliorer l'IA est à couper soi-même"
+      ]
+    },
+    "verdict_en": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "You often explain a process in writing",
+      "avoid_if": "You want a poster or a highly visual post: Canva fits better",
+      "strengths": [
+        "Starts from your text, with no long prompt to write",
+        "Colours, icons and words can be edited one by one",
+        "Unlimited PNG and PDF export, even for free"
+      ],
+      "weaknesses": [
+        "PowerPoint and SVG are kept for paid plans",
+        "Napkin branding stays on free visuals",
+        "Sharing to improve the AI is yours to turn off"
+      ]
+    }
+  },
+  {
+    "name": "MAGIX Video deluxe",
+    "slug": "magix-video-deluxe",
+    "url_fr": "https://tooltrim.com/fr/tool/magix-video-deluxe",
+    "url_en": "https://tooltrim.com/en/tool/magix-video-deluxe",
+    "website": "https://www.magix.com/us/video-editor/video-deluxe/",
+    "category": "creation",
+    "pricing": {
+      "free": "Essai téléchargeable ; aucune édition gratuite pérenne annoncée.",
+      "paid": "Licences perpétuelles. Prix promotionnels affichés en France pour une nouvelle licence : Plus 44,99 €, Premium 59,99 €, Ultimate 99,99 €, hors code additionnel. Ces tarifs ponctuels peuvent changer."
+    },
+    "description_fr": "Monter des interviews et des projets multicaméra sur Windows avec une licence perpétuelle.",
+    "description_en": "Edit interviews and multicamera projects on Windows with a perpetual license.",
+    "price_verified_on": "2026-12-29",
+    "verdict_fr": {
+      "score": "3.2/5",
+      "label": "Bon",
+      "keep_if": "Tu édites sur Windows et préfères acheter une version de logiciel",
+      "avoid_if": "Tu travailles sur Mac ou Linux",
+      "strengths": [
+        "Montage multicaméra jusqu'à quatre angles et 200 pistes dès Plus",
+        "Correction colorimétrique et montage proxy inclus dans les trois éditions",
+        "Acquisition en licence perpétuelle plutôt qu'un abonnement obligatoire au montage"
+      ],
+      "weaknesses": [
+        "Windows 10/11 64 bits uniquement ; pas de version macOS",
+        "Plus limité à l'audio stéréo ; Premium nécessaire pour le multicanal",
+        "Crédits de génération cloud et téléchargements stock non illimités"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.2/5",
+      "label": "Good",
+      "keep_if": "You edit on Windows and prefer purchasing a software version",
+      "avoid_if": "You work on Mac or Linux",
+      "strengths": [
+        "Up to four cameras and 200 tracks from Plus",
+        "Color adjustments and proxy editing in all three editions",
+        "Perpetual license purchase rather than a mandatory recurring editing subscription"
+      ],
+      "weaknesses": [
+        "Windows 10/11 64-bit only; no macOS edition",
+        "Plus supports stereo audio; Premium is needed for multichannel audio",
+        "Cloud-generation credits and stock downloads are limited"
+      ]
+    }
+  },
+  {
+    "name": "Movavi Video Editor",
+    "slug": "movavi-video-editor",
+    "url_fr": "https://tooltrim.com/fr/tool/movavi-video-editor",
+    "url_en": "https://tooltrim.com/en/tool/movavi-video-editor",
+    "website": "https://www.movavi.com/video-editor-edits/",
+    "category": "creation",
+    "pricing": {
+      "free": "Essai limité, pas de formule gratuite pérenne. Selon le build, filigrane et/ou durée d'export limitée.",
+      "paid": "Business : tarif public de 94,95 $US TTC/an pour l'offre affichée Video Editor 2024 Business ; vérifier la version et le tarif actuel avant achat. L'offre personnelle affichée à 19,95 $US/mois ne couvre pas les prestations clients. Licence personnelle annuelle ou à vie disponible selon l'offre."
+    },
+    "description_fr": "Monter des démonstrations, des interviews et des contenus courts sur PC ou Mac.",
+    "description_en": "Edit product demos, interviews and short videos on Windows or Mac.",
+    "price_verified_on": "2026-12-29",
+    "verdict_fr": {
+      "score": "2.8/5",
+      "label": "Correct",
+      "keep_if": "Tu privilégies les coupes, titres et retouches courantes sur ordinateur",
+      "avoid_if": "Tu veux une chaîne de postproduction avancée ou un logiciel gratuit pérenne",
+      "strengths": [
+        "Montage, titrage, transitions et traitements audio réunis dans un éditeur",
+        "Fonctions de montage assisté, notamment réduction du bruit et suivi de mouvement",
+        "Versions Windows et macOS ; licence annuelle ou à vie pour la gamme personnelle"
+      ],
+      "weaknesses": [
+        "Licence Business nécessaire pour les prestations professionnelles, y compris les indépendants",
+        "Essai avec restrictions d'export selon la version ; pas de gratuit permanent",
+        "Les effets premium ont leur propre abonnement ; la licence à vie ne garantit pas les futures versions majeures"
+      ]
+    },
+    "verdict_en": {
+      "score": "2.8/5",
+      "label": "Fair",
+      "keep_if": "You primarily edit, title and clean up video on a desktop",
+      "avoid_if": "You need a high-end finishing workflow or a permanent free editor",
+      "strengths": [
+        "Cuts, titles, transitions and audio adjustments in one editor",
+        "Assisted editing tools such as noise reduction and motion tracking",
+        "Windows and macOS versions; personal annual and lifetime licensing options"
+      ],
+      "weaknesses": [
+        "Business licensing required for professional client work, including freelancers",
+        "Trial export restrictions; no permanent free tier",
+        "Premium effects are separately licensed; a lifetime license does not include future major releases"
+      ]
+    }
+  },
+  {
+    "name": "VideoScribe",
+    "slug": "videoscribe",
+    "url_fr": "https://tooltrim.com/fr/tool/videoscribe",
+    "url_en": "https://tooltrim.com/en/tool/videoscribe",
+    "website": "https://www.videoscribe.co/",
+    "category": "creation",
+    "pricing": {
+      "free": "Essai 7 jours sans carte ; 3 téléchargements, durée maximale 5 min, filigrane. Pas de plan gratuit permanent.",
+      "paid": "Tarifs annuels USD affichés par licence : Lite 150 $/an (12,50 $/mois équivalent), Core 255 $/an (21,25 $/mois), Max 320 $/an (26,67 $/mois arrondi). Facturation annuelle ; prix mensuels sans engagement non vérifiés."
+    },
+    "description_fr": "Expliquer un concept en vidéo dessinée, avec illustrations et narration.",
+    "description_en": "Explain a concept with illustrated, drawing-style video and narration.",
+    "price_verified_on": "2026-12-29",
+    "verdict_fr": {
+      "score": "3/5",
+      "label": "Bon",
+      "keep_if": "Tu veux un format d'explication par dessin plutôt qu'un montage de rushes",
+      "avoid_if": "Tu veux créer des films à partir de rushes ou faire du compositing complexe",
+      "strengths": [
+        "Animation dessinée et mouvements de caméra avec narration",
+        "Import de JPEG, PNG, SVG et GIF documenté",
+        "Export MP4 Full HD et projets sans plafond dans les abonnements"
+      ],
+      "weaknesses": [
+        "Max nécessaire pour facturer des productions à des tiers",
+        "Lite limité à cinq téléchargements de cinq minutes par mois et filigrane si image premium",
+        "Vidéos limitées à vingt minutes même avec Max ; générations IA soumises à des quotas"
+      ]
+    },
+    "verdict_en": {
+      "score": "3/5",
+      "label": "Good",
+      "keep_if": "You need illustrated explanations rather than footage editing",
+      "avoid_if": "You primarily edit recorded footage or need complex compositing",
+      "strengths": [
+        "Drawing-style animation and camera movement with narration",
+        "JPEG, PNG, SVG and GIF import documented",
+        "Full HD MP4 output and unlimited project count on paid plans"
+      ],
+      "weaknesses": [
+        "Max required for paid client work",
+        "Lite: five monthly downloads, five-minute videos and premium-image watermarks",
+        "Even Max caps video duration at twenty minutes; AI generation has quotas"
       ]
     }
   }

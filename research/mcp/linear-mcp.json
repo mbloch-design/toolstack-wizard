@@ -1,0 +1,330 @@
+{
+  "slug": "linear-mcp",
+  "name": "Linear MCP",
+  "publisher": "Linear",
+  "official": true,
+  "host_tool": "linear",
+  "category": "project-management",
+  "summary": {
+    "fr": "Le serveur officiel de Linear laisse ton assistant chercher, créer et modifier des tickets, des projets et des commentaires. Tu peux choisir un accès en lecture seule. Tu peux aussi le limiter à certaines équipes.",
+    "en": "Linear's official server lets your assistant find, create and update issues, projects and comments. You can choose read-only access. You can also limit it to certain teams."
+  },
+  "card": {
+    "fr": "Tes tickets Linear, triés en discutant.",
+    "en": "Your Linear issues, sorted by chatting."
+  },
+  "meta_description": {
+    "fr": "Linear dans Claude, ChatGPT ou Cursor : créer des tickets, résumer un cycle, noter un blocage. Et comment choisir un accès en lecture seule.",
+    "en": "Linear in Claude, ChatGPT or Cursor: create issues, sum up a cycle, record a blocker. And how to pick read-only access when you first connect it."
+  },
+  "examples": [
+    {
+      "fr": "Quels tickets me sont assignés ?",
+      "en": "Which issues are assigned to me?"
+    },
+    {
+      "fr": "Transforme ces notes en tickets.",
+      "en": "Turn these notes into issues."
+    },
+    {
+      "fr": "Où en est le projet Refonte ?",
+      "en": "Where does the Redesign project stand?"
+    }
+  ],
+  "for": {
+    "fr": "Tu suis des projets de site ou d'application dans Linear.",
+    "en": "You track website or app projects in Linear."
+  },
+  "not_for": {
+    "fr": "Tu gères trois tâches par semaine : une liste simple suffit.",
+    "en": "You handle three tasks a week: a simple list is enough."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "La lecture seule existe",
+        "en": "Read-only exists"
+      },
+      "icon": "read",
+      "fr": "Choisis-la sur l'écran d'accord. L'assistant voit alors les tickets sans pouvoir les changer.",
+      "en": "Pick it on the consent screen. The assistant then sees issues without being able to change them."
+    },
+    {
+      "title": {
+        "fr": "Une équipe à la fois",
+        "en": "One team at a time"
+      },
+      "icon": "limit",
+      "fr": "Tu peux n'ouvrir que certaines équipes. Les données communes à l'espace restent visibles.",
+      "en": "You can open only some teams. Data shared by the whole workspace stays visible."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "La page de Linear ne cite pas d'offre minimale pour se connecter.",
+      "en": "Linear's page names no minimum plan for connecting."
+    },
+    "advanced": {
+      "fr": "La connexion automatique d'une équipe entière demande les offres Business ou Enterprise.",
+      "en": "Connecting a whole team automatically requires the Business or Enterprise plan."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Montre mes tickets ouverts.",
+        "en": "Show my open issues."
+      },
+      {
+        "fr": "Résume le dernier cycle terminé.",
+        "en": "Sum up the last completed cycle."
+      },
+      {
+        "fr": "Quels tickets sont bloqués ?",
+        "en": "Which issues are blocked?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un ticket « Test ToolTrim » dans mon équipe.",
+        "en": "Create a “ToolTrim test” issue in my team."
+      },
+      "check": {
+        "fr": "Il apparaît dans l'équipe choisie. Archive-le depuis Linear.",
+        "en": "It appears in the team you chose. Archive it from Linear."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "La connexion ne répond plus ? Déconnecte Linear dans ton assistant, puis reconnecte-le.",
+      "en": "The connection stopped responding? Disconnect Linear in your assistant, then connect it again."
+    },
+    {
+      "fr": "Une équipe n'apparaît pas ? Reconnecte-toi et coche-la sur l'écran d'accord.",
+      "en": "A team is missing? Sign in again and tick it on the consent screen."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.linear.app/mcp. Connexion par OAuth, ou avec une clé d'API.",
+      "en": "Server address: https://mcp.linear.app/mcp. Sign-in by OAuth, or with an API key."
+    },
+    {
+      "fr": "Pour la lecture seule, une adresse dédiée existe : https://mcp.linear.app/mcp/readonly.",
+      "en": "For read-only, a dedicated address exists: https://mcp.linear.app/mcp/readonly."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth",
+    "key"
+  ],
+  "access": "read_write",
+  "plan": "unknown",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire les tickets, projets, cycles, documents et commentaires",
+      "en": "Read issues, projects, cycles, documents and comments"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer et modifier un ticket ou un projet ; ajouter un commentaire",
+      "en": "Create and update an issue or a project; add a comment"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir les tickets d'un cycle",
+        "en": "see a cycle's issues"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer un ticket depuis des notes",
+        "en": "create an issue from notes"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "scoped_keys",
+    "admin_controls"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre les réglages, puis Connectors. Cherche Linear et connecte ton compte.",
+        "en": "In Claude, open Settings, then Connectors. Search for Linear and connect your account."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, ouvre la liste des plugins, cherche Linear et connecte ton compte.",
+        "en": "In ChatGPT, open the plugin list, search for Linear and connect your account."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add --transport http linear-server https://mcp.linear.app/mcp"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.linear.app/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "Codex",
+    "cursor",
+    "vscode",
+    "Windsurf",
+    "Zed",
+    "v0"
+  ],
+  "docs_url": "https://linear.app/docs/mcp",
+  "sources": [
+    {
+      "label": "Linear — documentation du serveur MCP",
+      "url": "https://linear.app/docs/mcp"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tes notes de réunion deviennent des tickets à la main ? Branche Linear. Demande toujours la liste avant la création.",
+      "en": "Do you turn meeting notes into issues by hand? Plug in Linear. Always ask for the list before anything is created.",
+      "source": "https://linear.app/docs/mcp"
+    },
+    "intro": {
+      "fr": "La réunion est finie, et douze « il faudrait » flottent dans tes notes. Ici, ils deviennent des tickets que tu relis. Le connecteur, c'est le lien entre ton assistant et Linear. Il range vite, mais il ne sait pas ce qui est urgent.",
+      "en": "The meeting is over, and twelve “we should” are floating in your notes. Here, they become issues you review. The connector is the link between your assistant and Linear. It files fast, but it does not know what is urgent."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Après la réunion client",
+          "en": "After the client meeting"
+        },
+        "ask": {
+          "fr": "Voici mes notes. Propose des tickets avec un titre clair, puis attends mon accord.",
+          "en": "Here are my notes. Suggest issues with a clear title, then wait for my approval."
+        },
+        "gain": {
+          "fr": "Les demandes du client ont chacune leur ticket.",
+          "en": "Every client request has its own issue."
+        },
+        "source": "https://linear.app/docs/mcp",
+        "icon": "task"
+      },
+      {
+        "title": {
+          "fr": "Le point du lundi",
+          "en": "The Monday check-in"
+        },
+        "ask": {
+          "fr": "Résume ce qui est terminé, en cours et bloqué dans le projet Refonte.",
+          "en": "Sum up what is done, in progress and blocked in the Redesign project."
+        },
+        "gain": {
+          "fr": "Le point est prêt avant le café.",
+          "en": "The update is ready before coffee."
+        },
+        "source": "https://linear.app/docs/mcp",
+        "icon": "week"
+      },
+      {
+        "title": {
+          "fr": "Le bug raconté par e-mail",
+          "en": "The bug reported by email"
+        },
+        "ask": {
+          "fr": "Transforme ce message en ticket : problème, étapes, résultat attendu.",
+          "en": "Turn this message into an issue: problem, steps, expected result."
+        },
+        "gain": {
+          "fr": "Le développeur comprend sans te rappeler.",
+          "en": "The developer understands without calling you back."
+        },
+        "source": "https://linear.app/docs/mcp",
+        "icon": "email"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Montre un bon ticket",
+          "en": "Show a good issue"
+        },
+        "source": "https://linear.app/docs/mcp",
+        "icon": "brief",
+        "fr": "Donne le numéro d'un ticket bien écrit. Demande le même modèle pour les suivants.",
+        "en": "Give the number of a well-written issue. Ask for the same format for the next ones."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Des doublons dans la liste ?",
+          "en": "Duplicates in the list?"
+        },
+        "fr": "L'assistant peut créer un ticket déjà ouvert sous un autre titre.",
+        "en": "The assistant can create an issue that is already open under another title.",
+        "workaround": {
+          "fr": "Demande-lui de chercher les tickets proches avant d'en créer un.",
+          "en": "Ask it to search for similar issues before creating one."
+        },
+        "source": "https://linear.app/docs/mcp",
+        "community": false,
+        "icon": "database"
+      },
+      {
+        "title": {
+          "fr": "Un commentaire sur le mauvais ticket ?",
+          "en": "A comment on the wrong issue?"
+        },
+        "fr": "Des notes vagues peuvent être rattachées au mauvais sujet.",
+        "en": "Vague notes can end up on the wrong topic.",
+        "workaround": {
+          "fr": "Demande la liste des tickets visés avant chaque modification.",
+          "en": "Ask for the list of targeted issues before each change."
+        },
+        "source": "https://linear.app/docs/mcp",
+        "community": false,
+        "icon": "approve"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Linear — documentation du serveur MCP",
+        "url": "https://linear.app/docs/mcp"
+      }
+    ]
+  }
+}

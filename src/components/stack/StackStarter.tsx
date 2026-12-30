@@ -107,10 +107,10 @@ export default function StackStarter({ mode, onFinish, onSignIn, onPicksChange, 
     : picked.length === 2 ? t("Deux. Plus qu’un.", "Two. One to go.")
     : pairs.length > 0 ? t(pairs.length > 1 ? `${pairs.length} paires font le même travail. On en reparle.` : "Deux outils font le même travail. On en reparle.", pairs.length > 1 ? `${pairs.length} pairs do the same job. We’ll talk.` : "Two tools do the same job. We’ll talk.")
     : picked.length === 3 ? t("Trois. Parfait, on peut y aller.", "Three. Perfect, off we go.")
-    : t("Vous êtes lancé. Personne ne vous arrête.", "You’re on a roll. Nobody’s stopping you.");
+    : t("Te voilà lancé. Personne ne t'arrête.", "You’re on a roll. Nobody’s stopping you.");
   const reading = !guest ? memberReading : pairs.length > 0
     ? t(pairs.length > 1 ? `${pairs.length} paires font le même travail.` : "Deux outils font le même travail.", pairs.length > 1 ? `${pairs.length} pairs do the same job.` : "Two tools do the same job.")
-    : picked.length === 0 ? t("Choisissez trois outils pour commencer.", "Pick three tools to begin.")
+    : picked.length === 0 ? t("Choisis trois outils pour commencer.", "Pick three tools to begin.")
     : picked.length === 1 ? t("Encore deux.", "Two more.")
     : picked.length === 2 ? t("Encore un.", "One more.")
     : t("Aucun doublon en vue.", "No overlaps in sight.");
@@ -129,17 +129,17 @@ export default function StackStarter({ mode, onFinish, onSignIn, onPicksChange, 
     <div className="ss-pick" id="ss-pick">
       {guest ? <>
         <p className="ss-eyebrow">{t("Gratuit. En trente secondes.", "Free. In thirty seconds.")}</p>
-        <h1 id="ss-title">{t("Payez ce qui sert.", "Pay for what works.")} <span className="ss-h1-accent">{t("Rien de plus.", "Nothing more.")}</span></h1>
-        <p className="ss-lead">{t("Touchez les outils que vous utilisez. ToolTrim repère les doublons et fait les comptes.", "Tap the tools you use. ToolTrim spots the overlaps and does the maths.")}</p>
-        <h2 className="ss-ask">{t("Quels outils utilisez-vous ?", "Which tools do you use?")}</h2>
+        <h1 id="ss-title">{t("Paye ce qui sert.", "Pay for what works.")} <span className="ss-h1-accent">{t("Rien de plus.", "Nothing more.")}</span></h1>
+        <p className="ss-lead">{t("Touche les outils que tu utilises. ToolTrim repère les doublons et fait les comptes.", "Tap the tools you use. ToolTrim spots the overlaps and does the maths.")}</p>
+        <h2 className="ss-ask">{t("Quels outils utilises-tu ?", "Which tools do you use?")}</h2>
       </> : intro ?? <>
-        <p className="ss-eyebrow">{handed.length ? t(`Vos ${handed.length} outil${s(handed.length)} vous attendent`, `Your ${handed.length} tool${handed.length > 1 ? "s are" : " is"} waiting`) : t("Votre stack est prête à démarrer", "Your stack is ready to start")}</p>
-        <h1 id="ss-title">{t("Quels outils utilisez-vous ?", "Which tools do you use?")}</h1>
-        <p className="ss-lead">{t("Touchez ceux que vous utilisez. ToolTrim fait le reste.", "Tap the ones you use. ToolTrim does the rest.")}</p>
+        <p className="ss-eyebrow">{handed.length ? t(`Tes ${handed.length} outil${s(handed.length)} t'attendent`, `Your ${handed.length} tool${handed.length > 1 ? "s are" : " is"} waiting`) : t("Ta stack est prête à démarrer", "Your stack is ready to start")}</p>
+        <h1 id="ss-title">{t("Quels outils utilises-tu ?", "Which tools do you use?")}</h1>
+        <p className="ss-lead">{t("Touche ceux que tu utilises. ToolTrim fait le reste.", "Tap the ones you use. ToolTrim does the rest.")}</p>
       </>}
       <label className="ss-search">
         <Search size={18} aria-hidden />
-        <input id="ss-search" type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder={t("Un autre outil ? Cherchez-le", "Another tool? Search for it")} aria-label={t("Chercher un outil", "Search for a tool")} />
+        <input id="ss-search" type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder={t("Un autre outil ? Cherche-le", "Another tool? Search for it")} aria-label={t("Chercher un outil", "Search for a tool")} />
         {query && <button type="button" className="ss-search-clear" onClick={() => setQuery("")} aria-label={t("Effacer", "Clear")}><X size={16} aria-hidden /></button>}
       </label>
       {term
@@ -151,7 +151,7 @@ export default function StackStarter({ mode, onFinish, onSignIn, onPicksChange, 
 
     {/* The reading: the person's own logos, one sentence, then what the catalogue already knows. */}
     <aside className="ss-stack" data-count={picked.length} aria-labelledby="ss-reading-k">
-      <p className="ss-stack-k" id="ss-reading-k"><Eye size={15} aria-hidden />{t("Votre stack", "Your stack")}</p>
+      <p className="ss-stack-k" id="ss-reading-k"><Eye size={15} aria-hidden />{t("Ta stack", "Your stack")}</p>
       {picked.length > 0 && <ul className="ss-stack-logos">{picked.map((tool) => <li key={tool.id}><button type="button" onClick={() => toggle(tool)} aria-label={t(`Retirer ${tool.name}`, `Remove ${tool.name}`)} title={tool.name}><ToolLogo tool={tool} size={32} /></button></li>)}</ul>}
       {/* No aria-live here: Radix keeps live regions out of the modal's aria-hidden, with the whole page around them. The tiles announce their own state. */}
       <p className="ss-reading" key={reading}>{reading}</p>
@@ -170,7 +170,7 @@ export default function StackStarter({ mode, onFinish, onSignIn, onPicksChange, 
       {left > 0 ? <div className="ss-goal" aria-label={t(`${picked.length} sur ${GOAL}`, `${picked.length} of ${GOAL}`)}>
         <span className="ss-goal-dots" aria-hidden="true">{Array.from({ length: GOAL }, (_, index) => <i key={index} data-on={index < picked.length ? "" : undefined} />)}</span>
         <span>{picked.length === 0 ? t("Trois outils suffisent.", "Three tools are enough.") : t(`${picked.length} sur ${GOAL}.`, `${picked.length} of ${GOAL}.`)}</span>
-      </div> : !guest ? <p className="ss-goal-done"><Check size={15} aria-hidden />{t("Le reste ? Quand vous voulez, depuis votre espace.", "The rest? Whenever you like, from your space.")}</p> : <div className="ss-unlock">
+      </div> : !guest ? <p className="ss-goal-done"><Check size={15} aria-hidden />{t("Le reste ? Quand tu veux, depuis ton espace.", "The rest? Whenever you like, from your space.")}</p> : <div className="ss-unlock">
         <p>{t("Avec un compte", "With an account")}</p>
         <ul>
           <li><Lock size={13} aria-hidden />{t("Les doublons, nommés.", "Overlaps, named.")}</li>

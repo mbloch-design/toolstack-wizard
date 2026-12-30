@@ -13,7 +13,7 @@ describe('comparison affiliate CTA and independent sources',()=>{
   expect(screen.getByRole('link',{name:'Acrobat limits'})).toHaveAttribute('href',sources[0].url);
   expect(screen.getByRole('link',{name:'PDF Agile pricing'})).toHaveAttribute('href',sources[1].url);
   expect(screen.getByRole('link',{name:'PDF Agile add-on'})).toHaveAttribute('href',sources[2].url);
-  expect(screen.getByText(lang==='en'?/ToolTrim may receive a commission/:/ToolTrim peut percevoir une commission/)).toBeVisible();
+  expect(screen.getByText(lang==='en'?/we earn a commission/:/on touche une commission/)).toBeVisible();
   const paid=screen.getByRole('link',{name:lang==='en'?'Explore PDF Agile':'Découvrir PDF Agile'});expect(paid).toHaveAttribute('href',offers[0].url);expect(paid.getAttribute('rel')).toContain('sponsored');
   paid.addEventListener('click',e=>e.preventDefault());fireEvent.click(paid);
   expect(trackEvent).toHaveBeenCalledExactlyOnceWith('outbound_tool_click',{tool_slug:'pdf-agile',comparison_pair:'pdf-agile-vs-adobe-acrobat',cta_location:'comparison_offer',cta_label:'visit_tool',destination_domain:'tidd.ly',language:lang,is_affiliate:true,affiliate_network:'awin'});

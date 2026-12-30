@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef, useState } from "react";
 import StackCostEditor from "@/components/stack/StackCostEditor";
+import StackRenewal from "@/components/stack/StackRenewal";
 import { ValueChange, Collapse } from "@/ds/Motion/Motion";
 import Drawer from "@/ds/Drawer/Drawer";
 import Switch from "@/ds/Switch/Switch";
@@ -9,7 +10,7 @@ import { CardPanel, CostCard, CostFigure, DisclosureRow, SettingRow, SheetFoot, 
 import type { PlanChoice } from "@/hooks/useStackPaidPlans";
 import { Link } from "@/lib/routerLinks";
 import { ArrowRight, ArrowUpRight, Compass } from "@/lib/icons";
-import { relPourLienOutil, safeExternalUrl } from "@/lib/externalLink";
+import { lienAvecCommission, mentionCommission, relPourLienOutil, safeExternalUrl } from "@/lib/externalLink";
 import ToolLogo from "@/components/ToolLogo";
 import type { Category, Tool } from "@/data/types";
 import type { ToolSummary } from "@/hooks/useSupabaseData";
@@ -38,6 +39,8 @@ import { useAgentAssistant } from "@/hooks/useAgentAssistant";
 
 interface Props {
   editCostRequest?: {slug:string;sequence:number}|null;
+  /** Opened from « À venir »: the renewal row is already unfolded. */
+  openRenewal?: boolean;
   /** The stack's summary of the tool: prices and uses come from it (attested nativePrices). */
   tool: ToolSummary | null;
   /** Full catalogue record when loaded, for the description only. */
@@ -57,7 +60,7 @@ interface Props {
   stackIds: Set<string>;
 }
 
-export default function StackToolSheet({ editCostRequest, tool, detail, pairs, categories, paid, currency, prefix, lang, onClose, onReturnFocus, onSelect, onRemove, catalog, stackIds }: Props) {
+export default function StackToolSheet({ editCostRequest, openRenewal, tool, detail, pairs, categories, paid, currency, prefix, lang, onClose, onReturnFocus, onSelect, onRemove, catalog, stackIds }: Props) {
   const en = lang === "en";
   const [assistant] = useAgentAssistant();
   const [editing, setEditing] = useState<string | null>(null);
@@ -139,6 +142,8 @@ export default function StackToolSheet({ editCostRequest, tool, detail, pairs, c
                         closeCostEditor();
                       }} />
                   </CardPanel></Collapse>
+                  {/* A free trial counts too: only a tool with nothing to pay ever has no date. */}
+                  {cost.kind !== "free" && <StackRenewal key={slug} slug={slug} name={tool.name} lang={lang} startOpen={openRenewal} />}
                 </>;
               })()}
             </CostCard>
@@ -155,7 +160,7 @@ export default function StackToolSheet({ editCostRequest, tool, detail, pairs, c
               const text = foot ? foot.map((fact) => fact.text).join(" · ")
                 : row.status === "none" ? (en ? "No official connection" : "Pas de branchement officiel")
                 : (en ? "Not checked yet" : "Pas encore vérifié");
-              return <SheetSection title={en ? "With your assistant" : "Avec votre assistant"}>
+              return <SheetSection title={en ? "With your assistant" : "Avec ton assistant"}>
                 <SheetNote>{text}</SheetNote>
                 {row.card && <Link className={linkClass()} to={`${prefix}/mcp/${row.card.slug}`} onClick={() => trackEvent("stack_assistant_plug", { tool_slug: slug, assistant })}>{en ? `Plug ${tool.name} in` : `Brancher ${tool.name}`}<LinkArrow shown /></Link>}
               </SheetSection>;
@@ -163,7 +168,7 @@ export default function StackToolSheet({ editCostRequest, tool, detail, pairs, c
 
             <SheetSection title={en ? "Overlaps in my stack" : "Recoupements dans ma stack"}>
               {mine.length === 0
-                ? <SheetNote>{en ? "No overlap detected with the other tools in your stack." : "Aucun recoupement détecté avec les autres outils de votre stack."}</SheetNote>
+                ? <SheetNote>{en ? "No overlap detected with the other tools in your stack." : "Aucun recoupement détecté avec les autres outils de ta stack."}</SheetNote>
                 : <ToolRows>{mine.map((pair) => {
                   const other = pair.a.id === tool.id ? pair.b : pair.a;
                   return <ToolRow key={other.id} logo={<ToolLogo tool={other} size={32} />} name={other.name}
@@ -209,6 +214,7 @@ export default function StackToolSheet({ editCostRequest, tool, detail, pairs, c
             {(() => {
               const href = safeExternalUrl(tool.affiliateLink || tool.websiteUrl);
               return <SheetFoot remove={<TextButton tone="danger" onClick={onRemove}>{en ? "Remove from my stack" : "Retirer de ma stack"}</TextButton>}
+                note={lienAvecCommission(href) ? mentionCommission(lang) : undefined}
                 actions={<>
                   {href && <a {...buttonAttrs("primary", "lg")} href={href} target="_blank" rel={relPourLienOutil(href, tool.affiliateLink, tool.websiteUrl)}
                     onClick={() => trackEvent("stack_visit_click", { tool_slug: slug })}>{en ? `Open ${tool.name}` : `Ouvrir ${tool.name}`}<ArrowUpRight aria-hidden /><span className="sr-only">{en ? " (opens in a new tab)" : " (nouvel onglet)"}</span></a>}

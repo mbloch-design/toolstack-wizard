@@ -10,11 +10,11 @@
  *
  * Rules (scripts/lib/agent-access.mjs): closed vocabularies, a block that does not validate is never
  * projected, clients only as catalogue slugs. A tool without a block loses any stale agentAccess:
- * the research file is the only source.
+ * the research files are the only source. Without a block, a tool that has an MCP sheet (research/mcp) takes it from there.
  */
 import fs from "node:fs";
 import path from "node:path";
-import { projectAgentAccess, validateAgentBlock } from "./lib/agent-access.mjs";
+import { agentBlockFromSheets, projectAgentAccess, validateAgentBlock } from "./lib/agent-access.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const CATALOGUE = path.join(ROOT, "src/data/tools_v4.json");
@@ -43,6 +43,19 @@ for (const file of fs.readdirSync(RESEARCH).filter((name) => name.endsWith(".jso
     const sheetFor = (server) => (sheets.length === 1 ? sheets[0] : sheets.find((sheet) => sheet.transport === server.transport))?.slug;
     blocks.set(slug, projectAgentAccess(agent, { sheetFor }));
   }
+}
+
+// A tool with an MCP sheet but no block of its own: the block comes from the sheet, so the tool page links to it (26/12/2026).
+for (const slug of bySlug.keys()) {
+  if (blocks.has(slug) || errors.some((error) => error.startsWith(`${slug} :`))) continue;
+  const own = mcpSheets.filter((sheet) => sheet.host_tool === slug);
+  const suite = own.length ? undefined : mcpSheets.find((sheet) => sheet.covers?.some((cover) => cover.tool === slug));
+  const sheets = suite ? [suite] : own;
+  const block = agentBlockFromSheets(sheets, suite?.covers.find((cover) => cover.tool === slug));
+  if (!block) continue;
+  const problems = validateAgentBlock(block, { catalogSlugs });
+  if (problems.length) errors.push(...problems.map((problem) => `${slug} (depuis sa fiche MCP) : ${problem}`));
+  else blocks.set(slug, projectAgentAccess(block, { sheetFor: (server) => sheets.find((sheet) => sheet.docs_url === server.docs_url && sheet.name === server.name)?.slug }));
 }
 
 const changes = [];

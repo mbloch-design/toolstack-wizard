@@ -279,7 +279,7 @@ test('a guest builds a stack before the account, and finds it waiting after sign
 for (const width of [390, 1440]) test(`navigation roles ${width}: cart access stays top right, contextual add and account menu stay distinct`, async ({page}) => {
  await page.setViewportSize({width,height:900});
  await draft(page,state([])); await page.goto('/en/ma-stack'); await dismissConsent(page);
- // The shell (11/11/2026): Ma stack is the bar's pill on a computer (and an entry of the sidebar), a tab on a phone.
+ // The shell (11/11/2026): Ma stack is the bar's pill on a computer, a tab on a phone (not in the sidebar since 29/12/2026).
  const cart=page.locator(width<=640?'[data-shell-tabbar]':'[data-shell-topbar]').getByRole('link',{name:'My stack',exact:true});
  await expect(cart).toHaveAttribute('aria-current','page');
  await expect(cart).toBeVisible();

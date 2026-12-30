@@ -12,13 +12,13 @@ describe('generated route fallback contract',()=>{
    }
   }
   const responseHeaders = pathname => config.headers.filter(rule => match(rule.source)(pathname)).flatMap(rule => rule.headers);
-  for (const route of ['/fr/connexion', '/fr/inscription', '/fr/connexion/retour', '/fr/compte/reinitialiser', '/fr/compte/parametres', '/en/sign-in', '/en/sign-up', '/en/sign-in/callback', '/en/account/reset-password', '/en/account/settings']) {
+  for (const route of ['/fr/connexion', '/fr/inscription', '/fr/connexion/retour', '/fr/compte/reinitialiser', '/fr/compte/parametres', '/fr/compte/assistant', '/en/sign-in', '/en/sign-up', '/en/sign-in/callback', '/en/account/reset-password', '/en/account/settings', '/en/account/assistant', '/oauth/consent']) {
    expect(responseHeaders(route)).toContainEqual({key:'X-Robots-Tag',value:'noindex, nofollow'});
   }
   expect(responseHeaders('/fr/tool/notion').some(header => header.key === 'X-Robots-Tag')).toBe(false);
  });
  it('serves only exact localized private account paths',()=>{
-  for(const route of ['/fr/connexion', '/fr/inscription', '/fr/connexion/retour', '/fr/compte/reinitialiser', '/fr/compte/parametres', '/en/sign-in', '/en/sign-up', '/en/sign-in/callback', '/en/account/reset-password', '/en/account/settings']) expect(rewriteFor(route),route).toBe('/client-only.html');
+  for(const route of ['/fr/connexion', '/fr/inscription', '/fr/connexion/retour', '/fr/compte/reinitialiser', '/fr/compte/parametres', '/fr/compte/assistant', '/en/sign-in', '/en/sign-up', '/en/sign-in/callback', '/en/account/reset-password', '/en/account/settings', '/en/account/assistant', '/oauth/consent']) expect(rewriteFor(route),route).toBe('/client-only.html');
   for(const route of ['/fr/compte/inconnu','/en/account/unknown','/en/connexion','/fr/sign-in','/fr/compte/parametres/extra']) expect(rewriteFor(route),route).toBeUndefined();
  });
  it('leaves unknown localized pages and missing catalogue documents to the static 404',()=>{

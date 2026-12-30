@@ -607,8 +607,8 @@ export default function ExplorerPage() {
     return (
       <section className="ex-page ex-page--empty ex-entry" aria-labelledby="ex-entry-title">
         <Compass size={28} aria-hidden />
-        <h1 id="ex-entry-title">{t("Partez d’un outil que vous utilisez.", "Start with a tool you use.")}</h1>
-        <p>{t("Trouvez les outils qui le complètent ou qui peuvent le remplacer.", "Find tools that complement it or could replace it.")}</p>
+        <h1 id="ex-entry-title">{t("Pars d’un outil que tu utilises.", "Start with a tool you use.")}</h1>
+        <p>{t("Trouve les outils qui le complètent ou qui peuvent le remplacer.", "Find tools that complement it or could replace it.")}</p>
         {examples.length > 0 && <nav aria-label={t("Exemples pour commencer", "Examples to get started")}>
           <ul className="ex-entry-links">
             {examples.map((tool) => <li key={tool.id}>
@@ -627,7 +627,7 @@ export default function ExplorerPage() {
     return (
       <main className="ex-page ex-page--empty">
         <Compass size={28} aria-hidden />
-        <h1>{isStackSource ? t("Ajoutez un outil pour explorer", "Add a tool to start exploring") : t("Cette source n’est plus disponible", "This source is no longer available")}</h1>
+        <h1>{isStackSource ? t("Ajoute un outil pour explorer", "Add a tool to start exploring") : t("Cette source n’est plus disponible", "This source is no longer available")}</h1>
         {!isStackSource && <p>{t("Revenez au catalogue pour choisir un outil à explorer.", "Return to the catalog and choose a tool to explore.")}</p>}
         <Link to={`${prefix}/${isStackSource ? "ma-stack" : "tools"}`}>{isStackSource ? t("Ma stack", "My stack") : t("Voir les outils", "View tools")}</Link>
       </main>
@@ -813,7 +813,7 @@ export default function ExplorerPage() {
           </button>
           <div className="ex-objective-heading">
             <span>{t("Exploration continue", "Continuous exploration")}</span>
-            <h1 id="explorer-title">{t("Des pistes à partir de votre stack", "Ideas from your stack")}</h1>
+            <h1 id="explorer-title">{t("Des pistes à partir de ta stack", "Ideas from your stack")}</h1>
           </div>
         </header>
       ) : isObjectiveSource ? (

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import catalog from "@/data/agents/catalog.json";
-import { agentsIndexSeo, deName, serverSeo, skillSeo } from "./agentsSeo";
+import guides from "@/data/agents/guides.json";
+import { agentsIndexSeo, deName, serverSeo, skillGuideSeo, skillSeo } from "./agentsSeo";
 import type { McpSheet, SkillSheet } from "./agents";
 
 const servers = catalog.servers as unknown as McpSheet[];
@@ -11,7 +12,7 @@ describe("the agents section's SEO, one source (step 9)", () => {
   it("keeps every title within 60 signs and every description within 120 to 155", () => {
     for (const lang of ["fr", "en"] as const) {
       const pages = [
-        ...(["all", "mcp", "skills"] as const).map((view) => agentsIndexSeo(view, lang, { servers, skills })),
+        ...(["all", "mcp", "mcp-all", "skills", "skills-all"] as const).map((view) => agentsIndexSeo(view, lang, { servers, skills })),
         ...servers.map((s) => serverSeo(s, lang, sibling(s))),
         ...skills.map((k) => skillSeo(k, lang)),
       ];
@@ -24,12 +25,29 @@ describe("the agents section's SEO, one source (step 9)", () => {
     }
   });
 
-  it("says the server sheet as a request: plug the tool into the assistants it serves", () => {
+  it("opens the server sheet's title with the searched name, then the gesture and the assistants (26/12/2026)", () => {
     const notion = servers.find((s) => s.slug === "notion-mcp")!;
-    expect(serverSeo(notion, "fr", false).title).toBe("Brancher Notion à ChatGPT ou Claude (MCP officiel)");
-    expect(serverSeo(notion, "en", false).title).toBe("Connect Notion to ChatGPT or Claude (official MCP)");
+    expect(serverSeo(notion, "fr", false).title).toBe("MCP Notion : connecter Notion à Claude ou ChatGPT | ToolTrim");
+    expect(serverSeo(notion, "en", false).title).toBe("Notion MCP: connect Notion to Claude or ChatGPT | ToolTrim");
     const desktop = servers.find((s) => s.slug === "figma-mcp-desktop")!;
-    expect(serverSeo(desktop, "fr", true).title).toContain("(MCP de bureau)");
+    expect(serverSeo(desktop, "fr", true).title).toContain("MCP Figma de bureau");
+    const google = servers.find((s) => s.slug === "google-workspace-mcp")!;
+    expect(serverSeo(google, "en", false).title).toContain("Gmail and Google Drive MCP: connect them to Claude");
+    for (const lang of ["fr", "en"] as const) for (const s of servers) expect(serverSeo(s, lang, sibling(s)).title, s.slug).toMatch(/\bMCP\b/);
+  });
+
+  it("gives the skills' guides a searched title, a full description and their list (26/12/2026)", () => {
+    for (const lang of ["fr", "en"] as const) {
+      for (const page of [...guides.needs.filter((n) => n.status === "ready").map((n) => skillGuideSeo("need", n, lang, skills)), ...guides.vendors.map((v) => skillGuideSeo("vendor", v, lang, skills))]) {
+        expect(page.title.length, page.title).toBeLessThanOrEqual(60);
+        expect(page.title).toMatch(/Claude/);
+        expect(page.description.length, page.description).toBeGreaterThanOrEqual(120);
+        expect(page.description.length, page.description).toBeLessThanOrEqual(155);
+        const graph = page.jsonLd["@graph"] as { "@type": string; mainEntity?: { numberOfItems: number } }[];
+        expect(graph.map((node) => node["@type"])).toEqual(["CollectionPage", "BreadcrumbList"]);
+        expect(graph[0].mainEntity!.numberOfItems).toBeGreaterThan(1);
+      }
+    }
   });
 
   it("names the assistant in the skill's title and gives the sheet its application (04/12/2026)", () => {

@@ -1,0 +1,85 @@
+{
+  "slug": "framer",
+  "author": "ToolTrim — Mike",
+  "verified_on": "2026-12-26",
+  "sources": [
+    {
+      "label": "Framer — premiers pas avec le MCP",
+      "url": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/"
+    },
+    {
+      "label": "Framer — ce que permet le MCP",
+      "url": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/"
+    },
+    {
+      "label": "Framer — page du MCP",
+      "url": "https://www.framer.com/mcp/"
+    }
+  ],
+  "facts": {
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Framer — premiers pas avec le MCP",
+          "url": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/"
+        },
+        {
+          "label": "Framer — ce que permet le MCP",
+          "url": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/"
+        },
+        {
+          "label": "Framer — page du MCP",
+          "url": "https://www.framer.com/mcp/"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Framer MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "plan_note": "L'aide de Framer ne cite aucune offre obligatoire (lue le 26 décembre 2026).",
+          "plan_note_en": "Framer's help names no required plan (read on 26 December 2026).",
+          "docs_url": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire pages, contenus du CMS et réglages SEO",
+          "en": "Read pages, CMS content and SEO settings"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et modifier pages, mises en page et contenus",
+          "en": "Create and edit pages, layouts and content"
+        },
+        {
+          "kind": "send",
+          "fr": "Publier le site, si tu le demandes",
+          "en": "Publish the site, if you ask"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
+  }
+}

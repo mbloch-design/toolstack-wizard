@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — formation-education
 # Generated from src/data/tools_index.json
-# Family: formation-education (11 of 1265 canonical tools)
+# Family: formation-education (11 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -21,8 +21,8 @@
     "description_fr": "Suite e-learning pour modules interactifs, quiz et formation professionnelle.",
     "description_en": "E-learning suite for interactive modules, quizzes, and professional training.",
     "verdict_fr": {
-      "keep_if": "Vous créez formations professionnelles à grande échelle",
-      "avoid_if": "Vous êtes solo ou startup budget très serré",
+      "keep_if": "Tu crées formations professionnelles à grande échelle",
+      "avoid_if": "Tu es solo ou startup budget très serré",
       "strengths": [
         "Outil auteur Storyline leader industrie",
         "IA intégrée pour création et assessments rapides",
@@ -106,8 +106,8 @@
     "description_fr": "Contenus interactifs, présentations, modules pédagogiques et infographies.",
     "description_en": "Interactive content, presentations, learning modules, and infographics.",
     "verdict_fr": {
-      "keep_if": "Vous créez présentations, quizzes, formations interactives",
-      "avoid_if": "Vous avez besoins très complexes customization",
+      "keep_if": "Tu crées présentations, quizzes, formations interactives",
+      "avoid_if": "Tu as besoins très complexes customization",
       "strengths": [
         "Plan gratuit fonctionnel (juste watermark)",
         "IA intégrée pour génération rapide",
@@ -143,7 +143,7 @@
     "category": "formation-education",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 143 $/mois, plan Basic."
+      "paid": "Dès 143 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Plateforme tout-en-un pour héberger formations, communautés et pages de vente avec paiements intégrés, à partir de 179 dollars par mois.",
     "description_en": "All-in-one platform for hosting courses, communities, and sales pages with built-in payments, starting at $179 a month.",
@@ -194,8 +194,8 @@
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Vous vendez des formations avec suivi pédagogique",
-      "avoid_if": "Vous avez seulement un fichier à vendre",
+      "keep_if": "Tu vends des formations avec suivi pédagogique",
+      "avoid_if": "Tu as seulement un fichier à vendre",
       "strengths": [
         "Cours, vente et suivi réunis",
         "Abonnements et certificats dès Pro Trainer"
@@ -234,8 +234,8 @@
     "description_fr": "LMS open source pour formations, parcours et suivi apprenants.",
     "description_en": "Open-source LMS for training, courses, and learner tracking.",
     "verdict_fr": {
-      "keep_if": "Vous avez expertise infrastructure hosting",
-      "avoid_if": "Vous n'avez pas expertise technique deployment",
+      "keep_if": "Tu as expertise infrastructure hosting",
+      "avoid_if": "Tu n'as pas expertise technique deployment",
       "strengths": [
         "Entièrement gratuit et open-source",
         "Scalable pour milliers d'étudiants",
@@ -276,8 +276,8 @@
     "description_en": "Sell courses, webinars, and digital downloads. 0% commission.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous êtes créateur vendant courses, produits, coaching",
-      "avoid_if": "Vous cherchez solution entièrement gratuite",
+      "keep_if": "Tu es créateur vendant courses, produits, coaching",
+      "avoid_if": "Tu cherches solution entièrement gratuite",
       "strengths": [
         "Essai gratuit 30 jours sans CB",
         "Aucun frais de transaction sur les plans supérieurs",
@@ -313,7 +313,7 @@
     "category": "formation-education",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 40 $/mois, plan Basic."
+      "paid": "Dès 40 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Thinkific héberge et vend des cours en ligne avec ecommerce et communauté intégrés, à partir de 54 $/mois après un essai de 30 jours.",
     "description_en": "Thinkific hosts and sells online courses with built-in ecommerce and community features, starting at $54/month after a 30-day trial.",
@@ -364,8 +364,8 @@
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Vous formalisez des procédures et formations pour une équipe",
-      "avoid_if": "Quelques pages de wiki couvrent déjà vos procédures",
+      "keep_if": "Tu formalises des procédures et formations pour une équipe",
+      "avoid_if": "Quelques pages de wiki couvrent déjà tes procédures",
       "strengths": [
         "Formation et procédures structurées",
         "Suivi des responsabilités et des acquis"
@@ -399,7 +399,7 @@
     "category": "formation-education",
     "pricing": {
       "free": "Plan gratuit : 300 Mo de stockage de fichiers pour PDF, images, captures et pieces jointes ; les metadonnees de bibliotheque, notes, tags et collections se synchronisent gratuitement et sans limite quel que soit le palier de stockage de fichiers.",
-      "paid": "Dès 1,67 $/mois, plan 2 GB."
+      "paid": "Dès 1,67 $/mois en paiement annuel, plan 2 GB."
     },
     "description_fr": "Gestionnaire de references gratuit et open source avec 300 Mo de stockage ; les paliers payants commencent a 20 $/an pour 2 Go.",
     "description_en": "Free, open-source reference manager with 300 MB of storage; paid storage tiers start at $20/year for 2 GB.",

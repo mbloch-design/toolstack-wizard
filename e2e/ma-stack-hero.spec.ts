@@ -73,3 +73,22 @@ for (const lang of ["fr", "en"] as const) for (const width of [390, 1440]) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBe(0);
   });
 }
+
+test("Escape closes the tool sheet even when pressed as it opens", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto("/fr/ma-stack", { waitUntil: "domcontentloaded" });
+  // The key reaches the panel in the same instant it enters the page, before its own listeners are ready.
+  await page.evaluate(() => {
+    new MutationObserver((_records, observer) => {
+      const panel = document.querySelector("[data-drawer]");
+      if (!panel) return;
+      observer.disconnect();
+      document.documentElement.dataset.earlyEscape = "sent";
+      panel.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape", bubbles: true, cancelable: true }));
+    }).observe(document.body, { childList: true, subtree: true });
+  });
+  await page.getByRole("group", { name: "Mes outils", exact: true }).getByRole("button").first().click();
+  await expect(page.locator("html[data-early-escape=sent]")).toHaveCount(1);
+  await expect(page.locator("[data-drawer]")).toHaveCount(0);
+  await expect(page).not.toHaveURL(/outil=/);
+});

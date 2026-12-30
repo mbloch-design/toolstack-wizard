@@ -56,11 +56,11 @@ export default function StackCompareDecision({ toolA, toolB, prefix, lang, t }: 
     const saving = decisionSavingInCurrency(decided, currency);
     const keptName = decided.kept === slugA ? toolA.name : toolB.name;
     body = <p className="ms-cd-status">{decided.kind === "keep-both"
-      ? t("Décidé : vous gardez les deux.", "Decided: you keep both.")
-      : t(`Décidé : vous gardez ${keptName}.`, `Decided: you keep ${keptName}.`)}{saving !== null && saving > 0 && <> <strong>{t(`${money(saving!)} en moins dans le budget estimé.`, `${money(saving!)} less in the estimated budget.`)}</strong></>}{saving === null && decided.saving > 0 && <> {t("Baisse estimée : devise inconnue.", "Estimated reduction: currency unknown.")}</>} {stackLink}</p>;
+      ? t("Décidé : tu gardes les deux.", "Decided: you keep both.")
+      : t(`Décidé : tu gardes ${keptName}.`, `Decided: you keep ${keptName}.`)}{saving !== null && saving > 0 && <> <strong>{t(`${money(saving!)} en moins dans le budget estimé.`, `${money(saving!)} less in the estimated budget.`)}</strong></>}{saving === null && decided.saving > 0 && <> {t("Baisse estimée : devise inconnue.", "Estimated reduction: currency unknown.")}</>} {stackLink}</p>;
   } else if (inA && inB) {
     body = <>
-      <p className="ms-cd-lead"><strong>{t("Les deux sont dans ma stack.", "Both are in my stack.")}</strong> {t("Vous gardez lequel ?", "Which one do you keep?")}</p>
+      <p className="ms-cd-lead"><strong>{t("Les deux sont dans ma stack.", "Both are in my stack.")}</strong> {t("Tu gardes lequel ?", "Which one do you keep?")}</p>
       <div className="ms-cd-choices">
         {([[toolA, toolB], [toolB, toolA]] as const).map(([keep, drop]) => {
           const saving = monthly(drop) ?? 0;
@@ -85,7 +85,7 @@ export default function StackCompareDecision({ toolA, toolB, prefix, lang, t }: 
           <ToolLogo tool={other} size={28} />
           <span><strong>{t(`Remplacer par ${other.name}`, `Replace with ${other.name}`)}</strong><small>{delta === null ? t("Écart de coût inconnu", "Cost difference unknown") : delta > 0 ? t(`${money(delta)} en moins dans l’estimation`, `${money(delta)} less in the estimate`) : delta < 0 ? t(`${money(-delta)} en plus dans l’estimation`, `${money(-delta)} more in the estimate`) : t("Même coût d’entrée ou prix non relevé", "Same entry cost or price not checked")}</small></span>
         </button>
-        <button type="button" onClick={() => decide("keep-both", { slug: toolKey(mine), name: mine.name }, { slug: toolKey(other), name: other.name }, 0, "compare", t(`Noté : vous gardez ${mine.name}.`, `Noted: you keep ${mine.name}.`))}>
+        <button type="button" onClick={() => decide("keep-both", { slug: toolKey(mine), name: mine.name }, { slug: toolKey(other), name: other.name }, 0, "compare", t(`Noté : tu gardes ${mine.name}.`, `Noted: you keep ${mine.name}.`))}>
           <ToolLogo tool={mine} size={28} />
           <span><strong>{t(`Garder ${mine.name}`, `Keep ${mine.name}`)}</strong><small>{t("Rien ne change", "Nothing changes")}</small></span>
         </button>

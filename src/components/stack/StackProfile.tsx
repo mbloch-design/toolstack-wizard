@@ -34,7 +34,7 @@ export default function StackProfile({ lang }: { lang: "fr" | "en" }) {
     </button>
     <Drawer open={open} onClose={() => setOpen(false)} closeLabel={t("Fermer", "Close")}>
       <DrawerTitle>{t("Mon profil", "My profile")}</DrawerTitle>
-      <DrawerDescription>{t("Votre prix jour transforme votre budget en temps de travail. Rien n'est partagé.", "Your day rate turns your budget into working time. Nothing is shared.")}</DrawerDescription>
+      <DrawerDescription>{t("Ton prix jour transforme ton budget en temps de travail. Rien n'est partagé.", "Your day rate turns your budget into working time. Nothing is shared.")}</DrawerDescription>
       <SelectField label={t("Mon métier", "My trade")} value={trade ?? ""} onChange={(event) => setTrade((event.target.value || null) as Trade | null)}>
         <option value="">{t("Non précisé", "Not set")}</option>
         {TRADES.map((id) => <option key={id} value={id}>{t(...TRADE_LABELS[id])}</option>)}

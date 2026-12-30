@@ -136,7 +136,7 @@ export default function StackCostEditor({ tool, detail, initial, entryLabel, ent
         <Field id={`ms-ce-amount-${slug}`} label={plans.length > 0 || freemium ? (en ? "Or the billed amount" : "Ou le montant facturé") : (en ? "Billed amount" : "Montant facturé")}
           type="text" inputMode="decimal" placeholder="12" value={amount} onChange={(event) => typeAmount(event.target.value)}
           onKeyDown={(event) => { if (event.key === "Enter") { event.preventDefault(); save(); } }}
-          error={invalidAmount ? (en ? "Enter a valid billed amount, including zero if nothing is charged." : "Saisissez un montant facturé valide, y compris zéro si rien n’est facturé.") : undefined}
+          error={invalidAmount ? (en ? "Enter a valid billed amount, including zero if nothing is charged." : "Saisis un montant facturé valide, y compris zéro si rien n’est facturé.") : undefined}
           after={<>
             <Segmented label={en ? "Invoice currency" : "Devise de facture"} value={entryCurrency}
               options={(["EUR", "USD", "GBP"] as const).map((code) => ({ value: code, ariaLabel: code, label: symbol(code) }))}

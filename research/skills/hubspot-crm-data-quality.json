@@ -1,0 +1,314 @@
+{
+  "slug": "hubspot-crm-data-quality",
+  "name": "crm-data-quality",
+  "display_name": {
+    "fr": "Nettoyer tes contacts HubSpot",
+    "en": "Clean up your HubSpot contacts"
+  },
+  "publisher": "HubSpot",
+  "official": true,
+  "host_tool": "hubspot",
+  "server": "hubspot-mcp",
+  "category": "crm",
+  "summary": {
+    "fr": "Repérer les fiches incomplètes et les doublons dans HubSpot.",
+    "en": "Find incomplete records and duplicates in HubSpot."
+  },
+  "use_case": {
+    "fr": "Trouve les fiches incomplètes, harmonise les valeurs et fusionne les doublons, avec un aperçu avant chaque changement.",
+    "en": "Finds incomplete records, harmonises values and merges duplicates, with a preview before each change."
+  },
+  "example": {
+    "fr": "Trouve les contacts HubSpot sans adresse e-mail et les doublons. Ne modifie rien.",
+    "en": "Find HubSpot contacts with no email address, and duplicates. Change nothing."
+  },
+  "meta_description": {
+    "fr": "Skill officiel de HubSpot : fiches incomplètes, valeurs mal écrites et doublons, avec un aperçu avant chaque changement. Il faut un terminal.",
+    "en": "Official HubSpot skill: incomplete records, messy values and duplicates, with a preview before every change. You need a terminal."
+  },
+  "agents": [
+    "claude-code",
+    "cursor",
+    "Codex"
+  ],
+  "install": [
+    {
+      "client": "any",
+      "type": "command",
+      "value": "npx skills add HubSpot/agent-cli-skills --skill bulk-operations"
+    },
+    {
+      "client": "any",
+      "type": "command",
+      "value": "npx skills add HubSpot/agent-cli-skills --skill crm-data-quality"
+    }
+  ],
+  "requires": {
+    "fr": "Un outil de code et le programme HubSpot pour assistants, « hubspot », installé et connecté. Ce n'est pas « hs », celui des développeurs.",
+    "en": "A coding tool and HubSpot's program for assistants, “hubspot”, installed and signed in. It is not “hs”, the one for developers."
+  },
+  "verified_on": "2026-12-26",
+  "docs_url": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality",
+  "sources": [
+    {
+      "label": "HubSpot — skill crm-data-quality",
+      "url": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality"
+    },
+    {
+      "label": "HubSpot — dépôt des skills",
+      "url": "https://github.com/HubSpot/agent-cli-skills"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Personne n'aime trier des contacts, et ça se voit dans tous les HubSpot. Ce skill fait le tri, mais il demande un terminal : fais-toi aider si le mot t'inquiète.",
+      "en": "Nobody likes sorting contacts, and every HubSpot shows it. This skill does the sorting, but it needs a terminal: get help if the word worries you.",
+      "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality"
+    },
+    "what": {
+      "fr": "Tu demandes ce qui cloche dans tes contacts. L'assistant liste les trous et les doublons, puis corrige après ton accord.",
+      "en": "You ask what is wrong with your contacts. The assistant lists gaps and duplicates, then fixes them once you agree."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une méthode que ton assistant suit à ta place. Celui-ci vient de HubSpot et passe par un terminal, la fenêtre où l'on tape des commandes.",
+      "en": "A skill is a method your assistant follows for you. This one comes from HubSpot and works through a terminal, the window where you type commands."
+    },
+    "tagline": {
+      "fr": "Des contacts propres, avec un aperçu avant chaque retouche.",
+      "en": "Clean contacts, with a preview before every edit."
+    },
+    "without": {
+      "fr": "tu fusionnes les doublons un par un, un vendredi de pluie.",
+      "en": "you merge duplicates one by one, on a rainy Friday."
+    },
+    "with": {
+      "fr": "l'assistant dresse la liste, tu valides, il corrige.",
+      "en": "the assistant makes the list, you approve, it fixes."
+    },
+    "facts": [
+      {
+        "fr": "Publié par HubSpot",
+        "en": "Published by HubSpot"
+      },
+      {
+        "fr": "Il faut un terminal et HubSpot",
+        "en": "Needs a terminal and HubSpot"
+      },
+      {
+        "fr": "Deux commandes à lancer",
+        "en": "Two commands to run"
+      }
+    ],
+    "verify": {
+      "fr": "Demande les contacts sans téléphone : il doit afficher une liste, sans rien modifier.",
+      "en": "Ask for contacts with no phone number: it should show a list, without changing anything."
+    },
+    "for": {
+      "fr": "Tu tiens un HubSpot, le tien ou celui d'un client, et tu es à l'aise avec un terminal.",
+      "en": "You look after a HubSpot, yours or a client's, and are comfortable with a terminal."
+    },
+    "not_for": {
+      "fr": "Tu veux seulement poser des questions à HubSpot : le serveur MCP de HubSpot suffit, sans terminal.",
+      "en": "You only want to ask HubSpot questions: HubSpot's MCP server is enough, with no terminal."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de HubSpot : crm-data-quality",
+      "url": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality"
+    },
+    "contains": [
+      {
+        "fr": "La recherche des fiches où il manque une information.",
+        "en": "Finding records with missing information."
+      },
+      {
+        "fr": "La remise en forme de valeurs écrites de plusieurs façons.",
+        "en": "Tidying values written in several ways."
+      },
+      {
+        "fr": "La fusion des doublons, par paire ou en série.",
+        "en": "Merging duplicates, in pairs or in bulk."
+      },
+      {
+        "fr": "L'inventaire des champs personnalisés.",
+        "en": "An inventory of custom fields."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Une fusion ne se défait pas.",
+        "en": "A merge cannot be undone."
+      },
+      {
+        "fr": "Il ne marche pas dans Claude ou ChatGPT sur le web.",
+        "en": "It does not work in Claude or ChatGPT on the web."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Avant une campagne",
+          "en": "Before a campaign"
+        },
+        "ask": {
+          "fr": "Liste les contacts sans adresse e-mail et ceux dont le nom d'entreprise est écrit de plusieurs façons.",
+          "en": "List contacts with no email address and those whose company name is written in several ways."
+        },
+        "gain": {
+          "fr": "Une liste propre avant d'envoyer.",
+          "en": "A clean list before you send."
+        },
+        "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality",
+        "icon": "email"
+      },
+      {
+        "title": {
+          "fr": "Les doublons",
+          "en": "Duplicates"
+        },
+        "ask": {
+          "fr": "Trouve les contacts en double par adresse e-mail et montre l'aperçu de la fusion. N'exécute rien.",
+          "en": "Find contacts duplicated by email address and show the merge preview. Run nothing."
+        },
+        "gain": {
+          "fr": "Tu vois avant de fusionner.",
+          "en": "You see before you merge."
+        },
+        "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality",
+        "icon": "data"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Commence par regarder",
+          "en": "Start by looking"
+        },
+        "fr": "Les recherches ne changent rien. Fais une première séance sans aucune correction.",
+        "en": "Searches change nothing. Do a first session with no fixes at all.",
+        "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Mauvaise fiche gardée ?",
+          "en": "Wrong record kept?"
+        },
+        "fr": "Lors d'une fusion, une fiche absorbe l'autre et l'opération est définitive.",
+        "en": "In a merge, one record absorbs the other and the operation is final.",
+        "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality",
+        "icon": "blocked",
+        "workaround": {
+          "fr": "Vérifie dans l'aperçu quelle fiche reste, sur une seule paire d'abord.",
+          "en": "Check in the preview which record stays, on a single pair first."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "HubSpot — skill crm-data-quality",
+        "url": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 10,
+  "checked_on": "2026-12-26",
+  "linked_tool": "hubspot",
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Contacts",
+      "en": "Contacts"
+    },
+    {
+      "fr": "Nettoyage",
+      "en": "Clean-up"
+    }
+  ],
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance des commandes qui modifient ton HubSpot. Une fusion est définitive : lis l'aperçu.",
+    "en": "It runs commands that change your HubSpot. A merge is final: read the preview."
+  },
+  "summary_points": [
+    {
+      "fr": "Il liste les fiches incomplètes sans rien changer.",
+      "en": "It lists incomplete records without changing anything."
+    },
+    {
+      "fr": "Il montre un aperçu avant chaque correction ou fusion.",
+      "en": "It shows a preview before every fix or merge."
+    },
+    {
+      "fr": "Il demande un terminal et le programme HubSpot pour assistants.",
+      "en": "It needs a terminal and HubSpot's program for assistants."
+    }
+  ],
+  "install_where": {
+    "fr": "Dans le projet ouvert de ton outil de code. Le skill bulk-operations doit être ajouté aussi : les autres s'appuient dessus.",
+    "en": "In the project open in your coding tool. The bulk-operations skill must be added too: the others rely on it."
+  },
+  "metrics": {
+    "read_on": "2026-12-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/hubspot/agent-cli-skills/crm-data-quality"
+    },
+    "repo": "HubSpot/agent-cli-skills",
+    "repo_url": "https://github.com/HubSpot/agent-cli-skills",
+    "installs": 2200,
+    "first_seen": "2026-05-26",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/hubspot/agent-cli-skills/crm-data-quality/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/hubspot/agent-cli-skills/crm-data-quality/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/hubspot/agent-cli-skills/crm-data-quality/security/snyk",
+        "audited_on": "2026-12-21",
+        "level": "medium",
+        "reason": {
+          "fr": "il lit tous tes contacts, dont des textes saisis par d'autres, et peut supprimer des options de champ",
+          "en": "it reads all your contacts, including text typed by others, and can delete field options"
+        }
+      }
+    ]
+  },
+  "analysis": {
+    "checked_on": "2026-12-26",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 33,
+    "last_update": "2026-09-30",
+    "read_on": "2026-12-26"
+  },
+  "skill_md": {
+    "path": "/skill-files/hubspot-crm-data-quality/SKILL.md",
+    "source": "https://github.com/HubSpot/agent-cli-skills/blob/main/crm-data-quality/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 135
+  }
+}

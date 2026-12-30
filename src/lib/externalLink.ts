@@ -189,12 +189,42 @@ export const affiliateDisclosureText = (lang: string, slug?: string): string => 
   // rel/referrer or affiliate classification changes.
   const programme = slug === 'b12' ? 'B12' : slug === 'krispcall' ? 'KrispCall' : slug === 'getresponse' ? 'GetResponse' : undefined;
   if (programme) return lang === 'fr'
-    ? `ToolTrim est affilié à ${programme} et peut percevoir une commission si vous achetez via ce lien. La note éditoriale reste indépendante.`
+    ? `ToolTrim est affilié à ${programme} et peut percevoir une commission si tu achètes via ce lien. La note éditoriale reste indépendante.`
     : `ToolTrim is a ${programme} affiliate and may earn a commission if you purchase through this link. The editorial rating remains independent.`;
-  return lang === 'fr'
-    ? "Lien affilié : ToolTrim peut percevoir une commission si vous achetez via ce lien. La note éditoriale reste indépendante."
-    : "Affiliate link: ToolTrim may receive a commission if you purchase through this link. The editorial rating remains independent.";
+  return mentionCommission(lang);
 };
+
+/**
+ * Le lien rapporte-t-il une commission à ToolTrim ? Sert à la mention VISIBLE sur la fiche, donc plus strict que
+ * `relPourLienOutil` : une adresse qui diffère du site officiel sans porter de suivi (apollo.com, platform.claude.com)
+ * n'est pas un lien affilié, et l'annoncer comme tel serait faux.
+ *  - réseaux : Affilae, Awin (tidd.ly, awin1.com), PartnerStack (partnerlinks.io) ;
+ *  - paramètre `ae=` d'Affilae sur le site du partenaire ;
+ *  - sous-domaine de campagne suivi d'un jeton opaque (`try.gamma.app/bu5hfvmiagd8`).
+ */
+const RESEAUX_COMMISSION = /^(tidd\.ly|(www\.)?awin1\.com|lb\.affilae\.com|[a-z0-9-]+\.partnerlinks\.io)$/i;
+const SOUS_DOMAINE_CAMPAGNE = /^(get|try|join|grow|go|start|free-trial|partners?|affiliates?|partnerstack)\./i;
+const JETON_OPAQUE = /^\/(?=[a-z0-9-]*\d)[a-z0-9-]{10,}\/?$/i;
+
+export function lienAvecCommission(url: string | null | undefined): boolean {
+  const u = (url || "").trim();
+  if (!u) return false;
+  if (estLienRemunere(u)) return true;
+  try {
+    const { hostname, pathname, searchParams } = new URL(u);
+    return RESEAUX_COMMISSION.test(hostname) || searchParams.has("ae")
+      || (SOUS_DOMAINE_CAMPAGNE.test(hostname) && JETON_OPAQUE.test(pathname));
+  } catch {
+    return false;
+  }
+}
+
+/** La mention visible, la même partout. `suite` dit ce que la commission ne change pas à cet endroit. */
+export function mentionCommission(lang: string, suite: "note" | "avis" = "note"): string {
+  return lang === "en"
+    ? `Affiliate link: we earn a commission if you subscribe, at no extra cost to you. It doesn't affect ${suite === "note" ? "the score" : "our advice"}.`
+    : `Lien affilié : on touche une commission si tu t’abonnes, sans surcoût pour toi. ${suite === "note" ? "La note" : "Notre avis"} n’en dépend pas.`;
+}
 
 /**
  * Cas des fiches outil : le CTA émet `affiliate_link` quand il existe, sinon
@@ -211,7 +241,7 @@ export function relPourLienOutil(
   // has no official counterpart. Do not treat this ambiguity as a proven
   // affiliate analytics conversion; isAffiliateDestination stays strict.
   const ambiguousLegacyOffer = Boolean(href && href === safeExternalUrl(affiliateLink) && !safeExternalUrl(websiteUrl));
-  const remunere = isAffiliateDestination(href, affiliateLink, websiteUrl) || ambiguousLegacyOffer;
+  const remunere = isAffiliateDestination(href, affiliateLink, websiteUrl) || lienAvecCommission(href) || ambiguousLegacyOffer;
   if (!remunere && estLienEditorialDofollow(href)) return BASE;
   return relExterne(remunere ? "affilie" : "source");
 }

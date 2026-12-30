@@ -37,3 +37,21 @@ for (const lang of ['fr', 'en']) for (const width of [390, 1440]) {
   await expect(page.getByRole('dialog',{name:lang==='fr'?'Recherche globale':'Global search',exact:true})).toBeVisible();
  });
 }
+
+// Ma stack has one place per screen: the pill at the top right, or the phone's tab. Never the sidebar (Michael, 29/12/2026).
+for (const lang of ['fr', 'en']) test(`Ma stack ${lang}: one way in at every width, sidebar open or folded`, async ({page, context}) => {
+ const origin=new URL(String(test.info().project.use.baseURL)).origin;
+ await context.route('**/*',route=>new URL(route.request().url()).origin===origin?route.continue():route.abort());
+ for (const width of [320, 390, 640, 641, 768, 1024, 1180, 1181, 1440]) {
+  await page.setViewportSize({width,height:900});
+  await page.goto(`/${lang}`);
+  // The home page's greeting (« Bonjour ») also leads there: the way in is the link named « Ma stack ».
+  const way=page.locator(width<=640?'[data-shell-tabbar]':'[data-shell-topbar]').getByRole('link',{name:lang==='fr'?/^Ma stack/:/^My stack/});
+  const check=async()=>{
+   await expect(way).toBeVisible();await expect(way).toBeInViewport({ratio:1});
+   await expect(page.locator('[data-shell-sidebar] a[href$="/ma-stack"]')).toHaveCount(0);
+  };
+  await check();
+  if(width>640){await page.locator('[data-shell-sidebar] button[aria-expanded]').click();await check();}
+ }
+});
