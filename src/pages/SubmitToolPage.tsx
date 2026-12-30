@@ -5,7 +5,7 @@ import { Link } from "@/lib/routerLinks";
 import Breadcrumb from "@/components/Breadcrumb";
 import ToolLogo from "@/components/ToolLogo";
 import { FastTrackReturn, FreeRequestSent } from "@/components/FastTrack";
-import { PRIORITY_PROMO, PRIORITY_PROMO_KEY } from "@/lib/fastTrack";
+import { PRIORITY_FROM_EMAIL, PRIORITY_PROMO, PRIORITY_PROMO_KEY } from "@/lib/fastTrack";
 import { fastTrackOpen, isFastTrackReturn } from "@/lib/fastTrackSite";
 import Button, { buttonAttrs, ClipboardButton } from "@/ds/Button/Button";
 import { Notice, NoticeText, StatusLine } from "@/ds/Notice/Notice";
@@ -197,15 +197,18 @@ const SubmitForm = () => {
     }
   }, [inviteName, inviteUrl, inviteEmail, inviteContact]);
 
-  // Coming from the paid fast track: the priority review, with the tool already filled in. Read once, then cleared from the history.
+  // Coming from the paid fast track, on its page or by its email: the priority review, with the tool already filled in. Read once, then cleared from the history.
   useEffect(() => {
     const priority = (location.state as { priority?: { toolName?: unknown; toolUrl?: unknown; promo?: unknown } } | null)?.priority;
-    if (!priority) return;
-    const text = (value: unknown) => typeof value === "string" ? value : "";
-    setSubmission({ ...EMPTY_SUBMISSION, toolName: text(priority.toolName), toolUrl: text(priority.toolUrl) });
-    choosePlan("paid", "fast_track_paid");
-    keepPromo(priority.promo === true && PRIORITY_PROMO.code !== "");
-    navigate({ pathname: location.pathname, search: location.search }, { replace: true, state: null });
+    const byEmail = searchParams.get("from") === PRIORITY_FROM_EMAIL;
+    if (!priority && !byEmail) return;
+    const text = (value: unknown) => typeof value === "string" ? value.slice(0, 300) : "";
+    setSubmission({ ...EMPTY_SUBMISSION, toolName: text(priority ? priority.toolName : searchParams.get("product")), toolUrl: text(priority ? priority.toolUrl : searchParams.get("url")) });
+    choosePlan("paid", priority ? "fast_track_paid" : PRIORITY_FROM_EMAIL);
+    keepPromo((byEmail || priority?.promo === true) && PRIORITY_PROMO.code !== "");
+    const next = new URLSearchParams(location.search);
+    ["from", "product", "url"].forEach((key) => next.delete(key));
+    navigate({ pathname: location.pathname, search: next.toString() }, { replace: true, state: null });
   }, []);
 
   useEffect(() => {
@@ -302,15 +305,16 @@ const SubmitForm = () => {
     setPlan("paid"); setPaid(false); setStep(2); setStatus("idle"); setError("");
     trackEvent("submit_plan_upgrade", { from: "free", to: "paid", source: "badge_step" });
   };
-  const sendProgress = async (progressStep: 1 | 2, paidPath = false, overrides: Partial<Submission> = {}) => {
+  // One email to the team when someone starts; the next one is the finished form (contact.ts).
+  const sendProgress = async (paidPath: boolean, overrides: Partial<Submission>) => {
     // State updates are not applied yet when this runs, so normalised values are passed in.
     const payload = { ...submission, ...overrides };
-    const signature = `${progressStep}:${paidPath}:${JSON.stringify(payload)}`;
+    const signature = `${paidPath}:${JSON.stringify(payload)}`;
     if (sentProgressRef.current.has(signature)) return;
     const endpoint = "/api/submission-progress";
     const response = await fetch(endpoint, {
       method: "POST", headers: { "Content-Type": "application/json" }, keepalive: true,
-      body: JSON.stringify({ ...payload, progressStep, paid: paidPath, lang }),
+      body: JSON.stringify({ ...payload, progressStep: 1, paid: paidPath, lang }),
     });
     if (!response.ok) throw new Error("progress_email_failed");
     sentProgressRef.current.add(signature);
@@ -327,7 +331,7 @@ const SubmitForm = () => {
       saveDraft(next); setSubmission(next);
       // A fresh durable draft is a funnel start; reopening a draft is not a new lead.
       if (!submission.submissionId) trackEvent("submit_start", { plan: plan === "paid" ? "paid" : "free" });
-      void sendProgress(1, plan === "paid", next).catch(() => undefined);
+      void sendProgress(plan === "paid", next).catch(() => undefined);
       setStep(2); setStatus("idle");
       document.getElementById("submit-form")?.scrollIntoView({ behavior: "smooth", block: "start" });
     } catch { setStatus("error"); setError(t("L'enregistrement a échoué. Réessayez.", "This step could not be saved. Try again.")); }
@@ -346,7 +350,7 @@ const SubmitForm = () => {
       setSubmission((current) => ({ ...current, verificationToken: payload.token || "" }));
       const next = { ...submission, badgeUrl: badgePage.url, verificationToken: payload.token || "" };
       try { saveDraft(next); } catch { /* Final POST requires a complete recoverable draft. */ }
-      void sendProgress(2, false, { badgeUrl: badgePage.url }).catch(() => undefined); setStep(3); setStatus("idle");
+      setStep(3); setStatus("idle");
     } catch (caught) {
       const reason = caught instanceof TypeError ? "server_unavailable" : caught instanceof Error ? caught.message : "verification_failed";
       setStatus("error");
@@ -372,7 +376,6 @@ const SubmitForm = () => {
       return;
     }
     trackEvent("submit_priority_checkout", { price: promo ? PRIORITY_PROMO.amount : 29, currency: "USD" });
-    void sendProgress(2, true).catch(() => undefined);
   };
   const submit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault(); setStatus("submitting"); setError("");
@@ -563,6 +566,7 @@ const SubmitForm = () => {
             <div className="sp-section-heading"><span>01</span><div><h2>{t("Commençons par votre outil.", "Let’s start with your tool.")}</h2><p>{inviteName && submission.toolName === inviteName && submission.email ? t("Tout est déjà renseigné : vérifiez et continuez.", "Everything is filled in: just check and continue.") : inviteName && submission.toolName === inviteName ? t(`${inviteName} est déjà renseigné : il ne manque que votre email.`, `${inviteName} is already filled in: we only need your email.`) : t("Trois informations pour commencer. Vous pourrez préciser les détails à la dernière étape.", "Three details to get started. You can add more context in the final step.")}</p></div></div>
             <div className="sp-form-grid"><div className="tt-form-field"><label className="tt-form-label" htmlFor="submit-tool-url">{t("Site officiel", "Official website")}</label><div className="sp-input-wrap"><Globe size={16} /><input className="tt-form-input" id="submit-tool-url" required type="text" inputMode="url" autoComplete="url" spellCheck={false} maxLength={300} value={submission.toolUrl} onChange={(event) => update("toolUrl", event.target.value)} onBlur={() => tidyUrlField("toolUrl")} placeholder={t("exemple.com", "example.com")} /></div></div><div className="tt-form-field"><label className="tt-form-label" htmlFor="submit-tool-name">{t("Nom de l'outil", "Tool name")}</label><div className="sp-input-wrap"><User size={16} /><input className="tt-form-input" id="submit-tool-name" required maxLength={100} value={submission.toolName} onChange={(event) => update("toolName", event.target.value)} placeholder="Acme" /></div></div></div>
             <div className="tt-form-field"><label className="tt-form-label" htmlFor="submit-email">Email</label><div className="sp-input-wrap"><Mail size={16} /><input className="tt-form-input" id="submit-email" required type="email" autoComplete="email" maxLength={200} value={submission.email} onChange={(event) => update("email", event.target.value)} placeholder="you@example.com" /></div></div>
+            <p className="sp-payment-meta">{t("Nous vous écrirons pour suivre votre demande et vous présenter nos options. Répondez « stop » pour ne plus recevoir d’offre. ", "We will write to follow your request and present our options. Reply “stop” to no longer receive offers. ")}<Link to={`${prefix}/privacy-policy`}>{t("Confidentialité", "Privacy")}</Link></p>
             {error && <p className="tt-form-error" role="alert">{error}</p>}
             <div className="sp-actions sp-actions--split"><button type="button" className="sp-button-secondary" onClick={backToOffers}>{t("← Revoir les offres", "← Review options")}</button><button type="submit" className="tt-button-primary" disabled={status === "saving"}>{status === "saving" ? t("Enregistrement…", "Saving…") : plan === "paid" ? t("Continuer vers le paiement →", "Continue to payment →") : t("Continuer vers le badge →", "Continue to the badge →")}</button></div>
           </form>}
