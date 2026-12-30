@@ -25,4 +25,3 @@ export const SsrComparePairContext = createContext<{ toolA: Tool; toolB: Tool; s
 // usePostBySlug can skip its client-only fetch when the post was already
 // server-rendered for this exact slug/lang.
 export const SsrPostContext = createContext<Post | undefined>(undefined);
-
