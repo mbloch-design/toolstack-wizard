@@ -1,4 +1,4 @@
-import { FAST_TRACK_PRODUCT_ID } from "./fastTrack";
+import { FAST_TRACK_PRODUCT_ID, fastTrackPaymentUrl } from "./fastTrack";
 
 // Local preview only: a stand-in address replaces Creem. A production build never reads it.
 const PREVIEW_URL: string = import.meta.env.DEV ? import.meta.env.VITE_FAST_TRACK_PREVIEW_URL ?? "" : "";
@@ -6,11 +6,7 @@ const PREVIEW_URL: string = import.meta.env.DEV ? import.meta.env.VITE_FAST_TRAC
 export const fastTrackOpen = Boolean(FAST_TRACK_PRODUCT_ID || PREVIEW_URL);
 
 export function fastTrackCheckoutUrl(submissionId: string, toolUrl: string): string {
-  if (!FAST_TRACK_PRODUCT_ID) return PREVIEW_URL;
-  const url = new URL(`https://www.creem.io/payment/${FAST_TRACK_PRODUCT_ID}`);
-  url.searchParams.set("metadata[tooltrim_submission_id]", submissionId);
-  url.searchParams.set("metadata[tooltrim_tool_url]", toolUrl);
-  return url.href;
+  return FAST_TRACK_PRODUCT_ID ? fastTrackPaymentUrl(FAST_TRACK_PRODUCT_ID, submissionId, toolUrl) : PREVIEW_URL;
 }
 
 /** Creem comes back with checkout_id and product_id; fast_track=1 is ours, set in the product's return address. */

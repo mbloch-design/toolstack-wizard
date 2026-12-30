@@ -228,3 +228,14 @@ for (const width of [1280, 390]) {
     }
   });
 }
+
+test("the fast-track email opens the priority review, filled in and at half price", async ({ page }) => {
+  await page.goto("/fr/submit?from=fast-track-email&product=Sample&url=https%3A%2F%2Fexample.com");
+  await expect(page.getByLabel("Nom de l'outil")).toHaveValue("Sample");
+  await expect(page.getByLabel("Site officiel")).toHaveValue("https://example.com");
+  await expect(page).toHaveURL(/\/fr\/submit$/);
+  await page.getByLabel("Email", { exact: true }).fill("ada@example.com");
+  await page.getByRole("button", { name: "Continuer vers le paiement →" }).click();
+  const pay = page.getByRole("link", { name: "Payer 14,50 $ et lancer ma fiche" });
+  expect(new URL((await pay.getAttribute("href"))!).searchParams.get("discount_code")).toBe("T6OVH6I6B5");
+});

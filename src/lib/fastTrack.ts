@@ -23,6 +23,18 @@ export const FAST_TRACK_SITE_KEY = "tooltrim:fast-track:site";
  * la page affiche donc aussi le code, à saisir au paiement si besoin.
  */
 export const PRIORITY_PROMO = { code: "T6OVH6I6B5", percent: 50, fr: "14,50\u00a0$", en: "$14.50", amount: 14.5 };
+/** The 29 $ form with the tool filled in and the -50 % on, for the email sent after a paid fast track. Read once by SubmitToolPage. */
+export const PRIORITY_FROM_EMAIL = "fast-track-email";
+export function priorityFromEmailUrl(lang: "fr" | "en", toolName: string, toolUrl: string): string {
+  return `https://tooltrim.com/${lang}/submit?${new URLSearchParams({ from: PRIORITY_FROM_EMAIL, product: toolName, url: toolUrl })}`;
+}
+/** The payment page of the fast track, for one request. */
+export function fastTrackPaymentUrl(productId: string, submissionId: string, toolUrl: string): string {
+  const url = new URL(`https://www.creem.io/payment/${productId}`);
+  url.searchParams.set("metadata[tooltrim_submission_id]", submissionId);
+  url.searchParams.set("metadata[tooltrim_tool_url]", toolUrl);
+  return url.href;
+}
 export const PRIORITY_PROMO_KEY = "tooltrim:priority-promo";
 
 /**
