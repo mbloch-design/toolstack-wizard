@@ -191,12 +191,12 @@ export const affiliateComparisonGuides: Record<string, Record<'fr' | 'en', Compa
         { situation: 'Création polyvalente', choice: 'Canva pour rester dans votre espace créatif', reason: 'Si vos modèles et votre marque y sont déjà organisés, commencez par son éditeur vidéo avant d’ajouter un abonnement.', limit: 'Un export gratuit sans filigrane suppose de ne pas utiliser d’éléments payants.' },
       ],
       criteria: [
-        { title: 'Format livré', a: 'Free en 720p, Plus en 1080p, Business en 4K.', b: 'Export MP4 gratuit en 1080p par défaut avec des ressources gratuites.', takeaway: 'Ne payez pas un abonnement uniquement pour le 1080p si Canva Free répond déjà au brief.', source: 4 },
+        { title: 'Format livré', a: 'Free en 720p, Plus en 1080p, Business en 4K.', b: 'Export MP4 gratuit en 1080p par défaut avec des ressources gratuites.', takeaway: 'Ne paie pas un abonnement uniquement pour le 1080p si Canva Free répond déjà au brief.', source: 4 },
         { title: 'Ressources', a: 'Quotas distincts pour stock, stockage et crédits IA.', b: 'Les éléments gratuits et Pro ne donnent pas les mêmes conditions d’export.', takeaway: 'Vérifiez les ressources dans le projet final, pas seulement dans la bibliothèque.', source: 2 },
         { title: 'Choix pratique', a: 'Mesurez le temps nécessaire pour passer du brief au clip exporté.', b: 'Comptez aussi le temps économisé en réutilisant vos modèles existants.', takeaway: 'Ce protocole départage votre usage ; aucun test de vitesse ToolTrim n’est revendiqué.' },
       ],
       prices: [
-        { label: 'Tester gratuitement', a: 'Free : export 720p.', b: 'Export MP4 1080p par défaut, sans filigrane avec des éléments gratuits.', note: 'Pour un premier clip en Full HD, essayez Canva Free avant d’acheter un plan FlexClip.' },
+        { label: 'Tester gratuitement', a: 'Free : export 720p.', b: 'Export MP4 1080p par défaut, sans filigrane avec des éléments gratuits.', note: 'Pour un premier clip en Full HD, essaie Canva Free avant d’acheter un plan FlexClip.' },
         { label: 'Paiement annuel', a: 'Plus : 143,88 $US/an. Business : 239,88 $US/an.', b: 'Canva Pro : montant local à confirmer au paiement ; aucun montant unique vérifié ici.', note: 'FlexClip : équivalents de 11,99 et 19,99 $US/mois, mais paiement annuel. Ce ne sont pas des forfaits mensuels sans engagement.' },
       ],
       priceNote: 'FlexClip : montants annuels observés le 27 septembre 2026, conservés en USD. Aucune conversion en EUR ni comparaison de prix Canva non vérifié. Contrôlez taxes, licences des médias, quotas et renouvellement.',

@@ -608,7 +608,7 @@ export default function ExplorerPage() {
       <section className="ex-page ex-page--empty ex-entry" aria-labelledby="ex-entry-title">
         <Compass size={28} aria-hidden />
         <h1 id="ex-entry-title">{t("Pars d’un outil que tu utilises.", "Start with a tool you use.")}</h1>
-        <p>{t("Trouvez les outils qui le complètent ou qui peuvent le remplacer.", "Find tools that complement it or could replace it.")}</p>
+        <p>{t("Trouve les outils qui le complètent ou qui peuvent le remplacer.", "Find tools that complement it or could replace it.")}</p>
         {examples.length > 0 && <nav aria-label={t("Exemples pour commencer", "Examples to get started")}>
           <ul className="ex-entry-links">
             {examples.map((tool) => <li key={tool.id}>
