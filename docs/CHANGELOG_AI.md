@@ -2,7 +2,7 @@
 
 - L'accueil a une rubrique IA parmi les besoins : elle avait été écartée exprès, l'IA étant jugée transversale.
 - `catalogPlacements.ts` accepte `{ placement: "home:ai-general", slug, sponsored: true, until }` : la troisième ligne de ce besoin devient payée (toujours trois lignes), avec une médaille (`src/ds/Medal`). « Sponsorisé » apparaît en tout petit au survol ou au focus, et reste affiché sur écran tactile.
-- Aucun client n'est encore branché : Hoopia attend l'adresse de son site pour avoir sa fiche.
+- Premier client : Happia, qui avait déjà sa fiche. Prix relus sur happia.fr le 30/12 (79, 119 et 159 € HT, inchangés) ; l'audit passe de 88 à 114 critères. Date de fin (`until`) à fixer.
 
 ## 2026-12-29 · Soumettre · « 5 critères » sans bande bleue (branche `claude/project-thread-gmdt7o`, local)
 
