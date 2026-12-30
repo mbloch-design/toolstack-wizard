@@ -12,7 +12,7 @@ import { setSeoTags, setHreflang, setJsonLd, cleanupSeo, SEO_BASE } from "@/lib/
 import { categoryDisplayName } from "@/lib/text";
 import ToolLogo from "@/components/ToolLogo";
 import HeroSectionV2 from "@/components/home/HeroSectionV2";
-import HomeSponsored from "@/components/home/HomeSponsored";
+import HomeSponsored, { HomeNeedSponsored } from "@/components/home/HomeSponsored";
 import StackGoalsSection from "@/components/home/StackGoalsSection";
 import ToolCardImage from "@/components/tool/ToolCardImage";
 import HOME_POSTS from "@/data/home-posts-index.json";
@@ -24,10 +24,8 @@ import HOME_POSTS from "@/data/home-posts-index.json";
    trying to do. Each entry reuses the closest existing category route
    (categoryId is real, labels are overridden here rather than on the shared
    category data, which other pages still read under its original name). AI
-   is deliberately not a universe here: it's cross-cutting, not a
-   destination — it stays a filter/attribute inside the categories it
-   already lives in (ai-general page and data are untouched, just not
-   linked from this row).
+   was left out as cross-cutting until 30 Dec 2026, when Michael asked for
+   it as a need of its own.
    Sub-usage lines are drawn from each category's real tool taxonomy
    (functional_needs / substitution_cluster_v2 in tools_index.json), not
    invented — e.g. Content Creation's top clusters are content-creation,
@@ -311,6 +309,7 @@ export default function HomePageV2() {
                           </Link>
                         </li>
                       ))}
+                      <HomeNeedSponsored categoryId={universe.categoryId} tools={tools} lang={lang} prefix={prefix} t={t as (fr: string, en: string) => string} />
                     </ul>
                   </article>
                 );

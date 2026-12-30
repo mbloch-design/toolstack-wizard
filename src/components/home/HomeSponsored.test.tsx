@@ -2,7 +2,7 @@ import { render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, expect, it } from "vitest";
 import { CATALOG_PLACEMENTS, type CatalogPlacement } from "@/data/catalogPlacements";
-import HomeSponsored from "./HomeSponsored";
+import HomeSponsored, { HomeNeedSponsored } from "./HomeSponsored";
 
 const tools = [{ id: "kit", slug: "kit", name: "Kit", shortDescription: "Newsletters", shortDescriptionEn: "Newsletters" }];
 const added: CatalogPlacement[] = [];
@@ -26,16 +26,16 @@ it("drops an ended deal, an unlabelled entry and an unknown tool", () => {
   place({ placement: "home", slug: "nope", sponsored: true });
   expect(show().container.innerHTML).toBe("");
 });
-it("gives a partner a medal instead of the tag, and keeps the word when the place is paid", () => {
-  place({ placement: "home", slug: "kit", medal: true, sponsored: true, until: "2999-01-01" });
-  const { container } = show();
-  expect(screen.getByRole("heading", { name: "Partenaire" })).toBeTruthy();
-  expect(screen.getByRole("link", { name: /Kit Sponsorisé/ })).toBeTruthy();
-  expect(container.querySelector("[data-tone]")).toBeNull();
+
+const showNeed = () => render(<MemoryRouter><ul><HomeNeedSponsored categoryId="ai-general" tools={tools} lang="fr" prefix="/fr" t={(fr) => fr} /></ul></MemoryRouter>);
+it("puts a paid tool in its need with a medal that says it is sponsored", () => {
+  place({ placement: "home:ai-general", slug: "kit", sponsored: true });
+  showNeed();
+  expect(screen.getByRole("link", { name: /Kit Sponsorisé/ }).getAttribute("href")).toBe("/fr/tool/kit");
+  expect(show().container.innerHTML).toBe("");
 });
-it("shows the medal alone for a partner who did not pay", () => {
-  place({ placement: "home", slug: "kit", medal: true });
-  show();
-  expect(screen.getByRole("link", { name: /Kit Partenaire/ })).toBeTruthy();
-  expect(screen.queryByText(/Sponsorisé/)).toBeNull();
+it("never shows an unpaid entry in a need", () => {
+  place({ placement: "home:ai-general", slug: "kit" });
+  showNeed();
+  expect(screen.queryByRole("link")).toBeNull();
 });
