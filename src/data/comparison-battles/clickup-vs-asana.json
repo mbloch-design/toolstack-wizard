@@ -1,7 +1,7 @@
 {
   "slug": "clickup-vs-asana",
-  "checkedAt": "2026-05-19",
-  "lastUpdatedAt": "2026-05-19",
+  "checkedAt": "2026-12-30",
+  "lastUpdatedAt": "2026-12-30",
   "locale": "fr",
   "tools": {
     "toolA": {
@@ -19,17 +19,17 @@
       },
       "paidPlans": [
         {
-          "name": "Unlimited",
-          "priceMonthly": 7,
-          "priceYearlyMonthlyEquivalent": 7,
+          "name": "Core",
+          "priceMonthly": 12,
+          "priceYearlyMonthlyEquivalent": 9,
           "currency": "USD",
           "billingUnit": "per user",
           "source": "https://clickup.com/pricing"
         },
         {
           "name": "Business",
-          "priceMonthly": 12,
-          "priceYearlyMonthlyEquivalent": 12,
+          "priceMonthly": 25,
+          "priceYearlyMonthlyEquivalent": 17,
           "currency": "USD",
           "billingUnit": "per user",
           "source": "https://clickup.com/pricing"
@@ -46,7 +46,7 @@
       ],
       "aiFeatures": {
         "exists": true,
-        "summary": "ClickUp intègre IA et automatisations selon plans.",
+        "summary": "Core : accès IA en essai et crédits mutualisés ; Business : modèles standard et crédits supplémentaires.",
         "pricingImpact": "L'intérêt augmente sur plans payants avec automatisations et dashboards.",
         "source": "https://clickup.com/pricing"
       }
@@ -57,7 +57,7 @@
       "pricingUrl": "https://asana.com/pricing",
       "freePlan": {
         "exists": true,
-        "summary": "Plan Personal gratuit pour usage individuel ou très petite équipe.",
+        "summary": "Personal gratuit, collaboration à deux personnes au maximum.",
         "limits": [
           "Fonctions avancées de workflow, reporting et IA sur plans payants."
         ],
@@ -66,7 +66,7 @@
       "paidPlans": [
         {
           "name": "Starter",
-          "priceMonthly": 10.99,
+          "priceMonthly": 13.49,
           "priceYearlyMonthlyEquivalent": 10.99,
           "currency": "USD",
           "billingUnit": "per user",
@@ -118,7 +118,7 @@
       "toolA": {
         "freePlanReality": "Très généreux en fonctionnalités mais stockage très limité.",
         "whenPaidBecomesNecessary": "Dès qu'il faut stockage, intégrations, dashboards et automatisations.",
-        "hiddenCost": "Complexité de configuration et risque de sur-outillage."
+        "hiddenCost": "Tous les membres de l’espace passent au payant ; crédits IA et configuration à anticiper."
       },
       "toolB": {
         "freePlanReality": "Plus propre et simple mais moins riche gratuitement.",
@@ -157,9 +157,9 @@
     },
     {
       "criterion": "Prix d'entrée payant",
-      "toolA": "7 USD/user/mois",
-      "toolB": "10,99 USD/user/mois",
-      "tooltrimDecision": "ClickUp moins cher par user.",
+      "toolA": "9 USD/utilisateur/mois en annuel",
+      "toolB": "10,99 USD/utilisateur/mois en annuel",
+      "tooltrimDecision": "Comparer le coût de tous les sièges et la configuration.",
       "showInMainTable": true
     },
     {
@@ -230,7 +230,7 @@
   },
   "pricingComparison": {
     "entryLevel": {
-      "toolA": "Free puis Unlimited à 7 USD/user/mois annuel.",
+      "toolA": "Free puis Core à 9 USD/utilisateur/mois en annuel.",
       "toolB": "Personal Free puis Starter à 10,99 USD/user/mois annuel."
     },
     "freePlanReality": {
@@ -246,6 +246,6 @@
       "toolB": "Minimum seats/structure d’équipe à vérifier, coût par user plus élevé."
     },
     "tooltrimNote": "ClickUp donne beaucoup. Asana donne moins mais structure mieux l’adoption équipe.",
-    "checkedAt": "2026-05-19"
+    "checkedAt": "2026-12-30"
   }
 }

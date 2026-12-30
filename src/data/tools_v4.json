@@ -19836,20 +19836,20 @@
     "id": "asana",
     "name": "Asana",
     "shortDescription": "Asana est un outil de gestion de projets et de tâches avec tableaux, frise, calendrier, automatisation des flux et reporting multi-projets pour les équipes.",
-    "description": "Asana propose plusieurs vues de travail (listes, tableaux Kanban, timeline, calendrier) que chaque équipe peut adapter à son processus. Asana Intelligence résume les tâches et suggère des actions directement dans le flux de travail existant.\n\nCe qui justifie vraiment Asana, ce n'est pas la liste de tâches : c'est la dépendance entre tâches. Si le design prend du retard, le développement le voit tout de suite, sans qu'un humain ait besoin de l'annoncer sur Slack. Cette mécanique ne sert à rien si tu es seul sur tes propres dossiers, mais elle change la donne dès qu'une agence gère 5 comptes clients en parallèle ou qu'une équipe produit empile les dépendances entre specs, design et dev.\n\nLe piège classique : rester sur Starter parce que ça semble suffisant, puis réaliser que les dépendances, les règles d'automatisation et le reporting portfolio (les fonctionnalités qui justifient Asana face à une liste de tâches gratuite) sont réservées à Advanced. En dessous de ce palier, tu paies surtout pour la marque. Le détail chiffré par taille d'équipe est dans la section prix, plus bas.",
+    "description": "Asana propose plusieurs vues de travail (listes, tableaux Kanban, timeline, calendrier) que chaque équipe peut adapter à son processus. Asana Intelligence résume les tâches et suggère des actions directement dans le flux de travail existant.\n\nCe qui justifie vraiment Asana, ce n'est pas la liste de tâches : c'est la dépendance entre tâches. Si le design prend du retard, le développement le voit tout de suite, sans qu'un humain ait besoin de l'annoncer sur Slack. Cette mécanique ne sert à rien si tu es seul sur tes propres dossiers, mais elle change la donne dès qu'une agence gère 5 comptes clients en parallèle ou qu'une équipe produit empile les dépendances entre specs, design et dev.\n\nLe piège tarifaire : Starter inclut chronologie, automatisations et tableaux de bord ; Advanced ajoute notamment portefeuilles et objectifs. Commence par Starter si ces fonctions couvrent tes besoins, en tenant compte du minimum de deux sièges.",
     "category": "organization",
     "pricing": {
-      "free": "Plan gratuit : Gestion de base des tâches et des projets pour les particuliers et petites équipes jusqu'à 10 membres.",
-      "paid": "Dès 9,63 $/mois en paiement annuel, plan Starter."
+      "free": "Personal gratuit permanent : jusqu’à 2 utilisateurs, tâches et projets illimités.",
+      "paid": "Starter 10,99 $/utilisateur/mois en annuel ou 13,49 $ en mensuel ; Advanced 24,99 $ en annuel ou 30,49 $ en mensuel. Tous les forfaits payants démarrent à 2 sièges."
     },
     "website": "https://asana.com",
     "affiliateLink": "https://asana.com",
     "pros": [
-      "Le plan gratuit est pleinement utilisable pour les petites équipes jusqu'à 10 membres, pas juste un essai limité.",
+      "Personal gratuit permanent pour les tâches et projets, jusqu’à deux utilisateurs.",
       "L'automatisation et le reporting sont accessibles dès la première offre payante, pas réservés à une offre entreprise."
     ],
     "cons": [
-      "L'offre Advanced, qui débloque portefeuilles et objectifs, impose un minimum de 2 sièges : impossible d'y accéder seul.",
+      "Les abonnements payants commencent à 2 sièges, même si tu travailles seul.",
       "Le tarif Enterprise est sur devis, donc budgétiser au-delà d'Advanced demande de contacter les ventes."
     ],
     "bestFor": [
@@ -19861,10 +19861,10 @@
     "freeAlternative": null,
     "soloRelevance": "medium",
     "teamRelevance": "high",
-    "defaultMonthlyPrice": 8.27,
+    "defaultMonthlyPrice": 9.44,
     "pricingTiers": {
-      "free": "Fonctionnalités de base",
-      "paid": "Toutes les fonctionnalités"
+      "free": "Personal gratuit permanent : jusqu’à 2 utilisateurs, tâches et projets illimités.",
+      "paid": "Starter 10,99 $/utilisateur/mois en annuel ou 13,49 $ en mensuel ; Advanced 24,99 $ en annuel ou 30,49 $ en mensuel. Tous les forfaits payants démarrent à 2 sièges."
     },
     "relevantFor": [
       "Équipes marketing",
@@ -19878,11 +19878,11 @@
       "avoidIf": [
         "Tu travailles seul et n'as besoin que d'un suivi de tâches basique : le plan gratuit suffit déjà, sans passer à l'offre payante."
       ],
-      "threshold": "Starter coûte environ 9,63 $ par utilisateur et par mois en engagement annuel ; Advanced impose l'achat d'au moins 2 sièges à 24,99 $/mois chacun pour débloquer portefeuilles et objectifs.",
+      "threshold": "Starter revient au minimum à 21,98 $/mois pour deux sièges en annuel ; Advanced à 49,98 $/mois pour deux sièges. Passe à Advanced selon les besoins réels de portefeuille et d’objectifs.",
       "billingTraps": [
         {
           "title": "Avant de payer",
-          "text": "Advanced impose un minimum de 2 sièges à l'achat, ce qui double de fait le coût d'entrée pour qui veut ses fonctions seul."
+          "text": "Starter comme Advanced imposent au moins deux sièges. Au-delà de cinq, les forfaits progressent par paliers : six membres nécessitent un forfait de dix, soit 109,90 $/mois en annuel sur Starter."
         }
       ]
     },
@@ -19908,12 +19908,12 @@
       "metaDescription": "Asana : Plateforme de gestion du travail pour les équipes. Découvre si cet outil vaut le coup pour ton activité freelance.",
       "presentationTitleEn": "Asana: project management for teams",
       "presentationTitleFr": "Asana : gestion de projet pour équipes",
-      "presentationMetaDescriptionEn": "Asana manages team projects with boards, timelines, calendars, automation and cross-project reporting. Free up to 10 members, Starter from {price}/seat.",
-      "presentationMetaDescriptionFr": "Asana gère les projets d'équipe avec tableaux, chronologies, calendriers, automatisations et rapports. Gratuit jusqu'à 10, Starter dès {price} par membre.",
+      "presentationMetaDescriptionEn": "Asana: team projects, timelines, automation and reporting. Free for up to 2 users; Starter $10.99/user/month billed annually.",
+      "presentationMetaDescriptionFr": "Asana : projets d’équipe, chronologies et automatisation. Gratuit jusqu’à 2 utilisateurs ; Starter 10,99 $ par siège/mois en annuel.",
       "prixTitleEn": "Asana pricing: free, Starter from {price}/seat",
       "prixTitleFr": "Prix d'Asana : gratuit, Starter dès {price} par membre",
-      "prixMetaDescriptionEn": "Asana pricing: free for up to 10 members, Starter from {price} per seat a month with automation and reports. Advanced needs 2 seats; Enterprise on quote.",
-      "prixMetaDescriptionFr": "Prix d'Asana : gratuit jusqu'à 10 membres, Starter dès {price} par membre et par mois avec automatisations. Advanced exige 2 places, Enterprise sur devis.",
+      "prixMetaDescriptionEn": "Asana pricing: Personal free for up to 2 users; Starter $10.99/user/month billed annually, 2-seat minimum. Advanced $24.99 annually.",
+      "prixMetaDescriptionFr": "Prix Asana : gratuit jusqu’à 2 utilisateurs, Starter 10,99 $/siège/mois en annuel et 2 sièges minimum. Advanced 24,99 $ en annuel.",
       "altTitleEn": "Asana alternatives: ClickUp, Monday, Trello",
       "altTitleFr": "Alternatives à Asana : ClickUp, Monday, Trello",
       "altMetaDescriptionEn": "Working solo, or want a different take on project views? ClickUp, Monday.com, Trello and Notion compared with Asana on price and features.",
@@ -19938,11 +19938,11 @@
     ],
     "betterAlternative": {
       "tool": "clickup",
-      "reason": "ClickUp regroupe tâches, docs, chat et automatisations dans un seul outil. Pour une couverture fonctionnelle comparable, ClickUp Business (12$/mois/utilisateur, annuel) coûte environ moitié moins qu'Asana Advanced (24,99$/mois/utilisateur).",
-      "saving": 13,
-      "reasonEn": "ClickUp bundles tasks, docs, chat, and automations into one tool. For comparable functional coverage, ClickUp Business ($12/month/user, annual) costs roughly half as much as Asana Advanced ($24.99/month/user).",
-      "performanceGain": "ClickUp Business (12$/mois/utilisateur) couvre l'essentiel d'Asana Advanced (24,99$/mois/utilisateur) pour environ moitié moins cher, avec docs et chat en plus.",
-      "performanceGainEn": "ClickUp Business ($12/month/user) covers most of what Asana Advanced ($24.99/month/user) offers for roughly half the price, with docs and chat included."
+      "reason": "ClickUp Business (17 $/utilisateur/mois en annuel) coûte 7,99 $ de moins par siège qu’Asana Advanced (24,99 $), avant taxes et options. Vérifie que les fonctions nécessaires et les paliers conviennent.",
+      "saving": 6.86,
+      "reasonEn": "ClickUp Business ($17/user/month billed annually) is $7.99 less per seat than Asana Advanced ($24.99), before tax and add-ons. Verify your required features and seat bands.",
+      "performanceGain": "Les deux outils proposent des vues, des automatisations et des fonctions différentes ; compare tes besoins sur un projet réel.",
+      "performanceGainEn": "Both offer different views, automation and capabilities; compare them using a real project."
     },
     "migrationGuide": {
       "steps": [
@@ -19959,15 +19959,16 @@
     "ia_use_case": null,
     "slug": "asana",
     "shortDescriptionEn": "Asana is a project and task management tool with boards, timelines, calendars, workflow automation and cross-project reporting for teams.",
-    "longDescription": "Asana réunit listes de tâches, tableaux Kanban, frises façon Gantt et calendriers dans un même espace, pour planifier un projet et suivre son avancement en un coup d'œil. Des règles d'automatisation gèrent les étapes répétitives, et des tableaux de bord transverses donnent une vue sur plusieurs projets à la fois.\n\nLe plan gratuit couvre jusqu'à 10 membres pour une gestion de base, sans frais. Les offres payantes commencent avec Starter, autour de 9,63 $ par utilisateur et par mois en annuel, avec automatisation, champs personnalisés et invités illimités ; Advanced demande un minimum de 2 sièges et ajoute portefeuilles, objectifs et validations. Asana convient aux petites équipes qui dépassent la simple liste de tâches.",
-    "longDescriptionEn": "Asana combines task lists, Kanban boards, Gantt-style timelines and calendars in one workspace, letting teams plan projects and track progress from a single view. Workflow automation rules handle repetitive steps, and cross-project dashboards give visibility across multiple initiatives at once.\n\nThe Free plan covers up to 10 team members with basic task and project management, at no cost. Paid tiers start with Starter, around $9.63 per seat monthly billed annually, adding automation, custom fields and unlimited guests; the Advanced plan requires a minimum of 2 seats and adds portfolios, goals and approvals. Asana suits small teams that have outgrown a simple to-do list.",
+    "longDescription": "Asana réunit listes de tâches, tableaux Kanban, frises façon Gantt et calendriers dans un même espace, pour planifier un projet et suivre son avancement en un coup d'œil. Des règles d'automatisation gèrent les étapes répétitives, et des tableaux de bord transverses donnent une vue sur plusieurs projets à la fois.\n\nPersonal gratuit couvre jusqu’à deux utilisateurs. Starter coûte 10,99 $/utilisateur/mois en annuel et inclut automatisations, champs personnalisés et invités illimités. Advanced à 24,99 $ en annuel ajoute portefeuilles, objectifs et validations. Il faut au moins deux sièges pour tout abonnement payant.",
+    "longDescriptionEn": "Asana combines task lists, Kanban boards, Gantt-style timelines and calendars in one workspace, letting teams plan projects and track progress from a single view. Workflow automation rules handle repetitive steps, and cross-project dashboards give visibility across multiple initiatives at once.\n\nFree Personal covers up to two users. Starter costs $10.99/user/month billed annually and includes automation, custom fields and unlimited guests. Advanced at $24.99 annually adds portfolios, goals and approvals. Every paid subscription requires at least two seats.",
     "pricingEn": {
-      "free": "Free plan: Basic project and task management for individuals and small teams up to 10 members.",
-      "paid": "From $9.63/mo billed annually, Starter plan."
+      "free": "Permanent Free Personal: up to 2 users, unlimited tasks and projects.",
+      "paid": "Starter $10.99/user/month billed annually or $13.49 monthly; Advanced $24.99 annually or $30.49 monthly. All paid subscriptions start at 2 seats."
     },
     "pricing_v5": {
       "cautions": [
-        "L'offre Advanced impose un minimum de 2 sièges, donc un utilisateur vraiment seul ne peut pas l'acheter seul ; Starter est la plus petite offre payante accessible à une seule personne."
+        "Starter 10,99 $/utilisateur/mois en annuel ou 13,49 $ en mensuel ; Advanced 24,99 $ en annuel ou 30,49 $ en mensuel. Tous les forfaits payants démarrent à 2 sièges.",
+        "Paliers de sièges 2, 3, 4, 5, puis par 5 jusqu’à 30."
       ],
       "costTable": [
         {
@@ -19975,76 +19976,77 @@
           "team": "Solo",
           "planEn": "Free / Starter",
           "teamEn": "Solo",
-          "annualUsd": "0-116 €",
+          "annualUsd": "0–$263.76",
           "verdictEn": "OK if actually used",
           "verdictFr": "OK si usage réel",
-          "monthlyUsd": "0-9,6 €"
+          "monthlyUsd": "0–$21.98"
         },
         {
           "plan": "Starter",
           "team": "3 personnes",
           "planEn": "Starter",
           "teamEn": "3 people",
-          "annualUsd": "~347 €",
+          "annualUsd": "$395.64",
           "verdictEn": "Reasonable",
           "verdictFr": "Raisonnable",
-          "monthlyUsd": "~29 €"
+          "monthlyUsd": "$32.97"
         },
         {
           "plan": "Starter",
           "team": "10 personnes",
           "planEn": "Starter",
           "teamEn": "10 people",
-          "annualUsd": "~1 156 €",
+          "annualUsd": "$1,318.80",
           "verdictEn": "Worth challenging",
           "verdictFr": "À challenger",
-          "monthlyUsd": "~96 €"
+          "monthlyUsd": "$109.90"
         },
         {
           "plan": "Advanced",
           "team": "10 personnes",
           "planEn": "Advanced",
           "teamEn": "10 people",
-          "annualUsd": "~2 627 €",
+          "annualUsd": "$2,998.80",
           "verdictEn": "Justified only with reporting/automation",
           "verdictFr": "Justifié seulement si reporting/automatisations",
-          "monthlyUsd": "~219 €"
+          "monthlyUsd": "$249.90"
         },
         {
           "plan": "Advanced",
           "team": "50 personnes",
           "planEn": "Advanced",
           "teamEn": "50 people",
-          "annualUsd": "~13 134 €",
+          "annualUsd": "$14,994.00",
           "verdictEn": "Serious budget decision",
           "verdictFr": "Décision budget sérieuse",
-          "monthlyUsd": "~1 095 €"
+          "monthlyUsd": "$1,249.50"
         }
       ],
-      "verified_on": "2026-06-24",
-      "tcoExampleEn": "Concrete example: a freelancer billing $50/h who spends 2h/month manually sorting client requests and chasing projects by email is really losing $100/month in hidden time. Investing in Asana Starter at $21.98/month (2-seat minimum) pays for itself from month one if it saves just 15 minutes of admin.",
-      "tcoExampleFr": "Exemple concret : un freelance qui facture 50$/h et passe 2h/mois à trier ses demandes clients et relancer ses projets par e-mail perd en réalité 100$/mois en temps masqué. Investir dans Asana Starter à 21,98$/mois (2 sièges minimum imposés) est rentabilisé dès le premier mois s'il fait gagner seulement 15 minutes d'administration.",
+      "verified_on": "2026-12-30",
+      "tcoExampleEn": "Illustrative calculation: at $50/h, Starter at $21.98/month for two annual-billed seats corresponds to roughly 27 minutes of work. Subscribe only if actual time saved or value gained covers that cost.",
+      "tcoExampleFr": "Exemple de calcul : à 50 $/h, Starter à 21,98 $/mois pour 2 sièges (annuel) correspond à environ 27 minutes de travail. Ne prends l’abonnement que si le temps réellement économisé ou la valeur obtenue couvre ce coût.",
       "source_domain": "asana.com",
-      "costTableNoteEn": "Prices converted to euros (indicative rate, ~$0.876 per €1) from the official dollar pricing. Annual commitment: monthly billing costs roughly 20% more. Source: asana.com/pricing.",
-      "costTableNoteFr": "Prix convertis en euros (taux indicatif, ~0,876$ pour 1€) à partir des tarifs officiels en dollars. Engagement annuel : la facturation mensuelle coûte environ 20% plus cher. Source : asana.com/pricing.",
-      "usage_sensitive": false,
+      "costTableNoteEn": "Public USD per-seat rates, billed annually; illustrative totals before tax and add-ons, using the seat bands.",
+      "costTableNoteFr": "Tarifs publics en USD, par siège, facturés annuellement ; montants indicatifs hors taxes et options selon les paliers de sièges.",
+      "usage_sensitive": true,
       "compare_plan_kind": "seat",
       "compare_plan_name": "Starter",
       "price_reliability": "high",
       "location_sensitive": false,
       "official_source_url": "https://asana.com/pricing",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 8.27,
+      "compare_price_monthly_eur": 9.44,
       "cautionsEn": [
-        "Advanced plan has a 2-seat minimum, so a true solo user cannot buy it alone; Starter is the smallest paid tier a single person can purchase."
+        "Starter $10.99/user/month billed annually or $13.49 monthly; Advanced $24.99 annually or $30.49 monthly. All paid subscriptions start at 2 seats.",
+        "Seat bands of 2, 3, 4, 5, then increments of five up to 30."
       ],
       "plans": [
         {
           "planKey": "free",
-          "displayName": "Free",
-          "summary": null,
+          "displayName": "Personal",
+          "summary": "Personal gratuit permanent : jusqu’à 2 utilisateurs, tâches et projets illimités.",
           "featureHighlights": [
-            "Jusqu'à 10 membres, gestion de tâches et de projets basique."
+            "Personal gratuit permanent : jusqu’à 2 utilisateurs, tâches et projets illimités."
           ],
           "detailsSourceUrl": "https://asana.com/pricing",
           "pricingUnit": "seat",
@@ -20053,16 +20055,17 @@
           "nativeAmount": 0,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
+          "billingCommitment": null,
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-06-24",
-          "lastConfirmedOn": "2026-06-24"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "priceStatus": "free"
         },
         {
           "planKey": "starter",
           "displayName": "Starter",
-          "summary": "10,99 $/mois sans engagement. Par utilisateur.",
+          "summary": "10,99 $ par utilisateur/mois facturé annuellement ; 13,49 $ au mois, 2 sièges minimum.",
           "featureHighlights": [
             "Frise, flux de travail, champs personnalisés, invités gratuits illimités."
           ],
@@ -20070,19 +20073,20 @@
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 9.63,
+          "nativeAmount": 10.99,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-06-24",
-          "lastConfirmedOn": "2026-06-24"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "priceStatus": "paid"
         },
         {
           "planKey": "advanced",
           "displayName": "Advanced",
-          "summary": "Par utilisateur, 2 minimum.",
+          "summary": "24,99 $ par utilisateur/mois facturé annuellement ; 30,49 $ au mois, 2 sièges minimum.",
           "featureHighlights": [
             "Minimum de 2 sièges requis ; ajoute portefeuilles, objectifs, reporting avancé et validations."
           ],
@@ -20093,13 +20097,16 @@
           "nativeAmount": 24.99,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "monthly",
+          "billingCommitment": "annual_prepaid",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-06-24",
-          "lastConfirmedOn": "2026-06-24"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "priceStatus": "paid"
         }
-      ]
+      ],
+      "minSeats": 2,
+      "showCostTable": false
     },
     "websiteUrl": "https://asana.com",
     "logo": "",
@@ -20110,20 +20117,20 @@
       "avoidIf": [
         "You work alone and only need basic task tracking: the Free plan already covers that without upgrading."
       ],
-      "threshold": "Starter costs about $9.63 per seat monthly on annual billing; Advanced requires buying at least 2 seats at $24.99/month each to unlock portfolios and goals.",
+      "threshold": "Starter starts at $21.98/month for two seats on annual billing; Advanced at $49.98/month for two seats. Upgrade for actual portfolio and goal tracking needs.",
       "billingTraps": [
         {
           "title": "Before you pay",
-          "text": "Advanced enforces a 2-seat minimum purchase, effectively doubling the entry cost for anyone wanting its features alone."
+          "text": "Both Starter and Advanced require at least two seats. Beyond five, subscriptions grow in seat bands: a sixth member requires a ten-seat plan, or $109.90/month on annual Starter billing."
         }
       ]
     },
     "prosEn": [
-      "The Free plan is fully usable for small teams up to 10 members, not just a limited trial.",
+      "Permanent Free Personal for tasks and projects, up to two users.",
       "Workflow automation and reporting are available from the entry paid tier, not locked to an enterprise plan."
     ],
     "consEn": [
-      "The Advanced tier, which unlocks portfolios and goals, has a 2-seat purchase minimum, so a true solo user cannot access it alone.",
+      "All paid subscriptions start at two seats, even if you work alone.",
       "Enterprise pricing is quote-only, so budgeting beyond Advanced requires contacting sales."
     ],
     "useCases": [
@@ -20161,7 +20168,7 @@
       "requires_context_questions": true
     },
     "force_silence": false,
-    "descriptionEn": "Asana offers several work views (lists, Kanban boards, timeline, calendar) that each team can adapt to its process. Asana Intelligence summarizes tasks and suggests actions directly within the existing workflow.\n\nWhat actually justifies Asana isn't the task list, it's the dependency between tasks. If design runs late, development sees it immediately, with no one needing to flag it on Slack. That mechanic does nothing for you if you're solo on your own files, but it changes the math once an agency runs 5 client accounts in parallel or a product team stacks dependencies across specs, design and dev.\n\nThe classic trap: stay on Starter because it looks like enough, then find out dependencies, automation rules and portfolio reporting (the features that actually justify Asana over a free task list) are locked to Advanced. Below that tier, you're mostly paying for the name. The numbers by team size are in the pricing section below.",
+    "descriptionEn": "Asana offers several work views (lists, Kanban boards, timeline, calendar) that each team can adapt to its process. Asana Intelligence summarizes tasks and suggests actions directly within the existing workflow.\n\nWhat actually justifies Asana isn't the task list, it's the dependency between tasks. If design runs late, development sees it immediately, with no one needing to flag it on Slack. That mechanic does nothing for you if you're solo on your own files, but it changes the math once an agency runs 5 client accounts in parallel or a product team stacks dependencies across specs, design and dev.\n\nThe pricing distinction: Starter includes timeline views, automation and dashboards; Advanced adds portfolios and goals. Start with Starter if it meets your needs, taking the two-seat minimum into account.",
     "ogImageUrl": "https://assets.asana.biz/m/4aecf2c7c66aa51b/original/asana-meta-coral-1x.png",
     "lifecycle": {
       "status": "active",
@@ -20169,25 +20176,26 @@
       "checkedOn": "2026-09-25"
     },
     "pricing_v5En": {
-      "compare_price_monthly_eur": 8.27,
+      "compare_price_monthly_eur": 9.44,
       "compare_plan_name": "Starter",
       "compare_plan_kind": "seat",
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-06-24",
+      "verified_on": "2026-12-30",
       "official_source_url": "https://asana.com/pricing",
       "source_domain": "asana.com",
-      "usage_sensitive": false,
+      "usage_sensitive": true,
       "cautions": [
-        "Advanced plan has a 2-seat minimum, so a true solo user cannot buy it alone; Starter is the smallest paid tier a single person can purchase."
+        "Starter $10.99/user/month billed annually or $13.49 monthly; Advanced $24.99 annually or $30.49 monthly. All paid subscriptions start at 2 seats.",
+        "Seat bands of 2, 3, 4, 5, then increments of five up to 30."
       ],
       "plans": [
         {
           "planKey": "free",
-          "displayName": "Free",
-          "summary": null,
+          "displayName": "Personal",
+          "summary": "Permanent Free Personal: up to 2 users, unlimited tasks and projects.",
           "featureHighlights": [
-            "Up to 10 team members, basic task/project management."
+            "Permanent Free Personal: up to 2 users, unlimited tasks and projects."
           ],
           "detailsSourceUrl": "https://asana.com/pricing",
           "pricingUnit": "seat",
@@ -20196,16 +20204,17 @@
           "nativeAmount": 0,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
+          "billingCommitment": null,
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-06-24",
-          "lastConfirmedOn": "2026-06-24"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "priceStatus": "free"
         },
         {
           "planKey": "starter",
           "displayName": "Starter",
-          "summary": "$10.99/mo billed monthly. Per user.",
+          "summary": "$10.99 per user/month billed annually; $13.49 billed monthly, 2-seat minimum.",
           "featureHighlights": [
             "Timeline, workflows, custom fields, unlimited free guests."
           ],
@@ -20213,19 +20222,20 @@
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 9.63,
+          "nativeAmount": 10.99,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-06-24",
-          "lastConfirmedOn": "2026-06-24"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "priceStatus": "paid"
         },
         {
           "planKey": "advanced",
           "displayName": "Advanced",
-          "summary": "Per user, 2 minimum.",
+          "summary": "$24.99 per user/month billed annually; $30.49 billed monthly, 2-seat minimum.",
           "featureHighlights": [
             "Requires a minimum of 2 seats; adds portfolios, goals, advanced reporting and approvals."
           ],
@@ -20236,13 +20246,16 @@
           "nativeAmount": 24.99,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "monthly",
+          "billingCommitment": "annual_prepaid",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-06-24",
-          "lastConfirmedOn": "2026-06-24"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "priceStatus": "paid"
         }
-      ]
+      ],
+      "minSeats": 2,
+      "showCostTable": false
     },
     "toolTrimRating": {
       "valeurAjoutee": 4,
@@ -20251,14 +20264,14 @@
       "puissance": 4,
       "reversibilite": 3,
       "evidence": {
-        "valeurAjoutee": "L'offre d'entrée payante (environ 9,63 $/siège/mois en annuel) débloque frise, automatisation et invités illimités, en plus d'un plan gratuit qui couvre déjà la gestion de tâches de base jusqu'à 10 personnes.",
+        "valeurAjoutee": "Starter à 10,99 $/siège/mois en annuel (minimum deux sièges) ajoute chronologie, automatisations et invités illimités à Personal gratuit, limité à deux utilisateurs.",
         "simplicite": "Note neutre : le temps nécessaire pour un premier résultat utile ne figure pas dans les sources relevées.",
         "utilisation": "Assure le suivi des tâches et des projets via des vues dédiées (liste, tableau, frise, calendrier) et des règles d'automatisation, sans contournement mentionné dans les faits relevés.",
         "puissance": "L'offre Advanced ajoute portefeuilles, objectifs, reporting avancé et validations en plus des fonctions de Starter, ce qui couvre un large éventail de besoins en gestion de projet.",
         "reversibilite": "Note neutre : l'export et la portabilité des données ne figurent pas dans les sources relevées."
       },
       "evidenceEn": {
-        "valeurAjoutee": "The entry paid tier (about $9.63/seat/month annually) unlocks timeline views, automation and unlimited guests on top of a free plan that already covers basic task management for up to 10 people.",
+        "valeurAjoutee": "Starter at $10.99/seat/month annually (minimum two seats) adds timelines, automation and unlimited guests to Free Personal for up to two users.",
         "simplicite": "Neutral score: time-to-first-result and onboarding difficulty are not covered by the collected sources.",
         "utilisation": "Delivers task and project tracking through dedicated list, board, timeline and calendar views plus automation rules, without any workaround mentioned in the collected facts.",
         "puissance": "The Advanced tier adds portfolios, goals, advanced reporting and approvals on top of the Starter feature set, covering a broad range of project management needs.",
@@ -46854,22 +46867,26 @@
     "shortDescription": "Outil de gestion de travail tout-en-un : tâches, documents, tableaux de bord et chat, plan gratuit limité, formules payantes par siège.",
     "verdict": {
       "keepIf": [
-        "Ton équipe a besoin de réunir tâches, documents et tableaux de bord dans un seul outil et tu es prêt à configurer un espace personnalisable."
+        "Ton équipe veut réunir demandes, tâches, docs et suivi dans une structure commune."
       ],
       "avoidIf": [
-        "Tu veux un outil simple basé sur des tableaux sans phase de configuration, ou tu as besoin de fonctionnalités IA incluses dans le prix de base."
+        "Tu veux surtout une liste de tâches simple ou un tableau Kanban sans phase de configuration."
       ],
-      "threshold": "Le plan Unlimited (10 $/mois, 84 $/an par siège) devient rentable dès que le plafond de 60 Mo du plan gratuit devient limitant.",
+      "threshold": "Teste un projet complet en Free, puis Core si le stockage, les espaces ou les intégrations deviennent bloquants. Business lorsque les tableaux de bord ou automatisations avancées sont utiles.",
       "billingTraps": [
         {
-          "title": "Avant de payer",
-          "text": "Les plafonds d'exécution d'automatisation peuvent forcer une mise à niveau vers une formule plus chère même si le nombre de sièges de l'équipe reste faible."
+          "title": "Le prix de 9 $ s’applique à combien de membres ?",
+          "text": "L’éditeur facture tous les membres de l’espace lors du passage au payant. Trois membres sur Core à 9 $/mois en annuel représentent 324 $/an, hors taxes, crédits additionnels et options. Ne budgète pas un seul siège pour une équipe de trois."
+        },
+        {
+          "title": "Quel plafond pour l’automatisation et l’IA ?",
+          "text": "Free 100, Core 1 000 et Business 10 000 actions d’automatisation par mois selon la grille publique. Les crédits IA sont mutualisés dans l’espace, 1 000 par utilisateur/mois sur Core et 1 500 sur Business. Vérifie comment tes usages les consomment."
         }
       ]
     },
     "pricing": {
-      "free": "Plan gratuit : 60 Mo de stockage, tâches illimitées, jusqu'à 2 équipes/espaces, 1 formulaire, vues de base, 100 exécutions d'automatisation par mois.",
-      "paid": "Dès 7 $/mois en paiement annuel, plan Unlimited."
+      "free": "Free Forever permanent : membres et tâches illimités, 60 Mo, 100 actions d’automatisation/mois.",
+      "paid": "Core dès 9 $/utilisateur/mois en annuel, Business 17 $, MAX 100 $. Enterprise sur devis. Tous les membres de l’espace sont concernés par le passage au payant ; vérifier les crédits IA et quotas au moment de payer."
     },
     "affiliateLink": "https://try.web.clickup.com/setp3llooogk",
     "articles": [],
@@ -46886,10 +46903,10 @@
       "designer",
       "consultant"
     ],
-    "defaultMonthlyPrice": 6.01,
+    "defaultMonthlyPrice": 7.73,
     "pricingTiers": {
-      "free": "Free Forever : tâches et membres illimités, 60 Mo de stockage partagé, fonctionnalités avancées limitées.",
-      "paid": "Unlimited : 10 $US/utilisateur/mois en mensuel ou 7 $US en annuel. Business : 19 $US en mensuel ou 12 $US en annuel. Enterprise sur devis. Offres IA et crédits à budgéter séparément ; tous les membres de l’espace passent au payant."
+      "free": "Free Forever permanent : membres et tâches illimités, 60 Mo, 100 actions d’automatisation/mois.",
+      "paid": "Core dès 9 $/utilisateur/mois en annuel, Business 17 $, MAX 100 $. Enterprise sur devis. Tous les membres de l’espace sont concernés par le passage au payant ; vérifier les crédits IA et quotas au moment de payer."
     },
     "relevantFor": [
       "Équipes agiles",
@@ -46902,26 +46919,26 @@
       "trello"
     ],
     "seo": {
-      "metaDescription": "ClickUp : avis, Free Forever 60 Mo, Unlimited dès 7 $US/utilisateur/mois en annuel, coûts IA et limites à vérifier avant migration.",
-      "metaDescriptionEn": "ClickUp review: Free Forever with 60 MB, Unlimited from $7/user/month billed annually, AI costs and migration limits.",
+      "metaDescription": "ClickUp : gratuit 60 Mo, Core dès 9 $/utilisateur/mois en annuel, coût de l’espace et crédits IA.",
+      "metaDescriptionEn": "ClickUp: Free 60 MB, Core from $9/user/month annually, workspace cost and AI credits.",
       "idealForFr": "Petites équipes qui ont besoin d'unifier tâches, documents et tableaux de bord dans un espace de travail personnalisable.",
       "idealForEn": "Small teams that need tasks, docs and dashboards unified in one customizable workspace.",
       "presentationTitleEn": "ClickUp: tasks, docs and dashboards in one",
       "presentationTitleFr": "ClickUp : tâches, docs et tableaux de bord réunis",
-      "presentationMetaDescriptionEn": "ClickUp unifies tasks, docs, dashboards, chat, time tracking and automations in one workspace. Free plan, Unlimited from {price} per user a month.",
-      "presentationMetaDescriptionFr": "ClickUp réunit tâches, docs, tableaux de bord, chat, suivi du temps et automatisations. Offre gratuite, puis Unlimited dès {price} par membre et par mois.",
-      "prixTitleEn": "ClickUp pricing: free, Unlimited from {price}",
-      "prixTitleFr": "Prix de ClickUp : gratuit, Unlimited dès {price}",
-      "prixMetaDescriptionEn": "ClickUp pricing: free with 60MB of storage, Unlimited from {price} per user a month. AI is a separate paid add-on, and automations are capped per plan.",
-      "prixMetaDescriptionFr": "Prix de ClickUp : gratuit avec 60 Mo de stockage, Unlimited dès {price} par membre et par mois. L'IA est une option payante, les automatisations plafonnées.",
+      "presentationMetaDescriptionEn": "ClickUp connects projects, docs and automation. Permanent free plan, Core from $9/member/month billed annually.",
+      "presentationMetaDescriptionFr": "ClickUp réunit projets, docs et automatisations. Plan gratuit permanent, Core dès 9 $/membre/mois en annuel.",
+      "prixTitleEn": "ClickUp pricing: free, Core from {price}",
+      "prixTitleFr": "Prix ClickUp : gratuit, Core dès {price}",
+      "prixMetaDescriptionEn": "Compare Free, Core at $9/user/month billed annually, Business at $17, quotas and AI credits.",
+      "prixMetaDescriptionFr": "ClickUp : gratuit, Core dès 9 $ par membre/mois en annuel, Business 17 $. Compare quotas et crédits IA.",
       "altTitleEn": "ClickUp alternatives: Asana, Monday, Trello",
       "altTitleFr": "Alternatives à ClickUp : Asana, Monday, Trello",
-      "altMetaDescriptionEn": "Want a simple board without a setup phase, or AI included in the price? Asana, Monday.com and Trello compared with ClickUp on price and simplicity.",
-      "altMetaDescriptionFr": "Envie d'un tableau simple sans configuration, ou de l'IA comprise ? Asana, Monday.com et Trello comparés à ClickUp sur le prix et la simplicité.",
+      "altMetaDescriptionEn": "Asana, Monday.com or Trello: compare setup, views and the whole-team cost with ClickUp.",
+      "altMetaDescriptionFr": "Asana, Monday.com ou Trello : compare à ClickUp la configuration, les vues et le coût de chaque équipe.",
       "avisTitleEn": "ClickUp review: powerful, after setup",
       "avisTitleFr": "Avis ClickUp : puissant, une fois configuré",
-      "avisMetaDescriptionEn": "ClickUp review, rated {rating}: tasks, docs and dashboards in one workspace with time tracking included; expect a configuration phase, and AI costs extra.",
-      "avisMetaDescriptionFr": "Avis ClickUp, noté {rating} : tâches, docs et tableaux réunis avec suivi du temps inclus ; prévois une phase de configuration, et l'IA se paie en plus."
+      "avisMetaDescriptionEn": "ClickUp review, rated {rating}: tasks and docs together, with workspace-wide pricing and setup to plan.",
+      "avisMetaDescriptionFr": "Avis ClickUp, noté {rating} : tâches et docs ensemble, configuration et coût de l’espace à anticiper."
     },
     "tool_type": "satellite",
     "substitutable": true,
@@ -46942,133 +46959,158 @@
     "ia_use_case": null,
     "slug": "clickup",
     "shortDescriptionEn": "All-in-one work management tool combining tasks, docs, dashboards and chat, with a 60 MB free plan and per-seat paid tiers.",
-    "description": "ClickUp regroupe tâches, documents, vues projet et collaboration. Son intérêt est de relier le travail à ses consignes et à son suivi, avec des listes, tableaux et plannings adaptés aux équipes. ToolTrim le retient lorsqu’une équipe accepte de définir une structure commune, plutôt que d’ajouter un outil de plus sans changer ses habitudes.\n\nCommence par un projet réel et quelques statuts simples. Vérifie qui met à jour les tâches, quelles vues sont utiles et comment les invités accèdent aux informations. La richesse fonctionnelle peut aider une équipe organisée, mais augmente aussi le travail de configuration. Aucun seuil arbitraire de taille d’équipe ne suffit à justifier une migration.\n\nFree Forever est permanent, avec 60 Mo de stockage partagé. Les tarifs payants sont par utilisateur et le passage au payant concerne tous les membres de l’espace. Les offres IA ont leur propre tarification et leurs limites d’usage : elles ne sont pas à considérer comme entièrement incluses dans Unlimited. Cette analyse repose sur les sources publiques, sans test terrain ni gain horaire garanti.",
-    "longDescription": "ClickUp réunit tâches, documents, tableaux de bord, chat et tableaux blancs dans un espace de travail personnalisable, avec suivi du temps natif et automatisations configurables intégrées. Le plan gratuit couvre des tâches illimitées mais plafonne le stockage à seulement 60 Mo et les automatisations à 100 par mois.\n\nLa formule payante d'entrée, Unlimited, coûte 10 $/mois (7 $ en annuel) et retire le plafond de stockage. Business (19 $/mois, 12 $ en annuel) monte les automatisations à 5 000 par mois et ajoute tableaux de bord et cartes mentales. Un module IA séparé (à partir de 9 $/mois) couvre l'assistant et les agents, non inclus dans les formules de base.",
-    "longDescriptionEn": "ClickUp combines tasks, docs, dashboards, chat and whiteboards in one customizable workspace, with native time tracking and configurable automations built in. The free plan covers unlimited tasks but caps storage at just 60 MB and automation runs at 100/month.\n\nThe entry paid plan, Unlimited, costs $10/month ($7 billed annually) and removes the storage cap. Business ($19/month, $12 annually) raises automation runs to 5,000/month and adds dashboards and mind mapping. A separate AI add-on (from $9/month) covers the assistant and agent features, which are not bundled into the base plans.",
+    "description": "ClickUp rassemble tâches, documents, vues projet, chat et automatisations. Il devient intéressant quand une équipe veut relier ses demandes, ses livrables et son suivi plutôt que multiplier les outils. Commence avec quelques statuts partagés et une vue par usage ; n’ajoute un tableau de bord que si quelqu’un s’en sert pour décider.\n\nFree Forever autorise les tâches et membres illimités mais seulement 60 Mo de stockage. Core ajoute stockage et espaces illimités, et 1 000 actions d’automatisation mensuelles. Business porte ce plafond à 10 000 et ajoute des tableaux de bord avancés. Les offres payantes incluent des usages et crédits IA variables : ne confonds pas crédits inclus et usage illimité.",
+    "longDescription": "ClickUp rassemble tâches, documents, vues projet, chat et automatisations. Il devient intéressant quand une équipe veut relier ses demandes, ses livrables et son suivi plutôt que multiplier les outils. Commence avec quelques statuts partagés et une vue par usage ; n’ajoute un tableau de bord que si quelqu’un s’en sert pour décider.\n\nFree Forever autorise les tâches et membres illimités mais seulement 60 Mo de stockage. Core ajoute stockage et espaces illimités, et 1 000 actions d’automatisation mensuelles. Business porte ce plafond à 10 000 et ajoute des tableaux de bord avancés. Les offres payantes incluent des usages et crédits IA variables : ne confonds pas crédits inclus et usage illimité.",
+    "longDescriptionEn": "ClickUp connects tasks, documents, project views, chat and automation. It makes sense when a team wants requests, deliverables and progress in the same workspace rather than another disconnected tool. Start with a few shared statuses and a view for each actual workflow; add a dashboard only if someone uses it to make decisions.\n\nFree Forever allows unlimited tasks and members but only 60 MB of storage. Core adds unlimited storage and spaces and 1,000 monthly automation actions. Business raises that allowance to 10,000 and adds advanced dashboards. Paid plans include varying AI access and credits: included credits do not mean unlimited AI.",
     "pricingEn": {
-      "free": "Free plan: 60 MB storage, unlimited tasks, up to 2 teams/spaces, 1 form, basic views, 100 automation executions/month.",
-      "paid": "From $7/mo billed annually, Unlimited plan."
+      "free": "Permanent Free Forever: unlimited members and tasks, 60 MB, 100 automation actions/month.",
+      "paid": "Core from $9/user/month billed annually; Business $17, MAX $100. Enterprise by quote. Upgrading covers all workspace members; check AI credits and limits at checkout."
     },
     "pricing_v5": {
       "cautions": [
-        "Les plafonds d'exécutions d'automatisation (100 gratuit / 5 000 Business / 250 000 Enterprise) peuvent forcer une mise à niveau pour les gros utilisateurs d'automatisation même avec peu de sièges."
+        "Core dès 9 $/utilisateur/mois en annuel, Business 17 $, MAX 100 $. Enterprise sur devis. Tous les membres de l’espace sont concernés par le passage au payant ; vérifier les crédits IA et quotas au moment de payer."
       ],
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-30",
       "source_domain": "clickup.com",
-      "usage_sensitive": false,
+      "usage_sensitive": true,
       "compare_plan_kind": "seat",
-      "compare_plan_name": "Unlimited",
+      "compare_plan_name": "Core",
       "price_reliability": "high",
-      "location_sensitive": false,
+      "location_sensitive": true,
       "official_source_url": "https://clickup.com/pricing",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 6.01,
+      "compare_price_monthly_eur": 7.73,
       "plans": [
         {
-          "planKey": "unlimited",
-          "displayName": "Unlimited",
-          "summary": "10 $/mois sans engagement. Par utilisateur.",
-          "featureHighlights": [
-            "Stockage illimité, toutes les intégrations, suivi du temps natif, jusqu'à 3 équipes/espaces."
-          ],
+          "planKey": "free",
+          "displayName": "Free Forever",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "priceStatus": "free",
+          "summary": "Free Forever permanent : membres et tâches illimités, 60 Mo, 100 actions d’automatisation/mois.",
           "detailsSourceUrl": "https://clickup.com/pricing",
-          "pricingUnit": "seat",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
+        },
+        {
+          "planKey": "core",
+          "displayName": "Core",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 7,
+          "nativeAmount": 9,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
+          "priceStatus": "paid",
+          "summary": "Par membre/mois en annuel ; stockage illimité, 1 000 actions d’automatisation/mois. Tarif mensuel : 12 $/utilisateur.",
+          "detailsSourceUrl": "https://clickup.com/pricing",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "seat"
         },
         {
           "planKey": "business",
           "displayName": "Business",
-          "summary": "19 $/mois sans engagement. Par utilisateur.",
-          "featureHighlights": [
-            "Tableaux de bord illimités, 5 000 exécutions d'automatisation par mois, cartes mentales, jusqu'à 10 équipes/espaces."
-          ],
-          "detailsSourceUrl": "https://clickup.com/pricing",
-          "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 12,
+          "nativeAmount": 17,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
+          "priceStatus": "paid",
+          "summary": "Par membre/mois en annuel ; 10 000 actions, tableaux de bord avancés. Tarif mensuel : 25 $/utilisateur.",
+          "detailsSourceUrl": "https://clickup.com/pricing",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "seat"
         },
         {
           "planKey": "enterprise",
           "displayName": "Enterprise",
-          "summary": "Sur devis. Par utilisateur.",
-          "featureHighlights": [
-            "250 000 exécutions d'automatisation par mois, rôles personnalisés, SSO SAML, support dédié."
-          ],
-          "detailsSourceUrl": "https://clickup.com/pricing",
-          "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": null,
+          "nativeCurrency": null,
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "priceStatus": "quote",
+          "summary": "Sur devis.",
+          "detailsSourceUrl": "https://clickup.com/pricing",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
+        },
+        {
+          "planKey": "max",
+          "displayName": "MAX",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 100,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": null,
+          "billingCommitment": "annual_prepaid",
+          "priceStatus": "paid",
+          "summary": "Par membre/mois en annuel ; crédits et capacités IA élargis.",
+          "detailsSourceUrl": "https://clickup.com/pricing",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "seat"
         }
       ],
-      "cautionsEn": [
-        "Automation execution caps (100 free / 5,000 Business / 250,000 Enterprise) can force an upgrade for heavy automation users even if seat count stays low."
-      ]
+      "showCostTable": true
     },
     "websiteUrl": "https://clickup.com",
     "logo": "/tool-media/logos/clickup.png",
     "verdictEn": {
       "keepIf": [
-        "Your team needs tasks, docs and dashboards unified in one tool and is willing to configure a customizable workspace."
+        "Your team wants requests, tasks, docs and reporting in a shared structure."
       ],
       "avoidIf": [
-        "You want a simple board-based tool without a configuration phase, or need AI features bundled into the base price."
+        "You mainly need a simple to-do list or Kanban without a setup phase."
       ],
-      "threshold": "Worth the Unlimited plan ($10/month, $84/year per seat) once the free plan's 60 MB storage cap becomes limiting.",
+      "threshold": "Run one complete project on Free, then consider Core when storage, spaces or integrations become limiting. Business makes sense when advanced dashboards or automation are useful.",
       "billingTraps": [
         {
-          "title": "Before you pay",
-          "text": "Automation execution caps can force an upgrade to a pricier plan even when the team's seat count stays small."
+          "title": "How many members pay the $9 rate?",
+          "text": "The publisher upgrades all workspace members. Three members on Core at $9/month billed annually cost $324/year before tax, extra credits and options. Do not budget just one paid seat for three team members."
+        },
+        {
+          "title": "What are the automation and AI limits?",
+          "text": "The public matrix lists 100 automation actions/month on Free, 1,000 on Core and 10,000 on Business. AI credits are pooled within the workspace: 1,000 per user/month on Core and 1,500 on Business. Check how your workflows spend them."
         }
       ]
     },
     "pros": [
-      "Tâches, documents, tableaux de bord et chat sont réunis dans un seul espace plutôt que dans plusieurs outils.",
-      "Le suivi du temps natif et les automatisations sont intégrés à chaque formule payante, sans module séparé."
+      "Tâches et documents reliés, vues adaptables.",
+      "Stockage sans limite dès Core et automatisations intégrées."
     ],
     "prosEn": [
-      "Tasks, docs, dashboards and chat are unified in one workspace instead of several separate tools.",
-      "Native time tracking and automations are built into every paid plan, not sold as a separate module."
+      "Connected tasks and docs, adaptable views.",
+      "Unlimited storage from Core and built-in automation."
     ],
     "cons": [
-      "Le stockage du plan gratuit est plafonné à seulement 60 Mo.",
-      "Les fonctionnalités IA complètes nécessitent un module payant séparé en plus du prix de la formule."
+      "Configuration et discipline de l’équipe nécessaires.",
+      "Coût collectif, crédits IA et quotas à anticiper."
     ],
     "consEn": [
-      "Free plan storage is capped at only 60 MB.",
-      "Full AI features require a separate paid add-on on top of the plan price."
+      "Setup and team discipline are required.",
+      "Team-wide cost, AI credits and quota limits need planning."
     ],
     "useCases": [
       "Suivi des tâches d'équipe : organiser tâches, documents et tableaux de bord d'une petite équipe dans un seul espace plutôt que dans plusieurs outils séparés.",
-      "Automatisation des processus : configurer des automatisations (jusqu'à 5 000 par mois sur Business) pour faire avancer les tâches sans mise à jour manuelle."
+      "Automatisation des processus : configure des règles de progression entre statuts ; Business couvre jusqu’à 10 000 actions mensuelles."
     ],
     "useCasesEn": [
       "Team task tracking: organize tasks, docs and dashboards for a small team in one workspace instead of several separate tools.",
-      "Process automation: set up automations (up to 5,000/month on Business) to move tasks between stages without manual updates."
+      "Process automation: configure rules to move items between statuses; Business covers up to 10,000 actions a month."
     ],
     "personas": [
       "CLAIRE"
@@ -47108,80 +47150,104 @@
     "affiliateCtaLabelEn": "Get started for free",
     "pricing_v5En": {
       "cautions": [
-        "Automation execution caps (100 free / 5,000 Business / 250,000 Enterprise) can force an upgrade for heavy automation users even if seat count stays low."
+        "Core from $9/user/month billed annually; Business $17, MAX $100. Enterprise by quote. Upgrading covers all workspace members; check AI credits and limits at checkout."
       ],
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-30",
       "source_domain": "clickup.com",
-      "usage_sensitive": false,
+      "usage_sensitive": true,
       "compare_plan_kind": "seat",
-      "compare_plan_name": "Unlimited",
+      "compare_plan_name": "Core",
       "price_reliability": "high",
-      "location_sensitive": false,
+      "location_sensitive": true,
       "official_source_url": "https://clickup.com/pricing",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 6.01,
+      "compare_price_monthly_eur": 7.73,
       "plans": [
         {
-          "planKey": "unlimited",
-          "displayName": "Unlimited",
-          "summary": "$10/mo billed monthly. Per user.",
-          "featureHighlights": [
-            "Unlimited storage, all integrations, native time tracking, up to 3 teams/spaces."
-          ],
+          "planKey": "free",
+          "displayName": "Free Forever",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "priceStatus": "free",
+          "summary": "Permanent Free Forever: unlimited members and tasks, 60 MB, 100 automation actions/month.",
           "detailsSourceUrl": "https://clickup.com/pricing",
-          "pricingUnit": "seat",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
+        },
+        {
+          "planKey": "core",
+          "displayName": "Core",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 7,
+          "nativeAmount": 9,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
+          "priceStatus": "paid",
+          "summary": "Per member/month billed annually; unlimited storage, 1,000 automation actions/month. Monthly billing: $12/user.",
+          "detailsSourceUrl": "https://clickup.com/pricing",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "seat"
         },
         {
           "planKey": "business",
           "displayName": "Business",
-          "summary": "$19/mo billed monthly. Per user.",
-          "featureHighlights": [
-            "Unlimited dashboards, 5,000 automation executions/month, mind mapping, up to 10 teams/spaces."
-          ],
-          "detailsSourceUrl": "https://clickup.com/pricing",
-          "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 12,
+          "nativeAmount": 17,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
+          "priceStatus": "paid",
+          "summary": "Per member/month billed annually; 10,000 actions, advanced dashboards. Monthly billing: $25/user.",
+          "detailsSourceUrl": "https://clickup.com/pricing",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "seat"
         },
         {
           "planKey": "enterprise",
           "displayName": "Enterprise",
-          "summary": "Custom quote. Per user.",
-          "featureHighlights": [
-            "250,000 automation executions/month, custom roles, SAML SSO, dedicated support."
-          ],
-          "detailsSourceUrl": "https://clickup.com/pricing",
-          "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": null,
+          "nativeCurrency": null,
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "priceStatus": "quote",
+          "summary": "By quote.",
+          "detailsSourceUrl": "https://clickup.com/pricing",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
+        },
+        {
+          "planKey": "max",
+          "displayName": "MAX",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 100,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": null,
+          "billingCommitment": "annual_prepaid",
+          "priceStatus": "paid",
+          "summary": "Per member/month billed annually; expanded AI credits and capabilities.",
+          "detailsSourceUrl": "https://clickup.com/pricing",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "seat"
         }
-      ]
+      ],
+      "showCostTable": true
     },
     "toolTrimRating": {
       "valeurAjoutee": 3,
@@ -47293,7 +47359,8 @@
         }
       ],
       "safeguards": []
-    }
+    },
+    "descriptionEn": "ClickUp connects tasks, documents, project views, chat and automation. It makes sense when a team wants requests, deliverables and progress in the same workspace rather than another disconnected tool. Start with a few shared statuses and a view for each actual workflow; add a dashboard only if someone uses it to make decisions.\n\nFree Forever allows unlimited tasks and members but only 60 MB of storage. Core adds unlimited storage and spaces and 1,000 monthly automation actions. Business raises that allowance to 10,000 and adds advanced dashboards. Paid plans include varying AI access and credits: included credits do not mean unlimited AI."
   },
   {
     "id": "clickup-ai",
@@ -59955,22 +60022,22 @@
   {
     "id": "deel",
     "name": "Deel",
-    "shortDescription": "Deel gère les paiements de prestataires, le PEO américain et l'embauche en portage salarial mondial, facturé par travailleur de 49 à 599 dollars par mois.",
-    "description": "Deel centralise les contrats, documents et paiements d’une équipe internationale. Distingue la gestion des prestataires, leur engagement via Contractor of Record et l’emploi de salariés via Employer of Record (EOR), sans ouvrir ta propre entité locale.\n\nPour ToolTrim, pars d’un pays et d’un statut de travailleur précis. Confirme la couverture, les responsabilités, l’intégration et le coût complet avant de déplacer tes contrats. Le nombre de pays ne suffit pas à justifier le choix.\n\nLa démo n’est pas un essai gratuit des services payants. Les prix sont par personne et par service ; les obligations locales d’emploi restent à prendre en compte lors d’une sortie. Analyse documentaire, sans test terrain ni gain horaire garanti.",
+    "shortDescription": "Gestion des contrats et paiements de prestataires, emploi à l’étranger (EOR) et PEO américain, avec coût selon le statut.",
+    "description": "Deel centralise les contrats, paiements et démarches liés à une équipe internationale. La gestion d’un prestataire indépendant et l’emploi d’un salarié via Employer of Record (EOR) sont deux services et budgets distincts. Contractor of Record (COR) ajoute un rôle contractuel et une gestion de la classification ; les conditions varient selon le dossier. Le PEO concerne les employeurs aux États-Unis.\n\nIdentifie d’abord le pays et le statut du travailleur. Les frais de gestion standard sont facturés au client par contrat actif, pas au freelance bénéficiaire. Pour l’EOR, demande le coût d’emploi complet : rémunération, obligations locales, prestations et frais de service. Les services de Deel ne remplacent pas une vérification professionnelle de la situation juridique et fiscale.",
     "category": "hris-payroll",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 49 $/mois, plan Contractor Management."
+      "free": "Pas de plan gratuit des services de gestion des travailleurs ; démo gratuite sur demande.",
+      "paid": "Gestion de prestataire dès 49 $/contrat actif/mois ; EOR dès 599 $/salarié/mois ; PEO américain dès 125 $/salarié/mois. COR affiché dès 325 $/embauche ; frais mensuels et éventuel dépôt à établir au devis."
     },
     "website": "https://www.deel.com/",
     "affiliateLink": "https://get.deel.com/hftlk37l5raa",
     "pros": [
-      "Couvre les paiements de prestataires, le PEO et l'EOR sur une seule plateforme plutôt que de jongler avec des prestataires séparés par pays.",
-      "Aucun engagement long terme requis ; la facturation est mensuelle sans engagement, par travailleur."
+      "Contrats, factures et paiements au même endroit.",
+      "Plusieurs modèles pour des statuts et pays différents."
     ],
     "cons": [
-      "L'EOR mondial à 599 dollars par salarié et par mois est coûteux face à une paie locale directe là où l'entreprise est déjà présente.",
-      "Le coût augmente directement avec l'effectif dans chaque catégorie d'embauche utilisée, ce qui grimpe vite pour une équipe en croissance."
+      "Frais multipliés par les contrats et services.",
+      "Pays, responsabilités et coût total à valider avant engagement."
     ],
     "bestFor": [
       "all"
@@ -59985,8 +60052,8 @@
     "teamRelevance": "high",
     "defaultMonthlyPrice": 42.08,
     "pricingTiers": {
-      "free": "Démo gratuite sur demande, pas un essai gratuit des services payants.",
-      "paid": "Contractor Management : 49 $US/prestataire/mois. Contractor of Record : 325 $US/prestataire/mois. EOR : 599 $US/salarié/mois. PEO États-Unis : 125 $US/salarié/mois. Coût complet et conditions par pays à confirmer."
+      "free": "Pas de plan gratuit des services de gestion des travailleurs ; démo gratuite sur demande.",
+      "paid": "Gestion de prestataire dès 49 $/contrat actif/mois ; EOR dès 599 $/salarié/mois ; PEO américain dès 125 $/salarié/mois. COR affiché dès 325 $/embauche ; frais mensuels et éventuel dépôt à établir au devis."
     },
     "relevantFor": [
       "Équipes internationales",
@@ -59994,16 +60061,20 @@
     ],
     "verdict": {
       "keepIf": [
-        "Garde Deel si tu dois payer ou employer légalement des personnes dans des pays où tu n'as pas d'entité locale."
+        "Tu emploies ou engages des personnes dans plusieurs pays et veux regrouper les démarches."
       ],
       "avoidIf": [
-        "Évite le plan EOR si tu as déjà une entité locale dans le pays, car une paie directe coûte en général moins cher que 599 dollars par salarié et par mois."
+        "Tu factures tes propres prestations en indépendant sans recruter, ou tu disposes déjà d’une solution de paie locale adaptée."
       ],
-      "threshold": "Le plan Contractor Management à 588 dollars par an et par travailleur (49 dollars x 12) se justifie dès qu'il remplace le temps passé sur la facturation manuelle et les démarches fiscales pour ce prestataire.",
+      "threshold": "Compare les frais par statut et par contrat avec les coûts administratifs réels. Demande une démo pour le pays, la couverture et le statut précis.",
       "billingTraps": [
         {
-          "title": "Avant de payer",
-          "text": "Le coût est par travailleur et par mois dans chaque catégorie d'embauche utilisée en même temps, donc mélanger prestataires, salariés PEO et EOR multiplie la facture mensuelle au lieu de partager un forfait unique."
+          "title": "Deux prestataires et un salarié EOR : quel coût ?",
+          "text": "Aux tarifs d’entrée, 2 × 49 $ + 599 $ = 697 $/mois de frais de service. Ce n’est pas le coût total des personnes : ajoute leur rémunération, obligations locales et éventuels frais contractuels."
+        },
+        {
+          "title": "Qui paie les 49 $ et quand ?",
+          "text": "Le client paie par contrat actif, pas le prestataire. Les contrats à jalons ou au temps passé ont des règles d’activité ; vérifie les conditions de clôture et frais des contrats inactifs dans l’aide officielle."
         }
       ]
     },
@@ -60019,12 +60090,12 @@
       "idealForEn": "An ops or HR lead on a small team hiring contractors or employees across several countries without a local entity in each one.",
       "presentationTitleEn": "Deel: pay contractors and hire anywhere",
       "presentationTitleFr": "Deel : payer des freelances et recruter partout",
-      "presentationMetaDescriptionEn": "Deel pays contractors, runs US PEO and hires employees abroad as Employer of Record, all priced per worker. Contractor management from {price}/mo.",
-      "presentationMetaDescriptionFr": "Deel paie tes prestataires, gère un PEO américain et embauche à l'étranger en portage (EOR), le tout facturé par personne. Prestataires dès {price}/mois.",
-      "prixTitleEn": "Deel pricing: from {price} per contractor",
-      "prixTitleFr": "Prix de Deel : dès {price} par prestataire",
-      "prixMetaDescriptionEn": "Deel pricing: contractor management from {price} per worker a month, with global EOR employees costing far more each. Month to month, no long contract.",
-      "prixMetaDescriptionFr": "Prix de Deel : gestion des prestataires dès {price} par personne et par mois, salariés en EOR bien plus chers. Au mois, sans engagement long.",
+      "presentationMetaDescriptionEn": "Deel centralizes contractor payments and overseas employment; establish status and full cost before choosing.",
+      "presentationMetaDescriptionFr": "Deel centralise les paiements des prestataires et l’emploi à l’étranger ; précise le statut et le coût complet avant de choisir.",
+      "prixTitleEn": "Deel pricing: contractor management, EOR and PEO",
+      "prixTitleFr": "Prix Deel : prestataires, EOR et PEO",
+      "prixMetaDescriptionEn": "Deel: from $49 per active contractor contract/month, EOR from $599/employee. Compare costs by status and country.",
+      "prixMetaDescriptionFr": "Deel : dès 49 $ par contrat prestataire actif/mois, EOR dès 599 $/salarié. Compare le coût par statut et pays.",
       "altTitleEn": "Deel alternatives: Rippling, Oyster, BambooHR",
       "altTitleFr": "Alternatives à Deel : Rippling, Oyster, BambooHR",
       "altMetaDescriptionEn": "Already have a local entity where EOR fees make Deel expensive? Rippling, Oyster and BambooHR compared on global payroll and price per worker.",
@@ -60052,139 +60123,126 @@
     "host_app": null,
     "ia_use_case": null,
     "slug": "deel",
-    "shortDescriptionEn": "Deel handles contractor payments, US PEO and global Employer-of-Record hiring, priced per worker from 49 to 599 dollars a month.",
-    "longDescription": "Deel couvre quatre façons de faire travailler quelqu'un par-delà les frontières : la gestion de prestataires avec facturation automatisée, une couche de conformité contre la mauvaise classification, le coemploi PEO américain avec avantages gérés, et le portage salarial mondial (EOR) pour un emploi légal dans plus de 130 pays, le tout facturé par travailleur et par mois.\n\nLes tarifs vont de 49 dollars par mois pour la gestion de prestataires jusqu'à 599 dollars pour l'EOR mondial, sans palier gratuit ni engagement long terme. L'outil convient à une équipe ops ou RH qui embauche dans plusieurs pays sans entité locale, tandis qu'une entreprise déjà implantée localement trouvera une paie directe moins chère que le palier EOR.",
-    "longDescriptionEn": "Deel covers four ways to put someone to work across borders: contractor management with automated invoicing and tax guidance, a compliance layer against worker misclassification, US PEO co-employment with managed benefits, and global Employer of Record for full legal employment in 130+ countries, all billed per worker per month.\n\nPrices run from 49 dollars a month for contractor management up to 599 dollars a month for global EOR, with no free tier and no long-term contract required. It fits an ops or HR lead hiring across several countries without local entities, while a company already set up locally may find direct payroll cheaper than the EOR tier.",
+    "shortDescriptionEn": "Contractor contracts and payments, overseas employment (EOR), and US PEO, with fees depending on worker status.",
+    "longDescription": "Deel centralise les contrats, paiements et démarches liés à une équipe internationale. La gestion d’un prestataire indépendant et l’emploi d’un salarié via Employer of Record (EOR) sont deux services et budgets distincts. Contractor of Record (COR) ajoute un rôle contractuel et une gestion de la classification ; les conditions varient selon le dossier. Le PEO concerne les employeurs aux États-Unis.\n\nIdentifie d’abord le pays et le statut du travailleur. Les frais de gestion standard sont facturés au client par contrat actif, pas au freelance bénéficiaire. Pour l’EOR, demande le coût d’emploi complet : rémunération, obligations locales, prestations et frais de service. Les services de Deel ne remplacent pas une vérification professionnelle de la situation juridique et fiscale.",
+    "longDescriptionEn": "Deel brings international contracts, payment and related administration together. Managing an independent contractor and employing someone via Employer of Record (EOR) are different services and budgets. Contractor of Record (COR) adds a contractual role and classification support; terms vary by case. PEO applies to US employers.\n\nStart with the worker’s country and status. Standard management fees are charged to the client per active contract, not to the freelancer receiving payment. For EOR, request a full employment-cost estimate: compensation, local obligations, benefits and service fees. Deel’s services do not replace professional advice on legal and tax status.",
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "From $49/mo, Contractor Management plan."
+      "free": "No free plan for worker-management services; free demo by request.",
+      "paid": "Contractor management from $49/active contract/month; EOR from $599/employee/month; US PEO from $125/employee/month. COR advertised from $325/hire; confirm monthly fees and any deposit in your quote."
     },
     "pricing_v5": {
       "cautions": [
-        "Le tarif est par travailleur ou salarié, pas un forfait de compte fixe, et varie fortement selon le type d'embauche : 49 $/prestataire/mois pour la gestion contre 599 $/salarié/mois pour l'EOR mondial.",
-        "Aucun engagement long terme requis (mensuel sans engagement disponible), mais le coût total augmente directement avec l'effectif dans chaque catégorie d'embauche utilisée."
+        "Gestion de prestataire dès 49 $/contrat actif/mois ; EOR dès 599 $/salarié/mois ; PEO américain dès 125 $/salarié/mois. COR affiché dès 325 $/embauche ; frais mensuels et éventuel dépôt à établir au devis."
       ],
-      "verified_on": "2026-09-25",
-      "source_domain": "deel.com",
-      "usage_sensitive": false,
-      "compare_plan_kind": "seat",
+      "verified_on": "2026-12-30",
+      "source_domain": "www.deel.com",
+      "usage_sensitive": true,
+      "compare_plan_kind": "usage",
       "compare_plan_name": "Contractor Management",
       "price_reliability": "high",
       "location_sensitive": true,
-      "official_source_url": "https://www.deel.com/pricing",
+      "official_source_url": "https://www.deel.com/pricing/",
       "verification_status": "official_explicit",
       "compare_price_monthly_eur": 42.08,
       "plans": [
         {
           "planKey": "contractor-management",
           "displayName": "Contractor Management",
-          "summary": "Par utilisateur.",
-          "featureHighlights": [
-            "Gestion centralisée des prestataires, paiements en plus de 120 devises, facturation automatisée, accompagnement sur les formulaires fiscaux, conformité de classification des travailleurs."
-          ],
-          "detailsSourceUrl": "https://www.deel.com/pricing",
-          "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": true,
           "nativeAmount": 49,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "monthly",
+          "billingCommitment": null,
+          "priceStatus": "paid",
+          "summary": "Par contrat actif et par mois, payé par le client.",
+          "detailsSourceUrl": "https://help.letsdeel.com/hc/en-gb/articles/4407737725201-How-Much-Does-Deel-Cost",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "per contract"
         },
         {
           "planKey": "contractor-of-record",
           "displayName": "Contractor of Record",
-          "summary": "Par utilisateur.",
-          "featureHighlights": [
-            "Ajoute une protection contre la mauvaise classification en plus de la gestion des prestataires."
-          ],
-          "detailsSourceUrl": "https://www.deel.com/pricing",
-          "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 325,
-          "nativeCurrency": "USD",
-          "billingPeriod": "monthly",
-          "billingCommitment": "monthly",
+          "nativeAmount": null,
+          "nativeCurrency": null,
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "priceStatus": "quote",
+          "summary": "Prix public dès 325 $ par embauche ; frais mensuels et dépôt à confirmer.",
+          "detailsSourceUrl": "https://help.letsdeel.com/hc/en-gb/articles/11938073860497-Frequently-Asked-Questions-About-Deel-Contractor-of-Record-COR",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
         },
         {
           "planKey": "us-peo",
           "displayName": "US PEO",
-          "summary": "Par utilisateur.",
-          "featureHighlights": [
-            "Coemploi dans les 50 États américains, paie et déclarations fiscales gérées, avantages (santé, dentaire, vision, 401(k))."
-          ],
-          "detailsSourceUrl": "https://www.deel.com/pricing",
-          "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": 125,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "monthly",
+          "billingCommitment": null,
+          "priceStatus": "paid",
+          "summary": "Par salarié et par mois, États-Unis.",
+          "detailsSourceUrl": "https://www.deel.com/pricing/",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "per employee"
         },
         {
           "planKey": "eor-global",
-          "displayName": "EOR (Global)",
-          "summary": "Par utilisateur.",
-          "featureHighlights": [
-            "Emploi légal complet dans plus de 130 pays via portage salarial (EOR), intégration automatisée, support RH/juridique/fiscal à la demande."
-          ],
-          "detailsSourceUrl": "https://www.deel.com/pricing",
-          "pricingUnit": "seat",
+          "displayName": "EOR",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": 599,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "monthly",
+          "billingCommitment": null,
+          "priceStatus": "paid",
+          "summary": "Par salarié et par mois, hors rémunération et obligations locales.",
+          "detailsSourceUrl": "https://www.deel.com/pricing/",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "per employee"
         }
       ],
-      "cautionsEn": [
-        "Pricing is per worker/employee, not a flat account fee, and varies widely by hiring type: $49/contractor/month for management vs $599/employee/month for global EOR.",
-        "No long-term contract required (month-to-month available), but total cost scales directly with headcount across each hiring category used."
-      ]
+      "showCostTable": false
     },
     "websiteUrl": "https://www.deel.com/",
     "logo": "/tool-media/logos/deel.png",
     "verdictEn": {
       "keepIf": [
-        "Keep Deel if you need to legally pay or employ people in countries where you have no local entity."
+        "You employ or engage people in several countries and need one operational workflow."
       ],
       "avoidIf": [
-        "Avoid the EOR plan if you already have a local entity in the country, since direct payroll is typically cheaper than 599 dollars per employee per month."
+        "You invoice your own freelance services without hiring, or already have suitable local payroll."
       ],
-      "threshold": "Contractor Management at 588 dollars a year per worker (49 dollars x 12) is worth it once it replaces the time spent on manual invoicing and tax-form handling for that contractor.",
+      "threshold": "Compare fees by worker status and contract with actual overhead. Request a demo for the specific country, coverage and status.",
       "billingTraps": [
         {
-          "title": "Before you pay",
-          "text": "Cost is per worker per month across every hiring category in use at once, so mixing contractors, PEO and EOR workers multiplies the monthly bill rather than sharing a flat fee."
+          "title": "Two contractors and one EOR employee: what fee?",
+          "text": "At advertised starting prices, 2 × $49 + $599 = $697/month in service fees. That is not the full workforce cost: add compensation, local obligations and any contract-specific charges."
+        },
+        {
+          "title": "Who pays the $49 and when?",
+          "text": "The client pays per active contract, not the contractor. Milestone and pay-as-you-go contracts have activity rules; check closure and inactive-contract fees in official help."
         }
       ]
     },
     "prosEn": [
-      "Covers contractor payments, PEO and EOR in one platform instead of juggling separate vendors per country.",
-      "No long-term contract required; billing is month-to-month per worker."
+      "Contracts, invoices and payments in one workflow.",
+      "Different models for worker statuses and countries."
     ],
     "consEn": [
-      "Global EOR at 599 dollars per employee per month is expensive compared to direct local payroll where the company already has a presence.",
-      "Cost scales directly with headcount across every hiring category used, which adds up fast for a growing team."
+      "Fees scale with contracts and services.",
+      "Country, obligations and full cost need validation before committing."
     ],
     "useCases": [
       "Paiement de prestataires : payer des freelances internationaux via le plan Contractor Management de Deel, avec facturation automatisée et accompagnement fiscal plutôt que des virements bancaires manuels.",
@@ -60230,101 +60288,88 @@
     ],
     "pricing_v5En": {
       "cautions": [
-        "Pricing is per worker/employee, not a flat account fee, and varies widely by hiring type: $49/contractor/month for management vs $599/employee/month for global EOR.",
-        "No long-term contract required (month-to-month available), but total cost scales directly with headcount across each hiring category used."
+        "Contractor management from $49/active contract/month; EOR from $599/employee/month; US PEO from $125/employee/month. COR advertised from $325/hire; confirm monthly fees and any deposit in your quote."
       ],
-      "verified_on": "2026-09-25",
-      "source_domain": "deel.com",
-      "usage_sensitive": false,
-      "compare_plan_kind": "seat",
+      "verified_on": "2026-12-30",
+      "source_domain": "www.deel.com",
+      "usage_sensitive": true,
+      "compare_plan_kind": "usage",
       "compare_plan_name": "Contractor Management",
       "price_reliability": "high",
       "location_sensitive": true,
-      "official_source_url": "https://www.deel.com/pricing",
+      "official_source_url": "https://www.deel.com/pricing/",
       "verification_status": "official_explicit",
       "compare_price_monthly_eur": 42.08,
       "plans": [
         {
           "planKey": "contractor-management",
           "displayName": "Contractor Management",
-          "summary": "Per user.",
-          "featureHighlights": [
-            "Centralized contractor management, payments in 120+ currencies, automated invoicing, tax-form guidance, worker classification compliance."
-          ],
-          "detailsSourceUrl": "https://www.deel.com/pricing",
-          "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": true,
           "nativeAmount": 49,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "monthly",
+          "billingCommitment": null,
+          "priceStatus": "paid",
+          "summary": "Per active contract/month, paid by the client.",
+          "detailsSourceUrl": "https://help.letsdeel.com/hc/en-gb/articles/4407737725201-How-Much-Does-Deel-Cost",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "per contract"
         },
         {
           "planKey": "contractor-of-record",
           "displayName": "Contractor of Record",
-          "summary": "Per user.",
-          "featureHighlights": [
-            "Adds compliant misclassification protection on top of contractor management."
-          ],
-          "detailsSourceUrl": "https://www.deel.com/pricing",
-          "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 325,
-          "nativeCurrency": "USD",
-          "billingPeriod": "monthly",
-          "billingCommitment": "monthly",
+          "nativeAmount": null,
+          "nativeCurrency": null,
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "priceStatus": "quote",
+          "summary": "Advertised from $325/hire; monthly fees and deposit to confirm.",
+          "detailsSourceUrl": "https://help.letsdeel.com/hc/en-gb/articles/11938073860497-Frequently-Asked-Questions-About-Deel-Contractor-of-Record-COR",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
         },
         {
           "planKey": "us-peo",
           "displayName": "US PEO",
-          "summary": "Per user.",
-          "featureHighlights": [
-            "Co-employment across all 50 US states, managed payroll/tax filings, benefits (healthcare, dental, vision, 401(k))."
-          ],
-          "detailsSourceUrl": "https://www.deel.com/pricing",
-          "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": 125,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "monthly",
+          "billingCommitment": null,
+          "priceStatus": "paid",
+          "summary": "Per employee per month, US only.",
+          "detailsSourceUrl": "https://www.deel.com/pricing/",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "per employee"
         },
         {
           "planKey": "eor-global",
-          "displayName": "EOR (Global)",
-          "summary": "Per user.",
-          "featureHighlights": [
-            "Full legal employment in 130+ countries via Employer of Record, automated onboarding, on-demand HR/legal/tax support."
-          ],
-          "detailsSourceUrl": "https://www.deel.com/pricing",
-          "pricingUnit": "seat",
+          "displayName": "EOR",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": 599,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "monthly",
+          "billingCommitment": null,
+          "priceStatus": "paid",
+          "summary": "Per employee per month, excluding compensation and local obligations.",
+          "detailsSourceUrl": "https://www.deel.com/pricing/",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "per employee"
         }
-      ]
+      ],
+      "showCostTable": false
     },
     "toolTrimRating": {
       "valeurAjoutee": 3,
@@ -60362,7 +60407,8 @@
       "dossier": "research/dossiers/deel.json",
       "researchedOn": "2026-09-25",
       "sources": 1
-    }
+    },
+    "descriptionEn": "Deel brings international contracts, payment and related administration together. Managing an independent contractor and employing someone via Employer of Record (EOR) are different services and budgets. Contractor of Record (COR) adds a contractual role and classification support; terms vary by case. PEO applies to US employers.\n\nStart with the worker’s country and status. Standard management fees are charged to the client per active contract, not to the freelancer receiving payment. For EOR, request a full employment-cost estimate: compensation, local obligations, benefits and service fees. Deel’s services do not replace professional advice on legal and tax status."
   },
   {
     "id": "deepseek",
@@ -234191,21 +234237,21 @@
     "id": "tidio",
     "name": "Tidio",
     "shortDescription": "Chat client, tickets et agent IA Lyro pour le support.",
-    "description": "Chat client, tickets et agent IA Lyro pour le support.",
+    "description": "Tidio réunit chat, tickets et messages sociaux dans une boîte de support. Pour une boutique en ligne, Lyro peut traiter les questions répétitives sur les commandes ou les produits, puis transmettre les demandes complexes à l’équipe. Il faut d’abord lui fournir une base de réponses fiable et tester le relais humain.\n\nLes nouveaux abonnements distinguent le support humain et le mode avec Lyro. En mode IA, humains et Lyro utilisent le même quota de conversations ; Flows (visiteurs touchés) et Voice ont leurs propres compteurs. Compare le nombre de conversations traitées, pas le nombre de messages.",
     "category": "communication",
     "pricing": {
-      "free": "Free limité ; essai de 7 jours sans carte, puis retour au gratuit.",
-      "paid": "Tarifs EUR localisés : Starter 29 €/mois pour 100 conversations facturables ; Growth dès 59 € pour 250. Quotas Lyro AI et Flows distincts. Les 50 conversations Lyro offertes sont uniques, pas mensuelles. Taxes à confirmer."
+      "free": "Plan gratuit permanent : 50 conversations humaines et 100 visiteurs Flows/mois ; 50 conversations Lyro offertes une seule fois. Essai de 7 jours sans carte.",
+      "paid": "Tarifs publics USD en mensuel : Starter humain 29 $ pour 100 conversations ; Starter IA 39 $ pour 50 conversations partagées. Growth humain dès 49 $ (200), Growth IA dès 75 $ (100). Plus dès 300 $ hors usage. Annuel : 10 mois facturés pour 12."
     },
     "website": "https://tidio.com",
     "affiliateLink": "https://affiliate.tidio.com/1w3jegq6qug4",
     "pros": [
-      "Chat et tickets réunis.",
-      "Automatisations et transfert humain."
+      "Chat, tickets et messagerie sociale au même endroit.",
+      "Lyro peut transmettre les demandes à l’équipe."
     ],
     "cons": [
-      "Trois compteurs d’usage distincts.",
-      "Réponses IA à contrôler."
+      "Le mode IA augmente fortement le budget à volume égal.",
+      "Le contenu de support et les réponses IA doivent être maintenus."
     ],
     "bestFor": [
       "all"
@@ -234216,7 +234262,7 @@
     "freeAlternative": null,
     "soloRelevance": "high",
     "teamRelevance": "high",
-    "defaultMonthlyPrice": 29,
+    "defaultMonthlyPrice": 24.9,
     "relevantFor": [
       "E-commerce",
       "Équipes de support client",
@@ -234224,12 +234270,22 @@
     ],
     "verdict": {
       "keepIf": [
-        "Tu traites régulièrement des demandes client répétitives."
+        "Tu veux centraliser les demandes de support et automatiser les plus répétitives."
       ],
       "avoidIf": [
-        "Tu n’as pas de contenu fiable pour encadrer les réponses IA."
+        "Tu n’as pas de réponses fiables à fournir à Lyro ou ton support se limite à quelques emails."
       ],
-      "threshold": "Sépare le budget du support humain, de Lyro et de Flows avant de choisir."
+      "threshold": "Compte les conversations répondues sur un mois. Compare les deux modes à volume égal ; le prix de départ IA ne couvre que 50 conversations.",
+      "billingTraps": [
+        {
+          "title": "100 demandes par mois : quel budget ?",
+          "text": "Pour 100 conversations, Starter humain coûte 29 $/mois ; avec Lyro il faut Growth à 75 $/mois. L’IA et les humains utilisent un quota partagé, une conversation compte au premier message de réponse."
+        },
+        {
+          "title": "Le gratuit et les options sont-ils illimités ?",
+          "text": "Les 50 conversations Lyro offertes ne se renouvellent pas. Les visiteurs Flows et les appels Voice se comptent séparément. Si tu actives les mises à niveau automatiques, vérifie le plafond budgétaire avant de les laisser agir."
+        }
+      ]
     },
     "alternatives": [
       "crisp",
@@ -234237,24 +234293,24 @@
       "zendesk"
     ],
     "seo": {
-      "metaDescription": "Tidio : avis, tarifs et limites. Chat client, tickets et agent IA Lyro pour le support.",
-      "metaDescriptionEn": "Tidio: review, pricing and limitations. Customer chat, tickets and the Lyro AI support agent.",
+      "metaDescription": "Tidio : tarifs du support humain et de Lyro IA, quotas de conversations, options et limites.",
+      "metaDescriptionEn": "Tidio: human support and Lyro AI pricing, conversation allowances, add-ons and limitations.",
       "presentationTitleEn": "Tidio: live chat, tickets and Lyro AI",
       "presentationTitleFr": "Tidio : chat, tickets et agent IA Lyro",
-      "presentationMetaDescriptionEn": "Tidio combines live chat, ticketing and the Lyro AI support agent with flows and human handoff to answer repetitive requests. Starter from {price}/mo.",
-      "presentationMetaDescriptionFr": "Tidio réunit chat en direct, tickets et l'agent IA Lyro, avec automatisations et relais humain pour les demandes répétitives. Starter dès {price}/mois.",
-      "prixTitleEn": "Tidio pricing: Starter from {price}/mo",
-      "prixTitleFr": "Prix de Tidio : Starter dès {price}/mois",
-      "prixMetaDescriptionEn": "Tidio pricing: Starter from {price}/mo for a monthly quota of billable conversations, with Lyro AI and Flows on separate quotas and a one-off AI trial.",
-      "prixMetaDescriptionFr": "Prix de Tidio : Starter dès {price}/mois pour un quota de conversations facturables, avec Lyro et Flows en quotas séparés et un essai IA unique.",
+      "presentationMetaDescriptionEn": "Tidio combines chat, tickets and social messages; Lyro handles routine requests and hands over to your team. Compare both modes.",
+      "presentationMetaDescriptionFr": "Tidio centralise chat, tickets et réseaux sociaux ; Lyro traite les demandes récurrentes et transmet à l’équipe. Compare les deux modes.",
+      "prixTitleEn": "Tidio pricing: human support or Lyro AI",
+      "prixTitleFr": "Prix Tidio : support humain ou Lyro IA",
+      "prixMetaDescriptionEn": "Tidio: Human Starter $29/month, AI Starter $39/month. Compare shared allowances, Growth tiers and separate Flows options.",
+      "prixMetaDescriptionFr": "Tidio : Starter humain 29 $/mois, IA 39 $/mois. Compare les quotas partagés, les forfaits Growth et les options Flows.",
       "altTitleEn": "Tidio alternatives: Crisp, Intercom",
       "altTitleFr": "Alternatives à Tidio : Crisp, Intercom",
       "altMetaDescriptionEn": "No reliable content to guide AI answers yet? Crisp, Intercom and Zendesk compared with Tidio on chat, AI and pricing model.",
       "altMetaDescriptionFr": "Pas encore de contenu fiable pour guider l'IA ? Crisp, Intercom et Zendesk comparés à Tidio sur le chat, l'IA et le modèle de prix.",
       "avisTitleEn": "Tidio review: AI support for small stores",
       "avisTitleFr": "Avis Tidio : le support IA des petites boutiques",
-      "avisMetaDescriptionEn": "Tidio review, rated {rating}: chat and tickets together with automation and human handoff; three separate usage counters, and AI answers need checking.",
-      "avisMetaDescriptionFr": "Avis Tidio, noté {rating} : chat et tickets réunis, automatisation et relais humain ; trois compteurs d'usage séparés, réponses IA à vérifier."
+      "avisMetaDescriptionEn": "Tidio review, rated {rating}: shared support inbox and AI handoff; compare prices by conversation volume.",
+      "avisMetaDescriptionFr": "Avis Tidio, noté {rating} : support centralisé, relais humain et IA ; compare le tarif selon le volume de conversations."
     },
     "articles": [],
     "tool_type": "satellite",
@@ -234273,77 +234329,172 @@
     "ia_use_case": null,
     "slug": "tidio",
     "shortDescriptionEn": "Customer chat, tickets and the Lyro AI support agent.",
-    "longDescription": "Tidio combine messagerie de support, tickets, automatisations Flows et agent IA Lyro. Les conversations traitées par un humain, celles de Lyro et les visiteurs touchés par Flows suivent des quotas distincts. Acheter un forfait de support ne rend pas l’IA illimitée.\n\nCommence par les questions récurrentes et teste la transmission à un humain. Vérifie les réponses sur tes propres contenus et prévois les erreurs ou demandes sensibles. Avant migration, confirme les exports de contacts et d’historique nécessaires ; un widget facile à installer ne garantit pas une sortie complète sans reprise manuelle.",
-    "longDescriptionEn": "Tidio combines support messaging, tickets, Flows automation and the Lyro AI agent. Human-handled conversations, Lyro conversations and visitors reached through Flows have separate quotas. A support subscription does not make AI unlimited.\n\nStart with recurring questions and test human handoff. Check answers against your own content and plan for mistakes or sensitive requests. Before migrating, confirm the contact and history exports you need; easy widget installation does not guarantee complete portability without manual work.",
+    "longDescription": "Tidio réunit chat, tickets et messages sociaux dans une boîte de support. Pour une boutique en ligne, Lyro peut traiter les questions répétitives sur les commandes ou les produits, puis transmettre les demandes complexes à l’équipe. Il faut d’abord lui fournir une base de réponses fiable et tester le relais humain.\n\nLes nouveaux abonnements distinguent le support humain et le mode avec Lyro. En mode IA, humains et Lyro utilisent le même quota de conversations ; Flows (visiteurs touchés) et Voice ont leurs propres compteurs. Compare le nombre de conversations traitées, pas le nombre de messages.",
+    "longDescriptionEn": "Tidio brings chat, tickets and social messages into one support inbox. For an online store, Lyro can handle recurring order or product questions and hand more complex requests to the team. Start with reliable support content and test the human handoff.\n\nNew subscriptions distinguish human-only support from support with Lyro. In AI mode, humans and Lyro use the same conversation allowance; Flows (visitors reached) and Voice have their own counters. Size the plan by conversations answered, not the number of messages.",
     "pricingEn": {
-      "free": "Limited Free plan; 7-day no-card trial, then a return to Free.",
-      "paid": "Observed localized EUR prices: Starter €29/month for 100 billable conversations; Growth from €59 for 250. Lyro AI and Flows have separate quotas. The 50 free Lyro conversations are one-off, not monthly. Tax treatment unconfirmed."
+      "free": "Permanent Free plan: 50 human conversations and 100 Flows visitors/month; 50 one-off Lyro conversations. 7-day no-card trial.",
+      "paid": "Public USD monthly prices: Human Starter $29 for 100 conversations; AI Starter $39 for 50 shared conversations. Human Growth from $49 (200), AI Growth from $75 (100). Plus from $300 plus usage. Annual billing charges ten months for twelve."
     },
     "pricing_v5": {
       "cautions": [
-        "Tarifs EUR localisés : Starter 29 €/mois pour 100 conversations facturables ; Growth dès 59 € pour 250. Quotas Lyro AI et Flows distincts. Les 50 conversations Lyro offertes sont uniques, pas mensuelles. Taxes à confirmer."
+        "Tarifs publics USD en mensuel : Starter humain 29 $ pour 100 conversations ; Starter IA 39 $ pour 50 conversations partagées. Growth humain dès 49 $ (200), Growth IA dès 75 $ (100). Plus dès 300 $ hors usage. Annuel : 10 mois facturés pour 12.",
+        "Les comptes antérieurs peuvent conserver leur ancien forfait. Vérifie ton prix local et les taxes."
       ],
-      "verified_on": "2026-09-27",
-      "source_domain": "tidio.com",
+      "verified_on": "2026-12-30",
+      "source_domain": "help.tidio.com",
       "usage_sensitive": true,
       "compare_plan_kind": "paid",
-      "compare_plan_name": "Starter",
+      "compare_plan_name": "Starter — Human only",
       "price_reliability": "high",
       "location_sensitive": true,
-      "official_source_url": "https://www.tidio.com/pricing/",
+      "official_source_url": "https://help.tidio.com/articles/pricing/",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 29,
+      "compare_price_monthly_eur": 24.9,
       "plans": [
         {
-          "planKey": "starter",
-          "displayName": "Starter",
+          "planKey": "free",
+          "displayName": "Free",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "priceStatus": "free",
+          "summary": "Plan gratuit permanent : 50 conversations humaines et 100 visiteurs Flows/mois ; 50 conversations Lyro offertes une seule fois. Essai de 7 jours sans carte.",
+          "detailsSourceUrl": "https://help.tidio.com/articles/pricing/",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
+        },
+        {
+          "planKey": "starter-human",
+          "displayName": "Starter — Human only",
           "isFree": false,
           "isComparePlan": true,
           "nativeAmount": 29,
-          "nativeCurrency": "EUR",
+          "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
-          "summary": "Tarifs EUR localisés : Starter 29 €/mois pour 100 conversations facturables ; Growth dès 59 € pour 250. Quotas Lyro AI et Flows distincts. Les 50 conversations Lyro offertes sont uniques, pas mensuelles. Taxes à confirmer. Free limité ; essai de 7 jours sans carte, puis retour au gratuit.",
-          "detailsSourceUrl": "https://www.tidio.com/pricing/",
+          "priceStatus": "paid",
+          "summary": "100 conversations/mois, 290 $/an si payé annuellement.",
+          "detailsSourceUrl": "https://help.tidio.com/articles/pricing/",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "par projet"
         },
         {
-          "planKey": "growth",
-          "displayName": "Growth",
+          "planKey": "starter-ai",
+          "displayName": "Starter — Lyro AI",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 59,
-          "nativeCurrency": "EUR",
+          "nativeAmount": 39,
+          "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
-          "summary": "Facturation mensuelle. Vérifie les quotas et options de ce forfait sur la source officielle.",
-          "detailsSourceUrl": "https://www.tidio.com/pricing/",
+          "priceStatus": "paid",
+          "summary": "50 conversations partagées/mois, 390 $/an.",
+          "detailsSourceUrl": "https://help.tidio.com/articles/pricing/",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
+        },
+        {
+          "planKey": "growth-human",
+          "displayName": "Growth — Human only",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 49,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "priceStatus": "paid",
+          "summary": "200 conversations/mois, 490 $/an.",
+          "detailsSourceUrl": "https://help.tidio.com/articles/pricing/",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
+        },
+        {
+          "planKey": "growth-ai",
+          "displayName": "Growth — Lyro AI",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 75,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "priceStatus": "paid",
+          "summary": "100 conversations partagées/mois, 750 $/an.",
+          "detailsSourceUrl": "https://help.tidio.com/articles/pricing/",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
+        },
+        {
+          "planKey": "plus",
+          "displayName": "Plus",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 300,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "priceStatus": "paid",
+          "summary": "Minimum hors usage ; limites personnalisées.",
+          "detailsSourceUrl": "https://help.tidio.com/articles/pricing/",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
+        },
+        {
+          "planKey": "premium",
+          "displayName": "Premium",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": null,
+          "nativeCurrency": null,
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "priceStatus": "quote",
+          "summary": "Sur devis.",
+          "detailsSourceUrl": "https://help.tidio.com/articles/pricing/",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
         }
-      ]
+      ],
+      "showCostTable": false
     },
     "websiteUrl": "https://tidio.com",
     "logo": "/tool-media/logos/tidio.png",
     "verdictEn": {
       "keepIf": [
-        "You regularly handle repetitive customer requests."
+        "You want one support inbox and automation for repetitive requests."
       ],
       "avoidIf": [
-        "You lack reliable content to guide AI answers."
+        "Your answers are not reliable enough for Lyro, or a few emails already cover your support."
       ],
-      "threshold": "Separate human-support, Lyro and Flows budgets before choosing."
+      "threshold": "Count conversations answered in a month. Compare both modes at equal volume; the AI entry price only covers 50 conversations.",
+      "billingTraps": [
+        {
+          "title": "100 conversations per month: what budget?",
+          "text": "For 100 conversations, Human Starter costs $29/month; with Lyro the matching tier is Growth at $75/month. There is one shared quota: a conversation counts when either the team or Lyro first replies."
+        },
+        {
+          "title": "Is Free or any add-on unlimited?",
+          "text": "The 50 free Lyro conversations do not renew. Flows visitors and Voice calls are metered separately. If you enable automatic upgrades, check your budget before allowing them."
+        }
+      ]
     },
     "prosEn": [
-      "Chat and tickets together.",
-      "Automation and human handoff."
+      "Chat, tickets and social messaging in one inbox.",
+      "Lyro can hand requests over to the team."
     ],
     "consEn": [
-      "Three separate usage counters.",
-      "AI answers need checking."
+      "AI mode substantially increases cost at the same volume.",
+      "Support content and AI answers require maintenance."
     ],
     "useCases": [
       "Chat client, tickets et agent IA Lyro pour le support."
@@ -234385,50 +234536,135 @@
     ],
     "pricing_v5En": {
       "cautions": [
-        "Observed localized EUR prices: Starter €29/month for 100 billable conversations; Growth from €59 for 250. Lyro AI and Flows have separate quotas. The 50 free Lyro conversations are one-off, not monthly. Tax treatment unconfirmed."
+        "Public USD monthly prices: Human Starter $29 for 100 conversations; AI Starter $39 for 50 shared conversations. Human Growth from $49 (200), AI Growth from $75 (100). Plus from $300 plus usage. Annual billing charges ten months for twelve.",
+        "Existing accounts may have legacy plans. Check local pricing and tax."
       ],
-      "verified_on": "2026-09-27",
-      "source_domain": "tidio.com",
+      "verified_on": "2026-12-30",
+      "source_domain": "help.tidio.com",
       "usage_sensitive": true,
       "compare_plan_kind": "paid",
-      "compare_plan_name": "Starter",
+      "compare_plan_name": "Starter — Human only",
       "price_reliability": "high",
       "location_sensitive": true,
-      "official_source_url": "https://www.tidio.com/pricing/",
+      "official_source_url": "https://help.tidio.com/articles/pricing/",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 29,
+      "compare_price_monthly_eur": 24.9,
       "plans": [
         {
-          "planKey": "starter",
-          "displayName": "Starter",
+          "planKey": "free",
+          "displayName": "Free",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "priceStatus": "free",
+          "summary": "Permanent Free plan: 50 human conversations and 100 Flows visitors/month; 50 one-off Lyro conversations. 7-day no-card trial.",
+          "detailsSourceUrl": "https://help.tidio.com/articles/pricing/",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
+        },
+        {
+          "planKey": "starter-human",
+          "displayName": "Starter — Human only",
           "isFree": false,
           "isComparePlan": true,
           "nativeAmount": 29,
-          "nativeCurrency": "EUR",
+          "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
-          "summary": "Observed localized EUR prices: Starter €29/month for 100 billable conversations; Growth from €59 for 250. Lyro AI and Flows have separate quotas. The 50 free Lyro conversations are one-off, not monthly. Tax treatment unconfirmed. Limited Free plan; 7-day no-card trial, then a return to Free.",
-          "detailsSourceUrl": "https://www.tidio.com/pricing/",
+          "priceStatus": "paid",
+          "summary": "100 conversations/month, $290/year with annual billing.",
+          "detailsSourceUrl": "https://help.tidio.com/articles/pricing/",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "per project"
         },
         {
-          "planKey": "growth",
-          "displayName": "Growth",
+          "planKey": "starter-ai",
+          "displayName": "Starter — Lyro AI",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 59,
-          "nativeCurrency": "EUR",
+          "nativeAmount": 39,
+          "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
-          "summary": "Monthly billing. Check this plan’s quotas and add-ons on the official source.",
-          "detailsSourceUrl": "https://www.tidio.com/pricing/",
+          "priceStatus": "paid",
+          "summary": "50 shared conversations/month, $390/year.",
+          "detailsSourceUrl": "https://help.tidio.com/articles/pricing/",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
+        },
+        {
+          "planKey": "growth-human",
+          "displayName": "Growth — Human only",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 49,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "priceStatus": "paid",
+          "summary": "200 conversations/month, $490/year.",
+          "detailsSourceUrl": "https://help.tidio.com/articles/pricing/",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
+        },
+        {
+          "planKey": "growth-ai",
+          "displayName": "Growth — Lyro AI",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 75,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "priceStatus": "paid",
+          "summary": "100 shared conversations/month, $750/year.",
+          "detailsSourceUrl": "https://help.tidio.com/articles/pricing/",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
+        },
+        {
+          "planKey": "plus",
+          "displayName": "Plus",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 300,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "priceStatus": "paid",
+          "summary": "Minimum before usage; custom limits.",
+          "detailsSourceUrl": "https://help.tidio.com/articles/pricing/",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
+        },
+        {
+          "planKey": "premium",
+          "displayName": "Premium",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": null,
+          "nativeCurrency": null,
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "priceStatus": "quote",
+          "summary": "By quote.",
+          "detailsSourceUrl": "https://help.tidio.com/articles/pricing/",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
         }
-      ]
+      ],
+      "showCostTable": false
     },
     "toolTrimRating": {
       "valeurAjoutee": 4,
@@ -234452,7 +234688,8 @@
         "puissance": "Separate support, AI and Flows counters. Desk research, not a hands-on test. https://www.tidio.com/pricing/ (2026-09-27).",
         "reversibilite": "Complete history export not established. Desk research, not a hands-on test. https://www.tidio.com/pricing/ (2026-09-27)."
       }
-    }
+    },
+    "descriptionEn": "Tidio brings chat, tickets and social messages into one support inbox. For an online store, Lyro can handle recurring order or product questions and hand more complex requests to the team. Start with reliable support content and test the human handoff.\n\nNew subscriptions distinguish human-only support from support with Lyro. In AI mode, humans and Lyro use the same conversation allowance; Flows (visitors reached) and Voice have their own counters. Size the plan by conversations answered, not the number of messages."
   },
   {
     "id": "tiime",
@@ -239135,26 +239372,26 @@
     "category": "formation-education",
     "shortDescription": "Procédures internes, onboarding et suivi de formation des équipes.",
     "shortDescriptionEn": "Internal procedures, onboarding and employee training tracking.",
-    "longDescription": "Trainual structure les procédures, responsabilités et formations internes. Core inclut documentation, tests et suivi ; Pro ajoute parcours individuels, signatures et hébergement vidéo étendu. Premium ajoute notamment SSO et domaine personnalisé, l’API étant réservée à Enterprise.\n\nLa valeur vient d’un contenu maintenu par des responsables identifiés, pas du seul rangement des documents. L’éditeur cible surtout les organisations de 25 à 1 000 personnes. Pour une petite équipe avec quelques procédures, un wiki peut suffire. Demande un test de récupération des contenus et résultats de formation avant de contractualiser : l’historique de versions dépend du plan.",
-    "longDescriptionEn": "Trainual structures procedures, responsibilities and internal training. Core includes documentation, tests and tracking; Pro adds individual paths, signatures and expanded video hosting. Premium adds SSO and a custom domain, while API access is reserved for Enterprise.\n\nValue comes from content maintained by named owners, not simply storing documents. The publisher mainly targets organizations with 25 to 1,000 employees. A wiki may suffice for a small team with a few procedures. Request a content and training-results recovery test before signing: version-history retention depends on the plan.",
+    "longDescription": "Trainual s’adresse aux équipes qui doivent transmettre les mêmes procédures à plusieurs salariés, sites ou postes. La suite Training documente les méthodes de travail, organise les parcours d’intégration et suit les acquis. Operations couvre objectifs, décisions et suivi des réunions ; Performance structure les évaluations et le développement des collaborateurs. On peut démarrer avec une seule suite.\n\nLe prix de départ par utilisateur ne représente pas ce que paiera une petite équipe : un minimum annuel s’applique à l’ensemble des suites et sièges. Le budget de première année inclut aussi l’accompagnement de mise en place. Prépare une procédure réelle pour la démonstration ; vérifie les droits, la version des contenus et la récupération des résultats de formation.",
+    "longDescriptionEn": "Trainual fits teams that need consistent procedures across staff, locations or roles. Training documents working methods, sets onboarding paths and tracks learning. Operations covers goals, decisions and meeting follow-through; Performance structures reviews and employee development. You can start with one suite.\n\nThe advertised per-user starting rate is not the price a small team will actually pay: an annual minimum applies across suites and seats. Budget for implementation in year one. Bring a real procedure to the demo and check permissions, content history and retrieval of training results.",
     "pricing": {
-      "free": "Tarif non communiqué ; démonstration sur rendez-vous.",
-      "paid": "Core, Pro, Premium et Enterprise sur devis. Mise en place obligatoire : 1 000 USD en une fois selon la FAQ officielle. Montant récurrent, taxes et options à chiffrer séparément."
+      "free": "Pas de plan gratuit ni d’essai gratuit ; démonstration sur rendez-vous.",
+      "paid": "Chaque suite démarre à 5 $/utilisateur/mois, facturée annuellement. Engagement annuel minimal de 3 000 $ et mise en place dès 1 000 $ en une fois. Le devis définit coûts finaux et options."
     },
     "pricingEn": {
-      "free": "No free plan confirmed; demonstration by appointment.",
-      "paid": "Core, Pro, Premium and Enterprise by quote. Required implementation: a one-time $1,000 fee according to the official FAQ. Quote recurring costs, taxes and add-ons separately."
+      "free": "No free plan or free trial; demo by appointment.",
+      "paid": "Each suite starts at $5/user/month, billed annually. A $3,000 minimum annual commitment and a one-time implementation fee from $1,000 apply. The quote determines final costs and add-ons."
     },
     "defaultMonthlyPrice": 0,
     "pricing_v5": {
       "cautions": [
-        "Core, Pro, Premium et Enterprise sur devis. Mise en place obligatoire : 1 000 USD en une fois selon la FAQ officielle. Montant récurrent, taxes et options à chiffrer séparément."
+        "Chaque suite démarre à 5 $/utilisateur/mois, facturée annuellement. Engagement annuel minimal de 3 000 $ et mise en place dès 1 000 $ en une fois. Le devis définit coûts finaux et options."
       ],
-      "verified_on": "2026-09-27",
+      "verified_on": "2026-12-30",
       "source_domain": "trainual.com",
       "usage_sensitive": true,
-      "compare_plan_kind": "paid",
-      "compare_plan_name": "Prix non public",
+      "compare_plan_kind": "quote",
+      "compare_plan_name": "Devis",
       "price_reliability": "quote_required",
       "location_sensitive": true,
       "official_source_url": "https://trainual.com/pricing",
@@ -239162,66 +239399,74 @@
       "compare_price_monthly_eur": null,
       "plans": [
         {
-          "planKey": "core",
-          "displayName": "Core",
+          "planKey": "quote",
+          "displayName": "Devis",
           "isFree": false,
           "isComparePlan": true,
           "nativeAmount": null,
           "nativeCurrency": null,
           "billingPeriod": null,
           "billingCommitment": null,
-          "summary": "Core, Pro, Premium et Enterprise sur devis. Mise en place obligatoire : 1 000 USD en une fois selon la FAQ officielle. Montant récurrent, taxes et options à chiffrer séparément. Tarif non communiqué ; démonstration sur rendez-vous.",
+          "priceStatus": "quote",
+          "summary": "Chaque suite démarre à 5 $/utilisateur/mois, facturée annuellement. Engagement annuel minimal de 3 000 $ et mise en place dès 1 000 $ en une fois. Le devis définit coûts finaux et options.",
           "detailsSourceUrl": "https://trainual.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
         },
         {
-          "planKey": "pro",
-          "displayName": "Pro",
+          "planKey": "training",
+          "displayName": "Training",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": null,
-          "nativeCurrency": null,
-          "billingPeriod": null,
-          "billingCommitment": null,
-          "summary": "Confirme le devis complet, les coûts d’usage et les conditions de sortie auprès de l’éditeur.",
+          "nativeAmount": 5,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "priceStatus": "paid",
+          "summary": "Tarif de départ par utilisateur. Minimum annuel global : 3 000 $.",
           "detailsSourceUrl": "https://trainual.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "seat"
         },
         {
-          "planKey": "premium",
-          "displayName": "Premium",
+          "planKey": "operations",
+          "displayName": "Operations",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": null,
-          "nativeCurrency": null,
-          "billingPeriod": null,
-          "billingCommitment": null,
-          "summary": "Confirme le devis complet, les coûts d’usage et les conditions de sortie auprès de l’éditeur.",
+          "nativeAmount": 5,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "priceStatus": "paid",
+          "summary": "Tarif de départ par utilisateur. Minimum annuel global : 3 000 $.",
           "detailsSourceUrl": "https://trainual.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "seat"
         },
         {
-          "planKey": "enterprise",
-          "displayName": "Enterprise",
+          "planKey": "performance",
+          "displayName": "Performance",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": null,
-          "nativeCurrency": null,
-          "billingPeriod": null,
-          "billingCommitment": null,
-          "summary": "Confirme le devis complet, les coûts d’usage et les conditions de sortie auprès de l’éditeur.",
+          "nativeAmount": 5,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "priceStatus": "paid",
+          "summary": "Tarif de départ par utilisateur. Minimum annuel global : 3 000 $.",
           "detailsSourceUrl": "https://trainual.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "seat"
         }
-      ]
+      ],
+      "showCostTable": false
     },
     "affiliateLink": "https://start.trainual.com/vkl24s4zrv0a",
     "websiteUrl": "https://trainual.com",
@@ -239233,33 +239478,33 @@
       "presentationTitleFr": "Trainual : procédures et formation des salariés",
       "presentationMetaDescriptionEn": "Trainual documents internal procedures, onboarding and training in one place, assigns responsibilities and tracks what each employee has learned.",
       "presentationMetaDescriptionFr": "Trainual documente procédures internes, onboarding et formations au même endroit, attribue les responsabilités et suit ce que chaque salarié a appris.",
-      "prixTitleEn": "Trainual pricing: on quote, setup fee",
-      "prixTitleFr": "Prix de Trainual : sur devis, frais de mise en place",
-      "prixMetaDescriptionEn": "Trainual pricing: Core, Pro, Premium and Enterprise on quote, plus a required one-time implementation fee. Ask for recurring costs and add-ons separately.",
-      "prixMetaDescriptionFr": "Prix de Trainual : Core, Pro, Premium et Enterprise sur devis, plus des frais de mise en place obligatoires. Demande à part coûts récurrents et options.",
+      "prixTitleEn": "Trainual pricing: $3,000 annual minimum",
+      "prixTitleFr": "Prix Trainual : minimum 3 000 $/an",
+      "prixMetaDescriptionEn": "Trainual costs at least $3,000 per year plus implementation from $1,000. Compare the three suites and total budget.",
+      "prixMetaDescriptionFr": "Trainual : dépense annuelle minimale de 3 000 $, plus mise en place dès 1 000 $. Compare les trois suites et le coût complet.",
       "altTitleEn": "Trainual alternatives: Notion, Loom",
       "altTitleFr": "Alternatives à Trainual : Notion, Loom",
       "altMetaDescriptionEn": "Would a few wiki pages cover your procedures? Notion, Loom and Scribe compared with Trainual on documentation, training and price.",
       "altMetaDescriptionFr": "Quelques pages de wiki suffiraient ? Notion, Loom et Scribe comparés à Trainual sur la documentation, la formation et le prix.",
       "avisTitleEn": "Trainual review: onboarding made repeatable",
       "avisTitleFr": "Avis Trainual : un onboarding reproductible",
-      "avisMetaDescriptionEn": "Trainual review, rated {rating}: structured training and procedures with learning tracking; quote pricing, a setup fee and content to maintain.",
-      "avisMetaDescriptionFr": "Avis Trainual, noté {rating} : formations et procédures structurées, suivi de l'apprentissage ; prix sur devis, frais de mise en place, contenu à entretenir."
+      "avisMetaDescriptionEn": "Trainual review, rated {rating}: structured training and tracking; annual minimum and ongoing content maintenance.",
+      "avisMetaDescriptionFr": "Avis Trainual, noté {rating} : formation et suivi structurés ; engagement annuel minimal et contenus à entretenir."
     },
     "pros": [
-      "Formation et procédures structurées.",
-      "Suivi des responsabilités et des acquis."
+      "Formation et suivi des acquis liés aux procédures.",
+      "Trois suites modulaires, utilisables séparément."
     ],
     "prosEn": [
-      "Structured training and procedures.",
-      "Responsibility and learning tracking."
+      "Training and learning tracking linked to procedures.",
+      "Three modular suites available separately."
     ],
     "cons": [
-      "Devis et frais de mise en place.",
-      "Maintenance éditoriale indispensable."
+      "Minimum annuel et prestation de mise en place.",
+      "Maintenance continue des contenus indispensable."
     ],
     "consEn": [
-      "Quote and implementation fee.",
+      "Annual minimum plus implementation fee.",
       "Ongoing content maintenance is essential."
     ],
     "useCases": [
@@ -239288,21 +239533,33 @@
     ],
     "verdict": {
       "keepIf": [
-        "Tu formalises des procédures et formations pour une équipe."
+        "Tu dois prouver que les nouvelles recrues maîtrisent les procédures et que les contenus sont à jour."
       ],
       "avoidIf": [
-        "Quelques pages de wiki couvrent déjà tes procédures."
+        "Quelques procédures dans un wiki suffisent à ton équipe."
       ],
-      "threshold": "Pertinent avec des responsables de contenu identifiés et un budget de déploiement."
+      "threshold": "À envisager quand tu as des responsables de contenu et un besoin de formation récurrent. Le budget minimal de première année dépasse largement le prix affiché par siège.",
+      "billingTraps": [
+        {
+          "title": "Une équipe de 25 peut-elle payer 125 $/mois ?",
+          "text": "25 × 5 $ × 12 donnent 1 500 $ pour une suite au tarif de départ, mais le minimum d’abonnement est de 3 000 $/an. Ajoute la mise en place dès 1 000 $ : compte au moins 4 000 $ la première année, avant taxes et options éventuelles."
+        }
+      ]
     },
     "verdictEn": {
       "keepIf": [
-        "You formalize procedures and training for a team."
+        "You need evidence that new hires understand procedures and that content stays current."
       ],
       "avoidIf": [
-        "A few wiki pages already cover your procedures."
+        "A small set of wiki pages already serves your team."
       ],
-      "threshold": "A fit with named content owners and an implementation budget."
+      "threshold": "Consider it when you have named content owners and recurring training needs. The first-year budget floor is much higher than the advertised seat price.",
+      "billingTraps": [
+        {
+          "title": "Can 25 users pay $125/month?",
+          "text": "25 × $5 × 12 comes to $1,500 for one suite at its starting rate, but the subscription has a $3,000 annual minimum. Add implementation from $1,000: budget at least $4,000 in year one, before possible taxes and add-ons."
+        }
+      ]
     },
     "articles": [],
     "timeGainedHoursPerMonth": null,
@@ -239341,7 +239598,7 @@
     },
     "force_silence": false,
     "ogImageUrl": "/og-images/trainual-review.webp",
-    "description": "Procédures internes, onboarding et suivi de formation des équipes.",
+    "description": "Trainual s’adresse aux équipes qui doivent transmettre les mêmes procédures à plusieurs salariés, sites ou postes. La suite Training documente les méthodes de travail, organise les parcours d’intégration et suit les acquis. Operations couvre objectifs, décisions et suivi des réunions ; Performance structure les évaluations et le développement des collaborateurs. On peut démarrer avec une seule suite.\n\nLe prix de départ par utilisateur ne représente pas ce que paiera une petite équipe : un minimum annuel s’applique à l’ensemble des suites et sièges. Le budget de première année inclut aussi l’accompagnement de mise en place. Prépare une procédure réelle pour la démonstration ; vérifie les droits, la version des contenus et la récupération des résultats de formation.",
     "website": "https://trainual.com",
     "link": "https://start.trainual.com/vkl24s4zrv0a",
     "affiliateCtaLabelFr": "Découvrir Trainual",
@@ -239352,13 +239609,13 @@
     ],
     "pricing_v5En": {
       "cautions": [
-        "Core, Pro, Premium and Enterprise by quote. Required implementation: a one-time $1,000 fee according to the official FAQ. Quote recurring costs, taxes and add-ons separately."
+        "Each suite starts at $5/user/month, billed annually. A $3,000 minimum annual commitment and a one-time implementation fee from $1,000 apply. The quote determines final costs and add-ons."
       ],
-      "verified_on": "2026-09-27",
+      "verified_on": "2026-12-30",
       "source_domain": "trainual.com",
       "usage_sensitive": true,
-      "compare_plan_kind": "paid",
-      "compare_plan_name": "Prix non public",
+      "compare_plan_kind": "quote",
+      "compare_plan_name": "Quote",
       "price_reliability": "quote_required",
       "location_sensitive": true,
       "official_source_url": "https://trainual.com/pricing",
@@ -239366,66 +239623,74 @@
       "compare_price_monthly_eur": null,
       "plans": [
         {
-          "planKey": "core",
-          "displayName": "Core",
+          "planKey": "quote",
+          "displayName": "Quote",
           "isFree": false,
           "isComparePlan": true,
           "nativeAmount": null,
           "nativeCurrency": null,
           "billingPeriod": null,
           "billingCommitment": null,
-          "summary": "Core, Pro, Premium and Enterprise by quote. Required implementation: a one-time $1,000 fee according to the official FAQ. Quote recurring costs, taxes and add-ons separately. No free plan confirmed; demonstration by appointment.",
+          "priceStatus": "quote",
+          "summary": "Each suite starts at $5/user/month, billed annually. A $3,000 minimum annual commitment and a one-time implementation fee from $1,000 apply. The quote determines final costs and add-ons.",
           "detailsSourceUrl": "https://trainual.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30"
         },
         {
-          "planKey": "pro",
-          "displayName": "Pro",
+          "planKey": "training",
+          "displayName": "Training",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": null,
-          "nativeCurrency": null,
-          "billingPeriod": null,
-          "billingCommitment": null,
-          "summary": "Confirm the complete quote, usage costs and exit terms with the publisher.",
+          "nativeAmount": 5,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "priceStatus": "paid",
+          "summary": "Per-user starting rate. Total annual minimum: $3,000.",
           "detailsSourceUrl": "https://trainual.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "seat"
         },
         {
-          "planKey": "premium",
-          "displayName": "Premium",
+          "planKey": "operations",
+          "displayName": "Operations",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": null,
-          "nativeCurrency": null,
-          "billingPeriod": null,
-          "billingCommitment": null,
-          "summary": "Confirm the complete quote, usage costs and exit terms with the publisher.",
+          "nativeAmount": 5,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "priceStatus": "paid",
+          "summary": "Per-user starting rate. Total annual minimum: $3,000.",
           "detailsSourceUrl": "https://trainual.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "seat"
         },
         {
-          "planKey": "enterprise",
-          "displayName": "Enterprise",
+          "planKey": "performance",
+          "displayName": "Performance",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": null,
-          "nativeCurrency": null,
-          "billingPeriod": null,
-          "billingCommitment": null,
-          "summary": "Confirm the complete quote, usage costs and exit terms with the publisher.",
+          "nativeAmount": 5,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "priceStatus": "paid",
+          "summary": "Per-user starting rate. Total annual minimum: $3,000.",
           "detailsSourceUrl": "https://trainual.com/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-30",
+          "lastConfirmedOn": "2026-12-30",
+          "pricingUnit": "seat"
         }
-      ]
+      ],
+      "showCostTable": false
     },
     "toolTrimRating": {
       "valeurAjoutee": 4,
@@ -239449,7 +239714,8 @@
         "puissance": "Tier-specific tracking, signatures and API. Desk research, not a hands-on test. https://trainual.com/pricing (2026-09-27).",
         "reversibilite": "Validate content and results recovery. Desk research, not a hands-on test. https://trainual.com/pricing (2026-09-27)."
       }
-    }
+    },
+    "descriptionEn": "Trainual fits teams that need consistent procedures across staff, locations or roles. Training documents working methods, sets onboarding paths and tracks learning. Operations covers goals, decisions and meeting follow-through; Performance structures reviews and employee development. You can start with one suite.\n\nThe advertised per-user starting rate is not the price a small team will actually pay: an annual minimum applies across suites and seats. Budget for implementation in year one. Bring a real procedure to the demo and check permissions, content history and retrieval of training results."
   },
   {
     "id": "transmutr",

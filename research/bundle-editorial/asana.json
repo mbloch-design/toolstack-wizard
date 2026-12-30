@@ -1,33 +1,41 @@
 {
   "slug": "asana",
   "author": "ToolTrim — Mike",
-  "verified_on": "2026-07-24",
+  "verified_on": "2026-12-30",
   "sources": [
     {
       "label": "Asana — Work Management Platform (site officiel)",
       "url": "https://asana.com"
+    },
+    {
+      "label": "Asana — tarification officielle",
+      "url": "https://asana.com/pricing"
+    },
+    {
+      "label": "Asana — siège minimum et paliers",
+      "url": "https://help.asana.com/s/article/asana-subscriptions-and-pricing?language=en_US"
     }
   ],
   "facts": {
     "what": "Plateforme de gestion du travail combinant gestion de projets, planification des ressources et automatisation alimentée par l'IA pour coordonner le travail entre équipes.",
     "what_en": "Work management platform combining project management, resource planning, and AI-powered automation to coordinate work across teams.",
-    "pricing_model": "Abonnement avec tiers freemium ; plans Starter, Advanced, et Enterprise avec tarification par utilisateur.",
+    "pricing_model": "Starter 10,99 $/utilisateur/mois en annuel ou 13,49 $ en mensuel ; Advanced 24,99 $ en annuel ou 30,49 $ en mensuel. Tous les forfaits payants démarrent à 2 sièges.",
     "free_tier": {
       "exists": true,
-      "detail": "Tier gratuit avec fonctionnalités de base pour petites équipes ; essai gratuit sans carte de crédit."
+      "detail": "Personal gratuit permanent : jusqu’à 2 utilisateurs, tâches et projets illimités."
     },
     "plans": [
       {
+        "name": "Personal",
+        "price": "Personal gratuit permanent : jusqu’à 2 utilisateurs, tâches et projets illimités."
+      },
+      {
         "name": "Starter",
-        "price": "Plans payants à partir de montants sur la page officielle"
+        "price": "10,99 $ par utilisateur/mois facturé annuellement ; 13,49 $ au mois, 2 sièges minimum."
       },
       {
         "name": "Advanced",
-        "price": "Plans payants à partir de montants sur la page officielle"
-      },
-      {
-        "name": "Enterprise",
-        "price": "Tarification personnalisée sur demande"
+        "price": "24,99 $ par utilisateur/mois facturé annuellement ; 30,49 $ au mois, 2 sièges minimum."
       }
     ],
     "key_features": [
@@ -106,27 +114,26 @@
   "fr": {
     "verdict": {
       "keepIf": [
-        "Vous gérez des projets multi-équipes complexes.",
-        "Vous voulez une vue unifiée de l'avancement organisationnel.",
-        "Vous appréciez les outils modernes avec IA intégrée."
+        "Tu gères une équipe de 2 personnes ou plus et as besoin de frises partagées, d'automatisation et de reporting au-delà d'une simple liste de tâches."
       ],
       "avoidIf": [
-        "Vous avez besoin d'un outil très simple pour une petite équipe.",
-        "Vous préférez la saisie manuelle sans automatisation.",
-        "Votre équipe utilise surtout Gantt et planification en cascade."
+        "Tu travailles seul et n'as besoin que d'un suivi de tâches basique : le plan gratuit suffit déjà, sans passer à l'offre payante."
       ],
-      "threshold": "Asana excelle pour les organisations cross-fonctionnelles et les projets multiples ; pour une seule équipe simple, un outil plus léger suffit."
+      "threshold": "Starter revient au minimum à 21,98 $/mois pour deux sièges en annuel ; Advanced à 49,98 $/mois pour deux sièges. Passe à Advanced selon les besoins réels de portefeuille et d’objectifs.",
+      "billingTraps": [
+        {
+          "title": "Avant de payer",
+          "text": "Starter comme Advanced imposent au moins deux sièges. Au-delà de cinq, les forfaits progressent par paliers : six membres nécessitent un forfait de dix, soit 109,90 $/mois en annuel sur Starter."
+        }
+      ]
     },
     "pros": [
-      "Vue unique du travail pour toute l'organisation.",
-      "Agents IA pour automatiser la planification et rapports.",
-      "Flexible avec plusieurs vues (liste, tableau, calendrier, timeline).",
-      "Large écosystème d'intégrations."
+      "Personal gratuit permanent pour les tâches et projets, jusqu’à deux utilisateurs.",
+      "L'automatisation et le reporting sont accessibles dès la première offre payante, pas réservés à une offre entreprise."
     ],
     "cons": [
-      "Peut être complexe à configurer pour petite équipe.",
-      "Courbe d'apprentissage modérée.",
-      "Tarification peut devenir élevée avec grand nombre d'utilisateurs."
+      "Les abonnements payants commencent à 2 sièges, même si tu travailles seul.",
+      "Le tarif Enterprise est sur devis, donc budgétiser au-delà d'Advanced demande de contacter les ventes."
     ],
     "use_cases": [
       "Coordonner une campagne marketing multi-équipes.",
@@ -142,27 +149,26 @@
   "en": {
     "verdict": {
       "keepIf": [
-        "You manage complex multi-team projects.",
-        "You need unified organizational progress visibility.",
-        "You appreciate modern AI-integrated tools."
+        "You manage a team of 2 or more and need shared timelines, automation and reporting beyond a simple task list."
       ],
       "avoidIf": [
-        "You need a very simple tool for a small team.",
-        "You prefer manual entry without automation.",
-        "Your team primarily works with Gantt and waterfall planning."
+        "You work alone and only need basic task tracking: the Free plan already covers that without upgrading."
       ],
-      "threshold": "Asana excels for cross-functional organizations and multiple projects; for a single simple team, a lighter tool suffices."
+      "threshold": "Starter starts at $21.98/month for two seats on annual billing; Advanced at $49.98/month for two seats. Upgrade for actual portfolio and goal tracking needs.",
+      "billingTraps": [
+        {
+          "title": "Before you pay",
+          "text": "Both Starter and Advanced require at least two seats. Beyond five, subscriptions grow in seat bands: a sixth member requires a ten-seat plan, or $109.90/month on annual Starter billing."
+        }
+      ]
     },
     "pros": [
-      "Single view of work across the entire organization.",
-      "AI agents for automating planning and reporting.",
-      "Flexible with multiple views (list, board, calendar, timeline).",
-      "Large integration ecosystem."
+      "Permanent Free Personal for tasks and projects, up to two users.",
+      "Workflow automation and reporting are available from the entry paid tier, not locked to an enterprise plan."
     ],
     "cons": [
-      "Can be complex to set up for a small team.",
-      "Moderate learning curve.",
-      "Pricing can become high with large user count."
+      "All paid subscriptions start at two seats, even if you work alone.",
+      "Enterprise pricing is quote-only, so budgeting beyond Advanced requires contacting sales."
     ],
     "use_cases": [
       "Coordinate multi-team marketing campaigns.",
