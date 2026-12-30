@@ -1,19 +1,46 @@
 {
   "slug": "klaviyo",
   "author": "ToolTrim — Mike",
-  "verified_on": "2026-07-24",
+  "verified_on": "2026-12-30",
   "sources": [
-    { "label": "Klaviyo — tarification officielle", "url": "https://www.klaviyo.com/pricing" }
+    {
+      "label": "Klaviyo — tarification officielle",
+      "url": "https://www.klaviyo.com/pricing"
+    },
+    {
+      "label": "Facturation et limites",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115000976672"
+    },
+    {
+      "label": "Gestion des profils",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/24263920096027"
+    },
+    {
+      "label": "Gratuit et payant",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/360050759151"
+    }
   ],
   "facts": {
     "what": "Plateforme SaaS de marketing automation et email spécialisée pour l'e-commerce. Offre segmentation fine, automations d'emails, SMS et intégration Shopify/WooCommerce.",
     "what_en": "SaaS marketing automation and email platform specializing in e-commerce. Offers fine segmentation, email automations, SMS, and Shopify/WooCommerce integration.",
-    "pricing_model": "Plan gratuit limité + plans payants basés sur le nombre de contacts actifs",
-    "free_tier": { "exists": true, "detail": "Plan gratuit pour ≤250 contacts actifs et ≤500 emails/mois. Plans payants à partir de 20 $ par mois pour 500 contacts." },
+    "pricing_model": "Forfaits par profils actifs et envois ; prix US mensuels de référence à 500 profils.",
+    "free_tier": {
+      "exists": true,
+      "detail": "250 profils actifs, 500 emails/mois et 5 $US de messages mobiles ; support email 60 jours."
+    },
     "plans": [
-      { "name": "Gratuit (≤250 contacts)", "price": "Gratuit" },
-      { "name": "Starter (500 contacts)", "price": "20 $ par mois" },
-      { "name": "Growth", "price": "montants sur la page officielle" }
+      {
+        "name": "Free",
+        "price": "Gratuit"
+      },
+      {
+        "name": "Email",
+        "price": "20 $US/mois pour 500 profils actifs et 5 000 emails"
+      },
+      {
+        "name": "Marketing",
+        "price": "25 $US/mois au tarif standard pour 500 profils"
+      }
     ],
     "key_features": [
       "Segmentation clients fine basée sur le comportement",
@@ -25,64 +52,54 @@
   "fr": {
     "verdict": {
       "keepIf": [
-        "Vous dirigez une boutique e-commerce et envoyez des emails marketing.",
-        "Vous avez besoin de segmentation client sophistiquée.",
-        "Vous utilisez Shopify ou WooCommerce."
+        "Tu gères une boutique en ligne et tu veux l'email, le SMS et la donnée client dans une seule plateforme connectée plutôt que des outils séparés."
       ],
       "avoidIf": [
-        "Vous n'avez pas de contact list ou très peu de clients.",
-        "Vous recherchez un outil de simple mailing gratuit.",
-        "Vous avez besoin d'un CRM complet, pas seulement du marketing."
+        "Ta liste de contacts est grande par rapport à ton budget, car le coût de Klaviyo augmente avec le nombre de profils actifs plutôt qu'un tarif fixe."
       ],
-      "threshold": "Klaviyo est essentiel pour les e-commerces B2C sérieux ; pour les startups sans liste de clients, Mailchimp gratuit suffit."
+      "threshold": "À 500 profils actifs, le plan Email commence à 20 $US/mois pour 5 000 emails. Ajoute les canaux mobiles dont tu as besoin ; compare le coût au nombre réel de profils, pas seulement aux abonnés qui ouvrent tes emails."
     },
     "pros": [
-      "Segmentation et automations très sophistiquées",
-      "Intégrations e-commerce natives et complètes",
-      "SMS marketing intégré au même plan",
-      "Plan gratuit utile pour petites listes"
+      "Les profils client unifiés avec données prédictives de valeur vie client et de churn vont au-delà d'un simple outil d'emailing.",
+      "Les connecteurs natifs pour les principales plateformes e-commerce (Shopify, WooCommerce, BigCommerce, Magento) évitent la synchronisation manuelle des données."
     ],
     "cons": [
-      "Tarification escalade rapide avec le nombre de contacts",
-      "Surcharge obligatoire Klaviyo One à partir de 10k/mois",
-      "Plus coûteux que Mailchimp pour petites listes"
+      "Un dépassement du nombre de profils actifs sur un compte payant peut déclencher une hausse au renouvellement, même sans campagnes supplémentaires.",
+      "Messages mobiles et autres produits peuvent augmenter le budget au-delà du forfait email.",
+      "Support email du gratuit limité aux 60 premiers jours."
     ],
     "use_cases": [
-      "Envoyer des emails marketing automatisés aux clients e-commerce",
-      "Segmenter les clients par comportement d'achat",
-      "Créer des drip campaigns de rétention client"
+      "Récupérer les paniers abandonnés : configurer un flux automatisé email et SMS déclenché par l'abandon de panier sur une boutique Shopify ou WooCommerce connectée.",
+      "Cibler les clients à forte valeur : utiliser la donnée prédictive de valeur vie client pour créer un segment VIP et lui envoyer une campagne générée avec Composer."
     ],
-    "relevant_for": ["E-commerce managers", "Marketing teams", "Shopify stores"]
+    "relevant_for": [
+      "E-commerce managers",
+      "Marketing teams",
+      "Shopify stores"
+    ]
   },
   "en": {
     "verdict": {
       "keepIf": [
-        "You run an e-commerce store and send marketing emails.",
-        "You need sophisticated customer segmentation.",
-        "You use Shopify or WooCommerce."
+        "You run an ecommerce store and want email, SMS and customer data in one connected platform instead of separate tools."
       ],
       "avoidIf": [
-        "You have no contact list or very few customers.",
-        "You seek simple free mailing tool.",
-        "You need a complete CRM, not just marketing."
+        "Your contact list is large relative to your budget, since Klaviyo's cost scales with active profiles rather than a flat fee."
       ],
-      "threshold": "Klaviyo is essential for serious B2C e-commerce; for startups without customer lists, free Mailchimp suffices."
+      "threshold": "At 500 active profiles, Email starts at $20/month for 5,000 emails. Add mobile channels if needed; compare cost at your actual active profile count, not just subscribers who open emails."
     },
     "pros": [
-      "Sophisticated segmentation and automations",
-      "Native and complete e-commerce integrations",
-      "SMS marketing integrated in same plan",
-      "Free plan useful for small lists"
+      "Unified customer profiles with predictive lifetime-value and churn data go beyond what a basic email tool offers.",
+      "Native connectors for the main ecommerce platforms (Shopify, WooCommerce, BigCommerce, Magento) remove manual data syncing."
     ],
     "cons": [
-      "Pricing escalates quickly with contact count",
-      "Mandatory Klaviyo One surcharge above 10k/month",
-      "More expensive than Mailchimp for small lists"
+      "Exceeding the paid active-profile allowance can trigger a higher tier at the next billing cycle, even with no extra campaigns.",
+      "Mobile messaging and other products can increase costs beyond the email plan.",
+      "Free email support is limited to the first 60 days."
     ],
     "use_cases": [
-      "Send automated marketing emails to e-commerce customers",
-      "Segment customers by purchase behavior",
-      "Create customer retention drip campaigns"
+      "Recover abandoned carts: set up an automated email and SMS flow triggered by cart abandonment on a connected Shopify or WooCommerce store.",
+      "Target high-value customers: use predictive lifetime-value data to build a VIP segment and send it a campaign generated with Composer."
     ]
   }
 }

@@ -1,33 +1,49 @@
 {
   "slug": "kit",
   "author": "ToolTrim — Mike",
-  "verified_on": "2026-07-24",
+  "verified_on": "2026-12-30",
   "sources": [
     {
       "label": "Kit (site officiel)",
       "url": "https://kit.com"
+    },
+    {
+      "label": "Offres officielles",
+      "url": "https://kit.com/pricing"
+    },
+    {
+      "label": "Frais de vente numérique",
+      "url": "https://help.kit.com/en/articles/4199324-sell-digital-products-with-kit-overview-and-faqs"
+    },
+    {
+      "label": "Frais par devise",
+      "url": "https://help.kit.com/en/articles/6085844-sell-your-products-in-different-currencies"
+    },
+    {
+      "label": "Mensuel Creator et Pro",
+      "url": "https://help.kit.com/en/articles/4494683-creator-vs-pro-choose-the-right-plan"
     }
   ],
   "facts": {
     "what": "Plateforme email pour creators vendant newsletters, courses et digital products, avec automation visuelle, templates et intégration native MCP Claude pour management depuis chat.",
     "what_en": "Email platform for creators selling newsletters, courses and digital products, with visual automation, templates and native Claude MCP integration for chat-based management.",
-    "pricing_model": "Plan gratuit + abonnements par nombre d'abonnés ; 0% commission contrairement à competitors",
+    "pricing_model": "Gratuit permanent et abonnements par nombre d’abonnés. Commerce avec frais de transaction, y compris sur Free.",
     "free_tier": {
       "exists": true,
-      "detail": "Plan Newsletter gratuit : jusqu'à 10,000 abonnés avec 1 sequence automation"
+      "detail": "Gratuit jusqu’à 10 000 abonnés ; ni séquences ni automatisations visuelles."
     },
     "plans": [
       {
-        "name": "Newsletter",
-        "price": "Gratuit (10k abonnés)"
+        "name": "Free",
+        "price": "Gratuit"
       },
       {
         "name": "Creator",
-        "price": "39 $/mois (1000 abonnés, ou 33 $/mois annuel)"
+        "price": "39 $US/mois ou 390 $US/an pour 1 000 abonnés"
       },
       {
-        "name": "Advanced",
-        "price": "Montants sur la page officielle"
+        "name": "Pro",
+        "price": "79 $US/mois ou 790 $US/an pour 1 000 abonnés, prix standard"
       }
     ],
     "key_features": [
@@ -36,7 +52,7 @@
       "Templates drag-and-drop et customization facile.",
       "Audience segmentation et analytics.",
       "Intégration MCP Claude native (May 2026 launch).",
-      "0% commission vs competitors."
+      "Commerce fees: 3.5% plus a currency-specific fixed fee per sale."
     ],
     "agent": {
       "mcp": "official",
@@ -109,38 +125,33 @@
   "fr": {
     "verdict": {
       "keepIf": [
-        "Vous êtes creator monétisant newsletter + courses + digital products.",
-        "Vous cherchez alternative à ConvertKit sans commissions.",
-        "Vous utilisez Claude/IA et veux gérer business depuis chat."
+        "Tu veux transformer ta newsletter en canal régulier pour tes contenus et tes offres.",
+        "Tu veux relier inscriptions, tags et séquences sans multiplier les outils."
       ],
       "avoidIf": [
-        "Vous faites email marketing B2B pure (Mailchimp mieux).",
-        "Vous avez besoin multi-canal (SMS, etc).",
-        "Vous débutez et cherchez outils simple gratuit."
+        "Tu cherches avant tout un CRM commercial ou des campagnes multicanales.",
+        "Tu ne veux pas payer pour automatiser tes séquences : Free ne les inclut pas."
       ],
-      "threshold": "Kit gagne pour creators monétisant ; pour B2B email ou features avancées, Mailchimp/ActiveCampaign meilleur."
+      "threshold": "Commence avec une page d’inscription. Pour tester une séquence de bienvenue ou de lancement, utilise l’essai de 14 jours sans carte ; choisis Creator seulement si ce parcours répond à ton besoin."
     },
     "pros": [
-      "Plan gratuit généreux (10k abonnés).",
-      "Aucune commission prélevée sur vos revenus.",
-      "Everything-in-one : newsletter + courses + products.",
-      "Visual automation builder accessible.",
-      "MCP Claude integration pour management via chat.",
-      "Templates modernes et pro."
+      "Plan Free pour démarrer et conserver jusqu’à 10 000 abonnés.",
+      "Creator relie formulaires, tags et séquences dans un parcours automatisé.",
+      "Vente de produits numériques et d’abonnements dans le même environnement.",
+      "Essai de 14 jours sans carte pour tester les fonctions payantes.",
+      "Export des abonnés en CSV et migration gratuite sur les offres payantes."
     ],
     "cons": [
-      "Orienté creators (pas B2B).",
-      "Automation moins avancée que ActiveCampaign.",
-      "Pas de SMS/multi-canal.",
-      "Audience plus petite que Mailchimp.",
-      "Courbe apprentissage sur MCP si nouveau."
+      "Les séquences email et automatisations visuelles nécessitent un forfait payant.",
+      "Le prix payant dépend de la taille de la liste ; une promotion de première année ne fixe pas le renouvellement.",
+      "Changer de plateforme implique de reconstruire et tester les parcours, au-delà de l’export des contacts.",
+      "La vente numérique entraîne des frais par transaction, indépendants du forfait newsletter."
     ],
     "use_cases": [
-      "Monétiser newsletter via subscriptions payantes.",
-      "Vendre courses et digital products intégrés.",
-      "Automation bienvenue et upsell sequences.",
-      "Gestion newsletter depuis Claude chat.",
-      "Analytics audience et performance newsletter."
+      "Livrer une ressource gratuite après une inscription.",
+      "Accueillir un nouvel abonné avec une séquence Creator.",
+      "Préparer un lancement selon les intérêts des lecteurs.",
+      "Vendre un produit numérique ou une newsletter payante."
     ],
     "relevant_for": [
       "Creators et writers indépendants",
@@ -151,38 +162,33 @@
   "en": {
     "verdict": {
       "keepIf": [
-        "You're a creator monetizing newsletter + courses + digital products.",
-        "You want a ConvertKit alternative without commissions.",
-        "You use Claude/AI and want to manage business from chat."
+        "Your newsletter is a recurring channel for your content and offers.",
+        "You want signups, tags and email sequences in one workflow."
       ],
       "avoidIf": [
-        "You're doing pure B2B email marketing (Mailchimp better).",
-        "You need multi-channel (SMS, etc).",
-        "You're starting and want simple free tools."
+        "Your main need is a sales CRM or multichannel campaigns.",
+        "You need automated sequences without a paid plan: Free does not include them."
       ],
-      "threshold": "Kit wins for monetizing creators; for B2B email or advanced features, Mailchimp/ActiveCampaign better."
+      "threshold": "Start with one signup page. Use the 14-day, no-card trial to test a welcome or launch sequence; choose Creator only if that journey meets your needs."
     },
     "pros": [
-      "Generous free tier (10k subscribers).",
-      "Aucune commission prélevée sur vos revenus.",
-      "Everything-in-one: newsletter + courses + products.",
-      "Visual automation builder accessible.",
-      "MCP Claude integration for chat-based management.",
-      "Modern, professional templates."
+      "Free supports a growing list of up to 10,000 subscribers.",
+      "Creator connects forms, tags and sequences into automated journeys.",
+      "Digital products and subscriptions in the same environment.",
+      "A 14-day, no-card trial to test paid features.",
+      "Subscriber CSV export and migration assistance on paid plans."
     ],
     "cons": [
-      "Creator-focused (not B2B).",
-      "Automation less advanced than ActiveCampaign.",
-      "No SMS/multi-channel.",
-      "Smaller audience than Mailchimp.",
-      "Learning curve with MCP if new."
+      "Sequences and visual automations require a paid plan.",
+      "Paid pricing scales with list size; a first-year offer is not the renewal rate.",
+      "Switching platforms requires rebuilding and testing journeys, beyond exporting contacts.",
+      "Digital sales incur transaction fees, separate from the newsletter subscription."
     ],
     "use_cases": [
-      "Monetize newsletter via paid subscriptions.",
-      "Sell integrated courses and digital products.",
-      "Welcome and upsell sequence automation.",
-      "Manage newsletter from Claude chat.",
-      "Audience analytics and newsletter performance."
+      "Deliver a free resource after signup.",
+      "Welcome a subscriber with a Creator email sequence.",
+      "Prepare a launch around readers’ interests.",
+      "Sell a digital product or paid newsletter."
     ]
   }
 }

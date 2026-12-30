@@ -15,12 +15,12 @@
     "website": "https://www.activecampaign.com",
     "category": "crm",
     "pricing": {
-      "free": "Essai de 14 jours sans carte bancaire, limité à 100 contacts et 100 emails envoyés. Aucun forfait gratuit permanent.",
-      "paid": "Pour 1 000 contacts, les tarifs affichés commencent à 15 $US/mois pour Starter, 49 $US/mois pour Plus et 79 $US/mois pour Pro, avec facturation annuelle. Le prix évolue selon le nombre de contacts, le forfait, le pays et les options."
+      "free": "Aucun forfait gratuit permanent. Essai 14 jours sans carte bancaire : 1 utilisateur, contacts sans plafond annoncé et 100 emails maximum.",
+      "paid": "Pour 1 000 contacts, prix US : Starter 15 $/mois en annuel (180 $/an) ou 19 $ au mois ; Plus 49 $ ou 59 $ ; Pro 79 $ ou 99 $ ; Enterprise 145 $ ou 179 $. Les premières valeurs correspondent à l’engagement annuel. Options et volume en sus."
     },
     "description_fr": "Email marketing et automatisation des parcours clients, avec segmentation et options CRM.",
     "description_en": "Email marketing and customer journey automation, with segmentation and optional CRM capabilities.",
-    "price_verified_on": "2026-09-26",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "keep_if": "Tu envoies des campagnes régulières et as besoin de parcours conditionnels selon les comportements ou attributs des contacts",
       "avoid_if": "Tu veux un forfait gratuit durable ou ta liste dépasse les limites de l’essai sans budget établi",
@@ -30,7 +30,7 @@
         "Plus de 1 000 intégrations annoncées par l’éditeur"
       ],
       "weaknesses": [
-        "Aucun forfait gratuit permanent ; l’essai est limité à 100 contacts et 100 emails envoyés",
+        "Aucun forfait gratuit permanent ; l’essai est limité à 1 utilisateur et 100 emails envoyés",
         "Le prix augmente avec le volume de contacts et les options retenues",
         "Le forfait Starter limite la segmentation et à cinq actions par automatisation"
       ]
@@ -44,7 +44,7 @@
         "More than 1,000 integrations, according to the vendor"
       ],
       "weaknesses": [
-        "No permanent free plan; the trial is limited to 100 contacts and 100 emails sent",
+        "No permanent free plan; the trial is limited to 1 user and 100 emails sent",
         "Pricing increases with contact volume and selected add-ons",
         "Starter limits segmentation and allows five actions per automation"
       ]

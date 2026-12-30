@@ -111,17 +111,20 @@ const activeCampaignKlaviyoSources = [
   { label: 'Klaviyo · B2C CRM platform', url: 'https://www.klaviyo.com/platform' },
   { label: 'Klaviyo · Getting started with flows', url: 'https://help.klaviyo.com/hc/en-us/articles/115002774932' },
   { label: 'Klaviyo · Landing pages', url: 'https://help.klaviyo.com/hc/en-us/articles/45373923808155' },
+  { label: 'ActiveCampaign · Trial capabilities', url: 'https://help.activecampaign.com/hc/en-us/articles/218789987-Free-trial-capabilities' },
+  { label: 'ActiveCampaign · Email send limits', url: 'https://help.activecampaign.com/hc/en-us/articles/10918125380764-About-email-send-limits-and-overage-fees' },
+  { label: 'Klaviyo · Billing and profile enforcement', url: 'https://help.klaviyo.com/hc/en-us/articles/115000976672' },
 ];
 
 export const activeCampaignKlaviyoGuides: Record<'fr' | 'en', ComparisonDecisionGuide> = {
   fr: {
-    checkedAt: '2026-09-26',
+    checkedAt: '2026-12-30',
     scope: 'Plateformes email et automatisation marketing · indépendants, petites équipes et e-commerce · tarifs US observés sur les pages officielles',
     intro: 'ActiveCampaign et Klaviyo ne répondent pas tout à fait au même besoin : comparez la place de l’e-commerce, des parcours clients et du CRM dans votre activité.',
     scenarios: [
       { situation: 'Votre activité est une marque e-commerce B2C', choice: 'Regardez d’abord Klaviyo', reason: 'Ses profils, événements et intégrations commerce alimentent segmentation, campagnes et flows du cycle client.', limit: 'Vérifiez les intégrations dont dépend votre boutique, les canaux activés et le coût selon profils et messages.' },
       { situation: 'Vous gérez aussi des ventes ou des clients hors e-commerce', choice: 'Comparez ActiveCampaign', reason: 'La plateforme vise plusieurs secteurs et combine email, automatisations marketing et options CRM/sales.', limit: 'Le CRM avancé peut nécessiter des options. Starter limite la segmentation et les actions par automatisation.' },
-      { situation: 'Vous démarrez avec une petite liste', choice: 'Le gratuit Klaviyo permet de tester', reason: 'Le forfait gratuit inclut jusqu’à 250 profils actifs, 500 emails par mois et un petit budget de messages mobiles.', limit: 'ActiveCampaign propose un essai de 14 jours, mais limité à 100 contacts et 100 emails envoyés.' },
+      { situation: 'Vous démarrez avec une petite liste', choice: 'Le gratuit Klaviyo permet de tester', reason: 'Le forfait gratuit inclut jusqu’à 250 profils actifs, 500 emails par mois et un petit budget de messages mobiles.', limit: 'ActiveCampaign propose un essai de 14 jours, mais limité à 1 utilisateur et 100 emails envoyés.' },
       { situation: 'Vous cherchez surtout des pages d’atterrissage', choice: 'Vérifiez les offres actuelles des deux', reason: 'L’aide officielle de Klaviyo documente les landing pages pour les comptes payants.', limit: 'Pour ActiveCampaign, les landing pages figurent dans Plus et les forfaits supérieurs. Comparez les fonctions de publication requises.' },
     ],
     criteria: [
@@ -134,10 +137,10 @@ export const activeCampaignKlaviyoGuides: Record<'fr' | 'en', ComparisonDecision
       { title: 'IA et reporting', a: 'Fonctions Active Intelligence et reporting varient selon l’offre.', b: 'Klaviyo ajoute des fonctions d’IA à ses workflows marketing et à son CRM B2C.', takeaway: 'Une liste de fonctions ne prouve ni une supériorité IA ni un meilleur résultat. Testez une campagne et vérifiez chaque chiffre dans le plan retenu.' },
     ],
     prices: [
-      { audience: 'solo', label: 'Repères tarifaires · usage individuel', a: 'ActiveCampaign Starter : à partir de 15 $US/mois pour 1 000 contacts, avec facturation annuelle affichée. Le tarif varie avec le volume et le marché.', b: 'Klaviyo : forfait gratuit jusqu’à 250 profils actifs et 500 emails/mois. Le tarif payant se calcule selon profils actifs, envois et canaux.', note: 'Les bases de calcul diffèrent. Utilisez le calculateur officiel Klaviyo avec votre volume de profils et vos canaux avant de comparer les montants.' },
+      { audience: 'solo', label: 'Repères tarifaires · usage individuel', a: 'ActiveCampaign Starter : 15 $US/mois en annuel (180 $US/an) ou 19 $US au mois pour 1 000 contacts ; 10 000 emails/mois et cinq actions par automatisation.', b: 'Klaviyo : gratuit à 250 profils actifs et 500 emails/mois ; à 500 profils, Email 20 $US/mois pour 5 000 envois, Marketing 25 $US au tarif standard.', note: 'Attention : 1 000 contacts contre 500 profils ne sont pas un volume équivalent. Calculez les deux tarifs sur votre liste réelle et ajoutez les canaux payants.' },
       { audience: 'team', label: 'Repères tarifaires · équipe', a: 'ActiveCampaign : le nombre d’utilisateurs inclus varie selon le forfait ; vérifiez les sièges et options nécessaires.', b: 'Klaviyo : comparez le coût à votre volume de profils, d’emails et de messages mobiles ; vérifiez aussi les conditions de support.', note: 'Ne comparez pas seulement le prix d’entrée : ajoutez sièges, profils actifs, messages, options et engagement de facturation.' },
     ],
-    priceNote: 'Tarifs consultés le 26 septembre 2026. ActiveCampaign publie un prix d’entrée en USD pour un volume de référence et un sélecteur dont l’affichage par défaut est annuel. Klaviyo ajuste le prix selon le profil et les canaux; son calculateur officiel est dynamique. Taxes, pays et options peuvent modifier le montant. Confirmez le prix et les limites de votre offre dans le calculateur avant de souscrire.',
+    priceNote: 'Repères US hors promotion : ActiveCampaign a des échéances mensuelles et annuelles distinctes ; Klaviyo facture les profils actifs et limite les envois. Klaviyo ne propose pas de facturation annuelle en libre-service par carte bancaire ; les offres sur devis sont à part. Les deux tarifs ne portent pas ici sur le même volume. En cas de dépassement des profils sur un compte Klaviyo payant, changement de palier au renouvellement ; en gratuit, blocage des envois plutôt que passage automatique au payant.',
     switching: [
       { title: 'Garder', text: 'Vos campagnes et flows fonctionnent, les données sont fiables et le coût reste justifié ? Gardez l’outil en place.' },
       { title: 'Remplacer', text: 'Testez d’abord une migration partielle : profils, consentements, événements, modèles et deux flows représentatifs. Mesurez les écarts avant de basculer.' },
@@ -158,13 +161,13 @@ export const activeCampaignKlaviyoGuides: Record<'fr' | 'en', ComparisonDecision
     sources: activeCampaignKlaviyoSources,
   },
   en: {
-    checkedAt: '2026-09-26',
+    checkedAt: '2026-12-30',
     scope: 'Email and marketing automation platforms · freelancers, small teams and ecommerce · US prices checked on official pages',
     intro: 'ActiveCampaign and Klaviyo do not solve exactly the same problem. Compare the role of ecommerce, customer journeys and CRM in your business.',
     scenarios: [
       { situation: 'You run a B2C ecommerce brand', choice: 'Start by evaluating Klaviyo', reason: 'Its profiles, events and commerce integrations feed segmentation, campaigns and customer lifecycle flows.', limit: 'Check the integrations your store depends on, enabled channels and cost by profiles and messages.' },
       { situation: 'You also manage non-ecommerce sales or clients', choice: 'Compare ActiveCampaign', reason: 'It serves multiple industries and combines email, marketing automation and CRM/sales options.', limit: 'Advanced CRM may require add-ons. Starter limits segmentation and automation actions.' },
-      { situation: 'You are starting with a small list', choice: 'Klaviyo has a free plan to test', reason: 'The free plan includes up to 250 active profiles, 500 emails per month and a small mobile messaging allowance.', limit: 'ActiveCampaign offers a 14-day trial, capped at 100 contacts and 100 emails sent.' },
+      { situation: 'You are starting with a small list', choice: 'Klaviyo has a free plan to test', reason: 'The free plan includes up to 250 active profiles, 500 emails per month and a small mobile messaging allowance.', limit: 'ActiveCampaign offers a 14-day trial, capped at 1 user and 100 emails sent.' },
       { situation: 'You mainly need landing pages', choice: 'Check both current plan details', reason: 'Klaviyo’s current help documentation covers landing pages for paid accounts.', limit: 'ActiveCampaign lists landing pages on Plus and higher plans. Compare the publishing features you need.' },
     ],
     criteria: [
@@ -177,10 +180,10 @@ export const activeCampaignKlaviyoGuides: Record<'fr' | 'en', ComparisonDecision
       { title: 'AI and reporting', a: 'Active Intelligence and reporting features vary by plan.', b: 'Klaviyo adds AI features to marketing workflows and its B2C CRM.', takeaway: 'A feature list does not prove AI superiority or better outcomes. Test a campaign and confirm what is included in your chosen plan.' },
     ],
     prices: [
-      { audience: 'solo', label: 'Pricing reference · individual use', a: 'ActiveCampaign Starter: from $15/month for 1,000 contacts, with annual billing displayed. Pricing varies by volume and market.', b: 'Klaviyo: free plan up to 250 active profiles and 500 emails/month. Paid pricing is calculated by active profiles, sends and channels.', note: 'These are different pricing bases. Use the official Klaviyo calculator with your profile volume and channels before comparing totals.' },
+      { audience: 'solo', label: 'Pricing reference · individual use', a: 'ActiveCampaign Starter: $15/month billed annually ($180/year) or $19 billed monthly at 1,000 contacts; 10,000 sends/month and five actions per automation.', b: 'Klaviyo: free at 250 active profiles and 500 emails/month; at 500 profiles, Email $20/month for 5,000 sends, Marketing $25 at the standard rate.', note: 'The 1,000-contact and 500-profile prices are not like-for-like. Calculate both at your actual list size and add required paid channels.' },
       { audience: 'team', label: 'Pricing reference · team', a: 'ActiveCampaign: included users vary by plan; check the seats and add-ons you need.', b: 'Klaviyo: compare cost by profile volume, email and mobile message usage; also check support terms.', note: 'Do not compare entry prices alone. Include seats, active profiles, messages, add-ons and billing commitment.' },
     ],
-    priceNote: 'Pricing checked on September 26, 2026. ActiveCampaign publishes an entry rate by contact count and its selector defaults to annual billing. Klaviyo adjusts pricing by profile and channel; its official calculator is dynamic. Taxes, country and add-ons can change the amount. Confirm your price and usage limits in the calculator before subscribing.',
+    priceNote: 'US reference rates without promotions: ActiveCampaign distinguishes monthly and annual billing; Klaviyo bills active profiles and limits sends. Klaviyo does not offer annual billing for self-serve card payments; Custom contracts differ. These plans have different reference volumes. On Klaviyo, excess active profiles on a paid plan require a new tier at renewal; exceeding Free limits blocks sends rather than triggering a paid subscription.',
     switching: [
       { title: 'Keep', text: 'Are campaigns and flows working, data reliable and cost justified? Keep the current tool.' },
       { title: 'Replace', text: 'Test a partial migration first: profiles, consent, events, templates and two representative flows. Measure differences before switching.' },

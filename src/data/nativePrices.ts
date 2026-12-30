@@ -17,7 +17,7 @@ export type NativePriceRecord = {
 
 export const NATIVE_PRICES: Record<string, NativePriceRecord> = {
   "1password": { amount: 3.99, currency: "USD", period: "monthly", freeCoreAvailable: false, verifiedOn: "2026-03-13", official: false },
-  "activecampaign": { amount: 15, currency: "USD", period: "monthly", freeCoreAvailable: false, verifiedOn: "2026-09-26", official: true },
+  "activecampaign": { amount: 15, currency: "USD", period: "monthly", freeCoreAvailable: false, verifiedOn: "2026-12-30", official: true },
   "adcreative-ai": { amount: 39, currency: "USD", period: "monthly", freeCoreAvailable: false, verifiedOn: "2026-09-26", official: true },
   "adobe-after-effects": { amount: 26.21, currency: "EUR", period: "monthly", freeCoreAvailable: false, verifiedOn: "2026-03-13", official: true },
   "adobe-cc": { amount: 78.65, currency: "EUR", period: "monthly", freeCoreAvailable: false, verifiedOn: "2026-03-13", official: true },

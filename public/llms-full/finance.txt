@@ -657,38 +657,40 @@
     "website": "https://www.ignitionapp.com",
     "category": "finance",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Prix non public, sur devis."
+      "free": "Aucun forfait gratuit permanent. Essai de 14 jours sans carte bancaire.",
+      "paid": "Prix US hors taxes, équivalents mensuels avec facturation annuelle : Solo 39 $ (sous conditions ; 49 $ au mois), Core 109 $, Pro 239 $, Pro+ 439 $. Enterprise sur devis. Clients actifs supplémentaires, paiements et options en sus."
     },
     "description_fr": "Relie propositions, lettres de mission, signature électronique et facturation automatisée pour les cabinets comptables et de conseil.",
     "description_en": "Connects proposals, engagement letters, e-signature and automated billing for accounting and consulting firms.",
-    "price_verified_on": "2026-09-25",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Tu diriges un cabinet de comptabilité, de tenue de livres ou de conseil et tu veux des propositions, une signature et une facturation dans un seul outil connecté",
-      "avoid_if": "Tu as besoin d'un outil de proposition généraliste hors services professionnels, ou tu veux voir chaque prix d'offre avant de parler à un commercial",
+      "keep_if": "Tu gères des prestations récurrentes avec propositions signées et suivi de facturation, et ton pays permet le flux de paiement nécessaire",
+      "avoid_if": "Tu n’as que quelques devis simples, ou tu comptes sur l’encaissement intégré pour une activité française",
       "strengths": [
         "Réunit proposition, contrat, signature et facturation dans un seul flux connecté",
         "Intégrations natives avec Xero et QuickBooks pour les cabinets comptables"
       ],
       "weaknesses": [
-        "Les prix exacts des offres ne sont pas publiés en contenu statique et nécessitent de contacter l'équipe commerciale ou de consulter une page rendue",
-        "Conçu pour les cabinets de comptabilité, de tenue de livres et de conseil, pas comme un outil de proposition généraliste"
+        "Les connexions et moyens de paiement dépendent du pays. L’encaissement intégré n’est pas confirmé pour la France",
+        "Solo est réservé aux indépendants éligibles ; les clients actifs au-delà du quota ajoutent un coût",
+        "Les frais de transaction et certaines options sont distincts de l’abonnement"
       ]
     },
     "verdict_en": {
       "score": "3.4/5",
       "label": "Good",
-      "keep_if": "You run an accounting, bookkeeping or consulting practice and want proposals, signature and billing in one connected tool",
-      "avoid_if": "You need a general-purpose proposal tool outside professional services, or you want to see every plan price before talking to sales",
+      "keep_if": "You run recurring professional services with signed proposals and billing schedules, and your country supports the payment workflow you need",
+      "avoid_if": "You only need a few simple proposals, or you rely on integrated payments for a French business",
       "strengths": [
         "Combines proposal, contract, signature and billing in one connected flow",
         "Native integrations with Xero and QuickBooks for accounting firms"
       ],
       "weaknesses": [
-        "Exact plan prices are not published as static content and require contacting sales or a rendered page to see",
-        "Built for accounting, bookkeeping and consulting firms, not a general-purpose proposal tool"
+        "Integrations and payment methods depend on country. Integrated payments are not listed for France",
+        "Solo is restricted to eligible solopreneurs; active clients above the allowance cost extra",
+        "Transaction fees and certain add-ons are separate from the subscription"
       ]
     }
   },

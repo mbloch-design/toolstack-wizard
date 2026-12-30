@@ -27,7 +27,7 @@ function signature(markup:string) {
 }
 
 describe("actual comparison presentation is identical with the scoped catalogue",()=>{
-  it.each(["getresponse-vs-brevo","mailchimp-vs-getresponse","pdf-agile-vs-adobe-acrobat","clickup-vs-asana","notion-vs-figma"])("keeps rendered benefits, tariffs, alternatives and affiliate link attributes for %s (both languages)",(pair)=>{
+  it.each(["getresponse-vs-brevo","mailchimp-vs-getresponse","pdf-agile-vs-adobe-acrobat","clickup-vs-asana","notion-vs-figma","activecampaign-vs-klaviyo"])("keeps rendered benefits, tariffs, alternatives and affiliate link attributes for %s (both languages)",(pair)=>{
     const [slugA,slugB]=pair.split("-vs-");const toolA=getTool(slugA),toolB=getTool(slugB);
     for(const lang of ["fr","en"] as const){
       const content=resolveComparisonContent(pair,toolA,toolB,lang);

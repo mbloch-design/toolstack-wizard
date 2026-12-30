@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "slug": "ignition",
   "tier": "A",
-  "researchedOn": "2026-09-25",
+  "researchedOn": "2026-12-30",
   "status": "needs_review",
-  "completedLocallyOn": "2026-10-01",
+  "completedLocallyOn": "2026-12-30",
   "identity": {
     "officialName": "Ignition",
     "vendor": "Ignition (formerly Practice Ignition)",
@@ -18,10 +18,10 @@
   "sources": [
     {
       "id": "s1",
-      "url": "https://www.ignitionapp.com/au/pricing",
+      "url": "https://www.ignitionapp.com/pricing",
       "tier": 1,
-      "accessedOn": "2026-09-25",
-      "title": "Ignition Pricing (AU)"
+      "accessedOn": "2026-12-30",
+      "title": "Ignition official US pricing"
     },
     {
       "id": "s2",
@@ -29,15 +29,22 @@
       "tier": 1,
       "accessedOn": "2026-09-25",
       "title": "Ignition product page"
+    },
+    {
+      "id": "s3",
+      "url": "https://support.ignitionapp.com/en/articles/600819-payments-overview",
+      "tier": 1,
+      "accessedOn": "2026-12-30",
+      "title": "Ignition Payments availability"
     }
   ],
   "pricing": {
-    "model": "quote",
+    "model": "subscription",
     "currency": "USD",
-    "pricingUrl": "https://www.ignitionapp.com/au/pricing",
-    "verifiedOn": "2026-09-25",
-    "region": "AU",
-    "taxIncluded": null,
+    "pricingUrl": "https://www.ignitionapp.com/pricing",
+    "verifiedOn": "2026-12-30",
+    "region": "US",
+    "taxIncluded": false,
     "freePlan": {
       "exists": false,
       "limits": null,
@@ -51,13 +58,128 @@
         "s1"
       ]
     },
-    "plans": [],
-    "comparePlanKey": null,
+    "plans": [
+      {
+        "key": "solo",
+        "name": "Solo",
+        "unit": "account",
+        "minSeats": null,
+        "price": {
+          "monthly": 49,
+          "annualPerMonth": 39,
+          "oneTime": null
+        },
+        "onQuote": false,
+        "keyLimits": [
+          {
+            "en": "1 user, 20 active clients, under $150,000 annual revenue, accounting connection and enabled payments.",
+            "fr": "1 utilisateur, 20 clients actifs, moins de 150 000 $US/an, intégration comptable et paiements activés.",
+            "sourceIds": [
+              "s1"
+            ]
+          }
+        ],
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "key": "core",
+        "name": "Core",
+        "unit": "account",
+        "minSeats": null,
+        "price": {
+          "monthly": null,
+          "annualPerMonth": 109,
+          "oneTime": null
+        },
+        "onQuote": false,
+        "keyLimits": [
+          {
+            "en": "50 active clients, 3 users, $5 per extra active client.",
+            "fr": "50 clients actifs, 3 utilisateurs, 5 $US par client actif supplémentaire.",
+            "sourceIds": [
+              "s1"
+            ]
+          }
+        ],
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "key": "pro",
+        "name": "Pro",
+        "unit": "account",
+        "minSeats": null,
+        "price": {
+          "monthly": null,
+          "annualPerMonth": 239,
+          "oneTime": null
+        },
+        "onQuote": false,
+        "keyLimits": [
+          {
+            "en": "350 active clients, 15 users, $3 per extra active client.",
+            "fr": "350 clients actifs, 15 utilisateurs, 3 $US par client actif supplémentaire.",
+            "sourceIds": [
+              "s1"
+            ]
+          }
+        ],
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "key": "pro-plus",
+        "name": "Pro+",
+        "unit": "account",
+        "minSeats": null,
+        "price": {
+          "monthly": null,
+          "annualPerMonth": 439,
+          "oneTime": null
+        },
+        "onQuote": false,
+        "keyLimits": [
+          {
+            "en": "600 active clients, 20 users, $2 per extra active client.",
+            "fr": "600 clients actifs, 20 utilisateurs, 2 $US par client actif supplémentaire.",
+            "sourceIds": [
+              "s1"
+            ]
+          }
+        ],
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "key": "enterprise",
+        "name": "Enterprise",
+        "unit": "account",
+        "minSeats": null,
+        "price": {
+          "monthly": null,
+          "annualPerMonth": null,
+          "oneTime": null
+        },
+        "onQuote": true,
+        "keyLimits": [],
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "comparePlanKey": "core",
     "addOns": [
       {
         "name": "Deals Pipeline",
         "unit": "account",
-        "price": {},
+        "price": {
+          "monthly": 49
+        },
         "sourceIds": [
           "s1"
         ]
@@ -65,7 +187,9 @@
       {
         "name": "Online Forms",
         "unit": "account",
-        "price": {},
+        "price": {
+          "monthly": 49
+        },
         "sourceIds": [
           "s1"
         ]
@@ -73,10 +197,17 @@
     ],
     "cautions": [
       {
-        "en": "The pricing page renders plan names and dollar amounts dynamically (monthly/annual toggle); the fetched content only confirmed the 14-day trial and add-on names, not the underlying tier prices, which must be reverified on a rendered page before use.",
-        "fr": "La page de tarifs affiche les noms d'offres et les montants de façon dynamique (bascule mensuel/annuel) ; le contenu récupéré n'a confirmé que l'essai de 14 jours et les noms des options, pas les prix des offres, à revérifier sur une page rendue avant toute utilisation.",
+        "en": "US annual pricing is not general worldwide. Solo is conditional; Core is the general comparison reference.",
+        "fr": "Prix US en annuel non généralisable à tous les pays. Solo sous conditions ; Core sert de repère général.",
         "sourceIds": [
           "s1"
+        ]
+      },
+      {
+        "en": "Payments are offered to US, Canadian, UK, Australian and New Zealand subscriptions only. France is not listed.",
+        "fr": "Les paiements sont réservés aux abonnements US, canadiens, britanniques, australiens et néo-zélandais. France non listée.",
+        "sourceIds": [
+          "s3"
         ]
       }
     ]
@@ -114,10 +245,11 @@
     ],
     "limitations": [
       {
-        "en": "Exact pricing tiers and dollar amounts are not published as static content; they require a JavaScript-rendered page or contacting sales to see plan costs.",
-        "fr": "Les offres et montants exacts ne sont pas publiés en contenu statique ; il faut une page rendue en JavaScript ou contacter l'équipe commerciale pour voir le coût des offres.",
+        "en": "Solo has eligibility restrictions; active clients above each plan allowance add cost. Integrated payments are limited to listed countries.",
+        "fr": "Solo impose des conditions ; les clients actifs au-delà du forfait ajoutent un coût. Les paiements intégrés sont limités aux pays listés.",
         "sourceIds": [
-          "s1"
+          "s1",
+          "s3"
         ]
       },
       {
@@ -213,8 +345,8 @@
     "reversibilite": 3,
     "evidence": {
       "valeurAjoutee": {
-        "en": "Neutral score: with no confirmed plan prices in the collected sources, the gain relative to cost cannot be judged.",
-        "fr": "Note neutre : sans prix d'offre confirmé dans les sources relevées, le gain rapporté au coût ne peut pas être jugé.",
+        "en": "The general Core price of $109/month on annual billing is confirmed for 50 active clients; value depends on territory, payment fees and volume. No measured gain claimed.",
+        "fr": "Le prix général Core de 109 $US/mois en annuel est confirmé pour 50 clients actifs ; le rapport coût/valeur dépend du pays, des frais de paiement et du volume. Aucun gain mesuré.",
         "sourceIds": [
           "s1"
         ]
@@ -260,8 +392,8 @@
       "fr": "Relie propositions, lettres de mission, signature électronique et facturation automatisée pour les cabinets comptables et de conseil."
     },
     "longDescription": {
-      "en": "Ignition (formerly Practice Ignition) lets service firms send online proposals with upsell options, attach contracts or engagement letters, and capture a client's payment details upfront to automate billing once the proposal is signed. AI-based price insights and workflow automation templates sit on top of that core flow.\n\nThe official pricing page renders amounts dynamically, so exact plan costs were not confirmed in this pass; a 14-day trial is offered, and add-ons like a deals pipeline or online forms extend the base plan. The product targets accounting, bookkeeping and consulting firms rather than a general audience.",
-      "fr": "Ignition (anciennement Practice Ignition) permet aux cabinets de service d'envoyer des propositions en ligne avec des options de vente additionnelle, d'y joindre des contrats ou lettres de mission, et de récupérer le paiement du client en amont pour automatiser la facturation une fois la proposition signée. Des recommandations tarifaires par IA complètent ce flux.\n\nLa page de tarifs affiche les montants de façon dynamique : les coûts exacts n'ont pas pu être confirmés ici. Un essai de 14 jours est proposé, avec des options comme un pipeline de deals ou des formulaires en ligne. Le produit cible les cabinets de comptabilité, de tenue de livres et de conseil."
+      "fr": "Ignition relie propositions signées, échéanciers de facturation et encaissement pour les cabinets de services. Il garde les prestations vendues et les factures dans le même parcours, notamment pour les missions récurrentes.\n\nSolo coûte 39 $US/mois en annuel (49 $US au mois), sous conditions de chiffre d’affaires, d’intégration comptable et de paiement. Core, notre référence hors conditions Solo, revient à 109 $US/mois en annuel pour 50 clients actifs et 3 utilisateurs. Les clients supplémentaires, options et transactions sont facturés séparément.\n\nLa France ne figure pas parmi les pays où Ignition Payments est disponible. Ne compte pas sur l’encaissement intégré pour une activité française sans confirmation préalable. Teste d’abord un devis, sa signature et sa facturation dans ton logiciel comptable.",
+      "en": "Ignition connects signed proposals, billing schedules and payment collection for professional-service firms. It keeps sold work and billing in one workflow, particularly for recurring engagements.\n\nSolo costs $39/month on annual billing ($49 paid monthly), with revenue, accounting-integration and payment requirements. Core, our general reference outside those conditions, is $109/month on annual billing for 50 active clients and three users. Extra clients, add-ons and transaction fees are separate.\n\nFrance is not listed among supported Ignition Payments countries. Do not rely on integrated payment collection for a French business without confirmation. Trial one proposal, signature and accounting-software billing workflow."
     },
     "pros": [
       {
@@ -275,34 +407,38 @@
     ],
     "cons": [
       {
-        "en": "Exact plan prices are not published as static content and require contacting sales or a rendered page to see.",
-        "fr": "Les prix exacts des offres ne sont pas publiés en contenu statique et nécessitent de contacter l'équipe commerciale ou de consulter une page rendue."
+        "en": "Integrations and payment methods depend on country. Integrated payments are not listed for France.",
+        "fr": "Les connexions et moyens de paiement dépendent du pays. L’encaissement intégré n’est pas confirmé pour la France."
       },
       {
-        "en": "Built for accounting, bookkeeping and consulting firms, not a general-purpose proposal tool.",
-        "fr": "Conçu pour les cabinets de comptabilité, de tenue de livres et de conseil, pas comme un outil de proposition généraliste."
+        "en": "Solo is restricted to eligible solopreneurs; active clients above the allowance cost extra.",
+        "fr": "Solo est réservé aux indépendants éligibles ; les clients actifs au-delà du quota ajoutent un coût."
+      },
+      {
+        "en": "Transaction fees and certain add-ons are separate from the subscription.",
+        "fr": "Les frais de transaction et certaines options sont distincts de l’abonnement."
       }
     ],
     "verdict": {
       "keepIf": {
-        "en": "You run an accounting, bookkeeping or consulting practice and want proposals, signature and billing in one connected tool.",
-        "fr": "Tu diriges un cabinet de comptabilité, de tenue de livres ou de conseil et tu veux des propositions, une signature et une facturation dans un seul outil connecté."
+        "en": "You run recurring professional services with signed proposals and billing schedules, and your country supports the payment workflow you need.",
+        "fr": "Tu gères des prestations récurrentes avec propositions signées et suivi de facturation, et ton pays permet le flux de paiement nécessaire."
       },
       "avoidIf": {
-        "en": "You need a general-purpose proposal tool outside professional services, or you want to see every plan price before talking to sales.",
-        "fr": "Tu as besoin d'un outil de proposition généraliste hors services professionnels, ou tu veux voir chaque prix d'offre avant de parler à un commercial."
+        "en": "You only need a few simple proposals, or you rely on integrated payments for a French business.",
+        "fr": "Tu n’as que quelques devis simples, ou tu comptes sur l’encaissement intégré pour une activité française."
       },
       "threshold": {
-        "en": "No confirmed monthly or annual plan price is available in the collected sources; get the current figures from a rendered pricing page or sales before budgeting.",
-        "fr": "Aucun prix d'offre mensuel ou annuel confirmé n'est disponible dans les sources relevées ; obtiens les chiffres actuels sur une page de tarifs rendue ou auprès des commerciaux avant de budgéter."
+        "en": "Core is the equivalent of $109/month, $1,308/year, for 50 clients and 3 users. Consider Solo only if eligible, and budget payment fees separately.",
+        "fr": "Core coûte l’équivalent de 109 $US/mois, soit 1 308 $US/an, pour 50 clients et 3 utilisateurs. Vérifie Solo seulement si tu remplis les conditions et chiffre les frais de paiement à part."
       }
     }
   },
   "unknowns": [
-    "Exact monthly/annual price for each plan (Solo/Core/Pro or similar tier names) could not be confirmed from official sources: the pricing page requires JavaScript rendering not available to this session, and only listicle/comparison sites (not admissible as proof) showed figures."
+    "Current monthly billing prices for Core, Pro and Pro+ were not confirmed; only official annual equivalents are presented. Payment rates depend on country and transaction type."
   ],
   "conflicts": [],
   "reviewNotes": [
-    "The pricing page could not be statically confirmed (JS-rendered) and the dossier holds no plan price; check ignitionapp.com/pricing before publishing any price."
+    "Official US pricing and product pages confirm the annual equivalents; older comparison articles show different amounts and are not used. France not listed for integrated payments."
   ]
 }

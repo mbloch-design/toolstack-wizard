@@ -572,15 +572,14 @@
     "shortDescription": "Email marketing et automatisation des parcours clients, avec segmentation et options CRM.",
     "shortDescriptionEn": "Email marketing and customer journey automation, with segmentation and optional CRM capabilities.",
     "pricing": {
-      "free": "Essai de 14 jours sans carte bancaire, limité à 100 contacts et 100 emails envoyés. Aucun forfait gratuit permanent.",
-      "paid": "Pour 1 000 contacts, les tarifs affichés commencent à 15 $US/mois pour Starter, 49 $US/mois pour Plus et 79 $US/mois pour Pro, avec facturation annuelle. Le prix évolue selon le nombre de contacts, le forfait, le pays et les options."
+      "free": "Aucun forfait gratuit permanent. Essai 14 jours sans carte bancaire : 1 utilisateur, contacts sans plafond annoncé et 100 emails maximum.",
+      "paid": "Pour 1 000 contacts, prix US : Starter 15 $/mois en annuel (180 $/an) ou 19 $ au mois ; Plus 49 $ ou 59 $ ; Pro 79 $ ou 99 $ ; Enterprise 145 $ ou 179 $. Les premières valeurs correspondent à l’engagement annuel. Options et volume en sus."
     },
     "pricingEn": {
-      "free": "14-day trial with no credit card, limited to 100 contacts and 100 emails sent. No permanent free plan.",
-      "paid": "For 1,000 contacts, displayed rates start at $15/month for Starter, $49/month for Plus and $79/month for Pro, billed annually. Pricing varies by contact count, plan, country and add-ons."
+      "free": "No permanent free plan. 14-day no-card trial: one user, as many contacts as needed and up to 100 email sends (official help).",
+      "paid": "US rates for 1,000 contacts: Starter $15/month billed annually ($180/year) or $19 billed monthly; Plus $49 or $59; Pro $79 or $99; Enterprise $145 or $179. First figures are annual equivalents. Add-ons and contact volumes affect the total."
     },
-    "defaultMonthlyPrice": 13.15,
-    "compareMonthlyPrice": 13.15,
+    "hasConfirmedFreePlan": false,
     "nativePrices": [
       {
         "amount": 15,
@@ -21167,15 +21166,21 @@
     "shortDescription": "Relie propositions, lettres de mission, signature électronique et facturation automatisée pour les cabinets comptables et de conseil.",
     "shortDescriptionEn": "Connects proposals, engagement letters, e-signature and automated billing for accounting and consulting firms.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Prix non public, sur devis."
+      "free": "Aucun forfait gratuit permanent. Essai de 14 jours sans carte bancaire.",
+      "paid": "Prix US hors taxes, équivalents mensuels avec facturation annuelle : Solo 39 $ (sous conditions ; 49 $ au mois), Core 109 $, Pro 239 $, Pro+ 439 $. Enterprise sur devis. Clients actifs supplémentaires, paiements et options en sus."
     },
     "pricingEn": {
-      "free": "No permanent free plan, 14-day trial.",
-      "paid": "Price not public, custom quote."
+      "free": "No permanent free plan. 14-day trial without a credit card.",
+      "paid": "US rates before tax, monthly equivalents with annual billing: Solo $39 (eligibility conditions; $49 paid monthly), Core $109, Pro $239, Pro+ $439. Enterprise is quoted. Extra active clients, payment fees and add-ons cost more."
     },
-    "compareMonthlyPrice": 0,
-    "priceUndisclosed": true,
+    "hasConfirmedFreePlan": false,
+    "nativePrices": [
+      {
+        "amount": 109,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
     "affiliateLink": "https://get.practiceignition.com/e261f8d417a0",
     "websiteUrl": "https://www.ignitionapp.com",
     "ogImageUrl": "/og-images/ignition.png",
@@ -22960,11 +22965,11 @@
     "shortDescriptionEn": "Turn readers into subscribers, then guide them toward your next launch.",
     "pricing": {
       "free": "Gratuit jusqu’à 10 000 abonnés, sans séquences ni automatisations visuelles.",
-      "paid": "Pour 1 000 abonnés : Creator 390 $US/an ; Pro 790 $US/an au tarif standard. Essai de 14 jours sans carte. Promotion Pro affichée à 593 $US la première année uniquement, soumise aux conditions en vigueur."
+      "paid": "Pour 1 000 abonnés : Creator 39 $US/mois ou 390 $US/an ; Pro 79 $US/mois ou 790 $US/an. Essai de 14 jours sans carte. D’éventuelles offres de première année ne changent pas le tarif standard de renouvellement."
     },
     "pricingEn": {
       "free": "Free up to 10,000 subscribers; no sequences or visual automations.",
-      "paid": "At 1,000 subscribers: Creator $390/year; Pro standard $790/year. 14-day trial without a card. Pro offer displayed at $593 for the first year only, subject to current eligibility."
+      "paid": "At 1,000 subscribers: Creator $39/month or $390/year; Pro $79/month or $790/year. 14-day no-card trial. Offers may apply for the first year only; standard renewal rates are not promotional."
     },
     "compareMonthlyPrice": 0,
     "affiliateLink": "https://partners.kit.com/u037oht6r48p",
@@ -23056,21 +23061,20 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "email-productivity",
-    "shortDescription": "Klaviyo est une plateforme d'email et SMS marketing pensée pour l'e-commerce, avec un plan gratuit jusqu'à 250 contacts et des plans payants dès 60 $/mois selon la taille de la liste.",
-    "shortDescriptionEn": "Klaviyo is an email and SMS marketing platform built for ecommerce, with a free plan up to 250 contacts and paid plans starting at $60/month as the contact list grows.",
+    "shortDescription": "Email et SMS marketing pour boutiques en ligne, avec profils clients et parcours automatisés. Gratuit à 250 profils actifs et 500 emails/mois.",
+    "shortDescriptionEn": "Email and SMS marketing for online stores, with customer profiles and automated journeys. Free at 250 active profiles and 500 emails/month.",
     "pricing": {
-      "free": "Plan gratuit : Jusqu'à 250 profils actifs, 500 envois d'e-mails par mois, 5 $ de crédit SMS par mois, support par e-mail limité aux 60 premiers jours",
-      "paid": "Dès 60 $/mois, plan Marketing."
+      "free": "Plan gratuit permanent : 250 profils actifs, 500 emails/mois, 5 $US de messages mobiles par mois et assistance email pendant les 60 premiers jours.",
+      "paid": "Prix US mensuels pour 500 profils actifs : Email 20 $US (5 000 emails/mois), Marketing 25 $US au tarif standard. Le prix augmente avec le volume ; messages mobiles et options sont facturés séparément. Chaque plan comprend 5 $US de messages mobiles ; au-delà, le coût dépend de la destination et du canal."
     },
     "pricingEn": {
-      "free": "Free plan: Up to 250 active profiles, 500 email sends/month, $5/month SMS credit, email support limited to first 60 days",
-      "paid": "From $60/mo, Marketing plan."
+      "free": "Permanent Free plan: 250 active profiles, 500 emails/month, $5 of mobile messages per month and email support for the first 60 days.",
+      "paid": "Monthly US rates for 500 active profiles: Email $20 (5,000 emails/month), Marketing $25 at the standard rate. Cost grows with volume; mobile messaging and add-ons are billed separately. Every plan includes $5 of mobile messages; beyond that, cost depends on destination and channel."
     },
-    "defaultMonthlyPrice": 51.52,
-    "compareMonthlyPrice": 51.52,
+    "hasConfirmedFreePlan": true,
     "nativePrices": [
       {
-        "amount": 60,
+        "amount": 20,
         "currency": "USD",
         "period": "monthly"
       }
