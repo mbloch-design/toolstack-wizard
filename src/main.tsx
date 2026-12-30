@@ -1,7 +1,7 @@
 import { createRoot, hydrateRoot } from "react-dom/client";
 import { HelmetProvider } from "react-helmet-async";
 import App from "./App.tsx";
-import { SsrToolContext, SsrRelatedPostsContext, SsrComparePairContext, SsrPostContext } from "@/hooks/useSupabaseData";
+import { SsrToolContext, SsrRelatedPostsContext, SsrComparePairContext, SsrPostContext } from "@/contexts/catalogSsrContexts";
 import { SsrStackContext } from "@/hooks/useStackDetailData";
 import "./index.css";
 import { installToolTrimSystem } from "./styles/tooltrim-system.js";

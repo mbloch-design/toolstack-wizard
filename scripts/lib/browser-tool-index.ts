@@ -46,8 +46,10 @@ export function browserToolIndexProjection(): Plugin {
         });
       return {
         // Keep packed tables inside the call, so only reconstructed records
-        // remain reachable through the module's exported binding.
-        code: `export default ((keys,rows)=>rows.map(row=>Object.fromEntries(keys[row[0]].map((key,index)=>[key,row[index+1]]))))(${JSON.stringify(schemas)},${JSON.stringify(packed)});`,
+        // remain reachable through the module's exported binding. Avoid a
+        // temporary [key,value] pair for every field. Define __proto__ as an
+        // own data property, exactly like Object.fromEntries, never a setter.
+        code: `export default ((keys,rows)=>rows.map(row=>{const record={},schema=keys[row[0]];for(let i=0;i<schema.length;i++){const key=schema[i];if(key==="__proto__")Object.defineProperty(record,key,{value:row[i+1],enumerable:true,writable:true,configurable:true});else record[key]=row[i+1]}return record}))(${JSON.stringify(schemas)},${JSON.stringify(packed)});`,
         map: null,
       };
     },
