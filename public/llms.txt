@@ -33,7 +33,7 @@ ToolTrim documents software pricing, positioning, alternatives, and editorial ve
 
 ## Catalogue
 
-- 1286 canonical tool records are included in the generated catalogue.
+- 1287 canonical tool records are included in the generated catalogue.
 - [Machine-readable catalogue](https://tooltrim.com/llms-full.txt) — every record in a single file.
 - The same records are also published split by category family: one shard per family, same schema (see Catalogue Shards below).
 - [Editorial index: guide and comparison summaries](https://tooltrim.com/llms-editorial.txt)
@@ -47,7 +47,7 @@ ToolTrim documents software pricing, positioning, alternatives, and editorial ve
 
 ## Catalogue Shards
 
-The 1286 records of llms-full.txt are also published split by category family, so an agent can fetch one family instead of the whole catalogue. Every shard is a JSON array with the same record schema and the same editorial rules.
+The 1287 records of llms-full.txt are also published split by category family, so an agent can fetch one family instead of the whole catalogue. Every shard is a JSON array with the same record schema and the same editorial rules.
 
 - ai-general — 76 tools: https://tooltrim.com/llms-full/ai-general.txt
 - analytics — 80 tools: https://tooltrim.com/llms-full/analytics.txt
@@ -55,7 +55,7 @@ The 1286 records of llms-full.txt are also published split by category family, s
 - budgeting-fpa — 2 tools: https://tooltrim.com/llms-full/budgeting-fpa.txt
 - communication — 63 tools: https://tooltrim.com/llms-full/communication.txt
 - communication-team — 3 tools: https://tooltrim.com/llms-full/communication-team.txt
-- creation — 360 tools: https://tooltrim.com/llms-full/creation.txt
+- creation — 361 tools: https://tooltrim.com/llms-full/creation.txt
 - crm — 18 tools: https://tooltrim.com/llms-full/crm.txt
 - design-tools — 129 tools: https://tooltrim.com/llms-full/design-tools.txt
 - email-productivity — 51 tools: https://tooltrim.com/llms-full/email-productivity.txt

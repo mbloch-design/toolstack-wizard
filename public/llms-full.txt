@@ -1,6 +1,6 @@
 # ToolTrim canonical tool catalogue
 # Generated from src/data/tools_index.json
-# Records: 1286
+# Records: 1287
 # Prices can change; verify current vendor pricing before citation.
 # Pricing text preserves the stated currency and billing period. No inferred monthly EUR price; missing means unknown, not free.
 # Verdicts: verdict_fr / verdict_en mirror the published tool page (score = average of five evidence-graded axes, never paid).
@@ -58337,6 +58337,53 @@ Sources:
         "Max required for paid client work",
         "Lite: five monthly downloads, five-minute videos and premium-image watermarks",
         "Even Max caps video duration at twenty minutes; AI generation has quotas"
+      ]
+    }
+  },
+  {
+    "name": "Enlyo",
+    "slug": "enlyo",
+    "url_fr": "https://tooltrim.com/fr/tool/enlyo",
+    "url_en": "https://tooltrim.com/en/tool/enlyo",
+    "website": "https://enlyo.com/",
+    "category": "creation",
+    "pricing": {
+      "free": "Gratuit permanent : 10 Go, lecture 720p, 50 Go de visionnage/mois.",
+      "paid": "Par espace : Starter 9 €/mois ou 90 €/an (100 Go), Plus 29 €/mois ou 290 €/an (500 Go), Pro 49 €/mois ou 490 €/an (1 To)."
+    },
+    "description_fr": "Analyser et partager les vidéos de matchs avec ton équipe de coaching.",
+    "description_en": "Analyse and share match footage with your coaching staff.",
+    "price_verified_on": "2026-12-31",
+    "verdict_fr": {
+      "score": "3.6/5",
+      "label": "Très bon",
+      "keep_if": "Ton staff doit analyser et partager les mêmes séquences",
+      "avoid_if": "Tu dois conserver une grande vidéothèque sans abonnement ou travailler hors ligne",
+      "strengths": [
+        "Tags, extraits et résumés inclus",
+        "Collaboration entre entraîneurs sans facturation par utilisateur",
+        "Import et export de tags"
+      ],
+      "weaknesses": [
+        "Stockage partagé entre toutes les équipes",
+        "Plafond mensuel de visionnage gratuit",
+        "Risque de suppression des médias excédentaires après résiliation"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.6/5",
+      "label": "Very good",
+      "keep_if": "Your coaching team needs to review and share the same footage",
+      "avoid_if": "You need a large subscription-free archive or a local-only workflow",
+      "strengths": [
+        "Tagging, clips and summaries on every plan",
+        "No per-coach subscription charge",
+        "Tag import and export"
+      ],
+      "weaknesses": [
+        "Shared storage across squads",
+        "Monthly playback cap on free plan",
+        "Over-cap media is removed after cancellation grace period"
       ]
     }
   }

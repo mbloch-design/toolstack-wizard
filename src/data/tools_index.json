@@ -63591,5 +63591,48 @@
       "adobe-after-effects",
       "flexclip"
     ]
+  },
+  {
+    "id": "enlyo",
+    "slug": "enlyo",
+    "name": "Enlyo",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 3,
+      "puissance": 4,
+      "reversibilite": 3,
+      "notedOn": "2026-12-31",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "creation",
+    "shortDescription": "Analyser et partager les vidéos de matchs avec ton équipe de coaching.",
+    "shortDescriptionEn": "Analyse and share match footage with your coaching staff.",
+    "pricing": {
+      "free": "Gratuit permanent : 10 Go, lecture 720p, 50 Go de visionnage/mois.",
+      "paid": "Par espace : Starter 9 €/mois ou 90 €/an (100 Go), Plus 29 €/mois ou 290 €/an (500 Go), Pro 49 €/mois ou 490 €/an (1 To)."
+    },
+    "pricingEn": {
+      "free": "Permanent free tier: 10 GB, 720p playback, 50 GB viewing/month.",
+      "paid": "Per workspace: Starter €9/month or €90/year (100 GB), Plus €29/month or €290/year (500 GB), Pro €49/month or €490/year (1 TB)."
+    },
+    "hasConfirmedFreePlan": true,
+    "compareMonthlyPrice": 7.5,
+    "nativePrices": [
+      {
+        "amount": 90,
+        "currency": "EUR",
+        "period": "annual"
+      }
+    ],
+    "websiteUrl": "https://enlyo.com/",
+    "substitution_cluster_v2": "video-editing",
+    "relevantFor": [
+      "Coachs",
+      "Clubs sportifs"
+    ],
+    "alternatives": [
+      "frame-io"
+    ]
   }
 ]
