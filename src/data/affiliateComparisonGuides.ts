@@ -47,9 +47,10 @@ export const comparisonOffers: Record<string, { name: string; url: string; affil
   ],
 };
 
-const emailSources = [
+const emailSources = (lang: 'fr' | 'en') => [
   { label: 'GetResponse · Pricing', url: 'https://www.getresponse.com/pricing' },
-  { label: 'Brevo · Plans', url: 'https://help.brevo.com/hc/fr/articles/208589409' },
+  { label: 'Brevo · Plans', url: lang === 'fr' ? 'https://help.brevo.com/hc/fr/articles/208589409' : 'https://help.brevo.com/hc/en-us/articles/208589409-About-Brevo-s-pricing-plans' },
+  { label: 'GetResponse · Free account', url: 'https://www.getresponse.com/help/can-i-try-getresponse-before-i-buy.html' },
 ];
 const crmSources = [
   { label: 'EngageBay · All-in-One pricing', url: 'https://www.engagebay.com/pricing/all-in-one' },
@@ -80,10 +81,10 @@ export const affiliateComparisonGuides: Record<string, Record<'fr' | 'en', Compa
         { title: 'Dimensionner', a: 'Comparez votre taille de liste et le plan nécessaire.', b: 'Vérifiez simultanément envois mensuels et contacts stockés.', takeaway: 'Une grande liste peu sollicitée et une petite liste très active ne produisent pas le même devis.' },
       ],
       prices: [
-        { label: 'Commencer', a: 'Essai de 14 jours sans carte bancaire.', b: 'Gratuit : 300 emails/jour.', note: 'Un essai temporaire et une offre gratuite ne sont pas équivalents.' },
-        { label: 'Campagnes et automatisations', a: 'Starter ou Marketer : prix selon la liste et la devise. Confirmez le montant dans le sélecteur officiel.', b: 'Starter dès 7 €/mois ; Standard dès 17 €/mois. Palier initial : 5 000 emails/mois et 500 contacts.', note: 'Aucune conversion USD/EUR ni économie relative n’est déduite de ces prix d’entrée.' },
+        { label: 'Commencer', a: 'Gratuit permanent : jusqu’à 500 contacts et 2 500 newsletters/mois ; accès premium pendant 14 jours sans carte bancaire.', b: 'Gratuit permanent : 300 emails/jour et stockage de 100 000 contacts au maximum.', note: 'Les fonctions premium de GetResponse disparaissent après 14 jours sans passage au payant ; chez Brevo, les envois non utilisés ne sont pas reportés au lendemain.' },
+        { label: 'Campagnes et automatisations', a: 'Starter : 19 $US/mois pour 1 000 contacts, envois illimités ; 15,58 $US/mois équivalents en annuel.', b: 'Starter dès 7 €/mois : 5 000 emails/mois et 500 contacts au palier initial. Standard : tarif à confirmer.', note: 'Les paliers ne couvrent pas les mêmes volumes. Chiffrez aussi le passage au payant de votre liste gratuite ; il peut imposer un palier supérieur chez Brevo.' },
       ],
-      priceNote: 'Sources consultées le 27 septembre 2026. GetResponse a affiché une devise géolocalisée : aucun prix USD n’en est déduit. Vérifiez taxes, période de paiement, nombre de contacts et options avant souscription.',
+      priceNote: 'Tarifs natifs affichés par les éditeurs, sans conversion USD/EUR. L’aide Brevo en français indique 15 € et 17 € selon les sections pour Standard : confirmez le prix dans le sélecteur. Vérifiez aussi taxes, contacts, volume et période de facturation.',
       switching: [
         { title: 'Garder', text: 'Vos campagnes actuelles atteignent le bon public et vos parcours fonctionnent ? Gardez votre outil tant que le nouveau ne résout pas un blocage précis.' },
         { title: 'Changer', text: 'Une limite de contacts, de cadence ou de workflow devient récurrente ? Testez un segment consenti et une séquence avant toute migration complète.' },
@@ -93,7 +94,7 @@ export const affiliateComparisonGuides: Record<string, Record<'fr' | 'en', Compa
         { question: 'Lequel choisir pour une newsletter ?', answer: 'Commencez par votre cadence, votre liste et les automatismes indispensables. Brevo permet de tester gratuitement, dans sa limite quotidienne. GetResponse mérite un essai si la newsletter fait partie d’un parcours d’acquisition plus large. Aucun gain de délivrabilité n’est établi par ce comparatif.' },
         { question: 'Faut-il migrer toute sa base pour essayer ?', answer: 'Non. Reproduisez d’abord une campagne et une séquence avec un petit groupe autorisé. Contrôlez ensuite les consentements, désinscriptions et champs personnalisés. Le temps de reconstruction compte dans le coût du changement, même si le nouveau forfait paraît moins cher.' },
       ],
-      alternatives: [{ slug: 'kit', name: 'Kit', reason: 'Newsletter de créateur.' }], sources: emailSources,
+      alternatives: [{ slug: 'kit', name: 'Kit', reason: 'Newsletter de créateur.' }], sources: emailSources('fr'),
     },
     en: {
       checkedAt: '2026-09-27', scope: '',
@@ -108,10 +109,10 @@ export const affiliateComparisonGuides: Record<string, Record<'fr' | 'en', Compa
         { title: 'Size the plan', a: 'Match list size to the required plan.', b: 'Check both monthly sends and stored contacts.', takeaway: 'A large occasional list and a small active list need different quotes.' },
       ],
       prices: [
-        { label: 'Get started', a: '14-day trial without a credit card.', b: 'Free: 300 emails/day.', note: 'A temporary trial and an ongoing free plan are not equivalent.' },
-        { label: 'Campaigns and automation', a: 'Starter or Marketer: pricing varies by list and currency. Confirm the amount in the official selector.', b: 'Starter from €7/month; Standard from €17/month. Initial tier: 5,000 emails/month and 500 contacts.', note: 'No USD/EUR conversion or comparative savings are inferred from these entry prices.' },
+        { label: 'Get started', a: 'Permanent free plan: up to 500 contacts and 2,500 newsletters/month; premium access for 14 days without a credit card.', b: 'Permanent free plan: 300 emails/day and storage for up to 100,000 contacts.', note: 'GetResponse premium features expire after 14 days unless you upgrade; Brevo unused daily sends do not roll over.' },
+        { label: 'Campaigns and automation', a: 'Starter: $19/month for 1,000 contacts with unlimited sends; $15.58/month equivalent when billed annually.', b: 'US pricing: Starter from $9/month; Standard from $18/month. Initial tier: 5,000 emails/month and 500 contacts.', note: 'These entry tiers cover different volumes. Price the upgrade for your actual free-plan list; Brevo may require a higher tier.' },
       ],
-      priceNote: 'Sources consulted on 27 September 2026. GetResponse displayed a location-based currency: no USD price is inferred. Check tax, billing period, contacts and add-ons before subscribing.',
+      priceNote: 'Native USD prices published by the vendors, not currency conversions. Confirm local pricing, taxes, billing period, contacts and sending allowances before subscribing.',
       switching: [
         { title: 'Keep', text: 'Your campaigns reach the right audience and your journeys work? Keep your current tool until the alternative solves a specific problem.' },
         { title: 'Switch', text: 'A contact, sending or workflow limit keeps getting in the way? Test a consented segment and one sequence before a full migration.' },
@@ -121,7 +122,7 @@ export const affiliateComparisonGuides: Record<string, Record<'fr' | 'en', Compa
         { question: 'Which is better for a newsletter?', answer: 'Start with your sending frequency, list and essential automations. Brevo lets you try for free within its daily cap. GetResponse is worth a trial when the newsletter belongs to a broader acquisition journey. This comparison does not establish a deliverability advantage for either tool.' },
         { question: 'Must I migrate my entire list to test?', answer: 'No. Recreate one campaign and sequence with a small authorised group first. Then check consent, unsubscribes and custom fields. Rebuilding time belongs in your switching cost even when a new subscription looks cheaper.' },
       ],
-      alternatives: [{ slug: 'kit', name: 'Kit', reason: 'Creator newsletters.' }], sources: emailSources,
+      alternatives: [{ slug: 'kit', name: 'Kit', reason: 'Creator newsletters.' }], sources: emailSources('en'),
     },
   },
   'engagebay-vs-hubspot': {

@@ -53756,12 +53756,12 @@
     "shortDescription": "Retouche du visage en direct via une caméra virtuelle pour les appels vidéo sur Mac et Windows.",
     "shortDescriptionEn": "Live facial touch-ups through a virtual camera for video calls on Mac and Windows.",
     "pricing": {
-      "free": "Essai de 7 jours sans carte, avec filigrane. Pas de forfait gratuit permanent annoncé.",
-      "paid": "19,99 USD/mois ou 119,88 USD/an payés d’avance (équivalent 9,99 USD/mois). Taxes en sus si applicables."
+      "free": "Essai de 7 jours sans carte, avec filigrane. Pas de forfait gratuit permanent annoncé. Essai lié à l’ordinateur, non renouvelé par réinstallation.",
+      "paid": "19,99 USD/mois ou 119,88 USD/an payés d’avance (équivalent 9,99 USD/mois). Taxes en sus si applicables. Un abonnement couvre jusqu’à deux ordinateurs compatibles."
     },
     "pricingEn": {
-      "free": "Seven-day trial without a card, with watermark. No permanent free plan advertised.",
-      "paid": "$19.99/month or $119.88/year paid upfront ($9.99/month equivalent). Applicable taxes extra."
+      "free": "Seven-day trial without a card, with watermark. No permanent free plan advertised. The trial is tied to the computer; reinstalling does not renew it.",
+      "paid": "$19.99/month or $119.88/year paid upfront ($9.99/month equivalent). Applicable taxes extra. One subscription covers up to two compatible computers."
     },
     "nativePrices": [
       {

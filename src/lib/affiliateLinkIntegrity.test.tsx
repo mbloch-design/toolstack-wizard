@@ -68,3 +68,23 @@ it.each(['fr','en'] as const)('Prezi %s: neutral URL correction alone would add 
   expect(hypothetical.includes('rel="sponsored noopener noreferrer"')).toBe(true);
   expect(existing.includes((lang==='fr'?row.pricing_v5:row.pricing_v5En).official_source_url)).toBe(true);
 });
+
+it('attributes the verified existing ClickUp offer to PartnerStack without changing its destination or treating the official source as paid', () => {
+  const row=get('clickup');
+  expect(hash(row.affiliateLink)).toBe('fa087ac510cdb71f785776df6005bec2245c310b1350771695063fe30d15b63d');
+  const click=(href:string, isAffiliate:boolean, toolSlug='clickup')=> {
+    vi.mocked(trackEvent).mockClear();
+    trackToolOutboundClick({href,toolSlug,lang:'fr',location:'tool_hero',label:'visit_tool',isAffiliate});
+    return vi.mocked(trackEvent).mock.calls[0]?.[1];
+  };
+  expect(isAffiliateDestination(row.affiliateLink,row.affiliateLink,row.websiteUrl)).toBe(true);
+  expect(click(row.affiliateLink,true)).toEqual({tool_slug:'clickup',cta_location:'tool_hero',cta_label:'visit_tool',destination_domain:'try.web.clickup.com',language:'fr',is_affiliate:true,affiliate_network:'partnerstack'});
+  expect(click(row.websiteUrl,false)).not.toHaveProperty('affiliate_network');
+  expect(click(row.affiliateLink,false)).not.toHaveProperty('affiliate_network');
+  expect(click(row.affiliateLink,true,'another-tool')).toMatchObject({affiliate_network:'unknown'});
+  for(const candidate of ['https://try.web.clickup.com/','https://try.web.clickup.com/pricing','https://try.web.clickup.com/abc123def456','https://try.web.clickup.com.evil.example/abc123def456','https://try.web.clickup.com/abc123def456?x=1','https://try.web.clickup.com:8443/abc123def456','http://try.web.clickup.com/abc123def456']){
+    expect(click(candidate,true)).toMatchObject({affiliate_network:'unknown'});
+  }
+  expect(relPourLienOutil(row.affiliateLink,row.affiliateLink,row.websiteUrl)).toBe('sponsored noopener noreferrer');
+  expect(safeUntrackedSource(row.websiteUrl,row.affiliateLink,row.websiteUrl)).toBe(new URL(row.websiteUrl).href);
+});

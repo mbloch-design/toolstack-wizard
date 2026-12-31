@@ -271594,12 +271594,12 @@
     "longDescription": "FaceReady, de Trucode Limited, ajoute une caméra virtuelle à tes applications de visioconférence. Les réglages portent notamment sur le lissage, les cheveux gris, les yeux et l’apparence du visage. Il s’adresse aux indépendants qui enchaînent les rendez-vous vidéo et souhaitent retrouver les mêmes réglages dans plusieurs applications.\n\nL’éditeur annonce un traitement vidéo local. La politique de confidentialité distingue toutefois ce flux des vérifications de licence et de mise à jour : une clé de licence, un identifiant d’appareil et les informations de facturation restent concernés. La vidéo envoyée aux participants passe toujours par ton application de réunion et ses propres règles.\n\nCommence par l’essai de 7 jours sans carte, avec filigrane. Vérifie le rendu en mouvement et la fluidité pendant un appel sur ton matériel avant de payer. Le site annonce Mac Apple Silicon et Windows 11 : ne présume pas une compatibilité avec les Mac Intel ou les appareils mobiles. La note repose sur les sources publiques, pas sur un test logiciel. Si une simple correction de l’éclairage ou les réglages intégrés de ton outil de réunion suffisent, cet abonnement supplémentaire n’est pas indispensable.",
     "longDescriptionEn": "FaceReady, by Trucode Limited, adds a virtual camera to your video-call apps. Controls include smoothing, grey hair, eyes and facial appearance. It targets independent professionals who spend time in video meetings and want consistent adjustments across several apps.\n\nThe developer describes local video processing. Its privacy policy distinguishes the video feed from licence and update checks: a licence key, device identifier and billing information are still involved. Video sent to meeting participants continues through your meeting app under its own policies.\n\nStart with the seven-day, no-card trial, which includes a watermark. Check movement and call performance on your own hardware before subscribing. The website lists Apple Silicon Macs and Windows 11: do not assume support for Intel Macs or mobile devices. The rating is based on public documentation, not hands-on testing. If better lighting or your meeting app’s built-in adjustments meet your needs, another subscription may be unnecessary.",
     "pricing": {
-      "free": "Essai de 7 jours sans carte, avec filigrane. Pas de forfait gratuit permanent annoncé.",
-      "paid": "19,99 USD/mois ou 119,88 USD/an payés d’avance (équivalent 9,99 USD/mois). Taxes en sus si applicables."
+      "free": "Essai de 7 jours sans carte, avec filigrane. Pas de forfait gratuit permanent annoncé. Essai lié à l’ordinateur, non renouvelé par réinstallation.",
+      "paid": "19,99 USD/mois ou 119,88 USD/an payés d’avance (équivalent 9,99 USD/mois). Taxes en sus si applicables. Un abonnement couvre jusqu’à deux ordinateurs compatibles."
     },
     "pricingEn": {
-      "free": "Seven-day trial without a card, with watermark. No permanent free plan advertised.",
-      "paid": "$19.99/month or $119.88/year paid upfront ($9.99/month equivalent). Applicable taxes extra."
+      "free": "Seven-day trial without a card, with watermark. No permanent free plan advertised. The trial is tied to the computer; reinstalling does not renew it.",
+      "paid": "$19.99/month or $119.88/year paid upfront ($9.99/month equivalent). Applicable taxes extra. One subscription covers up to two compatible computers."
     },
     "pros": [
       "Mêmes réglages via une caméra virtuelle dans plusieurs applications.",
@@ -271689,7 +271689,7 @@
       "cautions": [
         "Essai de 7 jours avec filigrane, sans carte. Taxes en sus si applicables. Annuel prépayé, pas une licence à vie."
       ],
-      "verified_on": "2026-09-27",
+      "verified_on": "2026-12-31",
       "source_domain": "faceready.ai",
       "usage_sensitive": false,
       "compare_plan_kind": "paid",
@@ -271713,7 +271713,11 @@
           "detailsSourceUrl": "https://faceready.ai/pricing",
           "taxInclusion": "ht",
           "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "lastConfirmedOn": "2026-12-31",
+          "featureHighlights": [
+            "Un abonnement couvre jusqu’à deux ordinateurs compatibles.",
+            "Essai de 7 jours lié à l’ordinateur, avec filigrane."
+          ]
         },
         {
           "planKey": "yearly",
@@ -271728,7 +271732,11 @@
           "detailsSourceUrl": "https://faceready.ai/pricing",
           "taxInclusion": "ht",
           "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "lastConfirmedOn": "2026-12-31",
+          "featureHighlights": [
+            "Un abonnement couvre jusqu’à deux ordinateurs compatibles.",
+            "L’éditeur annonce ne pas rembourser les abonnements ; vérifie les conditions applicables avant de payer."
+          ]
         }
       ]
     },
@@ -271736,7 +271744,7 @@
       "cautions": [
         "Seven-day watermarked trial, no card. Taxes extra where applicable. Annual plan is prepaid, not a lifetime licence."
       ],
-      "verified_on": "2026-09-27",
+      "verified_on": "2026-12-31",
       "source_domain": "faceready.ai",
       "usage_sensitive": false,
       "compare_plan_kind": "paid",
@@ -271760,7 +271768,11 @@
           "detailsSourceUrl": "https://faceready.ai/pricing",
           "taxInclusion": "ht",
           "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "lastConfirmedOn": "2026-12-31",
+          "featureHighlights": [
+            "One subscription covers up to two compatible computers.",
+            "Seven-day watermarked trial tied to the computer."
+          ]
         },
         {
           "planKey": "yearly",
@@ -271775,7 +271787,11 @@
           "detailsSourceUrl": "https://faceready.ai/pricing",
           "taxInclusion": "ht",
           "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "lastConfirmedOn": "2026-12-31",
+          "featureHighlights": [
+            "One subscription covers up to two compatible computers.",
+            "The vendor says it does not offer refunds; check the applicable terms before paying."
+          ]
         }
       ]
     },

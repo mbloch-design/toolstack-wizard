@@ -2530,12 +2530,12 @@
     "website": "https://faceready.ai/",
     "category": "communication",
     "pricing": {
-      "free": "Essai de 7 jours sans carte, avec filigrane. Pas de forfait gratuit permanent annoncé.",
-      "paid": "19,99 USD/mois ou 119,88 USD/an payés d’avance (équivalent 9,99 USD/mois). Taxes en sus si applicables."
+      "free": "Essai de 7 jours sans carte, avec filigrane. Pas de forfait gratuit permanent annoncé. Essai lié à l’ordinateur, non renouvelé par réinstallation.",
+      "paid": "19,99 USD/mois ou 119,88 USD/an payés d’avance (équivalent 9,99 USD/mois). Taxes en sus si applicables. Un abonnement couvre jusqu’à deux ordinateurs compatibles."
     },
     "description_fr": "Retouche du visage en direct via une caméra virtuelle pour les appels vidéo sur Mac et Windows.",
     "description_en": "Live facial touch-ups through a virtual camera for video calls on Mac and Windows.",
-    "price_verified_on": "2026-09-27",
+    "price_verified_on": "2026-12-31",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
