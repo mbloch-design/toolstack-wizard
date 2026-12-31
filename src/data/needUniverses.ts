@@ -27,6 +27,17 @@ export const NEED_UNIVERSES: Array<{
     ],
   },
   {
+    categoryId: "ai-general", labelFr: "Intelligence artificielle", labelEn: "Artificial Intelligence",
+    subsFr: ["Assistants", "Recherche", "Image et vidéo", "Code"],
+    subsEn: ["Assistants", "Research", "Image and Video", "Code"],
+    related: ["automation", "creation"],
+    picks: [
+      { slug: "chatgpt", takeFr: "Le point de départ pour écrire, analyser et coder.", takeEn: "The starting point for writing, analysis and code." },
+      { slug: "perplexity", takeFr: "Des réponses récentes, avec leurs sources numérotées.", takeEn: "Up-to-date answers, with numbered sources." },
+      { slug: "notebook-lm", takeFr: "Interroge tes propres documents, puis en fait un podcast.", takeEn: "Questions your own documents, then turns them into a podcast." },
+    ],
+  },
+  {
     categoryId: "creation", labelFr: "Création de contenu", labelEn: "Content Creation",
     subsFr: ["Vidéo", "Audio", "Visuels", "3D et effets"],
     subsEn: ["Video", "Audio", "Visuals", "3D and VFX"],

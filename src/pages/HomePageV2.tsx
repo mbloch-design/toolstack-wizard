@@ -12,7 +12,7 @@ import { setSeoTags, setHreflang, setJsonLd, cleanupSeo, SEO_BASE } from "@/lib/
 import { categoryDisplayName } from "@/lib/text";
 import ToolLogo from "@/components/ToolLogo";
 import HeroSectionV2 from "@/components/home/HeroSectionV2";
-import HomeSponsored from "@/components/home/HomeSponsored";
+import HomeSponsored, { HomeNeedSponsored } from "@/components/home/HomeSponsored";
 import StackGoalsSection from "@/components/home/StackGoalsSection";
 import ToolCardImage from "@/components/tool/ToolCardImage";
 import HOME_POSTS from "@/data/home-posts-index.json";
@@ -24,10 +24,8 @@ import HOME_POSTS from "@/data/home-posts-index.json";
    trying to do. Each entry reuses the closest existing category route
    (categoryId is real, labels are overridden here rather than on the shared
    category data, which other pages still read under its original name). AI
-   is deliberately not a universe here: it's cross-cutting, not a
-   destination — it stays a filter/attribute inside the categories it
-   already lives in (ai-general page and data are untouched, just not
-   linked from this row).
+   was left out as cross-cutting until 30 Dec 2026, when Michael asked for
+   it as a need of its own.
    Sub-usage lines are drawn from each category's real tool taxonomy
    (functional_needs / substitution_cluster_v2 in tools_index.json), not
    invented — e.g. Content Creation's top clusters are content-creation,
@@ -277,6 +275,17 @@ export default function HomePageV2() {
                   const tool = bySlug.get(pick.slug);
                   return tool ? [{ tool, take: lang === "en" ? pick.takeEn : pick.takeFr }] : [];
                 });
+                const rows = picks.map(({ tool, take }) => (
+                  <li key={tool.slug}>
+                    <Link to={`${prefix}/tool/${tool.slug}`} className="v2-shelf-pick">
+                      <ToolLogo tool={tool as any} size={52} className="v2-shelf-pick-logo" alt="" />
+                      <span className="v2-shelf-pick-copy">
+                        <span className="v2-shelf-pick-name">{tool.name}</span>
+                        <span className="v2-shelf-pick-take">{displayText(take, lang)}</span>
+                      </span>
+                    </Link>
+                  </li>
+                ));
                 return (
                   <article key={universe.categoryId} className="v2-shelf-cell">
                     {/* Need header: the category's own name (as on the page it opens),
@@ -300,17 +309,10 @@ export default function HomePageV2() {
                       )}
                     </div>
                     <ul className="v2-shelf-picks">
-                      {picks.map(({ tool, take }) => (
-                        <li key={tool.slug}>
-                          <Link to={`${prefix}/tool/${tool.slug}`} className="v2-shelf-pick">
-                            <ToolLogo tool={tool as any} size={52} className="v2-shelf-pick-logo" alt="" />
-                            <span className="v2-shelf-pick-copy">
-                              <span className="v2-shelf-pick-name">{tool.name}</span>
-                              <span className="v2-shelf-pick-take">{displayText(take, lang)}</span>
-                            </span>
-                          </Link>
-                        </li>
-                      ))}
+                      {rows.slice(0, 2)}
+                      <HomeNeedSponsored categoryId={universe.categoryId} tools={tools} lang={lang} prefix={prefix} t={t as (fr: string, en: string) => string}>
+                        {rows.slice(2)}
+                      </HomeNeedSponsored>
                     </ul>
                   </article>
                 );

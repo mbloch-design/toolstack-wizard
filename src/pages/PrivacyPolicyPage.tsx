@@ -52,6 +52,7 @@ const PrivacyPolicyPage = () => {
             <ul className="space-y-1 pl-4 list-disc">
               <li>{t("Générer vos résultats de diagnostic personnalisés", "Generate your personalized diagnostic results")}</li>
               <li>{t("Vous connecter à votre espace, retrouver votre stack sur vos appareils et envoyer les e-mails nécessaires à la confirmation ou à la récupération de votre compte.", "Sign you in to your space, make your stack available across devices and send the emails needed to confirm or recover your account.")}</li>
+              <li>{t("Si vous soumettez un outil, vous envoyer les e-mails de suivi de votre demande. Ils peuvent présenter nos options payantes : répondez « stop » pour ne plus en recevoir.", "If you submit a tool, send you the emails that follow your request. They may present our paid options: reply “stop” to no longer receive them.")}</li>
               {STACK_ALERTS_ENABLED && <li>{t("Si vous le demandez, vous prévenir par e-mail avant un renouvellement ou quand un éditeur annonce un nouveau prix. Chaque message contient un lien pour arrêter.", "If you ask for it, tell you by email before a renewal or when a publisher announces a new price. Every message carries a link to stop.")}</li>}
               <li>{t("Améliorer la qualité de nos recommandations", "Improve the quality of our recommendations")}</li>
               <li>{t("Vous recontacter si vous avez opté pour le suivi", "Follow up if you opted in for communication")}</li>

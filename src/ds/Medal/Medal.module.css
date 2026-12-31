@@ -1,0 +1,53 @@
+.medal {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--tt-space-1);
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.seal {
+  flex: none;
+  width: 18px;
+  height: 18px;
+}
+
+.from {
+  stop-color: var(--tt-aura-brand-a);
+}
+
+.to {
+  stop-color: var(--tt-aura-brand-b);
+}
+
+.mark {
+  fill: none;
+  stroke: var(--tt-on-color);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.label {
+  color: var(--tt-ink-soft);
+  font: var(--tt-eyebrow-font);
+  transition: opacity var(--tt-dur-state) var(--tt-ease);
+}
+
+@media (hover: hover) {
+  .label {
+    opacity: 0;
+  }
+
+  a:hover .label,
+  a:focus-visible .label,
+  .medal:hover .label {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .label {
+    transition: none;
+  }
+}

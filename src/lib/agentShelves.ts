@@ -10,6 +10,9 @@ import type { Lang, McpCard } from "@/lib/agents";
  */
 type Universe = (typeof NEED_UNIVERSES)[number];
 
+/** AI is a need on the homepage (30/12/2026), but no shelf here: everything on this page is for an AI. */
+const UNIVERSES = NEED_UNIVERSES.filter((universe) => universe.categoryId !== "ai-general");
+
 /**
  * Categories no universe names, given the universe that holds their need (17/11): team chat is communication;
  * payments sit with e-commerce, a sub-need of « Développement & No-Code » (Shopify's shelf). No Finance universe exists.
@@ -19,7 +22,7 @@ const HOME: Record<string, string> = { "communication-team": "communication", fi
 const universeOf = (category: string | null) => {
   if (!category) return undefined;
   const home = HOME[category] ?? category;
-  return NEED_UNIVERSES.find((universe) => universe.categoryId === home) ?? NEED_UNIVERSES.find((universe) => universe.related.includes(home));
+  return UNIVERSES.find((universe) => universe.categoryId === home) ?? UNIVERSES.find((universe) => universe.related.includes(home));
 };
 const mutual = (a: Universe, b: Universe) => a.related.includes(b.categoryId) && b.related.includes(a.categoryId);
 

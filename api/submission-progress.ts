@@ -48,9 +48,9 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
 
   // Steps mirror the on-page funnel: 1 Contact, 2 Publication (badge or payment), 3 Details (contact.ts).
-  const stepLabel = progressStep === 1
-    ? "Coordonnées reçues"
-    : isPaid ? "Paiement lancé" : "Installation du badge déclarée";
+  // Michael reads the emails of steps 1 and 3 only (30/12/2026). Pages opened before that still announce step 2: accepted, no email.
+  if (progressStep === 2) return res.status(200).json({ success: true, progressStep });
+  const stepLabel = "Coordonnées reçues";
   const offerLabel = isPaid ? "PAYANT 29 $" : "GRATUIT + BADGE";
   const offerDetail = isPaid
     ? "Publication sous 5 jours · paiement non encore confirmé à cette étape"
@@ -77,7 +77,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       <p><strong>Email :</strong> ${escapeHtml(email)}</p>
       <p><strong>Lien avec l’outil :</strong> ${fallback(submitterRole)}</p>
       <p><strong>Soumis par :</strong> ${fallback(name)}</p>
-      ${progressStep === 2 && !isPaid ? `<p><strong>Page du badge :</strong> ${escapeHtml(badgeUrl)}</p>` : ""}
       <h2>Description</h2>
       <p>${message ? escapeHtml(message).replace(/\n/g, "<br>") : "—"}</p>
     `,

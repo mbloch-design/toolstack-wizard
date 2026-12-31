@@ -150,6 +150,8 @@ for (const [lang, width] of [['fr', 1280], ['en', 1280], ['fr', 390], ['en', 390
  test(`fast track: free request, simulated Creem, answer date (${lang} ${width})`, async ({page}) => {
   await page.setViewportSize({width, height: 844});
   let checkout: URL | undefined; const verified: unknown[] = []; let free: Record<string, unknown> = {};
+  const steps: unknown[] = [];
+  page.on('request', request => { if (new URL(request.url()).pathname === '/api/submission-progress') steps.push(request.postDataJSON().progressStep); });
   await page.route('**/api/verify-badge', route => route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({token:'recipe-only-badge-proof'})}));
   await page.route('**/api/contact', route => { free = route.request().postDataJSON(); return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({success:true})}); });
   await page.route('**/api/verify-payment', route => {
@@ -175,6 +177,8 @@ for (const [lang, width] of [['fr', 1280], ['en', 1280], ['fr', 390], ['en', 390
   await page.getByRole('button',{name:t('Envoyer pour revue →','Submit for review →')}).click();
   const pay = page.getByRole('link',{name:t('Accélérer l’examen de ma fiche · 9 $','Speed up my review · $9')});
   await expect(pay).toBeVisible();
+  // The team hears about the start and the finished form, not about the badge.
+  expect(steps).toEqual([1]);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await pay.click();
   await page.getByRole('link',{name:'Pay'}).click();
@@ -224,3 +228,14 @@ for (const width of [1280, 390]) {
     }
   });
 }
+
+test("the fast-track email opens the priority review, filled in and at half price", async ({ page }) => {
+  await page.goto("/fr/submit?from=fast-track-email&product=Sample&url=https%3A%2F%2Fexample.com");
+  await expect(page.getByLabel("Nom de l'outil")).toHaveValue("Sample");
+  await expect(page.getByLabel("Site officiel")).toHaveValue("https://example.com");
+  await expect(page).toHaveURL(/\/fr\/submit$/);
+  await page.getByLabel("Email", { exact: true }).fill("ada@example.com");
+  await page.getByRole("button", { name: "Continuer vers le paiement →" }).click();
+  const pay = page.getByRole("link", { name: "Payer 14,50 $ et lancer ma fiche" });
+  expect(new URL((await pay.getAttribute("href"))!).searchParams.get("discount_code")).toBe("T6OVH6I6B5");
+});

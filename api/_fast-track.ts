@@ -4,10 +4,11 @@ import type { VercelRequest, VercelResponse } from "../types/vercel-http.js";
 import { AccountApiError, requireAccountsEnabled } from "./_account-auth.js";
 import { readAccountBody } from "./_account-body.js";
 import { readPaidCheckout, validCheckoutId } from "./_payment-verification.js";
+import { escapeHtml, mailHtml } from "./_mail-layout.js";
 import { requireModerator } from "./_reviews.js";
 import { validSubmissionId, type MailPayload } from "./_submission-contract.js";
 import { SUBMISSION_HASH, SubmissionStoreError, getSubmission, redisCommand } from "./_submission-store.js";
-import { FAST_TRACK_PRICE, FAST_TRACK_PRODUCT_ID, fastTrackDueOn, formatDay, isDay, type FastTrackRequest } from "../src/lib/fastTrack.js";
+import { FAST_TRACK_PRICE, FAST_TRACK_PRODUCT_ID, PRIORITY_PROMO, fastTrackDueOn, formatDay, formatNearDay, isDay, priorityFromEmailUrl, type FastTrackRequest } from "../src/lib/fastTrack.js";
 
 /*
  * Coupe-file (29/12/2026) : une demande gratuite déjà enregistrée passe devant les autres.
@@ -52,7 +53,6 @@ async function patch(id: string, key: "notifiedAt" | "handledAt", value: number 
   return raw === null ? null : parseEntry(raw);
 }
 
-const escapeHtml = (value: unknown) => String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
 const oneLine = (value: string) => value.replace(/[\r\n]/g, " ");
 const FROM = "ToolTrim <contact@tooltrim.com>";
 const TEAM = "contact@tooltrim.com";
@@ -73,23 +73,36 @@ export function fastTrackMails(e: Entry): { internal: MailPayload; confirmation:
   const name = escapeHtml(e.toolName);
   const internal: MailPayload = {
     from: FROM, to: TEAM, ...(e.email ? { replyTo: e.email } : {}),
-    subject: `[COUPE-FILE ${FAST_TRACK_PRICE} $] Réponse au plus tard le ${formatDay(e.dueOn, "fr")} : ${oneLine(e.toolName)}`,
-    html: `<p style="font-size:18px;"><strong>À traiter en priorité. Réponse au plus tard le ${formatDay(e.dueOn, "fr")}.</strong></p>
+    subject: `[COUPE-FILE PAYÉ · ${FAST_TRACK_PRICE} $] ${oneLine(e.toolName)} : réponse au plus tard le ${formatDay(e.dueOn, "fr")}`,
+    html: `<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:0 0 24px;border-collapse:separate;">
+        <tr><td style="padding:18px 20px;background:#1E52F1;color:#FFFFFF;border-radius:10px;">
+          <p style="margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.8px;">COUPE-FILE · ${FAST_TRACK_PRICE} $ PAYÉS</p>
+          <p style="margin:0;font-size:18px;font-weight:700;">À traiter en priorité. Réponse au plus tard le ${formatDay(e.dueOn, "fr")}.</p>
+        </td></tr>
+      </table>
       <p><strong>Outil :</strong> ${name}</p><p><strong>Site officiel :</strong> ${escapeHtml(e.toolUrl)}</p>
       <p><strong>Email :</strong> ${escapeHtml(e.email ?? "inconnu, voir la demande d'origine")}</p>
-      <hr /><p>La demande gratuite complète est dans l'email reçu à son envoi. Le badge reste demandé, le lien reste nofollow et la note ne change pas.</p>
+      <hr /><p>La demande gratuite complète est dans l'email [3/3] reçu à son envoi. Le badge reste demandé, le lien reste nofollow et la note ne change pas.</p>
       <p><strong>Si tu refuses l'outil :</strong> rembourse la commande dans Creem (checkout ${escapeHtml(e.checkoutId)}).</p>`,
   };
   const confirmation: MailPayload | null = e.email ? {
     from: FROM, to: e.email, replyTo: TEAM,
     subject: t(`Votre demande passe devant : ${oneLine(e.toolName)}`, `Your request moves to the front: ${oneLine(e.toolName)}`),
-    html: `<!doctype html><html lang="${e.lang}"><body style="margin:0;padding:40px 16px;background:#F5F5F7;color:#1D1D1F;font-family:Inter,Arial,Helvetica,sans-serif;">
-      <div style="max-width:560px;margin:0 auto;padding:40px 32px;background:#FFFFFF;border-radius:16px;">
-      <h1 style="margin:0 0 16px;font-size:26px;line-height:1.2;font-weight:500;">${t("Votre demande passe devant.", "Your request moves to the front.")}</h1>
-      <p style="margin:0 0 16px;font-size:16px;line-height:1.55;">${t(`Nous vous répondrons au sujet de <strong>${name}</strong> au plus tard le <strong>${formatDay(e.dueOn, "fr")}</strong>.`, `We will get back to you about <strong>${name}</strong> by <strong>${formatDay(e.dueOn, "en")}</strong>.`)}</p>
-      <p style="margin:0 0 16px;font-size:16px;line-height:1.55;">${t("Gardez le badge sur votre site d'ici là. Si nous ne retenons pas votre outil, nous vous remboursons.", "Keep the badge on your site until then. If we do not select your tool, we refund you.")}</p>
-      <p style="margin:0;font-size:14px;line-height:1.55;color:#6E6E73;">${t("Le coupe-file accélère notre réponse. Il ne change ni la décision, ni la note, ni le lien, qui reste en nofollow.", "The fast track speeds up our answer. It does not change the decision, the score or the link, which stays nofollow.")}</p>
-      </div></body></html>`,
+    html: mailHtml({
+      lang: e.lang, title: t("Votre demande passe devant.", "Your request moves to the front."),
+      preview: t(`Réponse le ${formatDay(e.dueOn, "fr")} au plus tard.`, `Answer by ${formatDay(e.dueOn, "en")}.`),
+      paragraphs: [t(`Votre paiement est confirmé. Nous examinons <strong>${name}</strong> en priorité.`, `Your payment is confirmed. We are reviewing <strong>${name}</strong> as a priority.`)],
+      when: { label: t("Notre réponse", "Our answer"), value: t(`Le ${formatNearDay(e.dueOn, "fr")} au plus tard`, `By ${formatNearDay(e.dueOn, "en")}`) },
+      after: t("Gardez le badge sur votre site d’ici là. Si nous ne retenons pas votre outil, nous vous remboursons.", "Keep the badge on your site until then. If we do not select your tool, we refund you."),
+      offer: {
+        label: PRIORITY_PROMO.code ? t(`Fiche prioritaire · -${PRIORITY_PROMO.percent}&nbsp;%`, `Priority review · ${PRIORITY_PROMO.percent}% off`) : t("Fiche prioritaire", "Priority review"),
+        title: t("Un lien dofollow vers votre site", "A dofollow link to your site"),
+        text: t("Votre fiche en ligne sous 5&nbsp;jours ouvrés, sans badge, sauf outil contraire à nos conditions. La note n’en dépend jamais.", "Your review live within 5&nbsp;business days, no badge, unless the tool breaches our terms. The score never depends on it."),
+        action: t(`Choisir la fiche · ${PRIORITY_PROMO.code ? PRIORITY_PROMO.fr : "29\u00a0$"}`, `Get the review · ${PRIORITY_PROMO.code ? PRIORITY_PROMO.en : "$29"}`),
+        href: priorityFromEmailUrl(e.lang, e.toolName, e.toolUrl),
+        ...(PRIORITY_PROMO.code ? { note: t(`Au lieu de 29&nbsp;$, avec votre code ${PRIORITY_PROMO.code}. S’il n’apparaît pas au paiement, saisissez-le.`, `Instead of $29, with your code ${PRIORITY_PROMO.code}. If it is missing at checkout, type it in.`) } : {}),
+      },
+    }),
   } : null;
   return { internal, confirmation };
 }

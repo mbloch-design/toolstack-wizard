@@ -3269,7 +3269,7 @@
       "avoid_if": "Tu cherches un outil de SEO web classique (mots-clés, backlinks) plutôt qu'un audit de citation IA",
       "strengths": [
         "Score de préparation et score de citation réelle mesurés séparément, sans note bricolée",
-        "Audit automatique sur 88 critères, sans connecter de source pour lancer l'analyse",
+        "Audit automatique sur 114 critères, sans connecter de source pour lancer l'analyse",
         "Essai Pro de 14 jours sans carte bancaire, en plus du pré-audit gratuit"
       ],
       "weaknesses": [
@@ -3285,7 +3285,7 @@
       "avoid_if": "You're after classic web SEO (keywords, backlinks) rather than an AI-citation audit",
       "strengths": [
         "Preparation score and real-citation score measured separately, no blended number",
-        "Automatic audit across 88 criteria with no source connection required to start",
+        "Automatic audit across 114 criteria with no source connection required to start",
         "14-day Pro trial with no credit card required, in addition to the free pre-audit"
       ],
       "weaknesses": [

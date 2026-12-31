@@ -1,3 +1,16 @@
+## 2026-12-30 · Accueil · Rubrique IA et médaille pour un client mis en avant (branche `claude/project-thread-soz8w7`, local)
+
+- L'accueil a une rubrique IA parmi les besoins : elle avait été écartée exprès, l'IA étant jugée transversale.
+- `catalogPlacements.ts` accepte `{ placement: "home:ai-general", slug, sponsored: true, until }` : la troisième ligne de ce besoin devient payée (toujours trois lignes), avec une médaille (`src/ds/Medal`). « Sponsorisé » apparaît en tout petit au survol ou au focus, et reste affiché sur écran tactile.
+- Premier client : Happia, qui avait déjà sa fiche. Prix relus sur happia.fr le 30/12 (79, 119 et 159 € HT, inchangés) ; l'audit passe de 88 à 114 critères. Mise en avant de 45 jours, jusqu'au 13 février 2027 inclus ; elle se retire seule, sans reconstruire le site.
+
+## 2026-12-30 · Soumettre · Emails de suivi (branche `claude/project-thread-gmdt7o`, local)
+
+- L'équipe reçoit deux emails par demande : [1/3] coordonnées reçues et [3/3] formulaire validé. L'email de l'étape 2 (badge installé ou paiement lancé) est supprimé.
+- L'email du coupe-file payé dit « COUPE-FILE PAYÉ · 9 $ » dans l'objet, avec l'outil et la date limite de réponse. - Les trois emails au client sont refaits : une seule mise en page (`api/_mail-layout.ts`), logo en PNG, « vous », signature ToolTrim, une date et une seule offre.
+- Offre de chaque email : demande gratuite → coupe-file à 9 $ ; coupe-file payé → fiche à 14,50 $ avec le code -50 %, outil déjà rempli ; fiche à 29 $ → visibilité renforcée.
+- Emails commerciaux : information sous le champ email et dans la page Confidentialité, refus en répondant « stop » (à traiter à la main).
+
 ## 2026-12-29 · Soumettre · « 5 critères » sans bande bleue (branche `claude/project-thread-gmdt7o`, local)
 
 - Michael : « bug de couleur de fond ». La bande bleu pâle, reste d'une ancienne version et présente aussi sur tooltrim.com, est retirée : la section est posée sur la feuille blanche.
