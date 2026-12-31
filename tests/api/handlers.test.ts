@@ -116,6 +116,7 @@ describe("contact", () => {
     const h = httpFixture({ ...toolBody, badgeReview, badgeUrl, verificationToken: token }); await contact(h.req, h.res);
     expect(h.body).toEqual({ success: true }); expect(h.res.statusCode).toBe(200);
     expect(fetchPage).toHaveBeenCalledTimes(2); expect(fakes.send).toHaveBeenCalledTimes(2);
+    expect(fakes.send.mock.calls[0][0]).toMatchObject({ to: "contact@tooltrim.com", subject: "[GRATUIT + BADGE][3/3] Sample — Formulaire validé" });
     expect(fakes.send.mock.calls[1][0]).toMatchObject({ to: "ada@example.com", subject: "Request registered — Sample" });
   });
   it("rejects a badge removed after token issuance", async () => {
@@ -129,7 +130,8 @@ describe("contact", () => {
     fetchPage.mockResolvedValue(new Response(JSON.stringify({ id: "ch_local", mode: "prod", status: "completed", product: "prod_2LMoN4zyRhNAb53r3rWpwX", order:{status:"paid"}, metadata: { tooltrim_submission_id: "7ec2090a-9157-43c9-9238-f8931667420d", tooltrim_tool_url: "https://example.com/" } })));
     const h = httpFixture({ ...toolBody, paid: true, lang, checkoutId: "ch_local", paymentReference: "7ec2090a-9157-43c9-9238-f8931667420d" }); await contact(h.req, h.res);
     expect(h.res.statusCode).toBe(200); expect(h.body).toEqual({ success: true }); expect(fakes.send).toHaveBeenCalledTimes(2);
-    expect(fakes.send.mock.calls[1][0].subject).toBe(lang === "fr" ? "Création de ta fiche lancée — Sample" : "Your listing creation has started — Sample");
+    expect(fakes.send.mock.calls[0][0]).toMatchObject({ to: "contact@tooltrim.com", subject: "[PAYANT 29 $][3/3] Sample — Formulaire validé" });
+    expect(fakes.send.mock.calls[1][0]).toMatchObject({ to: "ada@example.com", subject: lang === "fr" ? "Création de ta fiche lancée — Sample" : "Your listing creation has started — Sample" });
   });
   it("keeps the persisted submission when internal delivery fails", async () => {
     vi.spyOn(console, "error").mockImplementation(() => {});
@@ -162,10 +164,35 @@ describe("submission-progress", () => {
     const h = httpFixture({ ...progressBody, progressStep: 2, badgeUrl: "http://example.com/badge" }); await progress(h.req, h.res);
     expect(h.res.statusCode).toBe(400); expect(h.body).toEqual({ error: "Invalid badge URL" }); expect(fakes.send).not.toHaveBeenCalled();
   });
-  it.each([{ progressStep: 1 }, { progressStep: 2, badgeUrl: "https://example.com/badge" }, { progressStep: 2, paid: true }])("accepts valid funnel step: %j", async patch => {
+  it.each([
+    [{ progressStep: 1 }, "[GRATUIT + BADGE][1/3] Sample — Coordonnées reçues"],
+    [{ progressStep: 1, paid: true }, "[PAYANT 29 $][1/3] Sample — Coordonnées reçues"],
+    [{ progressStep: 2, paid: true }, "[PAYANT 29 $][2/3] Sample — Paiement lancé"],
+  ] as const)("keeps essential funnel notification: %j", async (patch, subject) => {
     const h = httpFixture({ ...progressBody, ...patch }); await progress(h.req, h.res);
     expect(h.res.statusCode).toBe(200); expect(h.body).toEqual({ success: true, progressStep: patch.progressStep }); expect(fakes.send).toHaveBeenCalledTimes(1);
-    expect(fakes.send.mock.calls[0][0]).toMatchObject({ to: "contact@tooltrim.com", replyTo: "ada@example.com" });
+    expect(fakes.send.mock.calls[0][0]).toMatchObject({ to: "contact@tooltrim.com", replyTo: "ada@example.com", subject });
+  });
+  it.each([false, undefined, null])("acknowledges repeated free badge step without sending an internal email: paid=%j", async paid => {
+    // The usual success response is independent of provider availability.
+    fakes.send.mockRejectedValue(new Error("provider unavailable"));
+    for (let attempt = 0; attempt < 2; attempt++) {
+      const h = httpFixture({ ...progressBody, progressStep: 2, paid, badgeUrl: "https://example.com/badge" });
+      await progress(h.req, h.res);
+      expect(h.res.statusCode).toBe(200); expect(h.body).toEqual({ success: true, progressStep: 2 });
+    }
+    expect(fakes.send).not.toHaveBeenCalled();
+  });
+  it.each([
+    [{ badgeUrl: undefined }, "Invalid badge URL"],
+    [{ badgeUrl: "http://example.com/badge" }, "Invalid badge URL"],
+    [{ email: "invalid" }, "Invalid submission progress"],
+    [{ lang: "unknown" }, "Invalid submission progress"],
+    [{ toolName: "x".repeat(301) }, "Field too long"],
+  ] as const)("keeps validation of a free badge step before acknowledgement: %j", async (patch, error) => {
+    const h = httpFixture({ ...progressBody, progressStep: 2, paid: false, badgeUrl: "https://example.com/badge", ...patch });
+    await progress(h.req, h.res);
+    expect(h.res.statusCode).toBe(400); expect(h.body).toEqual({ error }); expect(fakes.send).not.toHaveBeenCalled();
   });
   it("returns 500 when progress delivery fails", async () => {
     vi.spyOn(console, "error").mockImplementation(() => {});

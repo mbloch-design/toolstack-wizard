@@ -46,6 +46,9 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (progressStep === 2 && !isPaid && !validHttpsUrl(badgeUrl)) {
     return res.status(400).json({ error: "Invalid badge URL" });
   }
+  // Free submissions keep the initial and final notifications, not the intermediate badge email.
+  // Preserve the validated HTTP acknowledgement, including for retries and older clients.
+  if (progressStep === 2 && !isPaid) return res.status(200).json({ success: true, progressStep });
 
   // Steps mirror the on-page funnel: 1 Contact, 2 Publication (badge or payment), 3 Details (contact.ts).
   const stepLabel = progressStep === 1
