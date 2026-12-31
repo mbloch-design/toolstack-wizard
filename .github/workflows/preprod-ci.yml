@@ -19,8 +19,40 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  scope:
+    name: Classify CI scope
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      mode: ${{ steps.scope.outputs.mode }}
+      slugs: ${{ steps.scope.outputs.slugs }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 20
+      - name: Scope contract fixtures (Git only)
+        run: node --test scripts/ci/scope.test.mjs
+      - name: Prove exact changed files
+        id: scope
+        env:
+          CI_BASE_SHA: ${{ github.event.before || github.event.pull_request.base.sha }}
+        run: |
+          # Independently force full CI for changes to the classifier/gates themselves.
+          if [[ ! "$CI_BASE_SHA" =~ ^[0-9a-f]{40}$ ]] || ! git diff --quiet "$CI_BASE_SHA" "$GITHUB_SHA" -- .github/workflows scripts/ci playwright.catalog-ci.config.ts; then
+            printf 'mode=full\nslugs=[]\n' >> "$GITHUB_OUTPUT"
+          else
+            node scripts/ci/scope.mjs
+          fi
+
   verify:
     name: Verify app
+    needs: scope
+    # Scope failure/absent outputs run full checks; cancellation never yields a green gate.
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-24.04
     # Around 25 min since the agents pages joined the build and the e2e runs (19/11/2026): room for a slow runner.
     timeout-minutes: 45
@@ -28,6 +60,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v5
+
+      - name: Verify the checkout matches the classified SHA
+        if: ${{ needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]' }}
+        run: test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
 
       - name: Setup Node
         uses: actions/setup-node@v5
@@ -56,7 +92,14 @@ jobs:
         run: npm run build
 
       - name: Application unit tests
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm test
+
+      - name: Submitted catalogue and SEO regression fixtures
+        if: ${{ needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]' }}
+        run: |
+          npm run test:catalog-materialization
+          npx vitest run src/test/seo
 
       - name: Prepare local Redis for submission integration tests
         run: |
@@ -82,15 +125,19 @@ jobs:
         run: npx playwright install --with-deps chromium
 
       - name: Account generated routing (public flags off)
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npx playwright test --config playwright.accounts-generated.config.ts
 
       - name: Sidebar preference persistence
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npx playwright test e2e/sidebar-preference.spec.ts
 
       - name: My stack discovery journeys
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm run test:e2e:ma-stack
 
       - name: Journey analytics and consent (isolated providers)
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npx playwright test e2e/stack-analytics.spec.ts e2e/analytics-consent.spec.ts e2e/analytics-csp.spec.ts --output=analytics-test-results
 
       - name: Catalog keyboard and accessibility journeys
@@ -103,10 +150,18 @@ jobs:
         run: npm run test:e2e:r11
 
       - name: Payment return and draft recovery (simulated provider)
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm run test:e2e:payment
 
       - name: Generated HTML hydration tests
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm run test:e2e:hydration
+
+      - name: Changed submission pages (FR/EN, generated HTML and hydration)
+        if: ${{ needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]' }}
+        env:
+          CI_CATALOG_SLUGS: ${{ needs.scope.outputs.slugs }}
+        run: npx playwright test --config playwright.catalog-ci.config.ts --output=catalog-ci-test-results
 
       - name: Hydration report and failure traces
         if: ${{ !cancelled() }}
@@ -122,6 +177,7 @@ jobs:
             search-test-results/
             payment-report/
             payment-test-results/
+            catalog-ci-test-results/
           retention-days: 7
           if-no-files-found: ignore
 
@@ -130,35 +186,48 @@ jobs:
 
   accounts:
     name: Account database and browser contracts
+    needs: scope
+    # Scope failure/absent outputs run full checks; cancellation never yields a green gate.
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
       - uses: actions/setup-node@v5
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         with:
           node-version: 20
           cache: npm
       - run: npm ci
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
       - name: Account migrations, permissions and rollback (ephemeral PostgreSQL)
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm run test:accounts:db
       - name: Member reviews migration, permissions and rollback (ephemeral PostgreSQL)
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm run test:reviews:db
       - name: Assistant access, read-only (ephemeral PostgreSQL)
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm run test:assistant:db
       - name: Install Chromium
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npx playwright install --with-deps chromium
       - name: Account browser journeys (isolated simulated providers)
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm run test:e2e:accounts
       - name: Production build with account flags enabled
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm run build
         env:
           VITE_STACK_ACCOUNT_ENABLED: "true"
           VITE_ACCOUNT_GOOGLE_ENABLED: "true"
           VITE_ACCOUNT_GITHUB_ENABLED: "true"
       - name: Enabled-account hydration with a slow route
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm run test:e2e:hydration -- --workers=1 --grep "saved stack hydrates while the detail route chunk is slow" --output=enabled-hydration-test-results
       - name: Account failure traces
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         uses: actions/upload-artifact@v6
         with:
           name: account-report
@@ -168,8 +237,15 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
 
+      - name: Confirm catalogue-only scope (no unrelated tests skipped on uncertainty)
+        if: ${{ needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]' }}
+        run: echo "Verified submitted-tool JSON-only diff; Verify app retains build and catalogue regression gates."
+
   design:
     name: Design system
+    needs: scope
+    # Scope failure/absent outputs run full checks; cancellation never yields a green gate.
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-24.04
     # Playwright's own image: the visual references are always rendered by the same Linux, fonts and Chromium.
     container: mcr.microsoft.com/playwright:v1.58.2-noble
@@ -177,27 +253,39 @@ jobs:
 
     steps:
       - name: Checkout
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         uses: actions/checkout@v5
 
       - name: Setup Node
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         uses: actions/setup-node@v5
         with:
           node-version: 20
           cache: npm
 
       - name: Install
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm ci
 
       - name: Module CSS uses tokens only
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm run lint:ds
 
       # Storybook review, stories and snapshots are local-only. Keep the
       # browser invariants/contrast and component tests independent of stories.
       - name: Design system browser unit tests
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm run test:ds:ci
+
+      - name: Confirm catalogue-only scope (no unrelated tests skipped on uncertainty)
+        if: ${{ needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]' }}
+        run: echo "Verified submitted-tool JSON-only diff; Verify app retains build and catalogue regression gates."
 
   rubrique-visual:
     name: Agents section references
+    needs: scope
+    # Scope failure/absent outputs run full checks; cancellation never yields a green gate.
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-24.04
     # Playwright's own image: the references are always rendered by the same Linux, fonts and Chromium.
     container: mcr.microsoft.com/playwright:v1.58.2-noble
@@ -206,16 +294,26 @@ jobs:
 
     steps:
       - uses: actions/checkout@v5
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
       - uses: actions/setup-node@v5
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         with:
           node-version: 20
           cache: npm
       - run: npm ci
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
       - name: Build
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm run build
       - name: Agents section audit (editorial text, structure, axe)
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npm run audit:rubrique
       - name: Captures of the 7 pages at 390, 900 and 1280 (FR and EN)
+        if: ${{ !(needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]') }}
         run: npx playwright test -c playwright.rubrique.config.ts -g "capture"
         env:
           RUBRIQUE_CAPTURES: "1"
+
+      - name: Confirm catalogue-only scope (no unrelated tests skipped on uncertainty)
+        if: ${{ needs.scope.result == 'success' && needs.scope.outputs.mode == 'catalog' && needs.scope.outputs.slugs != '' && needs.scope.outputs.slugs != '[]' }}
+        run: echo "Verified submitted-tool JSON-only diff; Verify app retains build and catalogue regression gates."
