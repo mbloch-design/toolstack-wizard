@@ -6,6 +6,8 @@ import react from "@vitejs/plugin-react";
 import path from "path";
 import fs from "fs";
 import crypto from "crypto";
+import { gzipSync } from "node:zlib";
+import type { ToolPageSnapshot } from "./src/lib/toolPageSnapshotContract";
 import postcss from "postcss";
 import { buildClassRuleIndex, selectUsedClassRules, type IndexedRule } from "./scripts/lib/critical-css-class-index";
 import { assertSsrRenderers, projectToolBootstrap } from "./scripts/lib/ssr-contract.mjs";
@@ -891,8 +893,19 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
         // after an external audit flagged /comparatif/* as having no real
         // content for non-JS crawlers). Tool sub-pages (/prix, /alternatives,
         // /avis, /faq) keep the previous meta-only prerender for now.
-        let renderToolPage: ((path: string, tool: any, lang: string) => Promise<{ html: string; relatedPosts: any[] }>) | null = null;
-        let renderComparePage: ((path: string, toolA: any, toolB: any) => Promise<string>) | null = null;
+        let renderToolPage: ((path: string, tool: any, lang: string, bootstrapTool: any) => Promise<{ html: string; relatedPosts: any[]; catalogSnapshot?: ToolPageSnapshot }>) | null = null;
+        let toolSnapshotCount=0,toolSnapshotBytes=0;
+        function toolSnapshotScript(snapshot: ToolPageSnapshot | undefined): string {
+          if(!snapshot) return "";
+          const json=JSON.stringify(snapshot).replace(/<\/script/gi,"<\\/script");
+          const script=`    <script id="__SSR_TOOL_CATALOG__" type="application/json">${json}</script>\n`;
+          toolSnapshotCount++;
+          toolSnapshotBytes+=Buffer.byteLength(script);
+          if(toolSnapshotCount>96 || toolSnapshotBytes>2*1024*1024 || gzipSync(script).length>16*1024) throw new Error("Tool catalogue snapshot pilot exceeded its bounded transport budget");
+          return script;
+        }
+        let renderComparePage: ((path: string, toolA: any, toolB: any, snapshot?: any) => Promise<string>) | null = null;
+        let buildCompareSnapshot: ((path: string, toolA: any, toolB: any) => any) | null = null;
         let renderGuidePage: ((path: string, post: any) => Promise<string>) | null = null;
         let renderStackPage: ((path: string, stack: any) => Promise<string>) | null = null;
         let renderHomePage: ((path: string) => Promise<string>) | null = null;
@@ -921,6 +934,7 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
             assertSsrRenderers(ssrModule, [
               "renderToolPage",
               "renderComparePage",
+              "buildCompareSnapshot",
               "renderGuidePage",
               "renderStackPage",
               "renderHomePage",
@@ -945,6 +959,7 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
             ]);
             renderToolPage = ssrModule.renderToolPage;
             renderComparePage = ssrModule.renderComparePage;
+            buildCompareSnapshot = ssrModule.buildCompareSnapshot;
             renderGuidePage = ssrModule.renderGuidePage;
             renderStackPage = ssrModule.renderStackPage;
             renderHomePage = ssrModule.renderHomePage;
@@ -1104,7 +1119,8 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
 
             if (renderToolPage) {
               try {
-                const { html: markup, relatedPosts } = await renderToolPage(`/${lang}/tool/${slug}`, tool, lang);
+                const bootstrapTool=stripUnservedLocale(tool,lang);
+                const { html: markup, relatedPosts, catalogSnapshot } = await renderToolPage(`/${lang}/tool/${slug}`, tool, lang, bootstrapTool);
                 html = html.replace('<div id="root"></div>', `<div id="root">${markup}</div>`);
                 if (compiledCssPath) {
                   const utilityCss = extractUsedUtilityCss(markup, compiledCssPath);
@@ -1112,12 +1128,13 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
                     html = html.replace('<style id="critical-css">', `<style id="critical-css">${utilityCss}`);
                   }
                 }
-                const ssrJson = JSON.stringify(stripUnservedLocale(tool, lang)).replace(/<\/script/gi, "<\\/script");
+                const ssrJson = JSON.stringify(bootstrapTool).replace(/<\/script/gi, "<\\/script");
                 const relatedPostsJson = JSON.stringify(relatedPosts).replace(/<\/script/gi, "<\\/script");
                 html = html.replace(
                   "</body>",
                   `    <script id="__SSR_TOOL__" type="application/json">${ssrJson}</script>\n` +
-                  `    <script id="__SSR_RELATED_POSTS__" type="application/json">${relatedPostsJson}</script>\n  </body>`
+                  `    <script id="__SSR_RELATED_POSTS__" type="application/json">${relatedPostsJson}</script>\n` +
+                  toolSnapshotScript(catalogSnapshot) + `  </body>`
                 );
               } catch (e) {
                 throw new Error(`SSR render failed for ${lang}/tool/${slug}`, { cause: e });
@@ -1315,7 +1332,8 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
               // real HTML: crawlers without JS (and the schema) now see content.
               if (renderToolPage) {
                 try {
-                  const { html: markup, relatedPosts } = await renderToolPage(`/${lang}/tool/${slug}/${localizedPath}`, tool, lang);
+                  const bootstrapTool=stripUnservedLocale(tool,lang);
+                  const { html: markup, relatedPosts, catalogSnapshot } = await renderToolPage(`/${lang}/tool/${slug}/${localizedPath}`, tool, lang, bootstrapTool);
                   html = html.replace('<div id="root"></div>', `<div id="root">${markup}</div>`);
                   if (compiledCssPath) {
                     const utilityCss = extractUsedUtilityCss(markup, compiledCssPath);
@@ -1323,12 +1341,13 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
                       html = html.replace('<style id="critical-css">', `<style id="critical-css">${utilityCss}`);
                     }
                   }
-                  const ssrJson = JSON.stringify(stripUnservedLocale(tool, lang)).replace(/<\/script/gi, "<\\/script");
+                  const ssrJson = JSON.stringify(bootstrapTool).replace(/<\/script/gi, "<\\/script");
                   const relatedPostsJson = JSON.stringify(relatedPosts).replace(/<\/script/gi, "<\\/script");
                   html = html.replace(
                     "</body>",
                     `    <script id="__SSR_TOOL__" type="application/json">${ssrJson}</script>\n` +
-                    `    <script id="__SSR_RELATED_POSTS__" type="application/json">${relatedPostsJson}</script>\n  </body>`
+                    `    <script id="__SSR_RELATED_POSTS__" type="application/json">${relatedPostsJson}</script>\n` +
+                    toolSnapshotScript(catalogSnapshot) + `  </body>`
                   );
                 } catch (e) {
                   throw new Error(`SSR render failed for ${lang}/tool/${slug}/${localizedPath}`, { cause: e });
@@ -2164,7 +2183,9 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
 
             if (renderComparePage) {
               try {
-                const markup = await renderComparePage(`/${lang}/comparatif/${comp.slugPair}`, toolA, toolB);
+                const comparePath = `/${lang}/comparatif/${comp.slugPair}`;
+                const snapshot = buildCompareSnapshot!(comparePath,toolA,toolB);
+                const markup = await renderComparePage(comparePath, toolA, toolB, snapshot);
                 html = html.replace('<div id="root"></div>', `<div id="root">${markup}</div>`);
                 if (compiledCssPath) {
                   const utilityCss = extractUsedUtilityCss(markup, compiledCssPath);
@@ -2172,7 +2193,7 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
                     html = html.replace('<style id="critical-css">', `<style id="critical-css">${utilityCss}`);
                   }
                 }
-                const ssrJson = JSON.stringify({ toolA, toolB }).replace(/<\/script/gi, "<\\/script");
+                const ssrJson = JSON.stringify({ toolA, toolB, snapshot }).replace(/<\/script/gi, "<\\/script");
                 html = html.replace(
                   "</body>",
                   `    <script id="__SSR_COMPARE__" type="application/json">${ssrJson}</script>\n  </body>`
@@ -2365,6 +2386,7 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
         const subPageCount = tools.length * 2 * 3; // 3 sub-pages (prix, alternatives, avis) × 2 langs
         const guidesCount = allPostsData.length;
         console.log(`✅ Prerender : ${count} tool pages + ${subPageCount} tool sub-pages (${subPagesSsrd} SSR'd) + ${STACKS.length * 2} stack pages (${stacksRendered} SSR'd) + 3 landings + ${SEO_PAGES.length} SEO/pillar pages (${pillarsSsrd} pillars + ${bestOfSsrd} best-of SSR'd) + ${SECTION_PAGES.length} section pages + ${categories.length * 2} category pages (ItemList) + ${FEATURED_COMPARISONS.length * 2} comparisons (${comparisonsRendered} SSR'd) + ${guidesCount} guide pages (${guidesSsrd} SSR'd, Article + FAQPage) + ${explorerAroundRendered} explorer/around pages + 404.html`);
+        console.log(`Tool catalogue pilot: ${toolSnapshotCount} documents, ${toolSnapshotBytes} bytes inline`);
       } catch (e) {
         throw new Error("Prerender failed:", { cause: e });
       }
@@ -2547,7 +2569,20 @@ export default defineConfig(({ mode, isSsrBuild }) => {
   // "false" for an immediate build-time rollback to public.tools + JSON.
   const useCatalogProjectionForFiche = env.VITE_CATALOG_PROJECTION_FICHE !== "false";
 
+  const catalogRevision = crypto.createHash("sha256");
+  for (const file of ["src/data/tools_index.json", "src/data/toolUrlCorrections.json", "src/lib/toolVisibility.ts", "src/lib/catalogSummaryMapper.ts"]) catalogRevision.update(fs.readFileSync(path.resolve(__dirname,file)));
+  const revision=catalogRevision.digest("hex");
+  // Include all data and code that can change the tool-page selection. This
+  // is computed at build time only, never by importing the index in a client.
+  const toolSnapshotRevision=crypto.createHash("sha256").update(revision);
+  const toolSnapshotInputs=["src/data/tools_v4.json","src/lib/toolPageSnapshotContract.ts","src/lib/toolPageSnapshot.ts",
+    "src/lib/toolPageRelations.ts","src/pages/ToolDetailPage.tsx","src/lib/toolSchema.ts","src/lib/alternativesSimilarity.ts",
+    "src/components/tool/ToolPluginsBlock.tsx","src/components/tool/ToolBundleSection.tsx",
+    "src/components/tool/ToolAiBlock.tsx","src/components/tool/ToolExplorePanel.tsx","src/data/comparisons.ts",
+    ...fs.readdirSync(path.resolve(__dirname,"src/data/toolExplore")).filter(name=>name.endsWith(".json")).sort().map(name=>`src/data/toolExplore/${name}`)];
+  for(const file of toolSnapshotInputs) toolSnapshotRevision.update(file).update(fs.readFileSync(path.resolve(__dirname,file)));
   return {
+  define: { __CATALOG_REVISION__: JSON.stringify(revision), __TOOL_SNAPSHOT_REVISION__: JSON.stringify(toolSnapshotRevision.digest("hex")) },
   // The SSR bundle is an intermediate renderer. Static files are copied once
   // by the client build into dist/ and are never read from dist-ssr/.
   publicDir: isSsrBuild ? false : undefined,
@@ -2631,6 +2666,10 @@ export default defineConfig(({ mode, isSsrBuild }) => {
           __dirname,
           isSsrBuild ? "./src/routes/detailPages.server.ts" : "./src/routes/detailPages.client.ts",
         ),
+      },
+      {
+        find: "@/lib/catalogRuntime",
+        replacement: path.resolve(__dirname, isSsrBuild ? "./src/lib/catalogRuntime.ts" : "./src/lib/catalogRuntime.client.ts"),
       },
       { find: "@", replacement: path.resolve(__dirname, "./src") },
     ],

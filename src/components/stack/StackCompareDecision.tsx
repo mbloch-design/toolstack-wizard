@@ -3,7 +3,7 @@ import { Link } from "@/lib/routerLinks";
 import ToolLogo from "@/components/ToolLogo";
 import type { Tool } from "@/data/types";
 import { useStackPins } from "@/hooks/useStackPins";
-import { useToolSummaries, type ToolSummary } from "@/hooks/useSupabaseData";
+import { type ToolSummary } from "@/hooks/useSupabaseData";
 import { useCurrency } from "@/hooks/useCurrency";
 import { useStackPaidPlans } from "@/hooks/useStackPaidPlans";
 import { pairKey, useStackDecisions } from "@/hooks/useStackDecisions";
@@ -22,13 +22,12 @@ import { toolKey } from "@/lib/stackView";
  * HTML prérendu reste le même pour tout le monde.
  */
 
-interface Props { toolA: Tool; toolB: Tool; prefix: string; lang: "fr" | "en"; t: (fr: string, en: string) => string }
+interface Props { toolA: Tool; toolB: Tool; tools: readonly ToolSummary[]; prefix: string; lang: "fr" | "en"; t: (fr: string, en: string) => string }
 
-export default function StackCompareDecision({ toolA, toolB, prefix, lang, t }: Props) {
+export default function StackCompareDecision({ toolA, toolB, tools, prefix, lang, t }: Props) {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   const { state } = useStackPins();
-  const { tools } = useToolSummaries({ refreshRemote: false });
   const { currency } = useCurrency();
   const plans = useStackPaidPlans();
   const money = (amount: number) => `≈ ${formatAmount(Math.round(amount), currency, lang)}${t("/mois", "/mo")}`;

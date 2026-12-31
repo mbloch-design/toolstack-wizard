@@ -1,6 +1,6 @@
 import { translateBattleCopy } from '@/data/comparisonBattlesEn';
 import { affiliateComparisonGuides, comparisonOffers, comparisonVisuals } from '@/data/affiliateComparisonGuides';
-import { useState } from "react";
+import { useContext, useState } from "react";
 import { Link } from "@/lib/routerLinks";
 import { useLang } from '@/hooks/useLang';
 import ToolLogo from '@/components/ToolLogo';
@@ -11,9 +11,11 @@ import { ComparisonOfferLinks, ComparisonSourceLinks } from './ComparisonOutboun
 import { affiliateDisclosureText } from '@/lib/externalLink';
 import type { Tool } from '@/data/types';
 import type { CompareEditorialContent } from '@/pages/ComparePage';
-import { activeCampaignKlaviyoGuides, chatgptClaudeGuides, type ComparisonDecisionGuide } from '@/data/comparisonDecisionGuides';
-import { pilotComparisonGuides } from '@/data/comparisonDecisionGuidesPilot';
-import { useToolSummaries } from '@/hooks/useSupabaseData';
+import { type ComparisonDecisionGuide } from '@/data/comparisonDecisionGuides';
+import { useToolSummaries, type ToolSummary } from '@/hooks/useSupabaseData';
+import { SsrComparePairContext } from '@/contexts/catalogSsrContexts';
+import { comparisonAlternativeKeys, matchingComparisonSnapshot, resolveComparisonAlternatives, resolveComparisonGuide } from '@/lib/comparisonSnapshot';
+import { catalogRemoteReadsEnabled } from '@/lib/catalogReadSource';
 import { comparisonPriceDisplay, comparisonPriceText } from '@/lib/comparisonPricing';
 import { publishedToolTrimScore } from '@/lib/toolTrimScore';
 import { localizePlanName } from '@/lib/planNames';
@@ -25,11 +27,23 @@ import { useAgentAssistant } from '@/hooks/useAgentAssistant';
 
 interface Props { toolA: Tool; toolB: Tool; content: CompareEditorialContent; slugPair: string }
 
-export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair }: Props) {
+export default function ComparisonDecisionPage(props: Props) {
+  const {lang} = useLang();
+  const ssrPair = useContext(SsrComparePairContext);
+  const keys = comparisonAlternativeKeys(props.toolA,props.toolB,resolveComparisonAlternatives(props.slugPair,props.content,lang));
+  const snapshot = !catalogRemoteReadsEnabled() && matchingComparisonSnapshot(ssrPair?.snapshot,props.slugPair,lang,keys);
+  return snapshot ? <ComparisonDecisionPresentation {...props} toolSummaries={snapshot} /> : <FullComparison {...props} />;
+}
+
+function FullComparison(props: Props) {
+  const { tools } = useToolSummaries({ refreshRemote: false });
+  return <ComparisonDecisionPresentation {...props} toolSummaries={tools} />;
+}
+
+function ComparisonDecisionPresentation({ toolA, toolB, content, slugPair, toolSummaries }: Props & { toolSummaries: readonly ToolSummary[] }) {
   const [assistant] = useAgentAssistant();
   const { lang, t, prefix } = useLang();
   const [audience, setAudience] = useState<'solo' | 'team'>('solo');
-  const { tools: toolSummaries } = useToolSummaries({ refreshRemote: false });
   const priceOf = (tool: Tool) => comparisonPriceText(tool, lang);
   // Plan units are stored in French ("par utilisateur"); translate the known ones.
   const unitLabel = (unit?: string | null) => {
@@ -54,8 +68,8 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
     { name: 'Klaviyo', slug: 'klaviyo', url: 'https://www.klaviyo.com/pricing/', affiliated: false, primary: false, label: t('Voir les offres Klaviyo', 'View Klaviyo plans') },
   ] : undefined;
   const visual = comparisonVisuals[slugPair];
-  const reviewed = newGuide || pilotComparisonGuides[slugPair]?.[lang] || (affiliateComparison ? activeCampaignKlaviyoGuides[lang] : slugPair === 'chatgpt-vs-claude' ? chatgptClaudeGuides[lang] : undefined);
-  const curated = reviewed || (slugPair === 'chatgpt-vs-claude' ? chatgptClaudeGuides[lang] : undefined);
+  const reviewed = resolveComparisonGuide(slugPair,lang);
+  const curated = reviewed;
   const scenarios = reviewed
     ? (affiliateComparison ? [reviewed.scenarios[1], reviewed.scenarios[0]] : reviewed.scenarios).map(s => ({ situation: s.situation, choice: s.choice, reason: s.reason, limits: [s.limit] }))
     : toolsForEditorial().map(s => ({ ...s, situation: '' }));
@@ -70,7 +84,7 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
     ? content.decisiveCriteria.map(c => ({ title: pick(c.title, c.titleEn), a: pick(c.toolA, c.toolAEn), b: pick(c.toolB, c.toolBEn), takeaway: pick(c.decision, c.decisionEn) }))
     : content.tableRows.filter(c => !/prix|price|coût|cost/i.test(c.criterion)).map(c => ({ title: pick(c.criterion, c.criterionEn), a: pick(c.toolA, c.toolAEn), b: pick(c.toolB, c.toolBEn), takeaway: pick(c.verdictLabel, c.verdictLabelEn) })));
   const faq = reviewed?.faq ?? content.faq.map(f => ({ question: pick(f.q, f.qEn), answer: pick(f.a, f.aEn) }));
-  const alternatives = curated?.alternatives ?? content.alternatives.map(a => ({ ...a, reason: pick(a.reason, a.reasonEn) }));
+  const alternatives = resolveComparisonAlternatives(slugPair,content,lang);
   const tools = [toolA, toolB];
   const assistantLine = compareAssistant({ slug: toolA.slug || toolA.id, name: toolA.name }, { slug: toolB.slug || toolB.id, name: toolB.name }, assistant, lang === 'en' ? 'en' : 'fr');
   const date = reviewed?.checkedAt || content.checkedAt;
@@ -147,7 +161,7 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
           tools in aligned columns, so a row reads in one sweep. */}
       {/* Personal follow-up of "Compare" from My stack: decide for my stack
           right after the verdict. Client-only, prerendered HTML unchanged. */}
-      <StackCompareDecision toolA={toolA} toolB={toolB} prefix={prefix} lang={lang} t={t} />
+      <StackCompareDecision toolA={toolA} toolB={toolB} tools={toolSummaries} prefix={prefix} lang={lang} t={t} />
       <section id="comparaison" className="cp-guide-section cp-spec" aria-labelledby="cp-differences-title">
         <h2 id="cp-differences-title">{t('Comparez selon votre usage', 'Compare by use case')}</h2>
         <div className="cp-spec-table" role="table" aria-label={t(`${toolA.name} et ${toolB.name} comparés`, `${toolA.name} and ${toolB.name} compared`)}>

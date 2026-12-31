@@ -6,6 +6,7 @@ import { Puzzle, ArrowRight } from "@/lib/icons";
 import { useCurrency } from "@/hooks/useCurrency";
 import { formatCurrencyAmount } from "@/lib/currency";
 import { resolveDisplayPrice } from "@/lib/nativePricing";
+import { toolHostSlugMatches } from "@/lib/toolPageRelations";
 
 interface Props {
   tool: Tool;
@@ -21,17 +22,9 @@ export default function ToolPluginsBlock({ tool, allTools, prefix, lang, t }: Pr
   const toolType = (tool as any).tool_type as string;
   const hostAppSlug = (tool as any).host_app as string | undefined;
 
-  // Bidirectional slug matching: "after-effects" matches "adobe-after-effects"
-  // because adobe-after-effects ends with "-after-effects"
-  function slugMatches(toolSlug: string, hostValue: string): boolean {
-    return toolSlug === hostValue ||
-      toolSlug.endsWith(`-${hostValue}`) ||
-      toolSlug.replace(/^[^-]+-/, "") === hostValue; // strip first segment: adobe-after-effects → after-effects
-  }
-
   // ── Case 1: this tool is a plugin/satellite — find the host app
   const hostApp = hostAppSlug
-    ? allTools.find(t => slugMatches((t as any).slug || t.id, hostAppSlug))
+    ? allTools.find(t => toolHostSlugMatches((t as any).slug || t.id, hostAppSlug))
     : null;
 
   // ── Case 2: this tool is a host — find all its plugins
@@ -40,7 +33,7 @@ export default function ToolPluginsBlock({ tool, allTools, prefix, lang, t }: Pr
     .filter(t => {
       const ha = (t as any).host_app as string | undefined;
       if (!ha) return false;
-      return (t as any).tool_type === "plugin" && slugMatches(toolId, ha);
+      return (t as any).tool_type === "plugin" && toolHostSlugMatches(toolId, ha);
     })
     .slice(0, 8);
 

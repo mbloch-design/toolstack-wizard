@@ -101,23 +101,23 @@
     "website": "https://asana.com",
     "category": "organization",
     "pricing": {
-      "free": "Plan gratuit : Gestion de base des tâches et des projets pour les particuliers et petites équipes jusqu'à 10 membres.",
-      "paid": "Dès 9,63 $/mois en paiement annuel, plan Starter."
+      "free": "Personal gratuit permanent : jusqu’à 2 utilisateurs, tâches et projets illimités.",
+      "paid": "Starter 10,99 $/utilisateur/mois en annuel ou 13,49 $ en mensuel ; Advanced 24,99 $ en annuel ou 30,49 $ en mensuel. Tous les forfaits payants démarrent à 2 sièges."
     },
     "description_fr": "Asana est un outil de gestion de projets et de tâches avec tableaux, frise, calendrier, automatisation des flux et reporting multi-projets pour les équipes.",
     "description_en": "Asana is a project and task management tool with boards, timelines, calendars, workflow automation and cross-project reporting for teams.",
-    "price_verified_on": "2026-06-24",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
       "keep_if": "Tu gères une équipe de 2 personnes ou plus et as besoin de frises partagées, d'automatisation et de reporting au-delà d'une simple liste de tâches",
       "avoid_if": "Tu travailles seul et n'as besoin que d'un suivi de tâches basique : le plan gratuit suffit déjà, sans passer à l'offre payante",
       "strengths": [
-        "Le plan gratuit est pleinement utilisable pour les petites équipes jusqu'à 10 membres, pas juste un essai limité",
+        "Personal gratuit permanent pour les tâches et projets, jusqu’à deux utilisateurs",
         "L'automatisation et le reporting sont accessibles dès la première offre payante, pas réservés à une offre entreprise"
       ],
       "weaknesses": [
-        "L'offre Advanced, qui débloque portefeuilles et objectifs, impose un minimum de 2 sièges : impossible d'y accéder seul",
+        "Les abonnements payants commencent à 2 sièges, même si tu travailles seul",
         "Le tarif Enterprise est sur devis, donc budgétiser au-delà d'Advanced demande de contacter les ventes"
       ]
     },
@@ -127,11 +127,11 @@
       "keep_if": "You manage a team of 2 or more and need shared timelines, automation and reporting beyond a simple task list",
       "avoid_if": "You work alone and only need basic task tracking: the Free plan already covers that without upgrading",
       "strengths": [
-        "The Free plan is fully usable for small teams up to 10 members, not just a limited trial",
+        "Permanent Free Personal for tasks and projects, up to two users",
         "Workflow automation and reporting are available from the entry paid tier, not locked to an enterprise plan"
       ],
       "weaknesses": [
-        "The Advanced tier, which unlocks portfolios and goals, has a 2-seat purchase minimum, so a true solo user cannot access it alone",
+        "All paid subscriptions start at two seats, even if you work alone",
         "Enterprise pricing is quote-only, so budgeting beyond Advanced requires contacting sales"
       ]
     }

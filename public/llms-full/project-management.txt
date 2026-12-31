@@ -104,41 +104,41 @@
     "website": "https://clickup.com",
     "category": "project-management",
     "pricing": {
-      "free": "Plan gratuit : 60 Mo de stockage, tâches illimitées, jusqu'à 2 équipes/espaces, 1 formulaire, vues de base, 100 exécutions d'automatisation par mois.",
-      "paid": "Dès 7 $/mois en paiement annuel, plan Unlimited."
+      "free": "Free Forever permanent : membres et tâches illimités, 60 Mo, 100 actions d’automatisation/mois.",
+      "paid": "Core dès 9 $/utilisateur/mois en annuel, Business 17 $, MAX 100 $. Enterprise sur devis. Tous les membres de l’espace sont concernés par le passage au payant ; vérifier les crédits IA et quotas au moment de payer."
     },
     "description_fr": "Outil de gestion de travail tout-en-un : tâches, documents, tableaux de bord et chat, plan gratuit limité, formules payantes par siège.",
     "description_en": "All-in-one work management tool combining tasks, docs, dashboards and chat, with a 60 MB free plan and per-seat paid tiers.",
     "alternatives": [
       "notion"
     ],
-    "price_verified_on": "2026-09-25",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Ton équipe a besoin de réunir tâches, documents et tableaux de bord dans un seul outil et tu es prêt à configurer un espace personnalisable",
-      "avoid_if": "Tu veux un outil simple basé sur des tableaux sans phase de configuration, ou tu as besoin de fonctionnalités IA incluses dans le prix de base",
+      "keep_if": "Ton équipe veut réunir demandes, tâches, docs et suivi dans une structure commune",
+      "avoid_if": "Tu veux surtout une liste de tâches simple ou un tableau Kanban sans phase de configuration",
       "strengths": [
-        "Tâches, documents, tableaux de bord et chat sont réunis dans un seul espace plutôt que dans plusieurs outils",
-        "Le suivi du temps natif et les automatisations sont intégrés à chaque formule payante, sans module séparé"
+        "Tâches et documents reliés, vues adaptables",
+        "Stockage sans limite dès Core et automatisations intégrées"
       ],
       "weaknesses": [
-        "Le stockage du plan gratuit est plafonné à seulement 60 Mo",
-        "Les fonctionnalités IA complètes nécessitent un module payant séparé en plus du prix de la formule"
+        "Configuration et discipline de l’équipe nécessaires",
+        "Coût collectif, crédits IA et quotas à anticiper"
       ]
     },
     "verdict_en": {
       "score": "3.4/5",
       "label": "Good",
-      "keep_if": "Your team needs tasks, docs and dashboards unified in one tool and is willing to configure a customizable workspace",
-      "avoid_if": "You want a simple board-based tool without a configuration phase, or need AI features bundled into the base price",
+      "keep_if": "Your team wants requests, tasks, docs and reporting in a shared structure",
+      "avoid_if": "You mainly need a simple to-do list or Kanban without a setup phase",
       "strengths": [
-        "Tasks, docs, dashboards and chat are unified in one workspace instead of several separate tools",
-        "Native time tracking and automations are built into every paid plan, not sold as a separate module"
+        "Connected tasks and docs, adaptable views",
+        "Unlimited storage from Core and built-in automation"
       ],
       "weaknesses": [
-        "Free plan storage is capped at only 60 MB",
-        "Full AI features require a separate paid add-on on top of the plan price"
+        "Setup and team discipline are required",
+        "Team-wide cost, AI credits and quota limits need planning"
       ]
     }
   },

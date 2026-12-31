@@ -1973,38 +1973,38 @@
     "website": "https://tidio.com",
     "category": "communication",
     "pricing": {
-      "free": "Free limité ; essai de 7 jours sans carte, puis retour au gratuit.",
-      "paid": "Tarifs EUR localisés : Starter 29 €/mois pour 100 conversations facturables ; Growth dès 59 € pour 250. Quotas Lyro AI et Flows distincts. Les 50 conversations Lyro offertes sont uniques, pas mensuelles. Taxes à confirmer."
+      "free": "Plan gratuit permanent : 50 conversations humaines et 100 visiteurs Flows/mois ; 50 conversations Lyro offertes une seule fois. Essai de 7 jours sans carte.",
+      "paid": "Tarifs publics USD en mensuel : Starter humain 29 $ pour 100 conversations ; Starter IA 39 $ pour 50 conversations partagées. Growth humain dès 49 $ (200), Growth IA dès 75 $ (100). Plus dès 300 $ hors usage. Annuel : 10 mois facturés pour 12."
     },
     "description_fr": "Chat client, tickets et agent IA Lyro pour le support.",
     "description_en": "Customer chat, tickets and the Lyro AI support agent.",
-    "price_verified_on": "2026-09-27",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Tu traites régulièrement des demandes client répétitives",
-      "avoid_if": "Tu n’as pas de contenu fiable pour encadrer les réponses IA",
+      "keep_if": "Tu veux centraliser les demandes de support et automatiser les plus répétitives",
+      "avoid_if": "Tu n’as pas de réponses fiables à fournir à Lyro ou ton support se limite à quelques emails",
       "strengths": [
-        "Chat et tickets réunis",
-        "Automatisations et transfert humain"
+        "Chat, tickets et messagerie sociale au même endroit",
+        "Lyro peut transmettre les demandes à l’équipe"
       ],
       "weaknesses": [
-        "Trois compteurs d’usage distincts",
-        "Réponses IA à contrôler"
+        "Le mode IA augmente fortement le budget à volume égal",
+        "Le contenu de support et les réponses IA doivent être maintenus"
       ]
     },
     "verdict_en": {
       "score": "3.6/5",
       "label": "Very good",
-      "keep_if": "You regularly handle repetitive customer requests",
-      "avoid_if": "You lack reliable content to guide AI answers",
+      "keep_if": "You want one support inbox and automation for repetitive requests",
+      "avoid_if": "Your answers are not reliable enough for Lyro, or a few emails already cover your support",
       "strengths": [
-        "Chat and tickets together",
-        "Automation and human handoff"
+        "Chat, tickets and social messaging in one inbox",
+        "Lyro can hand requests over to the team"
       ],
       "weaknesses": [
-        "Three separate usage counters",
-        "AI answers need checking"
+        "AI mode substantially increases cost at the same volume",
+        "Support content and AI answers require maintenance"
       ]
     }
   },
@@ -2530,12 +2530,12 @@
     "website": "https://faceready.ai/",
     "category": "communication",
     "pricing": {
-      "free": "Essai de 7 jours sans carte, avec filigrane. Pas de forfait gratuit permanent annoncé.",
-      "paid": "19,99 USD/mois ou 119,88 USD/an payés d’avance (équivalent 9,99 USD/mois). Taxes en sus si applicables."
+      "free": "Essai de 7 jours sans carte, avec filigrane. Pas de forfait gratuit permanent annoncé. Essai lié à l’ordinateur, non renouvelé par réinstallation.",
+      "paid": "19,99 USD/mois ou 119,88 USD/an payés d’avance (équivalent 9,99 USD/mois). Taxes en sus si applicables. Un abonnement couvre jusqu’à deux ordinateurs compatibles."
     },
     "description_fr": "Retouche du visage en direct via une caméra virtuelle pour les appels vidéo sur Mac et Windows.",
     "description_en": "Live facial touch-ups through a virtual camera for video calls on Mac and Windows.",
-    "price_verified_on": "2026-09-27",
+    "price_verified_on": "2026-12-31",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",

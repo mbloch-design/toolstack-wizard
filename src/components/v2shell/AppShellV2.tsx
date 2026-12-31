@@ -9,7 +9,7 @@ import Button from "@/ds/Button/Button";
 import { MenuGroup, MenuLink } from "@/ds/Shell/Shell";
 import { matchPath, useLocation, useNavigate } from "react-router-dom";
 import { Link } from "@/lib/routerLinks";
-import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Plug, Home, Lightbulb, ChevronLeft, Bookmark, LayoutGrid, Boxes, Columns2, CirclePlus, MoreHorizontal, Menu, Languages } from "@/lib/icons";
 import type { IconComponent } from "@/lib/icons";
 import ShellMenuBody, { RouterLink, ShellAccountMenu } from "@/components/v2shell/ShellMenuBody";
@@ -310,7 +310,7 @@ export default function AppShellV2({ children }: { children: ReactNode }) {
             start={phone
               ? (mobileParent ? <BackLink link={RouterLink} to={mobileParent.href!} label={mobileParent.label} icon={<ChevronLeft />} />
                 : <Link to={prefix || "/"} aria-label="ToolTrim" className="shell-phone-logo"><img className="shell-logo-full" src={logoToolTrim} alt="ToolTrim" width={110} height={24} /></Link>)
-              : isHome ? <HomeGreeting /> : breadcrumb ? <Crumbs link={RouterLink} homeIcon={<Home />} label={t("Fil d’Ariane", "Breadcrumb")} items={breadcrumb.map((item) => ({ label: item.label, to: item.href }))} /> : null}
+              : isHome ? <Suspense fallback={null}><HomeGreeting /></Suspense> : breadcrumb ? <Crumbs link={RouterLink} homeIcon={<Home />} label={t("Fil d’Ariane", "Breadcrumb")} items={breadcrumb.map((item) => ({ label: item.label, to: item.href }))} /> : null}
             end={<>
               <SearchTrigger label={t("Rechercher", "Search")} shortcut={shortcut} onClick={() => openSearch(topbarRef.current?.querySelector<HTMLButtonElement>("button[aria-keyshortcuts]") ?? null)} />
               {!phone && <ShellAccountMenu languageHref={languageHref} />}

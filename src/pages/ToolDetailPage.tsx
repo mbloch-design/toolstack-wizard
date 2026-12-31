@@ -10,7 +10,7 @@ import type { CatalogEditingPresentation } from "@/lib/catalogEditingPresentatio
 import { LangContext, useLang } from "@/hooks/useLang";
 import { CurrencyContext, useCurrency } from "@/hooks/useCurrency";
 import { useToolBySlug, useToolSummaries, useCategories, type ToolSummary } from "@/hooks/useSupabaseData";
-import { useEffect, useRef, useState } from "react";
+import { useContext, useEffect, useRef, useState } from "react";
 import { ArrowRight, Check, CirclePlus, CircleMinus, ExternalLink, Lightbulb } from "@/lib/icons";
 import ToolLogo from "@/components/ToolLogo";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -50,7 +50,10 @@ import type { Advice } from "@/lib/agents";
 import { getToolTutorials } from "@/data/toolTutorials";
 import { getToolMediaImages } from "@/data/toolMedia";
 import { computeToolTrimScore } from "@/lib/toolTrimScore";
-import { findSimilarTools, functionalAffinity } from "@/lib/alternativesSimilarity";
+import { resolveToolPageRelations } from "@/lib/toolPageRelations";
+import { SsrToolContext, SsrToolPageSnapshotContext } from "@/contexts/catalogSsrContexts";
+import { matchingToolPageSnapshot } from "@/lib/toolPageSnapshotContract";
+import { catalogRemoteReadsEnabled } from "@/lib/catalogReadSource";
 import ToolFAQSection from "@/components/tool/ToolFAQSection";
 import { getGuidesForTool } from "@/lib/toolGuides";
 import { getStacksForTool } from "@/lib/toolStacks";
@@ -69,7 +72,7 @@ import { affiliateDisclosureText, isAffiliateDestination, lienAvecCommission, re
 import { splitRatingEvidence, collectRatingSources } from "@/lib/ratingEvidence";
 import { hasEditorialSubstance } from "@/lib/editorialSubstance";
 import { toolPageHeadingSuffix, toolSeoDescription, toolSeoTitle, type ToolSeoPage } from "@/lib/toolSeo";
-import { toolDisplayPrice, resolveToolAlternatives } from "@/lib/toolSchema";
+import { toolDisplayPrice } from "@/lib/toolSchema";
 import { getExplorerHref } from "@/lib/toolExploration";
 
 /* ─────────────────────────────────────────────────────────────────────────────
@@ -119,15 +122,31 @@ export type ToolDetailPresentationProps = {
 };
 
 const ToolDetailPage = () => {
+  const { pathname } = useLocation();
+  const ssrTool=useContext(SsrToolContext);
+  const snapshot=useContext(SsrToolPageSnapshotContext);
+  const tools=matchingToolPageSnapshot(snapshot,pathname,ssrTool,catalogRemoteReadsEnabled());
+  return tools ? <SnapshotToolRoute tools={tools} /> : <FullToolRoute />;
+};
+
+// The two paths deliberately share the same presentation child. The complete
+// catalogue consumer mounts only when a cold SSR snapshot cannot be used.
+function SnapshotToolRoute({ tools }: { tools: ToolSummary[] }) {
+  return <ToolRoutePresentation tools={tools} />;
+}
+function FullToolRoute() {
+  const { tools } = useToolSummaries();
+  return <ToolRoutePresentation tools={tools} />;
+}
+function ToolRoutePresentation({ tools }: { tools: ToolSummary[] }) {
   const { lang } = useLang();
   const { currency } = useCurrency();
   const { slug } = useParams();
   const { tool, loading } = useToolBySlug(slug);
-  const { tools } = useToolSummaries();
   const { categories } = useCategories();
   return <ToolDetailPresentation tool={tool} tools={tools} categories={categories}
     lang={lang} currency={currency} loading={loading} privateMode={false} />;
-};
+}
 
 /** The single fiche JSX, shared by public routes/prerender and controlled drafts. */
 export function ToolDetailPresentation(props: ToolDetailPresentationProps) {
@@ -303,58 +322,9 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
   /* ── Derived values ── */
   const category   = categories.find((c: any) => c.id === tool.categoryId);
   const tutorials = getToolTutorials(tool.slug || tool.id);
-  // Même résolution que le prérendu (src/lib/toolSchema.ts) : la FAQ et le
-  // balisage doivent citer les mêmes alternatives.
-  const alternatives = resolveToolAlternatives(tool, tools);
-  // Whether the "Alternatives" section/pill has anything to show at all —
-  // curated/cover-overlap alternatives above, OR a same-cluster substitute
-  // that clears the similarity gate, OR a featured head-to-head comparison.
-  // Drives both the pill nav (hide the tab) and the section itself (don't
-  // render a heading + intro paragraph above nothing).
-  const clusterTools = (tool as any).substitution_cluster_v2
-    ? findSimilarTools(
-        tool,
-        tools.filter((ct: any) => ct.substitution_cluster_v2 === (tool as any).substitution_cluster_v2 && ct.id !== tool.id),
-      ).slice(0, 6)
-    : [];
-
-  // Voisinage de categorie, servi uniquement quand aucun substitut direct
-  // n'existe.
-  //
-  // 525 pages /alternatives sur 1074 ne contenaient aucun bloc : le titre
-  // promettait « Meilleures alternatives à X » et la page n'en citait aucune.
-  // C'est la deuxieme famille du site en clics et la seule ou une demande
-  // mesuree faisait face a une offre vide.
-  //
-  // La cause est en amont du score : 40 % des outils n'ont pas de cluster de
-  // substitution, et 19 % n'ont pas de `verticals`, or la similarite est le
-  // produit de deux indices de Jaccard, qu'un ensemble vide annule. Remplir ces
-  // champs est le vrai correctif, suivi a part.
-  //
-  // Le libelle compte autant que la liste. Un audit externe avait trouve des
-  // outils d'assurance sante presentes comme « substituables directement » a
-  // Asana. On n'affirme donc pas la substituabilite ici : on propose un
-  // voisinage de categorie, et on le dit.
-  // La categorie seule ne suffit pas a qualifier un voisin : « creation »
-  // compte 226 outils, et un classement par note y proposait FLUX AI et
-  // Grammarly en face d'Ableton Live. Le recouvrement des besoins fonctionnels
-  // fait le tri, et il est le seul champ renseigne sur 100 % du catalogue,
-  // contrairement a `verticals`. Sur le meme exemple il remonte Logic Pro et
-  // Pro Tools a 1,00, Audacity a 0,40, et ecarte Grammarly a 0.
-  const sameCategoryTools = (alternatives.length > 0 || clusterTools.length > 0)
-    ? []
-    : tools
-        .filter((ct: any) => ct.categoryId && ct.categoryId === (tool as any).categoryId && ct.id !== tool.id)
-        .map((ct: any) => ({ ct, affinity: functionalAffinity(tool, ct) }))
-        .filter((x) => x.affinity > 0)
-        .sort((a, b) => b.affinity - a.affinity || String(a.ct.name).localeCompare(String(b.ct.name)))
-        // One shared generic need ("creator-workflow") put Adcreative AI next
-        // to Acast. A neighbour must share a real part of the needs, and stay
-        // within half of the best neighbour's score. Catalogue-wide this
-        // empties 3 lists, which fall back to the exploration link below.
-        .filter((x, _i, ranked) => x.affinity >= 0.25 && x.affinity >= ranked[0].affinity * 0.5)
-        .slice(0, 6)
-        .map((x) => x.ct);
+  // The projection builder and this presentation use the same alternatives,
+  // cluster similarity and category-neighborhood selectors; no ranking change.
+  const { alternatives, clusterTools, sameCategoryTools } = resolveToolPageRelations(tool,tools);
 
   const hasFeaturedComparison = FEATURED_COMPARISONS.some(
     (c: any) => c.toolA === (tool.slug || tool.id) || c.toolB === (tool.slug || tool.id),

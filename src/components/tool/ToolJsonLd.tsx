@@ -1,3 +1,4 @@
+import type { ToolSummary } from "@/lib/catalogSummaryMapper";
 import { useEffect } from "react";
 import type { Tool } from "@/data/types";
 import { setJsonLd, cleanupSeo, SEO_BASE } from "@/lib/seo";
@@ -10,7 +11,7 @@ interface Props {
   displayPrice: number;
   /** null quand aucune verification tarifaire n'a eu lieu. */
   verifiedOn: string | null;
-  alternatives: Tool[];
+  alternatives: ToolSummary[];
   lang: string;
   includeFaq?: boolean;
   canonicalUrl?: string;

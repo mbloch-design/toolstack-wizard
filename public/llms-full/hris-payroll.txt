@@ -227,38 +227,38 @@
     "website": "https://www.deel.com/",
     "category": "hris-payroll",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 49 $/mois, plan Contractor Management."
+      "free": "Pas de plan gratuit des services de gestion des travailleurs ; démo gratuite sur demande.",
+      "paid": "Gestion de prestataire dès 49 $/contrat actif/mois ; EOR dès 599 $/salarié/mois ; PEO américain dès 125 $/salarié/mois. COR affiché dès 325 $/embauche ; frais mensuels et éventuel dépôt à établir au devis."
     },
-    "description_fr": "Deel gère les paiements de prestataires, le PEO américain et l'embauche en portage salarial mondial, facturé par travailleur de 49 à 599 dollars par mois.",
-    "description_en": "Deel handles contractor payments, US PEO and global Employer-of-Record hiring, priced per worker from 49 to 599 dollars a month.",
-    "price_verified_on": "2026-09-25",
+    "description_fr": "Gestion des contrats et paiements de prestataires, emploi à l’étranger (EOR) et PEO américain, avec coût selon le statut.",
+    "description_en": "Contractor contracts and payments, overseas employment (EOR), and US PEO, with fees depending on worker status.",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Garde Deel si tu dois payer ou employer légalement des personnes dans des pays où tu n'as pas d'entité locale",
-      "avoid_if": "Évite le plan EOR si tu as déjà une entité locale dans le pays, car une paie directe coûte en général moins cher que 599 dollars par salarié et par mois",
+      "keep_if": "Tu emploies ou engages des personnes dans plusieurs pays et veux regrouper les démarches",
+      "avoid_if": "Tu factures tes propres prestations en indépendant sans recruter, ou tu disposes déjà d’une solution de paie locale adaptée",
       "strengths": [
-        "Couvre les paiements de prestataires, le PEO et l'EOR sur une seule plateforme plutôt que de jongler avec des prestataires séparés par pays",
-        "Aucun engagement long terme requis ; la facturation est mensuelle sans engagement, par travailleur"
+        "Contrats, factures et paiements au même endroit",
+        "Plusieurs modèles pour des statuts et pays différents"
       ],
       "weaknesses": [
-        "L'EOR mondial à 599 dollars par salarié et par mois est coûteux face à une paie locale directe là où l'entreprise est déjà présente",
-        "Le coût augmente directement avec l'effectif dans chaque catégorie d'embauche utilisée, ce qui grimpe vite pour une équipe en croissance"
+        "Frais multipliés par les contrats et services",
+        "Pays, responsabilités et coût total à valider avant engagement"
       ]
     },
     "verdict_en": {
       "score": "3.4/5",
       "label": "Good",
-      "keep_if": "Keep Deel if you need to legally pay or employ people in countries where you have no local entity",
-      "avoid_if": "Avoid the EOR plan if you already have a local entity in the country, since direct payroll is typically cheaper than 599 dollars per employee per month",
+      "keep_if": "You employ or engage people in several countries and need one operational workflow",
+      "avoid_if": "You invoice your own freelance services without hiring, or already have suitable local payroll",
       "strengths": [
-        "Covers contractor payments, PEO and EOR in one platform instead of juggling separate vendors per country",
-        "No long-term contract required; billing is month-to-month per worker"
+        "Contracts, invoices and payments in one workflow",
+        "Different models for worker statuses and countries"
       ],
       "weaknesses": [
-        "Global EOR at 599 dollars per employee per month is expensive compared to direct local payroll where the company already has a presence",
-        "Cost scales directly with headcount across every hiring category used, which adds up fast for a growing team"
+        "Fees scale with contracts and services",
+        "Country, obligations and full cost need validation before committing"
       ]
     }
   },

@@ -157,6 +157,13 @@ const COMPARISON_BATTLE_EN: Record<string, string> = {
     "The real risk is paying for Pro or AI Premium with no clear split of roles.",
 
   // ── ClickUp vs Asana ───────────────────────────────────────────────────
+  "Personal gratuit, collaboration à deux personnes au maximum.": "Free Personal plan, up to two collaborators.",
+  "Core : accès IA en essai et crédits mutualisés ; Business : modèles standard et crédits supplémentaires.": "Core: AI trial and pooled credits; Business: standard models and additional credits.",
+  "9 USD/utilisateur/mois en annuel": "$9/user/month billed annually",
+  "10,99 USD/utilisateur/mois en annuel": "$10.99/user/month billed annually",
+  "Comparer le coût de tous les sièges et la configuration.": "Compare all seat costs and setup effort.",
+  "Free puis Core à 9 USD/utilisateur/mois en annuel.": "Free, then Core at $9/user/month billed annually.",
+  "Tous les membres de l’espace passent au payant ; crédits IA et configuration à anticiper.": "The entire workspace upgrades; budget for AI credits and setup.",
   "Complexité de configuration et risque de sur-outillage.":
     "Setup complexity, and the risk of over-tooling.",
   "Vous voulez un outil très complet à coût bas.":

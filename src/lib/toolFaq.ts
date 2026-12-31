@@ -1,3 +1,4 @@
+import type { ToolSummary } from "@/lib/catalogSummaryMapper";
 import type { Tool } from "../data/types";
 import { formatToolPrice } from "./currencyRates";
 import { formatCurrencyAmount } from "./currency";
@@ -22,7 +23,7 @@ export function buildToolFaqs(
   lang: string,
   displayPrice: number,
   verifiedOn: string | null,
-  alternatives: Tool[]
+  alternatives: ToolSummary[]
 ): ToolFaqEntry[] {
   const isFr = lang !== "en";
   const freeAlts = alternatives.filter((a) => a.defaultMonthlyPrice === 0 && hasConfirmedFreeTier(a)).slice(0, 3);

@@ -1,37 +1,53 @@
 {
   "slug": "activecampaign",
   "author": "ToolTrim - Mike",
-  "verified_on": "2026-08-30",
+  "verified_on": "2026-12-30",
   "sources": [
     {
       "label": "ActiveCampaign (site officiel)",
       "url": "https://www.activecampaign.com"
+    },
+    {
+      "label": "Tarifs officiels",
+      "url": "https://www.activecampaign.com/pricing"
+    },
+    {
+      "label": "FAQ facturation et essai",
+      "url": "https://www.activecampaign.com/about/faq"
+    },
+    {
+      "label": "Capacités de l’essai gratuites",
+      "url": "https://help.activecampaign.com/hc/en-us/articles/218789987-Free-trial-capabilities"
+    },
+    {
+      "label": "Quotas et dépassements d’envois",
+      "url": "https://help.activecampaign.com/hc/en-us/articles/10918125380764-About-email-send-limits-and-overage-fees"
     }
   ],
   "facts": {
     "what": "Plateforme d'automatisation marketing autonome pour email, SMS, WhatsApp et autres canaux, avec des agents IA pilotant les campagnes et des analyses avancées.",
     "what_en": "Autonomous marketing automation platform for email, SMS, WhatsApp and multichannel engagement, with AI agents managing campaigns and advanced analytics.",
-    "pricing_model": "Abonnement par nombre de contacts et fonctionnalités ; essai gratuit 14 jours",
+    "pricing_model": "Abonnement par contacts, prix US pour 1 000 contacts : annuel et mensuel distincts.",
     "free_tier": {
-      "exists": true,
-      "detail": "Essai gratuit de 14 jours sans carte bancaire ; pas de plan gratuit permanent"
+      "exists": false,
+      "detail": "Essai 14 jours, 1 utilisateur, 100 envois et pas de plafond de contacts annoncé dans l’aide du 20/12/2026 ; aucun forfait gratuit permanent."
     },
     "plans": [
       {
         "name": "Starter",
-        "price": "À partir de montants sur la page officielle selon le nombre de contacts"
+        "price": "15 $US/mois en annuel ou 19 $US au mois"
       },
       {
         "name": "Plus",
-        "price": "Montants sur la page officielle"
+        "price": "49 $US/mois en annuel ou 59 $US au mois"
       },
       {
         "name": "Pro",
-        "price": "Montants sur la page officielle"
+        "price": "79 $US/mois en annuel ou 99 $US au mois"
       },
       {
         "name": "Enterprise",
-        "price": "Montants sur demande"
+        "price": "145 $US/mois en annuel ou 179 $US au mois"
       }
     ],
     "key_features": [
@@ -44,32 +60,33 @@
   "fr": {
     "verdict": {
       "keepIf": [
-        "Vous gérez plusieurs canaux (email, SMS, WhatsApp) et besoin d'une automation avancée.",
-        "Vous voulez des agents IA gérant vos campagnes automatiquement.",
-        "Vous avez une base de contacts volumineuse à segmenter."
+        "Tu envoies des campagnes régulières et as besoin de parcours conditionnels selon les comportements ou attributs des contacts.",
+        "La segmentation et l’automatisation justifient leur coût pour ton volume de contacts.",
+        "Tu souhaites relier marketing et ventes, après avoir vérifié les fonctions CRM et options nécessaires."
       ],
       "avoidIf": [
-        "Vous cherchez un outil gratuit sans limitation.",
-        "Vous vous concentrez uniquement sur l'email sans multi-canal.",
-        "Votre budget est très limité et vous débutez."
+        "Tu veux un forfait gratuit durable ou ta liste dépasse les limites de l’essai sans budget établi.",
+        "Tu envoies surtout une newsletter simple et n’utiliseras pas les automatisations avancées.",
+        "Le coût selon le nombre de contacts et les options dépasse la valeur attendue."
       ],
-      "threshold": "ActiveCampaign s'impose pour des entreprises consolidant plusieurs canaux sous un seul outil IA ; pour un usage email simple, une alternative gratuite suffit."
+      "threshold": "ActiveCampaign est surtout pertinent lorsque les parcours conditionnels et la segmentation servent une stratégie marketing régulière. Teste d’abord le parcours complet dans les limites de l’essai, puis vérifie le prix associé à ton nombre de contacts, au mode de facturation et aux options indispensables."
     },
     "pros": [
-      "Agents IA robustes pour l'automatisation multichannel.",
-      "Intégrations très nombreuses (1000+).",
-      "Analytics et insights avancés pour optimiser les résultats.",
-      "Essai gratuit 14 jours sans engagement."
+      "Automatisations conditionnelles pour adapter les parcours aux actions des contacts.",
+      "Segmentation et campagnes email réunies dans le même environnement.",
+      "Plus de 1 000 intégrations annoncées par l’éditeur.",
+      "Essai de 14 jours sans carte bancaire pour évaluer les fonctions avant de payer."
     ],
     "cons": [
-      "Pas de plan gratuit permanent.",
-      "Prix élevé à grande échelle de contacts.",
-      "Interface dense pour les débutants."
+      "Aucun forfait gratuit permanent ; l’essai est limité à 1 utilisateur et 100 emails envoyés.",
+      "Le prix augmente avec le volume de contacts et les options retenues.",
+      "Le forfait Starter limite la segmentation et à cinq actions par automatisation."
     ],
     "use_cases": [
-      "Construire une stratégie multi-canal (email + SMS + WhatsApp).",
-      "Automatiser des séquences de vente complexes.",
-      "Analyser en profondeur la performance des campagnes."
+      "Automatiser l’accueil, le suivi ou la réactivation selon les actions d’un contact.",
+      "Segmenter une audience et personnaliser des campagnes email récurrentes.",
+      "Relier les campagnes marketing aux processus commerciaux, après vérification des fonctions CRM incluses ou en option.",
+      "Ajouter SMS ou WhatsApp si le canal, le forfait et le budget le permettent."
     ],
     "relevant_for": [
       "Agences marketing",
@@ -80,32 +97,33 @@
   "en": {
     "verdict": {
       "keepIf": [
-        "You manage multiple marketing channels (email, SMS, WhatsApp) and need advanced automation.",
-        "You want AI agents managing your campaigns autonomously.",
-        "You have a large contact database requiring complex segmentation."
+        "You send campaigns regularly and need conditional journeys based on contact behavior or attributes.",
+        "Segmentation and automation justify the cost at your contact volume.",
+        "You want to connect marketing and sales after checking which CRM capabilities and add-ons you need."
       ],
       "avoidIf": [
-        "You're looking for a free tool without limitations.",
-        "You focus purely on email marketing without multi-channel needs.",
-        "Your budget is tight and you're just starting out."
+        "You need a lasting free plan, or the trial limits do not fit and you have no paid-tool budget.",
+        "You mainly send a simple newsletter and would not use advanced automations.",
+        "Pricing at your contact count and required add-ons exceeds the expected value."
       ],
-      "threshold": "ActiveCampaign makes sense for consolidating multiple channels under one AI platform; for simple email-only needs, a free alternative is sufficient."
+      "threshold": "ActiveCampaign is most relevant when conditional journeys and segmentation support a recurring marketing strategy. Test the full workflow within the trial limits, then confirm pricing for your contact count, billing term and required add-ons."
     },
     "pros": [
-      "Powerful AI agents for multichannel automation.",
-      "Extensive integrations (1000+).",
-      "Advanced analytics and insights for optimization.",
-      "14-day free trial with no strings attached."
+      "Conditional automations adapt customer journeys to contact behavior.",
+      "Email campaigns and segmentation in one platform.",
+      "More than 1,000 integrations, according to the vendor.",
+      "A 14-day trial with no credit card required lets you evaluate the product before paying."
     ],
     "cons": [
-      "No permanent free plan.",
-      "Pricing climbs steeply with contact volume.",
-      "Dense interface for beginners."
+      "No permanent free plan; the trial is limited to 1 user and 100 emails sent.",
+      "Pricing increases with contact volume and selected add-ons.",
+      "Starter limits segmentation and allows five actions per automation."
     ],
     "use_cases": [
-      "Build a multi-channel strategy (email + SMS + WhatsApp).",
-      "Automate complex sales sequences.",
-      "Deep-dive campaign performance analysis."
+      "Automate onboarding, follow-up or re-engagement based on contact behavior.",
+      "Segment an audience and personalize recurring email campaigns.",
+      "Connect marketing campaigns with sales workflows after checking which CRM features are included or add-ons.",
+      "Add SMS or WhatsApp only when the channel is available for your market and budget."
     ]
   }
 }

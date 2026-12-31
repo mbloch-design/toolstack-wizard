@@ -32,7 +32,7 @@ async function emittedRows(ssr = false, customRows?: Record<string, unknown>[], 
   const chunk = output.output.find(item => item.type === "chunk" && item.isEntry);
   if (!chunk || chunk.type !== "chunk") throw new Error("No fixture entry");
   const emitted = await import(`data:text/javascript;base64,${Buffer.from(chunk.code).toString("base64")}`);
-  return { rows, emitted: emitted.default, bytes: Buffer.byteLength(chunk.code), gzipBytes: gzipSync(chunk.code, { level: 9 }).length, sourceUntouched: await readFile(file, "utf8") === source };
+  return { rows, emitted: emitted.default, emittedCode: chunk.code, bytes: Buffer.byteLength(chunk.code), gzipBytes: gzipSync(chunk.code, { level: 9 }).length, sourceUntouched: await readFile(file, "utf8") === source };
 }
 
 it("omits historical aliases from browser bytes while retaining every visible field and source row", async () => {
@@ -68,4 +68,15 @@ describe("real catalogue transport fixture", () => {
     expect(compact.gzipBytes).toBeLessThan(baseline.gzipBytes * 0.98);
     expect(compact.sourceUntouched).toBe(true);
   });
+});
+
+
+it("decodes without allocating an intermediate two-element array per catalogue field, preserving special own keys", async () => {
+  const source = JSON.parse('[{"id":"one","__proto__":{"marker":true},"constructor":null,"pricingEn":null,"0":"zero"},{"id":"two","name":"Two"}]');
+  const { emitted, emittedCode } = await emittedRows(false, source);
+  expect(emitted).toEqual(source);
+  expect(emitted.map(Object.keys)).toEqual(source.map(Object.keys));
+  expect(Object.hasOwn(emitted[0], "__proto__")).toBe(true);
+  expect(Object.getPrototypeOf(emitted[0])).toBe(Object.prototype);
+  expect(emittedCode).not.toContain("Object.fromEntries");
 });

@@ -1,69 +1,71 @@
 {
   "slug": "trainual",
   "author": "ToolTrim — Mike",
-  "verified_on": "2026-07-24",
+  "verified_on": "2026-12-30",
   "sources": [
     {
-      "label": "Trainual — Training & Operations Platform (site officiel)",
-      "url": "https://trainual.com"
+      "label": "Trainual — Tarification officielle",
+      "url": "https://trainual.com/pricing"
     }
   ],
   "facts": {
-    "what": "Plateforme de formation et opérations pour standardiser comment le travail s'effectue, combinant documentation SOP, onboarding, tracking, goals/scorecard, meetings management avec IA assistant Q&A.",
-    "what_en": "Training and operations platform to standardize how work gets done, combining SOP documentation, onboarding, tracking, goals/scorecards, meeting management with AI Q&A assistant.",
-    "pricing_model": "Tarification personnalisée sur demande. Pas de tarifs publics affichés. Démo/consultation requise.",
+    "what": "Procédures internes, onboarding et suivi de formation des équipes.",
+    "what_en": "Internal procedures, onboarding and employee training tracking.",
+    "pricing_model": "Chaque suite démarre à 5 $/utilisateur/mois, facturée annuellement. Engagement annuel minimal de 3 000 $ et mise en place dès 1 000 $ en une fois. Le devis définit coûts finaux et options.",
     "free_tier": {
       "exists": false,
-      "detail": "Pas de plan gratuit. Tarification sur devis uniquement (contact commercial/démo)."
+      "detail": "Pas de plan gratuit ni d’essai gratuit ; démonstration sur rendez-vous."
     },
     "plans": [
       {
-        "name": "Plans Personnalisés",
-        "price": "Tarification sur demande (contact commercial)"
+        "name": "Devis",
+        "price": "Chaque suite démarre à 5 $/utilisateur/mois, facturée annuellement. Engagement annuel minimal de 3 000 $ et mise en place dès 1 000 $ en une fois. Le devis définit coûts finaux et options."
+      },
+      {
+        "name": "Training",
+        "price": "5 $/mois en annuel ; Tarif de départ par utilisateur. Minimum annuel global : 3 000 $."
+      },
+      {
+        "name": "Operations",
+        "price": "5 $/mois en annuel ; Tarif de départ par utilisateur. Minimum annuel global : 3 000 $."
+      },
+      {
+        "name": "Performance",
+        "price": "5 $/mois en annuel ; Tarif de départ par utilisateur. Minimum annuel global : 3 000 $."
       }
     ],
     "key_features": [
-      "Training Suite : documentation SOP, onboarding paths",
-      "AI Q&A pour réponses instant sur processus",
-      "Operations Suite : meeting management, decision tracking",
-      "Performance Suite : feedback, reviews (coming soon)",
-      "Role-based training paths et org chart",
-      "Goal planning et KPI scorecards",
-      "Team updates et action item tracking",
-      "1 000+ intégrations (Slack, Google, etc)",
-      "E-signature pour completion tracking",
-      "Video, flowcharts, step-by-step guides"
+      "Formation et suivi des acquis liés aux procédures.",
+      "Trois suites modulaires, utilisables séparément.",
+      "Procédures internes, onboarding et suivi de formation des équipes."
     ]
   },
   "fr": {
     "verdict": {
       "keepIf": [
-        "Vous standardisez processus et operations équipe.",
-        "Vous avez besoin SOP documentation centralisée.",
-        "AI Q&A pour FAQ processus importent."
+        "Tu dois prouver que les nouvelles recrues maîtrisent les procédures et que les contenus sont à jour."
       ],
       "avoidIf": [
-        "Vous cherchez solution entièrement gratuite.",
-        "Vous êtes micro-équipe sans processus formels.",
-        "Vous préférez outils spécialisés séparés."
+        "Quelques procédures dans un wiki suffisent à ton équipe."
       ],
-      "threshold": "Trainual convient équipes moyennes standardisant processus ; pour solo, documentation Notion/Wiki suffisent."
+      "threshold": "À envisager quand tu as des responsables de contenu et un besoin de formation récurrent. Le budget minimal de première année dépasse largement le prix affiché par siège.",
+      "billingTraps": [
+        {
+          "title": "Une équipe de 25 peut-elle payer 125 $/mois ?",
+          "text": "25 × 5 $ × 12 donnent 1 500 $ pour une suite au tarif de départ, mais le minimum d’abonnement est de 3 000 $/an. Ajoute la mise en place dès 1 000 $ : compte au moins 4 000 $ la première année, avant taxes et options éventuelles."
+        }
+      ]
     },
     "pros": [
-      "IA Q&A pour réponses instant processus.",
-      "Plateforme intégrée training + operations.",
-      "Documentation multimédias (video, flowcharts).",
-      "Intégrations 1 000+ incluses."
+      "Formation et suivi des acquis liés aux procédures.",
+      "Trois suites modulaires, utilisables séparément."
     ],
     "cons": [
-      "Tarification personnalisée (pas transparence).",
-      "Pas de plan gratuit.",
-      "Performance Suite encore en development."
+      "Minimum annuel et prestation de mise en place.",
+      "Maintenance continue des contenus indispensable."
     ],
     "use_cases": [
-      "Créer SOP documentation centralisée équipe.",
-      "Standardiser onboarding nouveaux employés.",
-      "Autorépondre FAQ processus via IA."
+      "Procédures internes, onboarding et suivi de formation des équipes."
     ],
     "relevant_for": [
       "Directeurs opérations",
@@ -74,32 +76,29 @@
   "en": {
     "verdict": {
       "keepIf": [
-        "You standardize team processes and operations.",
-        "You need centralized SOP documentation.",
-        "AI Q&A for process FAQs matters."
+        "You need evidence that new hires understand procedures and that content stays current."
       ],
       "avoidIf": [
-        "You're looking for entirely free solution.",
-        "You're micro-team without formal processes.",
-        "You prefer separate specialized tools."
+        "A small set of wiki pages already serves your team."
       ],
-      "threshold": "Trainual fits mid-size teams standardizing processes; for solo, Notion/Wiki documentation suffices."
+      "threshold": "Consider it when you have named content owners and recurring training needs. The first-year budget floor is much higher than the advertised seat price.",
+      "billingTraps": [
+        {
+          "title": "Can 25 users pay $125/month?",
+          "text": "25 × $5 × 12 comes to $1,500 for one suite at its starting rate, but the subscription has a $3,000 annual minimum. Add implementation from $1,000: budget at least $4,000 in year one, before possible taxes and add-ons."
+        }
+      ]
     },
     "pros": [
-      "AI Q&A for instant process answers.",
-      "Integrated training + operations platform.",
-      "Multimedia documentation (video, flowcharts).",
-      "1,000+ integrations included."
+      "Training and learning tracking linked to procedures.",
+      "Three modular suites available separately."
     ],
     "cons": [
-      "Custom pricing (no transparency).",
-      "No free plan.",
-      "Performance Suite still in development."
+      "Annual minimum plus implementation fee.",
+      "Ongoing content maintenance is essential."
     ],
     "use_cases": [
-      "Create centralized SOP documentation.",
-      "Standardize new employee onboarding.",
-      "Auto-answer process FAQs via AI."
+      "Internal procedures, onboarding and employee training tracking."
     ]
   }
 }

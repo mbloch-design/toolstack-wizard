@@ -3029,12 +3029,12 @@ Sources:
     "website": "https://www.activecampaign.com",
     "category": "crm",
     "pricing": {
-      "free": "Essai de 14 jours sans carte bancaire, limité à 100 contacts et 100 emails envoyés. Aucun forfait gratuit permanent.",
-      "paid": "Pour 1 000 contacts, les tarifs affichés commencent à 15 $US/mois pour Starter, 49 $US/mois pour Plus et 79 $US/mois pour Pro, avec facturation annuelle. Le prix évolue selon le nombre de contacts, le forfait, le pays et les options."
+      "free": "Aucun forfait gratuit permanent. Essai 14 jours sans carte bancaire : 1 utilisateur, contacts sans plafond annoncé et 100 emails maximum.",
+      "paid": "Pour 1 000 contacts, prix US : Starter 15 $/mois en annuel (180 $/an) ou 19 $ au mois ; Plus 49 $ ou 59 $ ; Pro 79 $ ou 99 $ ; Enterprise 145 $ ou 179 $. Les premières valeurs correspondent à l’engagement annuel. Options et volume en sus."
     },
     "description_fr": "Email marketing et automatisation des parcours clients, avec segmentation et options CRM.",
     "description_en": "Email marketing and customer journey automation, with segmentation and optional CRM capabilities.",
-    "price_verified_on": "2026-09-26",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "keep_if": "Tu envoies des campagnes régulières et as besoin de parcours conditionnels selon les comportements ou attributs des contacts",
       "avoid_if": "Tu veux un forfait gratuit durable ou ta liste dépasse les limites de l’essai sans budget établi",
@@ -3044,7 +3044,7 @@ Sources:
         "Plus de 1 000 intégrations annoncées par l’éditeur"
       ],
       "weaknesses": [
-        "Aucun forfait gratuit permanent ; l’essai est limité à 100 contacts et 100 emails envoyés",
+        "Aucun forfait gratuit permanent ; l’essai est limité à 1 utilisateur et 100 emails envoyés",
         "Le prix augmente avec le volume de contacts et les options retenues",
         "Le forfait Starter limite la segmentation et à cinq actions par automatisation"
       ]
@@ -3058,7 +3058,7 @@ Sources:
         "More than 1,000 integrations, according to the vendor"
       ],
       "weaknesses": [
-        "No permanent free plan; the trial is limited to 100 contacts and 100 emails sent",
+        "No permanent free plan; the trial is limited to 1 user and 100 emails sent",
         "Pricing increases with contact volume and selected add-ons",
         "Starter limits segmentation and allows five actions per automation"
       ]
@@ -5603,23 +5603,23 @@ Sources:
     "website": "https://asana.com",
     "category": "organization",
     "pricing": {
-      "free": "Plan gratuit : Gestion de base des tâches et des projets pour les particuliers et petites équipes jusqu'à 10 membres.",
-      "paid": "Dès 9,63 $/mois en paiement annuel, plan Starter."
+      "free": "Personal gratuit permanent : jusqu’à 2 utilisateurs, tâches et projets illimités.",
+      "paid": "Starter 10,99 $/utilisateur/mois en annuel ou 13,49 $ en mensuel ; Advanced 24,99 $ en annuel ou 30,49 $ en mensuel. Tous les forfaits payants démarrent à 2 sièges."
     },
     "description_fr": "Asana est un outil de gestion de projets et de tâches avec tableaux, frise, calendrier, automatisation des flux et reporting multi-projets pour les équipes.",
     "description_en": "Asana is a project and task management tool with boards, timelines, calendars, workflow automation and cross-project reporting for teams.",
-    "price_verified_on": "2026-06-24",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
       "keep_if": "Tu gères une équipe de 2 personnes ou plus et as besoin de frises partagées, d'automatisation et de reporting au-delà d'une simple liste de tâches",
       "avoid_if": "Tu travailles seul et n'as besoin que d'un suivi de tâches basique : le plan gratuit suffit déjà, sans passer à l'offre payante",
       "strengths": [
-        "Le plan gratuit est pleinement utilisable pour les petites équipes jusqu'à 10 membres, pas juste un essai limité",
+        "Personal gratuit permanent pour les tâches et projets, jusqu’à deux utilisateurs",
         "L'automatisation et le reporting sont accessibles dès la première offre payante, pas réservés à une offre entreprise"
       ],
       "weaknesses": [
-        "L'offre Advanced, qui débloque portefeuilles et objectifs, impose un minimum de 2 sièges : impossible d'y accéder seul",
+        "Les abonnements payants commencent à 2 sièges, même si tu travailles seul",
         "Le tarif Enterprise est sur devis, donc budgétiser au-delà d'Advanced demande de contacter les ventes"
       ]
     },
@@ -5629,11 +5629,11 @@ Sources:
       "keep_if": "You manage a team of 2 or more and need shared timelines, automation and reporting beyond a simple task list",
       "avoid_if": "You work alone and only need basic task tracking: the Free plan already covers that without upgrading",
       "strengths": [
-        "The Free plan is fully usable for small teams up to 10 members, not just a limited trial",
+        "Permanent Free Personal for tasks and projects, up to two users",
         "Workflow automation and reporting are available from the entry paid tier, not locked to an enterprise plan"
       ],
       "weaknesses": [
-        "The Advanced tier, which unlocks portfolios and goals, has a 2-seat purchase minimum, so a true solo user cannot access it alone",
+        "All paid subscriptions start at two seats, even if you work alone",
         "Enterprise pricing is quote-only, so budgeting beyond Advanced requires contacting sales"
       ]
     }
@@ -10050,41 +10050,41 @@ Sources:
     "website": "https://clickup.com",
     "category": "project-management",
     "pricing": {
-      "free": "Plan gratuit : 60 Mo de stockage, tâches illimitées, jusqu'à 2 équipes/espaces, 1 formulaire, vues de base, 100 exécutions d'automatisation par mois.",
-      "paid": "Dès 7 $/mois en paiement annuel, plan Unlimited."
+      "free": "Free Forever permanent : membres et tâches illimités, 60 Mo, 100 actions d’automatisation/mois.",
+      "paid": "Core dès 9 $/utilisateur/mois en annuel, Business 17 $, MAX 100 $. Enterprise sur devis. Tous les membres de l’espace sont concernés par le passage au payant ; vérifier les crédits IA et quotas au moment de payer."
     },
     "description_fr": "Outil de gestion de travail tout-en-un : tâches, documents, tableaux de bord et chat, plan gratuit limité, formules payantes par siège.",
     "description_en": "All-in-one work management tool combining tasks, docs, dashboards and chat, with a 60 MB free plan and per-seat paid tiers.",
     "alternatives": [
       "notion"
     ],
-    "price_verified_on": "2026-09-25",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Ton équipe a besoin de réunir tâches, documents et tableaux de bord dans un seul outil et tu es prêt à configurer un espace personnalisable",
-      "avoid_if": "Tu veux un outil simple basé sur des tableaux sans phase de configuration, ou tu as besoin de fonctionnalités IA incluses dans le prix de base",
+      "keep_if": "Ton équipe veut réunir demandes, tâches, docs et suivi dans une structure commune",
+      "avoid_if": "Tu veux surtout une liste de tâches simple ou un tableau Kanban sans phase de configuration",
       "strengths": [
-        "Tâches, documents, tableaux de bord et chat sont réunis dans un seul espace plutôt que dans plusieurs outils",
-        "Le suivi du temps natif et les automatisations sont intégrés à chaque formule payante, sans module séparé"
+        "Tâches et documents reliés, vues adaptables",
+        "Stockage sans limite dès Core et automatisations intégrées"
       ],
       "weaknesses": [
-        "Le stockage du plan gratuit est plafonné à seulement 60 Mo",
-        "Les fonctionnalités IA complètes nécessitent un module payant séparé en plus du prix de la formule"
+        "Configuration et discipline de l’équipe nécessaires",
+        "Coût collectif, crédits IA et quotas à anticiper"
       ]
     },
     "verdict_en": {
       "score": "3.4/5",
       "label": "Good",
-      "keep_if": "Your team needs tasks, docs and dashboards unified in one tool and is willing to configure a customizable workspace",
-      "avoid_if": "You want a simple board-based tool without a configuration phase, or need AI features bundled into the base price",
+      "keep_if": "Your team wants requests, tasks, docs and reporting in a shared structure",
+      "avoid_if": "You mainly need a simple to-do list or Kanban without a setup phase",
       "strengths": [
-        "Tasks, docs, dashboards and chat are unified in one workspace instead of several separate tools",
-        "Native time tracking and automations are built into every paid plan, not sold as a separate module"
+        "Connected tasks and docs, adaptable views",
+        "Unlimited storage from Core and built-in automation"
       ],
       "weaknesses": [
-        "Free plan storage is capped at only 60 MB",
-        "Full AI features require a separate paid add-on on top of the plan price"
+        "Setup and team discipline are required",
+        "Team-wide cost, AI credits and quota limits need planning"
       ]
     }
   },
@@ -12454,38 +12454,38 @@ Sources:
     "website": "https://www.deel.com/",
     "category": "hris-payroll",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 49 $/mois, plan Contractor Management."
+      "free": "Pas de plan gratuit des services de gestion des travailleurs ; démo gratuite sur demande.",
+      "paid": "Gestion de prestataire dès 49 $/contrat actif/mois ; EOR dès 599 $/salarié/mois ; PEO américain dès 125 $/salarié/mois. COR affiché dès 325 $/embauche ; frais mensuels et éventuel dépôt à établir au devis."
     },
-    "description_fr": "Deel gère les paiements de prestataires, le PEO américain et l'embauche en portage salarial mondial, facturé par travailleur de 49 à 599 dollars par mois.",
-    "description_en": "Deel handles contractor payments, US PEO and global Employer-of-Record hiring, priced per worker from 49 to 599 dollars a month.",
-    "price_verified_on": "2026-09-25",
+    "description_fr": "Gestion des contrats et paiements de prestataires, emploi à l’étranger (EOR) et PEO américain, avec coût selon le statut.",
+    "description_en": "Contractor contracts and payments, overseas employment (EOR), and US PEO, with fees depending on worker status.",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Garde Deel si tu dois payer ou employer légalement des personnes dans des pays où tu n'as pas d'entité locale",
-      "avoid_if": "Évite le plan EOR si tu as déjà une entité locale dans le pays, car une paie directe coûte en général moins cher que 599 dollars par salarié et par mois",
+      "keep_if": "Tu emploies ou engages des personnes dans plusieurs pays et veux regrouper les démarches",
+      "avoid_if": "Tu factures tes propres prestations en indépendant sans recruter, ou tu disposes déjà d’une solution de paie locale adaptée",
       "strengths": [
-        "Couvre les paiements de prestataires, le PEO et l'EOR sur une seule plateforme plutôt que de jongler avec des prestataires séparés par pays",
-        "Aucun engagement long terme requis ; la facturation est mensuelle sans engagement, par travailleur"
+        "Contrats, factures et paiements au même endroit",
+        "Plusieurs modèles pour des statuts et pays différents"
       ],
       "weaknesses": [
-        "L'EOR mondial à 599 dollars par salarié et par mois est coûteux face à une paie locale directe là où l'entreprise est déjà présente",
-        "Le coût augmente directement avec l'effectif dans chaque catégorie d'embauche utilisée, ce qui grimpe vite pour une équipe en croissance"
+        "Frais multipliés par les contrats et services",
+        "Pays, responsabilités et coût total à valider avant engagement"
       ]
     },
     "verdict_en": {
       "score": "3.4/5",
       "label": "Good",
-      "keep_if": "Keep Deel if you need to legally pay or employ people in countries where you have no local entity",
-      "avoid_if": "Avoid the EOR plan if you already have a local entity in the country, since direct payroll is typically cheaper than 599 dollars per employee per month",
+      "keep_if": "You employ or engage people in several countries and need one operational workflow",
+      "avoid_if": "You invoice your own freelance services without hiring, or already have suitable local payroll",
       "strengths": [
-        "Covers contractor payments, PEO and EOR in one platform instead of juggling separate vendors per country",
-        "No long-term contract required; billing is month-to-month per worker"
+        "Contracts, invoices and payments in one workflow",
+        "Different models for worker statuses and countries"
       ],
       "weaknesses": [
-        "Global EOR at 599 dollars per employee per month is expensive compared to direct local payroll where the company already has a presence",
-        "Cost scales directly with headcount across every hiring category used, which adds up fast for a growing team"
+        "Fees scale with contracts and services",
+        "Country, obligations and full cost need validation before committing"
       ]
     }
   },
@@ -20579,38 +20579,40 @@ Sources:
     "website": "https://www.ignitionapp.com",
     "category": "finance",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Prix non public, sur devis."
+      "free": "Aucun forfait gratuit permanent. Essai de 14 jours sans carte bancaire.",
+      "paid": "Prix US hors taxes, équivalents mensuels avec facturation annuelle : Solo 39 $ (sous conditions ; 49 $ au mois), Core 109 $, Pro 239 $, Pro+ 439 $. Enterprise sur devis. Clients actifs supplémentaires, paiements et options en sus."
     },
     "description_fr": "Relie propositions, lettres de mission, signature électronique et facturation automatisée pour les cabinets comptables et de conseil.",
     "description_en": "Connects proposals, engagement letters, e-signature and automated billing for accounting and consulting firms.",
-    "price_verified_on": "2026-09-25",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Tu diriges un cabinet de comptabilité, de tenue de livres ou de conseil et tu veux des propositions, une signature et une facturation dans un seul outil connecté",
-      "avoid_if": "Tu as besoin d'un outil de proposition généraliste hors services professionnels, ou tu veux voir chaque prix d'offre avant de parler à un commercial",
+      "keep_if": "Tu gères des prestations récurrentes avec propositions signées et suivi de facturation, et ton pays permet le flux de paiement nécessaire",
+      "avoid_if": "Tu n’as que quelques devis simples, ou tu comptes sur l’encaissement intégré pour une activité française",
       "strengths": [
         "Réunit proposition, contrat, signature et facturation dans un seul flux connecté",
         "Intégrations natives avec Xero et QuickBooks pour les cabinets comptables"
       ],
       "weaknesses": [
-        "Les prix exacts des offres ne sont pas publiés en contenu statique et nécessitent de contacter l'équipe commerciale ou de consulter une page rendue",
-        "Conçu pour les cabinets de comptabilité, de tenue de livres et de conseil, pas comme un outil de proposition généraliste"
+        "Les connexions et moyens de paiement dépendent du pays. L’encaissement intégré n’est pas confirmé pour la France",
+        "Solo est réservé aux indépendants éligibles ; les clients actifs au-delà du quota ajoutent un coût",
+        "Les frais de transaction et certaines options sont distincts de l’abonnement"
       ]
     },
     "verdict_en": {
       "score": "3.4/5",
       "label": "Good",
-      "keep_if": "You run an accounting, bookkeeping or consulting practice and want proposals, signature and billing in one connected tool",
-      "avoid_if": "You need a general-purpose proposal tool outside professional services, or you want to see every plan price before talking to sales",
+      "keep_if": "You run recurring professional services with signed proposals and billing schedules, and your country supports the payment workflow you need",
+      "avoid_if": "You only need a few simple proposals, or you rely on integrated payments for a French business",
       "strengths": [
         "Combines proposal, contract, signature and billing in one connected flow",
         "Native integrations with Xero and QuickBooks for accounting firms"
       ],
       "weaknesses": [
-        "Exact plan prices are not published as static content and require contacting sales or a rendered page to see",
-        "Built for accounting, bookkeeping and consulting firms, not a general-purpose proposal tool"
+        "Integrations and payment methods depend on country. Integrated payments are not listed for France",
+        "Solo is restricted to eligible solopreneurs; active clients above the allowance cost extra",
+        "Transaction fees and certain add-ons are separate from the subscription"
       ]
     }
   },
@@ -22289,14 +22291,14 @@ Sources:
     "category": "email-productivity",
     "pricing": {
       "free": "Gratuit jusqu’à 10 000 abonnés, sans séquences ni automatisations visuelles.",
-      "paid": "Pour 1 000 abonnés : Creator 390 $US/an ; Pro 790 $US/an au tarif standard. Essai de 14 jours sans carte. Promotion Pro affichée à 593 $US la première année uniquement, soumise aux conditions en vigueur."
+      "paid": "Pour 1 000 abonnés : Creator 39 $US/mois ou 390 $US/an ; Pro 79 $US/mois ou 790 $US/an. Essai de 14 jours sans carte. D’éventuelles offres de première année ne changent pas le tarif standard de renouvellement."
     },
     "description_fr": "Transforme tes lecteurs en abonnés, puis accompagne-les jusqu’à ton prochain lancement.",
     "description_en": "Turn readers into subscribers, then guide them toward your next launch.",
     "alternatives": [
       "brevo"
     ],
-    "price_verified_on": "2026-10-19",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "score": "4/5",
       "label": "Excellent",
@@ -22381,12 +22383,12 @@ Sources:
     "website": "https://www.klaviyo.com/",
     "category": "email-productivity",
     "pricing": {
-      "free": "Plan gratuit : Jusqu'à 250 profils actifs, 500 envois d'e-mails par mois, 5 $ de crédit SMS par mois, support par e-mail limité aux 60 premiers jours",
-      "paid": "Dès 60 $/mois, plan Marketing."
+      "free": "Plan gratuit permanent : 250 profils actifs, 500 emails/mois, 5 $US de messages mobiles par mois et assistance email pendant les 60 premiers jours.",
+      "paid": "Prix US mensuels pour 500 profils actifs : Email 20 $US (5 000 emails/mois), Marketing 25 $US au tarif standard. Le prix augmente avec le volume ; messages mobiles et options sont facturés séparément. Chaque plan comprend 5 $US de messages mobiles ; au-delà, le coût dépend de la destination et du canal."
     },
-    "description_fr": "Klaviyo est une plateforme d'email et SMS marketing pensée pour l'e-commerce, avec un plan gratuit jusqu'à 250 contacts et des plans payants dès 60 $/mois selon la taille de la liste.",
-    "description_en": "Klaviyo is an email and SMS marketing platform built for ecommerce, with a free plan up to 250 contacts and paid plans starting at $60/month as the contact list grows.",
-    "price_verified_on": "2026-09-25",
+    "description_fr": "Email et SMS marketing pour boutiques en ligne, avec profils clients et parcours automatisés. Gratuit à 250 profils actifs et 500 emails/mois.",
+    "description_en": "Email and SMS marketing for online stores, with customer profiles and automated journeys. Free at 250 active profiles and 500 emails/month.",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
@@ -22397,8 +22399,9 @@ Sources:
         "Les connecteurs natifs pour les principales plateformes e-commerce (Shopify, WooCommerce, BigCommerce, Magento) évitent la synchronisation manuelle des données"
       ],
       "weaknesses": [
-        "Le prix augmente automatiquement avec la croissance de la liste de contacts, indépendamment des fonctionnalités réellement utilisées",
-        "Le support du plan gratuit s'arrête après 60 jours, contrairement à une politique de support gratuit permanente"
+        "Un dépassement du nombre de profils actifs sur un compte payant peut déclencher une hausse au renouvellement, même sans campagnes supplémentaires",
+        "Messages mobiles et autres produits peuvent augmenter le budget au-delà du forfait email",
+        "Support email du gratuit limité aux 60 premiers jours"
       ]
     },
     "verdict_en": {
@@ -22411,8 +22414,9 @@ Sources:
         "Native connectors for the main ecommerce platforms (Shopify, WooCommerce, BigCommerce, Magento) remove manual data syncing"
       ],
       "weaknesses": [
-        "Price rises automatically as the contact list grows, independent of how many features are actually used",
-        "Free plan support drops off after 60 days, unlike an ongoing free-tier support policy"
+        "Exceeding the paid active-profile allowance can trigger a higher tier at the next billing cycle, even with no extra campaigns",
+        "Mobile messaging and other products can increase costs beyond the email plan",
+        "Free email support is limited to the first 60 days"
       ]
     }
   },
@@ -42596,38 +42600,38 @@ Sources:
     "website": "https://tidio.com",
     "category": "communication",
     "pricing": {
-      "free": "Free limité ; essai de 7 jours sans carte, puis retour au gratuit.",
-      "paid": "Tarifs EUR localisés : Starter 29 €/mois pour 100 conversations facturables ; Growth dès 59 € pour 250. Quotas Lyro AI et Flows distincts. Les 50 conversations Lyro offertes sont uniques, pas mensuelles. Taxes à confirmer."
+      "free": "Plan gratuit permanent : 50 conversations humaines et 100 visiteurs Flows/mois ; 50 conversations Lyro offertes une seule fois. Essai de 7 jours sans carte.",
+      "paid": "Tarifs publics USD en mensuel : Starter humain 29 $ pour 100 conversations ; Starter IA 39 $ pour 50 conversations partagées. Growth humain dès 49 $ (200), Growth IA dès 75 $ (100). Plus dès 300 $ hors usage. Annuel : 10 mois facturés pour 12."
     },
     "description_fr": "Chat client, tickets et agent IA Lyro pour le support.",
     "description_en": "Customer chat, tickets and the Lyro AI support agent.",
-    "price_verified_on": "2026-09-27",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Tu traites régulièrement des demandes client répétitives",
-      "avoid_if": "Tu n’as pas de contenu fiable pour encadrer les réponses IA",
+      "keep_if": "Tu veux centraliser les demandes de support et automatiser les plus répétitives",
+      "avoid_if": "Tu n’as pas de réponses fiables à fournir à Lyro ou ton support se limite à quelques emails",
       "strengths": [
-        "Chat et tickets réunis",
-        "Automatisations et transfert humain"
+        "Chat, tickets et messagerie sociale au même endroit",
+        "Lyro peut transmettre les demandes à l’équipe"
       ],
       "weaknesses": [
-        "Trois compteurs d’usage distincts",
-        "Réponses IA à contrôler"
+        "Le mode IA augmente fortement le budget à volume égal",
+        "Le contenu de support et les réponses IA doivent être maintenus"
       ]
     },
     "verdict_en": {
       "score": "3.6/5",
       "label": "Very good",
-      "keep_if": "You regularly handle repetitive customer requests",
-      "avoid_if": "You lack reliable content to guide AI answers",
+      "keep_if": "You want one support inbox and automation for repetitive requests",
+      "avoid_if": "Your answers are not reliable enough for Lyro, or a few emails already cover your support",
       "strengths": [
-        "Chat and tickets together",
-        "Automation and human handoff"
+        "Chat, tickets and social messaging in one inbox",
+        "Lyro can hand requests over to the team"
       ],
       "weaknesses": [
-        "Three separate usage counters",
-        "AI answers need checking"
+        "AI mode substantially increases cost at the same volume",
+        "Support content and AI answers require maintenance"
       ]
     }
   },
@@ -43371,37 +43375,37 @@ Sources:
     "website": "https://trainual.com",
     "category": "formation-education",
     "pricing": {
-      "free": "Tarif non communiqué ; démonstration sur rendez-vous.",
-      "paid": "Core, Pro, Premium et Enterprise sur devis. Mise en place obligatoire : 1 000 USD en une fois selon la FAQ officielle. Montant récurrent, taxes et options à chiffrer séparément."
+      "free": "Pas de plan gratuit ni d’essai gratuit ; démonstration sur rendez-vous.",
+      "paid": "Chaque suite démarre à 5 $/utilisateur/mois, facturée annuellement. Engagement annuel minimal de 3 000 $ et mise en place dès 1 000 $ en une fois. Le devis définit coûts finaux et options."
     },
     "description_fr": "Procédures internes, onboarding et suivi de formation des équipes.",
     "description_en": "Internal procedures, onboarding and employee training tracking.",
-    "price_verified_on": "2026-09-27",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Tu formalises des procédures et formations pour une équipe",
-      "avoid_if": "Quelques pages de wiki couvrent déjà tes procédures",
+      "keep_if": "Tu dois prouver que les nouvelles recrues maîtrisent les procédures et que les contenus sont à jour",
+      "avoid_if": "Quelques procédures dans un wiki suffisent à ton équipe",
       "strengths": [
-        "Formation et procédures structurées",
-        "Suivi des responsabilités et des acquis"
+        "Formation et suivi des acquis liés aux procédures",
+        "Trois suites modulaires, utilisables séparément"
       ],
       "weaknesses": [
-        "Devis et frais de mise en place",
-        "Maintenance éditoriale indispensable"
+        "Minimum annuel et prestation de mise en place",
+        "Maintenance continue des contenus indispensable"
       ]
     },
     "verdict_en": {
       "score": "3.4/5",
       "label": "Good",
-      "keep_if": "You formalize procedures and training for a team",
-      "avoid_if": "A few wiki pages already cover your procedures",
+      "keep_if": "You need evidence that new hires understand procedures and that content stays current",
+      "avoid_if": "A small set of wiki pages already serves your team",
       "strengths": [
-        "Structured training and procedures",
-        "Responsibility and learning tracking"
+        "Training and learning tracking linked to procedures",
+        "Three modular suites available separately"
       ],
       "weaknesses": [
-        "Quote and implementation fee",
+        "Annual minimum plus implementation fee",
         "Ongoing content maintenance is essential"
       ]
     }
@@ -48821,12 +48825,12 @@ Sources:
     "website": "https://faceready.ai/",
     "category": "communication",
     "pricing": {
-      "free": "Essai de 7 jours sans carte, avec filigrane. Pas de forfait gratuit permanent annoncé.",
-      "paid": "19,99 USD/mois ou 119,88 USD/an payés d’avance (équivalent 9,99 USD/mois). Taxes en sus si applicables."
+      "free": "Essai de 7 jours sans carte, avec filigrane. Pas de forfait gratuit permanent annoncé. Essai lié à l’ordinateur, non renouvelé par réinstallation.",
+      "paid": "19,99 USD/mois ou 119,88 USD/an payés d’avance (équivalent 9,99 USD/mois). Taxes en sus si applicables. Un abonnement couvre jusqu’à deux ordinateurs compatibles."
     },
     "description_fr": "Retouche du visage en direct via une caméra virtuelle pour les appels vidéo sur Mac et Windows.",
     "description_en": "Live facial touch-ups through a virtual camera for video calls on Mac and Windows.",
-    "price_verified_on": "2026-09-27",
+    "price_verified_on": "2026-12-31",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",

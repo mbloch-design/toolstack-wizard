@@ -572,15 +572,14 @@
     "shortDescription": "Email marketing et automatisation des parcours clients, avec segmentation et options CRM.",
     "shortDescriptionEn": "Email marketing and customer journey automation, with segmentation and optional CRM capabilities.",
     "pricing": {
-      "free": "Essai de 14 jours sans carte bancaire, limité à 100 contacts et 100 emails envoyés. Aucun forfait gratuit permanent.",
-      "paid": "Pour 1 000 contacts, les tarifs affichés commencent à 15 $US/mois pour Starter, 49 $US/mois pour Plus et 79 $US/mois pour Pro, avec facturation annuelle. Le prix évolue selon le nombre de contacts, le forfait, le pays et les options."
+      "free": "Aucun forfait gratuit permanent. Essai 14 jours sans carte bancaire : 1 utilisateur, contacts sans plafond annoncé et 100 emails maximum.",
+      "paid": "Pour 1 000 contacts, prix US : Starter 15 $/mois en annuel (180 $/an) ou 19 $ au mois ; Plus 49 $ ou 59 $ ; Pro 79 $ ou 99 $ ; Enterprise 145 $ ou 179 $. Les premières valeurs correspondent à l’engagement annuel. Options et volume en sus."
     },
     "pricingEn": {
-      "free": "14-day trial with no credit card, limited to 100 contacts and 100 emails sent. No permanent free plan.",
-      "paid": "For 1,000 contacts, displayed rates start at $15/month for Starter, $49/month for Plus and $79/month for Pro, billed annually. Pricing varies by contact count, plan, country and add-ons."
+      "free": "No permanent free plan. 14-day no-card trial: one user, as many contacts as needed and up to 100 email sends (official help).",
+      "paid": "US rates for 1,000 contacts: Starter $15/month billed annually ($180/year) or $19 billed monthly; Plus $49 or $59; Pro $79 or $99; Enterprise $145 or $179. First figures are annual equivalents. Add-ons and contact volumes affect the total."
     },
-    "defaultMonthlyPrice": 13.15,
-    "compareMonthlyPrice": 13.15,
+    "hasConfirmedFreePlan": false,
     "nativePrices": [
       {
         "amount": 15,
@@ -3865,18 +3864,17 @@
     "shortDescription": "Asana est un outil de gestion de projets et de tâches avec tableaux, frise, calendrier, automatisation des flux et reporting multi-projets pour les équipes.",
     "shortDescriptionEn": "Asana is a project and task management tool with boards, timelines, calendars, workflow automation and cross-project reporting for teams.",
     "pricing": {
-      "free": "Plan gratuit : Gestion de base des tâches et des projets pour les particuliers et petites équipes jusqu'à 10 membres.",
-      "paid": "Dès 9,63 $/mois en paiement annuel, plan Starter."
+      "free": "Personal gratuit permanent : jusqu’à 2 utilisateurs, tâches et projets illimités.",
+      "paid": "Starter 10,99 $/utilisateur/mois en annuel ou 13,49 $ en mensuel ; Advanced 24,99 $ en annuel ou 30,49 $ en mensuel. Tous les forfaits payants démarrent à 2 sièges."
     },
     "pricingEn": {
-      "free": "Free plan: Basic project and task management for individuals and small teams up to 10 members.",
-      "paid": "From $9.63/mo billed annually, Starter plan."
+      "free": "Permanent Free Personal: up to 2 users, unlimited tasks and projects.",
+      "paid": "Starter $10.99/user/month billed annually or $13.49 monthly; Advanced $24.99 annually or $30.49 monthly. All paid subscriptions start at 2 seats."
     },
-    "defaultMonthlyPrice": 8.27,
-    "compareMonthlyPrice": 8.27,
+    "hasConfirmedFreePlan": true,
     "nativePrices": [
       {
-        "amount": 9.63,
+        "amount": 10.99,
         "currency": "USD",
         "period": "monthly"
       }
@@ -3911,11 +3909,11 @@
     ],
     "betterAlternative": {
       "tool": "clickup",
-      "reason": "ClickUp regroupe tâches, docs, chat et automatisations dans un seul outil. Pour une couverture fonctionnelle comparable, ClickUp Business (12$/mois/utilisateur, annuel) coûte environ moitié moins qu'Asana Advanced (24,99$/mois/utilisateur).",
-      "saving": 13,
-      "reasonEn": "ClickUp bundles tasks, docs, chat, and automations into one tool. For comparable functional coverage, ClickUp Business ($12/month/user, annual) costs roughly half as much as Asana Advanced ($24.99/month/user).",
-      "performanceGain": "ClickUp Business (12$/mois/utilisateur) couvre l'essentiel d'Asana Advanced (24,99$/mois/utilisateur) pour environ moitié moins cher, avec docs et chat en plus.",
-      "performanceGainEn": "ClickUp Business ($12/month/user) covers most of what Asana Advanced ($24.99/month/user) offers for roughly half the price, with docs and chat included."
+      "reason": "ClickUp Business (17 $/utilisateur/mois en annuel) coûte 7,99 $ de moins par siège qu’Asana Advanced (24,99 $), avant taxes et options. Vérifie que les fonctions nécessaires et les paliers conviennent.",
+      "saving": 6.86,
+      "reasonEn": "ClickUp Business ($17/user/month billed annually) is $7.99 less per seat than Asana Advanced ($24.99), before tax and add-ons. Verify your required features and seat bands.",
+      "performanceGain": "Les deux outils proposent des vues, des automatisations et des fonctions différentes ; compare tes besoins sur un projet réel.",
+      "performanceGainEn": "Both offer different views, automation and capabilities; compare them using a real project."
     },
     "agentAccess": {
       "mcp": "official",
@@ -9153,18 +9151,17 @@
     "shortDescription": "Outil de gestion de travail tout-en-un : tâches, documents, tableaux de bord et chat, plan gratuit limité, formules payantes par siège.",
     "shortDescriptionEn": "All-in-one work management tool combining tasks, docs, dashboards and chat, with a 60 MB free plan and per-seat paid tiers.",
     "pricing": {
-      "free": "Plan gratuit : 60 Mo de stockage, tâches illimitées, jusqu'à 2 équipes/espaces, 1 formulaire, vues de base, 100 exécutions d'automatisation par mois.",
-      "paid": "Dès 7 $/mois en paiement annuel, plan Unlimited."
+      "free": "Free Forever permanent : membres et tâches illimités, 60 Mo, 100 actions d’automatisation/mois.",
+      "paid": "Core dès 9 $/utilisateur/mois en annuel, Business 17 $, MAX 100 $. Enterprise sur devis. Tous les membres de l’espace sont concernés par le passage au payant ; vérifier les crédits IA et quotas au moment de payer."
     },
     "pricingEn": {
-      "free": "Free plan: 60 MB storage, unlimited tasks, up to 2 teams/spaces, 1 form, basic views, 100 automation executions/month.",
-      "paid": "From $7/mo billed annually, Unlimited plan."
+      "free": "Permanent Free Forever: unlimited members and tasks, 60 MB, 100 automation actions/month.",
+      "paid": "Core from $9/user/month billed annually; Business $17, MAX $100. Enterprise by quote. Upgrading covers all workspace members; check AI credits and limits at checkout."
     },
-    "defaultMonthlyPrice": 6.01,
-    "compareMonthlyPrice": 6.01,
+    "hasConfirmedFreePlan": true,
     "nativePrices": [
       {
-        "amount": 7,
+        "amount": 9,
         "currency": "USD",
         "period": "monthly"
       }
@@ -11743,18 +11740,17 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "hris-payroll",
-    "shortDescription": "Deel gère les paiements de prestataires, le PEO américain et l'embauche en portage salarial mondial, facturé par travailleur de 49 à 599 dollars par mois.",
-    "shortDescriptionEn": "Deel handles contractor payments, US PEO and global Employer-of-Record hiring, priced per worker from 49 to 599 dollars a month.",
+    "shortDescription": "Gestion des contrats et paiements de prestataires, emploi à l’étranger (EOR) et PEO américain, avec coût selon le statut.",
+    "shortDescriptionEn": "Contractor contracts and payments, overseas employment (EOR), and US PEO, with fees depending on worker status.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 49 $/mois, plan Contractor Management."
+      "free": "Pas de plan gratuit des services de gestion des travailleurs ; démo gratuite sur demande.",
+      "paid": "Gestion de prestataire dès 49 $/contrat actif/mois ; EOR dès 599 $/salarié/mois ; PEO américain dès 125 $/salarié/mois. COR affiché dès 325 $/embauche ; frais mensuels et éventuel dépôt à établir au devis."
     },
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "From $49/mo, Contractor Management plan."
+      "free": "No free plan for worker-management services; free demo by request.",
+      "paid": "Contractor management from $49/active contract/month; EOR from $599/employee/month; US PEO from $125/employee/month. COR advertised from $325/hire; confirm monthly fees and any deposit in your quote."
     },
-    "defaultMonthlyPrice": 42.08,
-    "compareMonthlyPrice": 42.08,
+    "hasConfirmedFreePlan": false,
     "nativePrices": [
       {
         "amount": 49,
@@ -21170,15 +21166,21 @@
     "shortDescription": "Relie propositions, lettres de mission, signature électronique et facturation automatisée pour les cabinets comptables et de conseil.",
     "shortDescriptionEn": "Connects proposals, engagement letters, e-signature and automated billing for accounting and consulting firms.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Prix non public, sur devis."
+      "free": "Aucun forfait gratuit permanent. Essai de 14 jours sans carte bancaire.",
+      "paid": "Prix US hors taxes, équivalents mensuels avec facturation annuelle : Solo 39 $ (sous conditions ; 49 $ au mois), Core 109 $, Pro 239 $, Pro+ 439 $. Enterprise sur devis. Clients actifs supplémentaires, paiements et options en sus."
     },
     "pricingEn": {
-      "free": "No permanent free plan, 14-day trial.",
-      "paid": "Price not public, custom quote."
+      "free": "No permanent free plan. 14-day trial without a credit card.",
+      "paid": "US rates before tax, monthly equivalents with annual billing: Solo $39 (eligibility conditions; $49 paid monthly), Core $109, Pro $239, Pro+ $439. Enterprise is quoted. Extra active clients, payment fees and add-ons cost more."
     },
-    "compareMonthlyPrice": 0,
-    "priceUndisclosed": true,
+    "hasConfirmedFreePlan": false,
+    "nativePrices": [
+      {
+        "amount": 109,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
     "affiliateLink": "https://get.practiceignition.com/e261f8d417a0",
     "websiteUrl": "https://www.ignitionapp.com",
     "ogImageUrl": "/og-images/ignition.png",
@@ -22963,11 +22965,11 @@
     "shortDescriptionEn": "Turn readers into subscribers, then guide them toward your next launch.",
     "pricing": {
       "free": "Gratuit jusqu’à 10 000 abonnés, sans séquences ni automatisations visuelles.",
-      "paid": "Pour 1 000 abonnés : Creator 390 $US/an ; Pro 790 $US/an au tarif standard. Essai de 14 jours sans carte. Promotion Pro affichée à 593 $US la première année uniquement, soumise aux conditions en vigueur."
+      "paid": "Pour 1 000 abonnés : Creator 39 $US/mois ou 390 $US/an ; Pro 79 $US/mois ou 790 $US/an. Essai de 14 jours sans carte. D’éventuelles offres de première année ne changent pas le tarif standard de renouvellement."
     },
     "pricingEn": {
       "free": "Free up to 10,000 subscribers; no sequences or visual automations.",
-      "paid": "At 1,000 subscribers: Creator $390/year; Pro standard $790/year. 14-day trial without a card. Pro offer displayed at $593 for the first year only, subject to current eligibility."
+      "paid": "At 1,000 subscribers: Creator $39/month or $390/year; Pro $79/month or $790/year. 14-day no-card trial. Offers may apply for the first year only; standard renewal rates are not promotional."
     },
     "compareMonthlyPrice": 0,
     "affiliateLink": "https://partners.kit.com/u037oht6r48p",
@@ -23059,21 +23061,20 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "email-productivity",
-    "shortDescription": "Klaviyo est une plateforme d'email et SMS marketing pensée pour l'e-commerce, avec un plan gratuit jusqu'à 250 contacts et des plans payants dès 60 $/mois selon la taille de la liste.",
-    "shortDescriptionEn": "Klaviyo is an email and SMS marketing platform built for ecommerce, with a free plan up to 250 contacts and paid plans starting at $60/month as the contact list grows.",
+    "shortDescription": "Email et SMS marketing pour boutiques en ligne, avec profils clients et parcours automatisés. Gratuit à 250 profils actifs et 500 emails/mois.",
+    "shortDescriptionEn": "Email and SMS marketing for online stores, with customer profiles and automated journeys. Free at 250 active profiles and 500 emails/month.",
     "pricing": {
-      "free": "Plan gratuit : Jusqu'à 250 profils actifs, 500 envois d'e-mails par mois, 5 $ de crédit SMS par mois, support par e-mail limité aux 60 premiers jours",
-      "paid": "Dès 60 $/mois, plan Marketing."
+      "free": "Plan gratuit permanent : 250 profils actifs, 500 emails/mois, 5 $US de messages mobiles par mois et assistance email pendant les 60 premiers jours.",
+      "paid": "Prix US mensuels pour 500 profils actifs : Email 20 $US (5 000 emails/mois), Marketing 25 $US au tarif standard. Le prix augmente avec le volume ; messages mobiles et options sont facturés séparément. Chaque plan comprend 5 $US de messages mobiles ; au-delà, le coût dépend de la destination et du canal."
     },
     "pricingEn": {
-      "free": "Free plan: Up to 250 active profiles, 500 email sends/month, $5/month SMS credit, email support limited to first 60 days",
-      "paid": "From $60/mo, Marketing plan."
+      "free": "Permanent Free plan: 250 active profiles, 500 emails/month, $5 of mobile messages per month and email support for the first 60 days.",
+      "paid": "Monthly US rates for 500 active profiles: Email $20 (5,000 emails/month), Marketing $25 at the standard rate. Cost grows with volume; mobile messaging and add-ons are billed separately. Every plan includes $5 of mobile messages; beyond that, cost depends on destination and channel."
     },
-    "defaultMonthlyPrice": 51.52,
-    "compareMonthlyPrice": 51.52,
+    "hasConfirmedFreePlan": true,
     "nativePrices": [
       {
-        "amount": 60,
+        "amount": 20,
         "currency": "USD",
         "period": "monthly"
       }
@@ -46596,19 +46597,18 @@
     "shortDescription": "Chat client, tickets et agent IA Lyro pour le support.",
     "shortDescriptionEn": "Customer chat, tickets and the Lyro AI support agent.",
     "pricing": {
-      "free": "Free limité ; essai de 7 jours sans carte, puis retour au gratuit.",
-      "paid": "Tarifs EUR localisés : Starter 29 €/mois pour 100 conversations facturables ; Growth dès 59 € pour 250. Quotas Lyro AI et Flows distincts. Les 50 conversations Lyro offertes sont uniques, pas mensuelles. Taxes à confirmer."
+      "free": "Plan gratuit permanent : 50 conversations humaines et 100 visiteurs Flows/mois ; 50 conversations Lyro offertes une seule fois. Essai de 7 jours sans carte.",
+      "paid": "Tarifs publics USD en mensuel : Starter humain 29 $ pour 100 conversations ; Starter IA 39 $ pour 50 conversations partagées. Growth humain dès 49 $ (200), Growth IA dès 75 $ (100). Plus dès 300 $ hors usage. Annuel : 10 mois facturés pour 12."
     },
     "pricingEn": {
-      "free": "Limited Free plan; 7-day no-card trial, then a return to Free.",
-      "paid": "Observed localized EUR prices: Starter €29/month for 100 billable conversations; Growth from €59 for 250. Lyro AI and Flows have separate quotas. The 50 free Lyro conversations are one-off, not monthly. Tax treatment unconfirmed."
+      "free": "Permanent Free plan: 50 human conversations and 100 Flows visitors/month; 50 one-off Lyro conversations. 7-day no-card trial.",
+      "paid": "Public USD monthly prices: Human Starter $29 for 100 conversations; AI Starter $39 for 50 shared conversations. Human Growth from $49 (200), AI Growth from $75 (100). Plus from $300 plus usage. Annual billing charges ten months for twelve."
     },
-    "defaultMonthlyPrice": 29,
-    "compareMonthlyPrice": 29,
+    "hasConfirmedFreePlan": true,
     "nativePrices": [
       {
         "amount": 29,
-        "currency": "EUR",
+        "currency": "USD",
         "period": "monthly"
       }
     ],
@@ -47484,13 +47484,15 @@
     "shortDescription": "Procédures internes, onboarding et suivi de formation des équipes.",
     "shortDescriptionEn": "Internal procedures, onboarding and employee training tracking.",
     "pricing": {
-      "free": "Tarif non communiqué ; démonstration sur rendez-vous.",
-      "paid": "Core, Pro, Premium et Enterprise sur devis. Mise en place obligatoire : 1 000 USD en une fois selon la FAQ officielle. Montant récurrent, taxes et options à chiffrer séparément."
+      "free": "Pas de plan gratuit ni d’essai gratuit ; démonstration sur rendez-vous.",
+      "paid": "Chaque suite démarre à 5 $/utilisateur/mois, facturée annuellement. Engagement annuel minimal de 3 000 $ et mise en place dès 1 000 $ en une fois. Le devis définit coûts finaux et options."
     },
     "pricingEn": {
-      "free": "No free plan confirmed; demonstration by appointment.",
-      "paid": "Core, Pro, Premium and Enterprise by quote. Required implementation: a one-time $1,000 fee according to the official FAQ. Quote recurring costs, taxes and add-ons separately."
+      "free": "No free plan or free trial; demo by appointment.",
+      "paid": "Each suite starts at $5/user/month, billed annually. A $3,000 minimum annual commitment and a one-time implementation fee from $1,000 apply. The quote determines final costs and add-ons."
     },
+    "hasConfirmedFreePlan": false,
+    "compareMonthlyPrice": 0,
     "priceUndisclosed": true,
     "affiliateLink": "https://start.trainual.com/vkl24s4zrv0a",
     "websiteUrl": "https://trainual.com",
@@ -53754,12 +53756,12 @@
     "shortDescription": "Retouche du visage en direct via une caméra virtuelle pour les appels vidéo sur Mac et Windows.",
     "shortDescriptionEn": "Live facial touch-ups through a virtual camera for video calls on Mac and Windows.",
     "pricing": {
-      "free": "Essai de 7 jours sans carte, avec filigrane. Pas de forfait gratuit permanent annoncé.",
-      "paid": "19,99 USD/mois ou 119,88 USD/an payés d’avance (équivalent 9,99 USD/mois). Taxes en sus si applicables."
+      "free": "Essai de 7 jours sans carte, avec filigrane. Pas de forfait gratuit permanent annoncé. Essai lié à l’ordinateur, non renouvelé par réinstallation.",
+      "paid": "19,99 USD/mois ou 119,88 USD/an payés d’avance (équivalent 9,99 USD/mois). Taxes en sus si applicables. Un abonnement couvre jusqu’à deux ordinateurs compatibles."
     },
     "pricingEn": {
-      "free": "Seven-day trial without a card, with watermark. No permanent free plan advertised.",
-      "paid": "$19.99/month or $119.88/year paid upfront ($9.99/month equivalent). Applicable taxes extra."
+      "free": "Seven-day trial without a card, with watermark. No permanent free plan advertised. The trial is tied to the computer; reinstalling does not renew it.",
+      "paid": "$19.99/month or $119.88/year paid upfront ($9.99/month equivalent). Applicable taxes extra. One subscription covers up to two compatible computers."
     },
     "nativePrices": [
       {

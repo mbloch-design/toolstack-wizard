@@ -1,26 +1,60 @@
 {
   "slug": "clickup",
   "author": "ToolTrim — Mike",
-  "verified_on": "2026-07-24",
+  "verified_on": "2026-12-30",
   "sources": [
-    { "label": "ClickUp — Pricing (site officiel)", "url": "https://clickup.com/pricing" }
+    {
+      "label": "ClickUp — Tarification officielle",
+      "url": "https://clickup.com/pricing"
+    },
+    {
+      "label": "ClickUp FAQ — prix et plans",
+      "url": "https://clickup.com/faqs"
+    },
+    {
+      "label": "ClickUp — mensualisation Core",
+      "url": "https://clickup.com/solutions/construction-project-management"
+    },
+    {
+      "label": "ClickUp — mensualisation Business",
+      "url": "https://clickup.com/blog/best-business-process-management-software/"
+    }
   ],
   "facts": {
-    "what": "Plateforme intégrée de gestion de projets combinant tâches, documents, chat, calendrier et automations avec des agents IA pour orchestrer le travail d'équipe.",
-    "what_en": "Integrated project management platform combining tasks, documents, chat, calendar and automations with AI agents to orchestrate team work.",
-    "pricing_model": "Freemium avec plans par abonnement ; option IA séparée disponible.",
-    "free_tier": { "exists": true, "detail": "Free Forever : tâches illimitées, stockage limité à 60 MB, intégrations essentielles." },
+    "what": "Outil de gestion de travail tout-en-un : tâches, documents, tableaux de bord et chat, plan gratuit limité, formules payantes par siège.",
+    "what_en": "All-in-one work management tool combining tasks, docs, dashboards and chat, with a 60 MB free plan and per-seat paid tiers.",
+    "pricing_model": "Core dès 9 $/utilisateur/mois en annuel, Business 17 $, MAX 100 $. Enterprise sur devis. Tous les membres de l’espace sont concernés par le passage au payant ; vérifier les crédits IA et quotas au moment de payer.",
+    "free_tier": {
+      "exists": true,
+      "detail": "Free Forever permanent : membres et tâches illimités, 60 Mo, 100 actions d’automatisation/mois."
+    },
     "plans": [
-      { "name": "Free Forever", "price": "Gratuit indéfiniment" },
-      { "name": "Unlimited", "price": "7 $/mois (annuel) ou 10 $/mois (mensuel)" },
-      { "name": "Business", "price": "12 $/mois (annuel) ou 19 $/mois (mensuel)" },
-      { "name": "Enterprise", "price": "Tarification personnalisée" }
+      {
+        "name": "Free Forever",
+        "price": "Free Forever permanent : membres et tâches illimités, 60 Mo, 100 actions d’automatisation/mois."
+      },
+      {
+        "name": "Core",
+        "price": "9 $/mois en annuel ; Par membre/mois en annuel ; stockage illimité, 1 000 actions d’automatisation/mois. Tarif mensuel : 12 $/utilisateur."
+      },
+      {
+        "name": "Business",
+        "price": "17 $/mois en annuel ; Par membre/mois en annuel ; 10 000 actions, tableaux de bord avancés. Tarif mensuel : 25 $/utilisateur."
+      },
+      {
+        "name": "Enterprise",
+        "price": "Sur devis."
+      },
+      {
+        "name": "MAX",
+        "price": "100 $/mois en annuel ; Par membre/mois en annuel ; crédits et capacités IA élargis."
+      }
     ],
     "key_features": [
-      "Gestion de tâches flexible (listes, tableaux Kanban, Gantt)",
-      "Agents IA pour automatiser les workflows",
-      "Docs intégrés et whiteboards collaboratifs",
-      "Plus de 1 000 intégrations disponibles"
+      "Tâches et documents reliés, vues adaptables.",
+      "Stockage sans limite dès Core et automatisations intégrées.",
+      "Suivi des tâches d'équipe : organiser tâches, documents et tableaux de bord d'une petite équipe dans un seul espace plutôt que dans plusieurs outils séparés.",
+      "Automatisation des processus : configure des règles de progression entre statuts ; Business couvre jusqu’à 10 000 actions mensuelles."
     ],
     "agent": {
       "mcp": "official",
@@ -99,64 +133,72 @@
   "fr": {
     "verdict": {
       "keepIf": [
-        "Vous cherchez une solution tout-en-un de gestion de projets.",
-        "Votre équipe préfère avoir outils et chat au même endroit.",
-        "Vous voulez tirer parti des automations IA pour réduire le travail."
+        "Ton équipe veut réunir demandes, tâches, docs et suivi dans une structure commune."
       ],
       "avoidIf": [
-        "Vous préférez une solution minimaliste et légère.",
-        "Votre équipe est déjà fortement investie dans d'autres outils.",
-        "Vous avez une petite équipe (2-3 personnes) avec besoins simples."
+        "Tu veux surtout une liste de tâches simple ou un tableau Kanban sans phase de configuration."
       ],
-      "threshold": "ClickUp convient aux équipes recherchant une plateforme centrale ; pour des besoins ponctuels, une solution mono-tâche sera plus légère."
+      "threshold": "Teste un projet complet en Free, puis Core si le stockage, les espaces ou les intégrations deviennent bloquants. Business lorsque les tableaux de bord ou automatisations avancées sont utiles.",
+      "billingTraps": [
+        {
+          "title": "Le prix de 9 $ s’applique à combien de membres ?",
+          "text": "L’éditeur facture tous les membres de l’espace lors du passage au payant. Trois membres sur Core à 9 $/mois en annuel représentent 324 $/an, hors taxes, crédits additionnels et options. Ne budgète pas un seul siège pour une équipe de trois."
+        },
+        {
+          "title": "Quel plafond pour l’automatisation et l’IA ?",
+          "text": "Free 100, Core 1 000 et Business 10 000 actions d’automatisation par mois selon la grille publique. Les crédits IA sont mutualisés dans l’espace, 1 000 par utilisateur/mois sur Core et 1 500 sur Business. Vérifie comment tes usages les consomment."
+        }
+      ]
     },
     "pros": [
-      "Offre gratuite permamente et généreuse.",
-      "Interface flexible adaptable à plusieurs méthodologies.",
-      "Agents IA pour automatiser les processus.",
-      "Écosystème fermé (tout en un seul endroit)."
+      "Tâches et documents reliés, vues adaptables.",
+      "Stockage sans limite dès Core et automatisations intégrées."
     ],
     "cons": [
-      "Interface peut être overwhelming au premier abord.",
-      "Stockage limité sur le plan gratuit.",
-      "Les options IA requièrent un paiement additionnel."
+      "Configuration et discipline de l’équipe nécessaires.",
+      "Coût collectif, crédits IA et quotas à anticiper."
     ],
     "use_cases": [
-      "Gérer un projet transverse avec équipes distribuées.",
-      "Centraliser documents, tâches et communications de sprint.",
-      "Automatiser les tâches répétitives avec des agents IA."
+      "Suivi des tâches d'équipe : organiser tâches, documents et tableaux de bord d'une petite équipe dans un seul espace plutôt que dans plusieurs outils séparés.",
+      "Automatisation des processus : configure des règles de progression entre statuts ; Business couvre jusqu’à 10 000 actions mensuelles."
     ],
-    "relevant_for": ["Équipes agiles", "Project managers", "Startups"]
+    "relevant_for": [
+      "Équipes agiles",
+      "Project managers",
+      "Startups"
+    ]
   },
   "en": {
     "verdict": {
       "keepIf": [
-        "You want an all-in-one project management solution.",
-        "Your team prefers having tools and chat in one place.",
-        "You want to leverage AI automations to reduce manual work."
+        "Your team wants requests, tasks, docs and reporting in a shared structure."
       ],
       "avoidIf": [
-        "You prefer a minimal, lightweight solution.",
-        "Your team is already heavily invested in other tools.",
-        "You have a small team (2-3 people) with simple needs."
+        "You mainly need a simple to-do list or Kanban without a setup phase."
       ],
-      "threshold": "ClickUp suits teams seeking a central platform; for specific needs, a single-purpose tool will be lighter."
+      "threshold": "Run one complete project on Free, then consider Core when storage, spaces or integrations become limiting. Business makes sense when advanced dashboards or automation are useful.",
+      "billingTraps": [
+        {
+          "title": "How many members pay the $9 rate?",
+          "text": "The publisher upgrades all workspace members. Three members on Core at $9/month billed annually cost $324/year before tax, extra credits and options. Do not budget just one paid seat for three team members."
+        },
+        {
+          "title": "What are the automation and AI limits?",
+          "text": "The public matrix lists 100 automation actions/month on Free, 1,000 on Core and 10,000 on Business. AI credits are pooled within the workspace: 1,000 per user/month on Core and 1,500 on Business. Check how your workflows spend them."
+        }
+      ]
     },
     "pros": [
-      "Generous free tier available forever.",
-      "Flexible interface adaptable to multiple methodologies.",
-      "AI agents to automate processes.",
-      "Closed ecosystem (everything in one place)."
+      "Connected tasks and docs, adaptable views.",
+      "Unlimited storage from Core and built-in automation."
     ],
     "cons": [
-      "Interface can be overwhelming at first.",
-      "Limited storage on free plan.",
-      "AI options require additional payment."
+      "Setup and team discipline are required.",
+      "Team-wide cost, AI credits and quota limits need planning."
     ],
     "use_cases": [
-      "Manage a cross-functional project with distributed teams.",
-      "Centralize documents, tasks and sprint communications.",
-      "Automate repetitive tasks with AI agents."
+      "Team task tracking: organize tasks, docs and dashboards for a small team in one workspace instead of several separate tools.",
+      "Process automation: configure rules to move items between statuses; Business covers up to 10,000 actions a month."
     ]
   }
 }

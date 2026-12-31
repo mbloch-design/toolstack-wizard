@@ -15,6 +15,13 @@ export function trackToolOutboundClick(input: {
   // tool_name is deliberately not transmitted; slug is a public catalogue ID.
   const toolSlug = safeSlug(input.toolSlug);
   const comparisonPair = safeSlug(input.comparisonPair);
+  // The existing ClickUp referral was matched to its PartnerStack programme.
+  // Only enrich the already-paid ClickUp event; never classify another link
+  // as affiliate, change its href or add tracking parameters.
+  const confirmedClickUpReferral = input.isAffiliate && toolSlug === 'clickup'
+    && destination.protocol === 'https:' && destination.hostname === 'try.web.clickup.com'
+    && !destination.port && !destination.search && !destination.hash
+    && destination.pathname === '/setp3llooogk';
   trackEvent('outbound_tool_click', {
     ...(toolSlug ? {tool_slug:toolSlug} : {}),
     ...(comparisonPair ? {comparison_pair:comparisonPair} : {}),
@@ -23,6 +30,6 @@ export function trackToolOutboundClick(input: {
     destination_domain: destination.hostname.replace(/^www\./i,''),
     language: input.lang === 'fr' ? 'fr' : 'en',
     is_affiliate: input.isAffiliate,
-    ...(input.isAffiliate ? {affiliate_network:affiliateNetworkFromUrl(safe, input.isAffiliate)} : {}),
+    ...(input.isAffiliate ? {affiliate_network:confirmedClickUpReferral ? 'partnerstack' : affiliateNetworkFromUrl(safe, input.isAffiliate)} : {}),
   });
 }

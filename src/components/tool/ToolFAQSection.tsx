@@ -1,3 +1,4 @@
+import type { ToolSummary } from "@/lib/catalogSummaryMapper";
 import type { Tool } from "@/data/types";
 import { buildToolFaqs } from "@/lib/toolFaq";
 
@@ -5,7 +6,7 @@ interface Props {
   tool: Tool;
   displayPrice: number;
   verifiedOn: string | null;
-  alternatives: Tool[];
+  alternatives: ToolSummary[];
   lang: string;
   t: (fr: string, en: string) => string;
 }

@@ -355,37 +355,37 @@
     "website": "https://trainual.com",
     "category": "formation-education",
     "pricing": {
-      "free": "Tarif non communiqué ; démonstration sur rendez-vous.",
-      "paid": "Core, Pro, Premium et Enterprise sur devis. Mise en place obligatoire : 1 000 USD en une fois selon la FAQ officielle. Montant récurrent, taxes et options à chiffrer séparément."
+      "free": "Pas de plan gratuit ni d’essai gratuit ; démonstration sur rendez-vous.",
+      "paid": "Chaque suite démarre à 5 $/utilisateur/mois, facturée annuellement. Engagement annuel minimal de 3 000 $ et mise en place dès 1 000 $ en une fois. Le devis définit coûts finaux et options."
     },
     "description_fr": "Procédures internes, onboarding et suivi de formation des équipes.",
     "description_en": "Internal procedures, onboarding and employee training tracking.",
-    "price_verified_on": "2026-09-27",
+    "price_verified_on": "2026-12-30",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Tu formalises des procédures et formations pour une équipe",
-      "avoid_if": "Quelques pages de wiki couvrent déjà tes procédures",
+      "keep_if": "Tu dois prouver que les nouvelles recrues maîtrisent les procédures et que les contenus sont à jour",
+      "avoid_if": "Quelques procédures dans un wiki suffisent à ton équipe",
       "strengths": [
-        "Formation et procédures structurées",
-        "Suivi des responsabilités et des acquis"
+        "Formation et suivi des acquis liés aux procédures",
+        "Trois suites modulaires, utilisables séparément"
       ],
       "weaknesses": [
-        "Devis et frais de mise en place",
-        "Maintenance éditoriale indispensable"
+        "Minimum annuel et prestation de mise en place",
+        "Maintenance continue des contenus indispensable"
       ]
     },
     "verdict_en": {
       "score": "3.4/5",
       "label": "Good",
-      "keep_if": "You formalize procedures and training for a team",
-      "avoid_if": "A few wiki pages already cover your procedures",
+      "keep_if": "You need evidence that new hires understand procedures and that content stays current",
+      "avoid_if": "A small set of wiki pages already serves your team",
       "strengths": [
-        "Structured training and procedures",
-        "Responsibility and learning tracking"
+        "Training and learning tracking linked to procedures",
+        "Three modular suites available separately"
       ],
       "weaknesses": [
-        "Quote and implementation fee",
+        "Annual minimum plus implementation fee",
         "Ongoing content maintenance is essential"
       ]
     }

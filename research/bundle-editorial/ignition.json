@@ -1,17 +1,50 @@
 {
   "slug": "ignition",
   "author": "ToolTrim — Mike",
-  "verified_on": "2026-07-24",
+  "verified_on": "2026-12-30",
   "sources": [
-    { "label": "Ignition — Plateforme de facturation et paiements (site officiel)", "url": "https://www.ignitionapp.com/" }
+    {
+      "label": "Ignition — Plateforme de facturation et paiements (site officiel)",
+      "url": "https://www.ignitionapp.com/"
+    },
+    {
+      "label": "Plans officiels",
+      "url": "https://www.ignitionapp.com/pricing"
+    },
+    {
+      "label": "Pays éligibles aux paiements",
+      "url": "https://support.ignitionapp.com/en/articles/600819-payments-overview"
+    }
   ],
   "facts": {
     "what": "Plateforme intégrée de gestion commerciale pour les cabinets de services (comptabilité, conseil, agences). Automatise les propositions, contrats, facturation, paiements et workflows métier avec IA de pricing.",
     "what_en": "Integrated business management platform for service-based firms (accounting, consulting, agencies). Automates proposals, contracts, invoicing, payments, and workflows with AI-powered pricing insights.",
-    "pricing_model": "Abonnement SaaS — tarification sur demande. Essai gratuit sans carte bancaire pendant 14 jours.",
-    "free_tier": { "exists": true, "detail": "Essai gratuit 14 jours sans engagement ni carte bancaire requise." },
+    "pricing_model": "Abonnement US hors taxes avec quotas clients actifs ; équivalents mensuels en annuel, frais de transaction distincts.",
+    "free_tier": {
+      "exists": false,
+      "detail": "Essai de 14 jours sans carte ; aucun plan gratuit permanent."
+    },
     "plans": [
-      { "name": "Plans personnalisés", "price": "Montants sur la page officielle — contact ventes" }
+      {
+        "name": "Solo",
+        "price": "39 $US/mois en annuel sous conditions, 49 $US au mois"
+      },
+      {
+        "name": "Core",
+        "price": "109 $US/mois en annuel (50 clients actifs, 3 utilisateurs)"
+      },
+      {
+        "name": "Pro",
+        "price": "239 $US/mois en annuel (350 clients actifs)"
+      },
+      {
+        "name": "Pro+",
+        "price": "439 $US/mois en annuel (600 clients actifs)"
+      },
+      {
+        "name": "Enterprise",
+        "price": "Sur devis"
+      }
     ],
     "key_features": [
       "Gestion des propositions et lettres de mission en ligne",
@@ -26,66 +59,55 @@
   "fr": {
     "verdict": {
       "keepIf": [
-        "Vous dirigez un cabinet de services (comptabilité, conseil, agences).",
-        "Vous facturez régulièrement des clients et devez améliorer la trésorerie.",
-        "Vous avez plusieurs contrats/projets à gérer en parallèle."
+        "Tu gères des prestations récurrentes avec propositions signées et suivi de facturation, et ton pays permet le flux de paiement nécessaire."
       ],
       "avoidIf": [
-        "Vous cherchez un logiciel entièrement gratuit.",
-        "Vous avez surtout des factures simples et peu de workflows.",
-        "Vous êtes déjà satisfait de votre ERPodule de gestion existant."
+        "Tu n’as que quelques devis simples, ou tu comptes sur l’encaissement intégré pour une activité française."
       ],
-      "threshold": "Ignition convient pour les cabinets de services croissants qui veulent automatiser proposal-to-paid ; pour solo freelance avec peu de clients, un modèle plus léger suffit."
+      "threshold": "Core coûte l’équivalent de 109 $US/mois, soit 1 308 $US/an, pour 50 clients et 3 utilisateurs. Vérifie Solo seulement si tu remplis les conditions et chiffre les frais de paiement à part."
     },
     "pros": [
-      "Flux complet du prospect au paiement en une seule plateforme.",
-      "Automatisation des workflows métier et des approvals.",
-      "IA pour l'optimisation des tarifs et les insights revenue.",
-      "Integrations riches avec ERP et outils métier.",
-      "Essai gratuit de 14 jours sans engagement."
+      "Réunit proposition, contrat, signature et facturation dans un seul flux connecté.",
+      "Intégrations natives avec Xero et QuickBooks pour les cabinets comptables."
     ],
     "cons": [
-      "Tarification opaque (sur demande).",
-      "Meilleure adaptée aux cabinets de services ; moins pertinent pour retail/SaaS.",
-      "Nécessite formation initiale pour maximaliser la valeur."
+      "Les connexions et moyens de paiement dépendent du pays. L’encaissement intégré n’est pas confirmé pour la France.",
+      "Solo est réservé aux indépendants éligibles ; les clients actifs au-delà du quota ajoutent un coût.",
+      "Les frais de transaction et certaines options sont distincts de l’abonnement."
     ],
     "use_cases": [
-      "Automatiser les propositions et contrats pour un cabinet comptable.",
-      "Améliorer la trésorerie en accélérant les paiements.",
-      "Centraliser la facturation multi-projets pour une agence."
+      "Cabinet comptable : envoyer une proposition avec des options de vente additionnelle, la faire signer, puis enregistrer la carte du client pour une facturation récurrente automatique.",
+      "Cabinet de conseil : utiliser les recommandations tarifaires de l'IA pour fixer le prix d'un nouveau service avant d'envoyer la lettre de mission."
     ],
-    "relevant_for": ["Cabinets comptables", "Agences conseil", "Agences digitales/marketing", "Consulting"]
+    "relevant_for": [
+      "Cabinets comptables",
+      "Agences conseil",
+      "Agences digitales/marketing",
+      "Consulting"
+    ]
   },
   "en": {
     "verdict": {
       "keepIf": [
-        "You run a service-based firm (accounting, consulting, agencies).",
-        "You invoice clients regularly and want to improve cash flow.",
-        "You manage multiple contracts or projects in parallel."
+        "You run recurring professional services with signed proposals and billing schedules, and your country supports the payment workflow you need."
       ],
       "avoidIf": [
-        "You need a completely free solution.",
-        "You have mostly simple invoices and light workflows.",
-        "You're already satisfied with your existing ERP."
+        "You only need a few simple proposals, or you rely on integrated payments for a French business."
       ],
-      "threshold": "Ignition works for growing service firms automating prospect-to-paid pipelines; for solo freelancers with few clients, lighter software is enough."
+      "threshold": "Core is the equivalent of $109/month, $1,308/year, for 50 clients and 3 users. Consider Solo only if eligible, and budget payment fees separately."
     },
     "pros": [
-      "Complete prospect-to-paid pipeline in one platform.",
-      "Workflow automation and approval orchestration.",
-      "AI for pricing optimization and revenue insights.",
-      "Rich integrations with ERP and business tools.",
-      "Free 14-day trial with no commitment."
+      "Combines proposal, contract, signature and billing in one connected flow.",
+      "Native integrations with Xero and QuickBooks for accounting firms."
     ],
     "cons": [
-      "Pricing is opaque (custom quotes only).",
-      "Best suited for service firms; less relevant for retail/SaaS.",
-      "Requires initial training to maximize value."
+      "Integrations and payment methods depend on country. Integrated payments are not listed for France.",
+      "Solo is restricted to eligible solopreneurs; active clients above the allowance cost extra.",
+      "Transaction fees and certain add-ons are separate from the subscription."
     ],
     "use_cases": [
-      "Automate proposals and contracts for an accounting firm.",
-      "Improve cash flow by accelerating payments.",
-      "Centralize multi-project billing for an agency."
+      "Accounting firm: send a proposal with upsell options, get it signed, and capture the client's card for automatic recurring billing.",
+      "Consulting practice: use AI price insights to set a new service's fee before sending the engagement letter."
     ]
   }
 }
