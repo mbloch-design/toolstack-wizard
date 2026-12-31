@@ -1,0 +1,361 @@
+{
+  "id": "enlyo",
+  "slug": "enlyo",
+  "name": "Enlyo",
+  "category": "creation",
+  "shortDescription": "Analyser et partager les vidéos de matchs avec ton équipe de coaching.",
+  "shortDescriptionEn": "Analyse and share match footage with your coaching staff.",
+  "description": "Analyser et partager les vidéos de matchs avec ton équipe de coaching.",
+  "longDescription": "Enlyo rassemble les séquences de match dans un espace partagé. Les entraîneurs peuvent taguer les actions, créer des extraits, enregistrer des débriefings commentés et partager les résultats avec les joueurs. Les outils d’analyse sont inclus dans toutes les formules ; les différences portent sur le stockage et la lecture.\n\nLe volume de visionnage gratuit s’applique à l’ensemble de l’espace, pas à chaque joueur. Prévois une sauvegarde indépendante : après la fin d'un forfait payant, tu as 30 jours pour récupérer ou choisir les médias à conserver dans les 10 Go gratuits. Les conditions prévoient aussi la suppression du contenu gratuit après 12 mois d’inactivité du propriétaire de l’espace.\n\nSi ton besoin se limite à commenter et transmettre des vidéos, Frame.io propose une revue collaborative généraliste. Il ne remplace pas le marquage tactique, les séquences de match et le suivi propre au coaching sportif.\n\nAvis fondé sur la documentation publique de l’éditeur, sans test de prise en main.",
+  "longDescriptionEn": "Enlyo brings match footage into a shared workspace. Coaches tag events, build clips, record reviews and share findings with players. All plans include the analysis toolkit; storage and viewing allowances are what change.\n\nThe free viewing cap applies across the workspace, not per viewer. Keep an independent backup: when a paid plan ends, you have 30 days to retrieve or choose footage to keep within the free 10 GB. The terms also provide for deletion of free content after 12 months of workspace-owner inactivity.\n\nIf your only need is to share footage and annotate it, Frame.io offers general-purpose collaborative review. It is not a substitute for sports-specific event tagging, match sequences or coaching workflows.\n\nThis review is based on the vendor’s public documentation, not hands-on testing.",
+  "pricing": {
+    "free": "Gratuit permanent : 10 Go, lecture 720p, 50 Go de visionnage/mois.",
+    "paid": "Par espace : Starter 9 €/mois ou 90 €/an (100 Go), Plus 29 €/mois ou 290 €/an (500 Go), Pro 49 €/mois ou 490 €/an (1 To)."
+  },
+  "pricingEn": {
+    "free": "Permanent free tier: 10 GB, 720p playback, 50 GB viewing/month.",
+    "paid": "Per workspace: Starter €9/month or €90/year (100 GB), Plus €29/month or €290/year (500 GB), Pro €49/month or €490/year (1 TB)."
+  },
+  "pricing_v5": {
+    "compare_plan_name": "Starter",
+    "compare_plan_kind": "yearly",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-31",
+    "official_source_url": "https://enlyo.com/fr/tarifs",
+    "source_domain": "enlyo.com",
+    "location_sensitive": false,
+    "usage_sensitive": true,
+    "cautions": [
+      "Tarif par espace de travail, quel que soit le nombre d’entraîneurs.",
+      "Tarifs annuels facturés intégralement.",
+      "Délai de grâce de 30 jours après fin de forfait payant ; supprimer ou récupérer le surplus.",
+      "Les 50 Go de visionnage gratuit sont partagés dans l’espace : lecture bloquée quand le quota mensuel est atteint. En cas d’inactivité du propriétaire d’un espace gratuit pendant 12 mois, le contenu est supprimé (https://enlyo.com/legal/terms)."
+    ],
+    "plans": [
+      {
+        "planKey": "free",
+        "displayName": "Free",
+        "nativeAmount": 0,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "summary": "10 Go, 720p, 50 Go visionnage/mois.",
+        "featureHighlights": [
+          "10 Go, 720p, 50 Go visionnage/mois."
+        ],
+        "isFree": true,
+        "isComparePlan": false,
+        "priceStatus": "free",
+        "pricingUnit": "plan",
+        "taxInclusion": "unknown",
+        "detailsSourceUrl": "https://enlyo.com/fr/tarifs",
+        "observedOn": "2026-12-25",
+        "lastConfirmedOn": "2026-12-31",
+        "observedLocale": "fr",
+        "observedMarket": "France"
+      },
+      {
+        "planKey": "starter",
+        "displayName": "Starter",
+        "nativeAmount": 90,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "annual",
+        "summary": "100 Go; visionnage illimité. Option mensuelle : 9 €/mois par espace.",
+        "featureHighlights": [
+          "100 Go; visionnage illimité."
+        ],
+        "isFree": false,
+        "isComparePlan": true,
+        "priceStatus": "paid",
+        "pricingUnit": "plan",
+        "taxInclusion": "unknown",
+        "detailsSourceUrl": "https://enlyo.com/fr/tarifs",
+        "observedOn": "2026-12-25",
+        "lastConfirmedOn": "2026-12-31",
+        "observedLocale": "fr",
+        "observedMarket": "France",
+        "billingCommitment": "annual_prepaid"
+      },
+      {
+        "planKey": "plus",
+        "displayName": "Plus",
+        "nativeAmount": 290,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "annual",
+        "summary": "500 Go; visionnage illimité. Option mensuelle : 29 €/mois par espace.",
+        "featureHighlights": [
+          "500 Go; visionnage illimité."
+        ],
+        "isFree": false,
+        "isComparePlan": false,
+        "priceStatus": "paid",
+        "pricingUnit": "plan",
+        "taxInclusion": "unknown",
+        "detailsSourceUrl": "https://enlyo.com/fr/tarifs",
+        "observedOn": "2026-12-25",
+        "lastConfirmedOn": "2026-12-31",
+        "observedLocale": "fr",
+        "observedMarket": "France",
+        "billingCommitment": "annual_prepaid"
+      },
+      {
+        "planKey": "pro",
+        "displayName": "Pro",
+        "nativeAmount": 490,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "annual",
+        "summary": "1 To; visionnage illimité. Option mensuelle : 49 €/mois par espace.",
+        "featureHighlights": [
+          "1 To; visionnage illimité."
+        ],
+        "isFree": false,
+        "isComparePlan": false,
+        "priceStatus": "paid",
+        "pricingUnit": "plan",
+        "taxInclusion": "unknown",
+        "detailsSourceUrl": "https://enlyo.com/fr/tarifs",
+        "observedOn": "2026-12-25",
+        "lastConfirmedOn": "2026-12-31",
+        "observedLocale": "fr",
+        "observedMarket": "France",
+        "billingCommitment": "annual_prepaid"
+      }
+    ],
+    "compare_price_monthly_eur": 7.5,
+    "showCostTable": false
+  },
+  "pricing_v5En": {
+    "compare_plan_name": "Starter",
+    "compare_plan_kind": "yearly",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-31",
+    "official_source_url": "https://enlyo.com/pricing",
+    "source_domain": "enlyo.com",
+    "location_sensitive": false,
+    "usage_sensitive": true,
+    "cautions": [
+      "Per-workspace pricing, regardless of coach count.",
+      "Annual prices billed upfront.",
+      "30-day grace period after paid plan ends; retrieve excess content.",
+      "The 50 GB free viewing cap is shared by the workspace: playback stops once the monthly limit is reached. Free workspace content is deleted after 12 months of owner inactivity (https://enlyo.com/legal/terms)."
+    ],
+    "plans": [
+      {
+        "planKey": "free",
+        "displayName": "Free",
+        "nativeAmount": 0,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "summary": "10 GB, 720p, 50 GB viewing/month.",
+        "featureHighlights": [
+          "10 GB, 720p, 50 GB viewing/month."
+        ],
+        "isFree": true,
+        "isComparePlan": false,
+        "priceStatus": "free",
+        "pricingUnit": "plan",
+        "taxInclusion": "unknown",
+        "detailsSourceUrl": "https://enlyo.com/pricing",
+        "observedOn": "2026-12-25",
+        "lastConfirmedOn": "2026-12-31",
+        "observedLocale": "en",
+        "observedMarket": "France"
+      },
+      {
+        "planKey": "starter",
+        "displayName": "Starter",
+        "nativeAmount": 90,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "annual",
+        "summary": "100 GB; unlimited viewing. Monthly option: €9/month per workspace.",
+        "featureHighlights": [
+          "100 GB; unlimited viewing."
+        ],
+        "isFree": false,
+        "isComparePlan": true,
+        "priceStatus": "paid",
+        "pricingUnit": "plan",
+        "taxInclusion": "unknown",
+        "detailsSourceUrl": "https://enlyo.com/pricing",
+        "observedOn": "2026-12-25",
+        "lastConfirmedOn": "2026-12-31",
+        "observedLocale": "en",
+        "observedMarket": "France",
+        "billingCommitment": "annual_prepaid"
+      },
+      {
+        "planKey": "plus",
+        "displayName": "Plus",
+        "nativeAmount": 290,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "annual",
+        "summary": "500 GB; unlimited viewing. Monthly option: €29/month per workspace.",
+        "featureHighlights": [
+          "500 GB; unlimited viewing."
+        ],
+        "isFree": false,
+        "isComparePlan": false,
+        "priceStatus": "paid",
+        "pricingUnit": "plan",
+        "taxInclusion": "unknown",
+        "detailsSourceUrl": "https://enlyo.com/pricing",
+        "observedOn": "2026-12-25",
+        "lastConfirmedOn": "2026-12-31",
+        "observedLocale": "en",
+        "observedMarket": "France",
+        "billingCommitment": "annual_prepaid"
+      },
+      {
+        "planKey": "pro",
+        "displayName": "Pro",
+        "nativeAmount": 490,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "annual",
+        "summary": "1 TB; unlimited viewing. Monthly option: €49/month per workspace.",
+        "featureHighlights": [
+          "1 TB; unlimited viewing."
+        ],
+        "isFree": false,
+        "isComparePlan": false,
+        "priceStatus": "paid",
+        "pricingUnit": "plan",
+        "taxInclusion": "unknown",
+        "detailsSourceUrl": "https://enlyo.com/pricing",
+        "observedOn": "2026-12-25",
+        "lastConfirmedOn": "2026-12-31",
+        "observedLocale": "en",
+        "observedMarket": "France",
+        "billingCommitment": "annual_prepaid"
+      }
+    ],
+    "compare_price_monthly_eur": 7.5,
+    "showCostTable": false
+  },
+  "websiteUrl": "https://enlyo.com/",
+  "affiliateLink": "",
+  "pros": [
+    "Tags, extraits et résumés inclus.",
+    "Collaboration entre entraîneurs sans facturation par utilisateur.",
+    "Import et export de tags."
+  ],
+  "prosEn": [
+    "Tagging, clips and summaries on every plan.",
+    "No per-coach subscription charge.",
+    "Tag import and export."
+  ],
+  "cons": [
+    "Stockage partagé entre toutes les équipes.",
+    "Plafond mensuel de visionnage gratuit.",
+    "Risque de suppression des médias excédentaires après résiliation.",
+    "Les contenus du forfait gratuit peuvent être supprimés après 12 mois d’inactivité du propriétaire."
+  ],
+  "consEn": [
+    "Shared storage across squads.",
+    "Monthly playback cap on free plan.",
+    "Over-cap media is removed after cancellation grace period.",
+    "Free content may be deleted after 12 months of workspace-owner inactivity."
+  ],
+  "useCases": [
+    "Débriefer un match.",
+    "Créer des clips pour un joueur.",
+    "Partager les séquences entre entraîneurs."
+  ],
+  "useCasesEn": [
+    "Review a match.",
+    "Build player-specific clips.",
+    "Share a coaching debrief."
+  ],
+  "relevantFor": [
+    "Coachs",
+    "Clubs sportifs"
+  ],
+  "relevantForEn": [
+    "Coaches",
+    "Sports clubs"
+  ],
+  "verdict": {
+    "keepIf": [
+      "Ton staff doit analyser et partager les mêmes séquences."
+    ],
+    "avoidIf": [
+      "Tu dois conserver une grande vidéothèque sans abonnement ou travailler hors ligne."
+    ],
+    "threshold": "Mesure le poids des matchs et organise l’export des tags et médias avant migration."
+  },
+  "verdictEn": {
+    "keepIf": [
+      "Your coaching team needs to review and share the same footage."
+    ],
+    "avoidIf": [
+      "You need a large subscription-free archive or a local-only workflow."
+    ],
+    "threshold": "Measure footage size and plan tag and media export before migration."
+  },
+  "alternatives": [
+    "frame-io"
+  ],
+  "soloRelevance": "medium",
+  "teamRelevance": "high",
+  "tool_type": "satellite",
+  "substitutable": true,
+  "substitution_cluster_v2": "video-editing",
+  "toolTrimRating": {
+    "valeurAjoutee": 4,
+    "simplicite": 4,
+    "utilisation": 3,
+    "puissance": 4,
+    "reversibilite": 3,
+    "notedOn": "2026-12-31",
+    "lastActivityVerifiedOn": null,
+    "evidence": {
+      "valeurAjoutee": "Analyse et partage inclus dans toutes les formules. https://enlyo.com/pricing",
+      "simplicite": "Espace commun sans coût par entraîneur ; interface non testée. https://enlyo.com/about https://enlyo.com/fr/tarifs",
+      "utilisation": "Quotas de stockage et lecture. https://enlyo.com/pricing",
+      "puissance": "Tags, clips, résumés et revues enregistrées. https://enlyo.com/pricing",
+      "reversibilite": "Export des tags en XML ou CSV ; risque de suppression des médias selon les conditions, export de projet complet non confirmé. https://enlyo.com/about https://enlyo.com/legal/terms"
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "Analysis and sharing on all plans. https://enlyo.com/pricing",
+      "simplicite": "Shared workspace without per-coach charge; interface not tested. https://enlyo.com/about https://enlyo.com/pricing",
+      "utilisation": "Storage and viewing limits. https://enlyo.com/pricing",
+      "puissance": "Tags, clips, summaries and recorded reviews. https://enlyo.com/pricing",
+      "reversibilite": "XML or CSV tag export; footage deletion under the terms, full project migration unconfirmed. https://enlyo.com/about https://enlyo.com/legal/terms"
+    }
+  },
+  "tagline": {
+    "fr": "Analyser et partager les vidéos de matchs avec ton équipe de coaching.",
+    "en": "Analyse and share match footage with your coaching staff."
+  },
+  "seo": {
+    "metaDescriptionFr": "Analyser et partager les vidéos de matchs avec ton équipe de coaching.",
+    "presentationTitleFr": "Enlyo : pour quel usage ?",
+    "presentationMetaDescriptionFr": "Analyser et partager les vidéos de matchs avec ton équipe de coaching.",
+    "idealForFr": "Coachs, Clubs sportifs",
+    "prixTitleFr": "Prix d’Enlyo : {price}",
+    "prixMetaDescriptionFr": "Starter 90 €/an, espace gratuit de 10 Go. Compare les capacités de stockage et les limites de lecture.",
+    "altTitleFr": "Alternatives à Enlyo",
+    "altMetaDescriptionFr": "Enlyo pour le débriefing sportif, Frame.io pour la revue collaborative de vidéos : comparer les usages.",
+    "avisTitleFr": "Avis Enlyo",
+    "avisMetaDescriptionFr": "Enlyo : {rating}. Analyser et partager les vidéos de matchs avec ton équipe de coaching.",
+    "metaDescriptionEn": "Analyse and share match footage with your coaching staff.",
+    "presentationTitleEn": "Enlyo: who is it for?",
+    "presentationMetaDescriptionEn": "Analyse and share match footage with your coaching staff.",
+    "idealForEn": "Coaches, Sports clubs",
+    "prixTitleEn": "Enlyo pricing: {price}",
+    "prixMetaDescriptionEn": "Starter €90/year, free 10 GB workspace. Compare storage allowances and playback limits.",
+    "altTitleEn": "Alternatives to Enlyo",
+    "altMetaDescriptionEn": "Enlyo for sports coaching, Frame.io for collaborative video reviews: compare the workflows.",
+    "avisTitleEn": "Review: Enlyo",
+    "avisMetaDescriptionEn": "Enlyo : {rating}. Analyse and share match footage with your coaching staff."
+  },
+  "lifecycle": {
+    "status": "active",
+    "note": null,
+    "checkedOn": "2026-12-31"
+  },
+  "research": {
+    "researchedOn": "2026-12-31",
+    "sources": 6
+  }
+}
