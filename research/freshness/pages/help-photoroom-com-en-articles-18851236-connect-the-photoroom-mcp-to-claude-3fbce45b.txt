@@ -1,0 +1,74 @@
+Skip to main content
+Search for articles...
+Connect the Photoroom MCP to Claude
+How to add the Photoroom connector to a personal Claude account or a Claude Team or Enterprise organization.
+C
+Written by Craig Wright
+Updated over 3 weeks ago
+Table of contents
+Use the Photoroom MCP to edit and generate product images in Claude with natural language prompts. In Claude, you add the Photoroom MCP as a custom connector. You set up the connector once. After that, you can turn it on in any chat.
+How you set up the connector depends on your Claude plan:
+Personal Claude account: You add the connector yourself.
+Claude Team or Enterprise: An Owner or Primary Owner adds the connector to the organization. Each member then connects their own Photoroom account.
+Note: This article covers the Photoroom MCP, which is for Pro, Max, and Ultra subscriptions. For API subscriptions, see Connect the Photoroom API MCP to Claude .
+Before you start
+You need:
+A Photoroom Space with a Pro, Max, or Ultra subscription
+A Claude account
+Images you generate through Claude use credits from your Photoroom subscription.
+Note: Photoroom has an MCP for Pro, Max, and Ultra subscriptions and an API MCP for API subscriptions. They use different URLs. If you have both subscription types, you can add two connectors and give each one a different name, for example, "Photoroom" and "Photoroom API".
+Connect a personal Claude account
+Follow these steps if your Claude account is not part of a Team or Enterprise plan.
+Sign in at claude.ai.
+Go to Customize > Connectors .
+Select + Add , then Add custom connector .
+Enter a name for the connector, for example "Photoroom".
+Enter this server URL:
+​
+​ https://mcp.photoroom.com/mcp
+​
+Select Continue .
+Review the authentication settings, then select Add .
+Select Connect .
+Sign in to Photoroom, choose your Space, and authorize the connection.
+Connect on a Claude Team or Enterprise plan
+Setup has two stages. First, an Owner or Primary Owner adds the connector to the organization. This is a one-time step. Then each member connects their own Photoroom account.
+Follow the steps in the sections below:
+Add the connector to your organization.
+Connect your Photoroom account.
+To use the connection, you will need to turn on the connector in a chat.
+Add the connector to your organization
+Only an Owner or Primary Owner can do this. On Enterprise plans, members with a custom role that includes managing the organization's libraries can also do it.
+Sign in to Claude as an Owner or Primary Owner.
+Go to Organization settings > Connectors .
+Select Add , then Custom > Web .
+Enter a name for the connector, for example "Photoroom".
+Enter this server URL:
+​
+​ https://mcp.photoroom.com/mcp
+​
+Select Continue .
+Review the authentication settings, then select Add .
+You can't add the same server URL twice. If your organization also uses the Photoroom API MCP, add it as a separate connector with a different name and using this URL:
+​
+https://mcp.photoroom.com/mcp-api .
+Connect your Photoroom account
+Each member does this after the Owner has added the connector.
+Sign in at claude.ai.
+Go to Customize > Connectors .
+Find the Photoroom connector. It has a Custom label.
+Select Connect .
+Sign in to Photoroom, choose your Space, and authorize the connection.
+Turn on the connector in a chat
+To use the Photoroom MCP in Claude:
+In a chat, select + .
+Select Connectors .
+Turn on the Photoroom connector.
+You can also ask Claude to use the Photoroom connector in your prompt.
+Related content
+What is the Photoroom MCP?
+Generate images using the Photoroom MCP
+Connect the Photoroom API MCP to Claude
+Did this answer your question?
+Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents

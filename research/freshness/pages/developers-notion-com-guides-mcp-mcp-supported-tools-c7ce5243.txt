@@ -1,0 +1,42 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Notion Docs home page
+Search...
+⌘ K Ask Assistant ⌘ I
+Search...
+Navigation
+Supported tools
+Guides
+API Reference
+CLI Reference
+Workers
+Custom blocks
+Admin API
+Changelog
+Examples
+Supported tools
+Copy page Copy page
+Explore Notion MCP tools to manage projects and tasks, find meeting notes, share feedback, use Skills, and delegate work to Custom Agents.
+Copy page Copy page
+Use Notion MCP to manage projects, prepare release updates, and organize marketing content from your AI assistant. A task can combine several tools: find the relevant pages, read their content, create a draft, and update a tracker.
+Explore the categories below. Each detailed page includes the available tools and a suggested prompt to try in your AI assistant.
+Search and read information
+Find answers across Notion and connected sources, summarize meeting notes, and find teammates and teamspaces.
+Work together in Notion
+Track changes, leave comments, and suggest edits that you, teammates, or AI assistants can review later.
+Create and organize pages
+Draft documents, update existing content, and organize pages for your projects and team.
+Manage databases and views
+Create trackers and content calendars, update properties, and organize work with views.
+Work with files
+Upload documents, organize files in folders, read files, and get download links.
+Reuse instructions and delegate work
+Save reusable instructions as Skills in Notion, or hand tasks to Custom Agents. Share both with teammates across your workspace. Save and recall your private memories.
+Manage your time
+Plan your day, find time to meet, and prepare for meetings with connected calendars and Notion notes.
+FAQs
+Find answers about tool access, client differences, and rate limits.

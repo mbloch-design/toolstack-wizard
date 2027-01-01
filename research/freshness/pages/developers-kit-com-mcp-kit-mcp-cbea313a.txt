@@ -1,0 +1,52 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Kit Developer Documentation home page
+Search...
+⌘ K Ask Assistant ⌘ I
+Search...
+Navigation
+Kit MCP
+Welcome
+MCP
+CLI
+Kit App Store
+Plugins
+API Reference
+Changelog
+Kit MCP
+Copy page Copy page
+Let AI clients act on a creator’s Kit account via the Model Context Protocol.
+Copy page Copy page
+The Kit MCP is a remote MCP server that exposes a creator’s Kit account — subscribers, sequences, broadcasts, tags, segments, and more — to MCP-compatible AI clients. Where the Kit Developer Docs MCP gives your agent read-only access to these docs, the Kit MCP gives an AI client the ability to read and write live account data on the creator’s behalf.
+https://app.kit.com/mcp
+Add this URL as a custom connector in your MCP-compatible AI client. Step-by-step instructions for each major client live in the help centre guide .
+Canonical guide. The complete setup and usage documentation for the Kit MCP lives in the Kit help centre: Using the Kit MCP . This page is a developer-oriented brief — for step-by-step setup, head to the help centre.
+Who it’s for
+Creators using AI clients (Claude Desktop, ChatGPT, Cursor, and others) to manage their Kit account through natural language.
+Developers building tools, scripts, or workflows on top of an authenticated creator session — for example, internal automations or AI-driven assistants that act against a single account.
+Kit App Store builders who want to dogfood agentic flows during development, or prototype AI features against a real account before formalising them as an app.
+Availability
+The Kit MCP is available on all paid Kit plans (Creator and Creator Pro).
+What it can do
+The Kit MCP closely follows Kit’s v4 API surface. Most endpoints in the API reference are available as MCP tools, with a few intentional differences. That covers, for example:
+Read account data — subscribers, sequences, broadcasts, tags, segments, custom fields, and account-level info.
+Manage subscribers — create, update, tag, untag, and segment.
+Draft broadcasts — compose and edit drafts for filtered audiences.
+The Kit MCP does not schedule or send broadcasts. The v4 API accepts send_at , but the MCP broadcast tools always save a draft. Each response includes a confirm_url link to the draft in Kit. The creator opens that link to review the email, then schedules or sends it from Kit.
+For the full tool catalogue, see the help centre guide .
+Safety
+Every tool the Kit MCP exposes carries an annotation — readOnlyHint , destructiveHint , idempotentHint , or openWorldHint — that supported AI clients use to decide when to ask for confirmation. Read operations run without prompts; write operations apply appropriate safety layers; destructive actions (deleting data) always require explicit user confirmation.
+Authentication
+The Kit MCP authenticates via OAuth on behalf of the creator. On first connect, your AI client opens a Kit authorization flow — the creator signs in and grants access — and the resulting access token is scoped to that creator’s account. Tokens use the same OAuth model as Kit App Store apps; see Authentication for the underlying flow, and the help centre guide for client-side setup.
+Requests are rate-limited to 120 per minute per token.
+How it relates to other Kit developer surfaces
+Kit API v4 — programmatic, code-driven access. Use this when you’re building an app, script, or integration. The Kit MCP sits on top of the API as an interface layer for less technical creators, letting them work with the same capabilities through an AI client without writing API calls directly.
+Kit Developer Docs MCP — read-only access to these developer docs for your AI coding agent. No account access.
+Kit CLI — the same account data from a terminal. Use it for scripts, scheduled jobs, and coding agents that should run a known command. The Kit MCP is the better fit for working with an account in conversation.
+If you run into issues or have feedback on the Kit MCP from a developer perspective, reach out via the Kit Developer Community . For creator-side support, the help centre guide is the place to start.
+Was this page helpful?
+Yes No

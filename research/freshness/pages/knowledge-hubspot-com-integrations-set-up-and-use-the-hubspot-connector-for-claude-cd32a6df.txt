@@ -1,0 +1,374 @@
+Skip to content
+Home
+Knowledge Base
+Menu
+Help Center
+Documentation
+Knowledge Base
+Setup, how-to, and troubleshooting guides
+Developer Documentation
+Reference for API & CMS development
+Training
+Academy Content Library
+A complete library of Academy’s free online video lessons and certification courses.
+Academy Certification Courses
+A collection of lessons and practical exercises leading to an industry-recognized certification in HubSpot’s tools or strategy.
+Classroom Training
+Schedule in-person training for a hands-on and personalized HubSpot training experience.
+Community
+CRM & Sales Hub
+Ask and answer questions about using HubSpot’s CRM and Sales Hub.
+Marketing Hub
+Discuss and learn HubSpot’s marketing tools and inbound strategy.
+Service Hub
+Learn about Service Hub and share your expertise.
+Meet the Experts
+Learn how to get the most out of HubSpot from those who know it best.
+Submit Ideas
+Search, vote for, and submit ideas to improve the HubSpot platform.
+HubSpot Developers
+Ask questions and connect with users building on HubSpot.
+HubSpot User Groups
+Meet regularly with your local community of HubSpot users.
+Blogs
+HubSpot Blog
+Marketing, sales, agency, and customer success blog content.
+Customer Blog
+Examples of how real customers use HubSpot for their business.
+Product Updates Blog
+Updates on the latest releases from HubSpot’s Product team.
+Knowledge Base
+Account & Setup
+Integrations
+Set up and use the HubSpot connector for Claude
+Last updated:
+December 21, 2026
+Available with any of the following subscriptions , except where noted:
+All products and plans
+Ask Claude about your HubSpot data
+Once the HubSpot connector is connected, you can ask Claude questions about your HubSpot data. To start, connect HubSpot to Claude and try a first prompt. Tip: set Write tools to Needs Approval, so Claude asks before it changes a record.
+Here's an example prompt:
+Show me my active deals by name, amount and stage, sorted by closing date.
+Connect HubSpot with Claude
+Use the HubSpot connector for Claude to work with your HubSpot data from the Claude chat window. After you connect the app, you can enter prompts in natural language, and Claude responds using the HubSpot data. With the connector, you can:
+Get AI insights based on your HubSpot records.
+Visualize your HubSpot data in different types of charts and graphs.
+Create and update CRM records, including contacts and deals.
+Log activities, tasks, and notes on HubSpot records.
+Review engagement history, including emails, calls, meetings, tasks, and notes.
+Analyze marketing email performance, and create and update marketing emails.
+Create and save single-object reports and custom reports in HubSpot.
+Create landing pages in Claude Design and send them to HubSpot .
+The following example prompts show how marketing, sales, support, and customer success teams can use the connector.
+Marketing teams
+Ask to track time spent in each lifecycle stage by HubSpot contacts in the last quarter.
+Ask to create follow-up tasks from recent email opens.
+Ask which campaign generated the most revenue in the last month.
+Ask which marketing email subject lines generated the highest clicks in the last month.
+Ask to draft and publish a blog post on [topic] with an assigned author, featured image, meta description, and slug.
+Sales teams
+Ask for a summary of active deals organized by name, amount, and stage, and sorted by closing date.
+Ask to update the deal Enterprise Package Q4 to Closed Won.
+Ask for the full conversation history with a contact across connected channels, such as chat, email, and SMS, so you have complete context before a call.
+Ask to summarize all your conversations with [X] from the last month and list any issues that might affect deal closure.
+Support teams
+Ask to summarize the most common questions across inbox or help desk channels this month to identify trending issues.
+Ask for all open tickets assigned to a rep, sorted by priority and creation date.
+Ask to log a note on a ticket summarizing your resolution approach.
+Ask for all open tasks assigned to you this week, sorted by priority.
+Customer Success teams
+Ask to compare resolution approaches and outcomes across support channels to drive consistency and quality.
+Ask to create a task for you to follow up with [X] next Tuesday about contract renewal.
+Building with HubSpot in Claude? Share tips and ideas with other builders. Join the headless conversation .
+Before you get started
+Before you begin working with the connector, make sure to fully understand what steps should be taken ahead of time, as well as the potential consequences of using it.
+Understand requirements
+Permissions required
+Super Admins and users with App Marketplace Access permissions can connect the HubSpot connector for Claude without prior app approval. For all other users to connect, a Super Admin must first approve the connector . During approval, Super Admins select which data permissions the connector can access and who in the account can install it. Learn more about managing access to apps .
+To use the HubSpot connector for Claude, you must have an active HubSpot user account and an active Claude account.
+You must have a paid Anthropic subscription (Pro, Max, Team, or Enterprise).
+Understand considerations
+All functionality in Claude is subject to HubSpot’s API usage limits and guidelines .
+Claude is a third-party service governed by your terms ( consumer or commercial ) with Anthropic. Learn more about data and privacy in relation to the HubSpot connector for Claude .
+The connector is available on the web, desktop, and mobile versions of Claude.
+When creating or updating HubSpot records in bulk, you can only create or update 10 records at a time.
+Conditional property rules, pipeline stage validation rules, required properties on record creation, and association label limits are applied.
+When reviewing data for your website pages, landing pages, or blog posts:
+Only data from published pages and posts will be available. For drafts, you'll only be able to access the page or post metadata.
+To pull performance data for individual pages or posts, you must specify the campaign name and date range in your prompt.
+When creating or publishing a blog post, the following fields are required: author, featured image, meta description, slug, and title. If the author's email doesn't match an existing HubSpot author, Claude will automatically create a new one.
+The connector can create and save reports that are available in the single-object and custom report builders. Creating web analytics, attribution, and journey reports isn't supported.
+When prompting for data for your users and teams (e.g., user roles, team memberships, reporting structures), it is recommended to use first-person language (e.g., my team , my direct reports ) for personal context or organization-wide language (e.g., our sales team , all managers ) for broader analysis.
+If you have a Partner Seat , explicitly reference the Partner Client Object (PCO) in your prompt to ensure the connector queries that object.
+Best practices to use the connector
+For best results:
+Use the latest Claude models.
+Turn on Extended Thinking mode .
+Start small by updating a single record before making bulk changes.
+Always review the changes proposed by Claude before confirming them.
+Supported HubSpot objects and tools
+The connector can create and update CRM records in HubSpot, as well as log activities. It can also access and analyze the full engagement history of HubSpot records, such as emails, calls, meetings, notes, and tasks.
+When using create and update actions in the HubSpot connector for Claude, attribution will be recorded in your HubSpot account's Audit Log to both the user and the Claude connector.
+To grant additional access to new objects or new insights data through the connector, a Super Admin must update the connector's data permissions . After a Super Admin updates the data permissions, each user will need to reconnect the connector to gain access to the newly approved data. Users can access only the data allowed by their existing HubSpot user permissions.
+Learn more about what access the Claude connector has to HubSpot objects:
+Standard CRM objects
+Object name
+Read
+Create
+Update
+Delete
+Contacts
+✓
+-
+Leads
+✓
+-
+Companies
+✓
+-
+Deals
+✓
+-
+Tickets
+✓
+-
+Custom objects
+✓
+-
+Activable objects
+✓
+-
+Marketing tools
+Object name
+Read
+Create
+Update
+Delete
+Brands
+✓
+-
+Campaigns
+✓
+-
+Campaigns: add assets
+✓
+-
+Campaigns: attribution data
+✓
+-
+Landing pages
+✓
+-
+Website pages
+✓
+-
+Blog posts
+✓
+-
+Marketing emails
+✓
+-
+Marketing events
+✓
+-
+Segments (Lists)
+✓
+-
+Social posts
+✓
+-
+Social posts engagement and impression data
+✓
+-
+Commerce objects and tools
+Object name
+Read
+Create
+Update
+Delete
+Line items
+✓
+-
+Quotes
+✓
+✓ ( BETA )
+-
+Quote templates
+✓
+✓ ( BETA )
+-
+Invoices
+✓
+-
+Orders
+✓
+-
+Carts
+✓
+-
+Payments
+✓
+-
+Payment links
+✓
+-
+Products
+✓
+-
+Subscriptions
+✓
+-
+CRM activities and conversations
+Object name
+Read
+Create
+Update
+Delete
+Engagements: Calls
+✓
+-
+Engagements: Meetings
+✓
+-
+Engagements: Notes
+✓
+-
+Engagements: Tasks
+✓
+-
+Engagements: Emails
+✓
+-
+Conversations (messages from Inbox or Help Desk channels)
+✓
+-
+Call transcripts
+✓
+-
+Meeting transcripts
+✓
+-
+CRM settings and account information
+Object name
+Read
+Create
+Update
+Delete
+Pipelines
+✓
+-
+Properties
+✓
+-
+Users
+✓
+-
+Teams
+✓
+-
+Audit logs
+✓
+-
+Association labels
+✓
+-
+Custom object definitions
+✓
+-
+HubSpot-defined object names
+✓
+-
+✓
+-
+HubSpot-defined object activation
+✓
+-
+✓
+-
+Other supported objects and tools
+Object name
+Read
+Create
+Update
+Delete
+Partner Client Object
+✓
+-
+HubSpot Work projects ( BETA )
+✓
+-
+HubSpot Work tables ( BETA )
+✓
+-
+AEO
+✓
+-
+Buyer intent
+✓
+-
+Reports (single-object and custom reports)
+✓
+-
+Knowledge base articles
+✓
+-
+Files
+✓
+-
+Import contacts
+✓
+-
+Sequences
+✓
+-
+Workflows
+✓
+-
+Workflows (legacy)
+✓
+-
+Approve the connector (Super Admins)
+Super Admins and users with App Marketplace Access permissions can connect the HubSpot connector for Claude without prior app approval. For all other users to connect the HubSpot connector for Claude, a Super Admin must approve it and configure its data permissions and install access. To approve the connector, follow the steps to review and approve apps . During the approval process, you can also select which optional data permissions the connector can access and who in the account is allowed to install it.
+Set up the HubSpot connector for Claude
+Once a Super Admin has granted you access to install the connector, you can proceed to setup the connector.
+In your Claude account, click your profile icon in the bottom left. Then click Settings .
+In the left sidebar menu, click Customize .
+In the search bar, search for HubSpot and click Connect .
+You'll be directed to create a HubSpot account or sign into an existing one.
+On the Connecting HubSpot Connector for Claude to HubSpot page, select the permissions that you want to allow for the connector. Then click Connect app .
+After connecting, you’ll be redirected back to the Claude chat window. You can now use the connector.
+Use the HubSpot connector for Claude
+To start using the connector, you can open HubSpot from the sidebar in Claude to manage your HubSpot tasks and follow-ups . Or start a new chat:
+In your Claude chat window, in the bottom left, click + > Connectors .
+Toggle the HubSpot switch on.
+Type your Claude prompt and press enter . Claude will use HubSpot context when responding.
+If you ask Claude to create or update a record in HubSpot, Claude may show you what the proposed changes are and ask for your confirmation before making any changes. Review the proposed changes, then type Yes to confirm them or type No to cancel.
+Please note: it is recommended that you configure the connector to always ask for approval before updates are made. To do this, navigate to the HubSpot connector tool settings in Claude and set Write tools to Needs Approval .
+If you set the connector to Always allow , edits may occur without asking for approval.
+Claude will confirm that the record has been created in HubSpot. Click the name of the record to open it in your HubSpot account.
+Disconnect the HubSpot connector for Claude
+In your Claude account, click your profile icon in the bottom left. Then click Settings .
+In the left sidebar menu, click Customize .
+Click HubSpot .
+In the top right, click Disconnect .
+Frequently Asked Questions
+To find answers to common questions about the HubSpot connector for Claude, review the AI connectors FAQ article .
+Integrations
+Was this article helpful?
+Yes
+No
+Thanks for letting us know. How would you describe this article?
+Inaccurate: it doesn’t reflect what I see in the product
+Unclear: it’s difficult to understand
+Missing information: it’s not comprehensive enough
+Irrelevant: it doesn’t match what I searched for
+Great! Is there anything we could change to make it even more helpful?
+Is there anything we could change to make this article helpful?
+Allow HubSpot to contact me about my documentation feedback.
+Email address
+Only used if we need clarification on your feedback.
+Thank you for your feedback, it means a lot to us.
+This form is used for documentation feedback only. Learn how to get help with HubSpot .
+Table of contents
+Menu
+Related content

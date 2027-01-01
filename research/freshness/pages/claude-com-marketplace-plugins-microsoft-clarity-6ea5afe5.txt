@@ -1,0 +1,47 @@
+Skip to main content
+Contact sales Try Claude
+Microsoft Clarity
+MCP Server for Microsoft Clarity
+Add to Claude
+(opens in new tab)
+Developer tier
+Verified plugins come from developers whose identity Anthropic has verified. Learn more .
+Verified
+Made by Microsoft
+(opens in new tab)
+Listed July 2025
+More info Documentation (opens in new tab) Support (opens in new tab) Privacy policy (opens in new tab)
+This extension enables integration between AI systems and Microsoft Clarity, providing access to project analytics, documentation, and session recordings.
+Tools
+list-session-recordings
+query-documentation-data
+query-analytics-data
+Only use plugins from developers you trust. Anthropic does not control which tools developers make available and cannot verify that they will work as intended or that they won’t change.
+Related plugins
+View all plugins
+Google Drive
+Anthropic verified
+Search, read, and upload files instantly
+Add Google Drive in Claude (opens in new tab)
+Gmail
+Anthropic verified
+Draft replies, summarize threads, & search your inbox
+Add Gmail in Claude (opens in new tab)
+Google Calendar
+Anthropic verified
+Manage your schedule and coordinate meetings effortlessly
+Add Google Calendar in Claude (opens in new tab)
+Microsoft 365
+Anthropic verified
+Access SharePoint, OneDrive, Outlook, and Teams directly in Claude
+Add Microsoft 365 in Claude (opens in new tab)
+Canva
+Anthropic verified
+Auto-connect
+Search, create, autofill, and export Canva designs
+Add Canva in Claude (opens in new tab)
+Slack
+Anthropic verified
+Auto-connect
+Send messages, create canvases, and fetch Slack data
+Add Slack in Claude (opens in new tab)

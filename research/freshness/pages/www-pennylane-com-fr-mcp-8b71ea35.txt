@@ -1,0 +1,78 @@
+Démarrer maintenant Démarrer maintenant
+France
+Démarrer maintenant Démarrer maintenant
+4,4 sur Google
+MCP Pennylane : exploitez vos données dans l'IA
+Connectez Pennylane à l’IA de votre choix : Claude, ChatGPT, Mistral et bien d’autres. Interrogez vos données comptables et financières sans quitter votre conversation. Aucune API à configurer.
+Ouvert aux cabinets et entreprises
+Connexion simple et stable
+Authentification par OAuth
+Le MCP Pennylane, en bref
+Par défaut, votre assistant IA ne voit pas plus loin que vos conversations et ses données d’entraînement. Avec le Model Context Protocol (MCP) Pennylane, votre IA peut accéder à votre contexte comptable et financier.
+Lecture seule
+Votre assistant IA ne peut pas modifier, supprimer ou créer des données au travers du MCP Pennylane. Il touche avec les yeux.
+Configuration simple
+Rien à télécharger. Rien à installer. Vous ajoutez une URL dans votre assistant IA, vous connectez Pennylane et c’est parti.
+Données temps-réel
+Votre IA accède toujours à vos données les plus récentes. Pas de latence. Pas d’écarts.
+Connecteur universel
+Le MCP Pennylane est compatible avec tous les assistants IA : Claude, ChatGPT, Copilot, Perplexity, Gemini, Mistral…
+Une autre façon d’utiliser les mêmes données
+Nous avons commencé par mettre de l’IA dans votre comptabilité. Avec le MCP Pennylane, nous mettons de la comptabilité (et de la gestion) dans votre IA. La boucle est bouclée.
+Connectez. C’est gagné.
+Ajoutez le MCP Pennylane dans les réglages de votre IA, connectez-vous à Pennylane et interrogez vos données. Une fois configurée, la connexion persiste. Pas de reconnexion à prévoir tous les quatre matins.
+Demandez. C’est importé.
+Oubliez les CSV, les copier/coller et les données périmées. Concentrez-vous sur vos questions ; votre IA raisonne toujours sur les données les plus à jour. Votre comptabilité et votre gestion sont maintenant à la portée de vos assistants IA.
+Soufflez. C'est sécurisé.
+La connexion entre votre IA et Pennylane est authentifiée par OAuth. Et les accès ? C’est simple : si vous pouvez accéder à un élément dans Pennylane, votre IA peut y accéder via le MCP Pennylane. Les droits d’accès accordés à votre IA sont identiques aux vôtres.
+Ce que vous pouvez demander à votre IA
+Dossiers clients
+Demandez un SIREN, un SIRET, un régime de TVA, listez les dossiers de votre cabinet (pour les comptables).
+Clients et factures de ventes
+Listez les clients, leurs factures et les encaissements qui s’y rattachent. Récupérez les coordonnées et le détail d’un client.
+Fournisseurs et factures d’achats
+Listez les fournisseurs, leurs factures et les paiements qui s’y rapportent. Récupérez les coordonnées et le détail d’un fournisseur.
+Comptabilité et transactions
+Listez vos comptes comptables, filtrez-les, obtenez les écritures correspondantes et croisez-les avec les transactions.
+Produits et services
+Listez les produits proposés et accédez à leur détail : prix, unité, taux de TVA et compte comptable associés.
+Déclarations et fiscalité
+Demandez un état financier, la liste des déclarations de TVA ou celle des liasses fiscales.
+Exemples de prompts
+Pour débuter Pour aller plus loin
+Pour débuter
+« Récupère les factures clients qui n’ont pas encore été payées, isole celles dont le paiement est en retard et liste-les par ordre de montant décroissant. »
+« Génère un projet de budget 2027 pour mon client XYZ en te basant sur les chiffres de 2026. Applique une inflation de 4 % sur tous les comptes de charges externes (61/62) et simule une croissance du chiffre d’affaires de 8 % en respectant la saisonnalité des 3 dernières années. »
+Connectez votre IA à Pennylane en 2 minutes
+Ajoutez le MCP Pennylane à votre IA une fois pour toutes et posez vos questions en langage naturel.
+Sélectionnez Pennylane dans vos connecteurs
+Dans votre assistant IA, ajoutez le connecteur de Pennylane ou collez directement l’adresse de notre serveur MCP (https://mcp.pennylane.com/mcp).
+Connectez-vous à Pennylane
+Dans la fenêtre de votre navigateur qui s’ouvre, connectez-vous à votre espace comptable ou de gestion avec vos identifiants Pennylane.
+Posez vos questions
+Posez vos questions à votre IA pour obtenir des données, des analyses ou des graphiques.
+Faites parler votre comptabilité. Connectez Pennylane à votre IA.
+Un seul connecteur officiel Pennylane. Tous les assistant IA du marché. Des réponses en direct, basées sur vos données.
+Voir la documentation
+MCP Pennylane - Questions fréquentes
+Le MCP Pennylane est-il payant ?
+Les cabinets d’expertise comptable ont accès au MCP Pennylane sans surcoût. Les entreprises y ont accès à partir de l’abonnement Essentiel. Les abonnements Starter, Collaboratif et Basique ne sont donc pas compatibles avec le MCP.
+Avec quels assistants IA le MCP Pennylane est-il compatible ?
+Avec tous les assistants IA qui prennent en chargent les serveurs MCP distants. Les principaux sont Claude, ChatGPT, Mistral, Notion (custom agents), Lovable, Google Antigravity. Renseignez-vous auprès de votre fournisseur. Il est aussi possible que vous ayez besoin d’un abonnement IA payant pour accéder aux connecteurs — cas de ChatGPT par exemple.
+Le MCP Pennylane peut-il modifier mes données Pennylane ?
+Non, pour le moment le MCP Pennylane ne donne qu’un accès en lecture seule aux données qui se trouvent dans votre espace Pennylane. Votre assistant IA peut donc chercher, lister et récupérer les éléments de votre espace Pennylane, mais il ne peut pas les créer, les modifier ou les supprimer à ce stade. En revanche, votre assistant IA peut tout à fait créer des livrables, comme des tableurs, des présentations ou des graphiques à partir des données extraites de Pennylane via le MCP.
+Quelles données mon assistant IA peut-il consulter via le MCP Pennylane ?
+D’une, votre assistant ne peut voir que les données qui se trouvent dans les dossiers ou les entreprises auxquelles vous avez accès. De deux, votre assistant s’en tient aux outils, c’est-à-dire aux éléments auxquels vous lui donnez accès. Vous pouvez par exemple choisir de lui donner accès aux factures, mais pas aux transactions.
+Voici les éléments disponibles et activables individuellement :
+Dossiers et entreprises
+Clients et factures de vente
+Fournisseurs et factures d’achat
+Comptabilité et transactions
+Produits et services
+Déclarations et fiscalité
+Historique des modifications
+La liste complète des outils disponibles est consultable dans notre documentation .
+Quelle est la différence entre le MCP Pennylane et l’API Pennylane ?
+Sur le plan technique, le MCP agit comme une boîte à outil permettant à votre assistant IA d’interagir avec l’API Pennylane. Pour vous, le MCP est surtout un moyen d’exploiter vos données Pennylane en dehors de Pennylane sans avoir à configurer une API. La gestion des accès est elle aussi différente : la connexion à nos API repose sur des tokens, alors que le MCP repose sur vos identifiants (OAuth).
+Puis-je révoquer l’accès de mon assistant IA à Pennylane ?
+Oui, à tout moment, depuis les paramètres de votre assistant IA. Un bouton Supprimer se trouve généralement sur l’écran lié au connecteur Pennylane. Vous ne pouvez pas couper la connexion depuis votre espace Pennylane.

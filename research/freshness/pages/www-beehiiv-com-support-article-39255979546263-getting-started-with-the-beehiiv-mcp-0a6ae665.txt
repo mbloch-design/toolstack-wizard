@@ -1,0 +1,151 @@
+or Ask Chatbot
+Sign Up
+Log in Sign Up
+Knowledge Base
+beehiiv Agent & MCP
+MCP
+Updated: Dec 22, 2026
+Ask AI
+Article Contents
+What tools are available for the beehiiv MCP
+What you can do with the beehiiv MCP
+How to connect your AI to the beehiiv MCP
+Connecting the MCP to multiple workspaces
+MCP vs. API: Which should you use?
+Frequently asked questions about the beehiiv MCP
+Getting started with the beehiiv MCP
+Who is this article for?
+Audience : beehiiv Users
+Plan : All Plans
+Article Contents
+What tools are available for the beehiiv MCP
+What you can do with the beehiiv MCP
+How to connect your AI to the beehiiv MCP
+Connecting the MCP to multiple workspaces
+MCP vs. API: Which should you use?
+Frequently asked questions about the beehiiv MCP
+The beehiiv MCP (Model Context Protocol) server allows you to connect your beehiiv account to any AI tool that supports the Model Context Protocol, including Claude, Claude Code, Cursor, and Codex. The beehiiv MCP is available to all beehiiv users with no waitlist or paid plan required.
+Once connected, your AI tool can securely access your entire beehiiv ecosystem, including content, subscriber information, performance metrics, podcasts, automations, products, surveys, polls, and referrals, and use it to generate insights and complete tasks on your behalf.
+This article covers what you can do with the beehiiv MCP, how to connect it to your AI tool of choice, ways it differs from the beehiiv API, and answers to frequently asked questions.
+What tools are available for the beehiiv MCP
+All beehiiv users can connect to the beehiiv MCP. The actions available to your AI tool depend on your beehiiv plan .
+Plan
+What the MCP can do
+Free
+Answer questions and review your publication data (read-only)
+Lite
+Everything on Free, plus make changes in your account, such as creating, editing, and managing content
+Pro
+Everything on Lite, plus schedule and send posts
+Enterprise
+Everything on Lite, plus schedule and send posts
+Tech Note: On Pro and Enterprise plans, you can schedule and send posts through the MCP. On the Lite plan, you can draft and edit posts through the MCP, but you’ll need to schedule or send them from the beehiiv app.
+What you can do with the beehiiv MCP
+Below is a full breakdown of what is currently available through the MCP across all plans. Actions that create or change something in your account require a Lite plan or higher. For prompt examples and use cases in each category, see What you can do with the beehiiv MCP . To learn about ready-made beehiiv skills for your AI tool, see Using beehiiv skills with your AI tool .
+Expert Tip: If beehiiv has added new tools to the MCP and they aren't appearing in your AI client, you may need to refresh your connection. In Claude, open the MCP tools dropdown and select Refresh tools list . In other clients, disconnect and reconnect to the beehiiv MCP from your MCP settings .
+Content and posts
+Create and edit post content
+Manage post templates
+Manage content tags
+Audience and subscribers
+Create and manage subscriber tags
+Create and manage custom fields
+Create, edit, and manage segments and condition sets
+Create and manage surveys and polls
+Growth and acquisition
+Manage signup flows
+Manage subscribe forms and form themes
+View, discover, and manage recommendations
+Monetization
+View ad network opportunities and offers
+View sponsorship agreements
+Manage products and tiers
+View paywalls
+Automations
+Build and configure automation workflows and emails
+Podcasts
+View podcast show and episode data
+Access episode stats and transcripts
+For creating and managing shows and episodes, see Using the beehiiv MCP with your podcast
+Website
+Edit page metadata, including SEO titles and descriptions
+Manage site redirects
+View website analytics and breakdowns
+Edit page content and design, saved as a draft until you publish
+Other
+Upload and manage image assets
+Manage guest authors
+Manage external RSS feeds
+What you can't do via MCP
+Some actions must still be completed in the beehiiv app:
+Scheduling or sending posts on Free and Lite plans : Free plans are read-only. On Lite, you can create and edit drafts via the MCP, but you’ll need to schedule or send them from the app. Pro and Enterprise plans can schedule and send posts through the MCP.
+Activating automations : Automation workflows can be built and configured via the MCP, but must be activated in the app.
+Writing direct sponsorship data or paywall content : These are currently read-only.
+How to connect your AI to the beehiiv MCP
+In order to connect the beehiiv MCP, you will need an active account with your AI tool of choice. Setup guides are available in-app for Claude, Claude Code, Cursor, and Codex.
+Click Settings at the bottom of the left corner of your account.
+From the left panel, click MCP .
+Select your AI client. Setup guides are available for Claude , Claude Code , Cursor , Codex , and Other tools that support the Model Context Protocol.
+Follow the on-screen instructions to grant access and connect your account.
+Tech Note: Data accessible via the beehiiv MCP is determined by your workspace user role and permissions. You will only be able to access data that is available to you in-app based on your current permission set.
+Connecting the MCP to multiple workspaces
+By default, each connection to the beehiiv MCP is tied to one workspace. If you manage more than one beehiiv account and want to access all of them from the same AI tool without disconnecting and reconnecting each time, you can add multiple MCP connections by making each URL unique.
+To do this, append a URL parameter to the base MCP URL when adding each additional connection. The parameter value can be anything, as long as each connection uses a different one:
+https://mcp.beehiiv.com/mcp?account=1
+https://mcp.beehiiv.com/mcp?account=2
+https://mcp.beehiiv.com/mcp?account=3
+Each URL will authenticate independently, so you can sign each one into a different beehiiv account. Once connected, your AI tool will have access to all configured workspaces and you can switch between them within a single session.
+Expert Tip: This workaround is particularly useful for agencies and newsletter operators who manage multiple client publications. Each connection still inherits the workspace role permissions of the account it is authenticated with.
+MCP vs. API: Which should you use?
+The beehiiv MCP and the beehiiv API are separate surfaces with different design philosophies. The right choice depends on what you are building and how much you need the interface to stay consistent over time.
+The beehiiv API
+The beehiiv API is built for developer-style integrations. It is versioned with a long-lived contract, meaning beehiiv will not introduce breaking changes or deprecations without advance notice, typically following a new version release. If you need a stable, predictable interface that will not change unexpectedly, the API is the right choice.
+Best used for: Programmatic integrations where a consistent, reliable interface is a priority.
+The beehiiv MCP
+The beehiiv MCP is built for AI agents, which are non-deterministic by nature and designed to adapt. There is no fixed version — beehiiv continuously improves MCP tools to better serve the agent use case, so response formats and behaviors may change over time. If you want to do something through an AI agent that can adapt to those changes, the MCP is the right choice.
+Best used for: Building workflows inside AI tools where flexibility and adaptability matter more than a fixed interface.
+Frequently asked questions about the beehiiv MCP
+What AI tools does the beehiiv MCP support?
+The beehiiv MCP provides setup guides for Claude, Claude Code, Cursor, and Codex. Any other AI tool that supports a remote hosted MCP server can also be connected using the Other option in your MCP settings .
+Which plans include access to the beehiiv MCP?
+All beehiiv users have access to the beehiiv MCP, with no upgrade required. Your beehiiv plan determines what you can do with it. Free plans have read-only access. Lite plans can also create, edit, and manage content. Pro and Enterprise plans can also schedule and send posts. To see beehiiv's available plans, visit beehiiv pricing .
+Does my beehiiv plan affect what I can do with the MCP?
+Yes. On a Free plan, the MCP is read-only. You can analyze data and generate insights, but you cannot create or edit content. On a Lite plan, you can also take write actions, such as creating posts, managing segments, and building automations. On Pro and Enterprise plans, you can also schedule and send posts. To see beehiiv's available plans, visit beehiiv pricing .
+What can I do with the beehiiv MCP right now?
+You can read and analyze data across your account: content, subscriber data, performance metrics, podcast stats, website analytics, ad opportunities, and more. On a Lite plan or higher, you can also create and manage posts, post templates, content tags, subscriber tags, custom fields, segments, condition sets, surveys, polls, signup flows, subscribe forms, recommendations, products, tiers, image assets, guest authors, external RSS feeds, and automation workflows.
+Some actions must still be completed from the beehiiv app, including activating automations and, on Free and Lite plans, scheduling and sending posts. See What you can do with the beehiiv MCP for a full breakdown with examples.
+Can I create or send content using the beehiiv MCP?
+On a Lite plan or higher, you can create and edit post drafts, post templates, automation emails, and other content types via the MCP. On Pro and Enterprise plans, you can also schedule and send posts through the MCP. On the Lite plan, you'll need to schedule or send posts from the beehiiv app. Free plans are read-only. Activating automations must be done from the beehiiv app on all plans.
+Will the beehiiv MCP replace the send API for production sends?
+No. Because Pro and Enterprise plans can schedule and send posts through the MCP, there is some overlap with send API capabilities .
+New tools were added to the beehiiv MCP but they aren't showing up in my AI client. What should I do?
+When beehiiv adds new tools to the MCP, your AI client may not pick them up automatically. To refresh your available tools:
+In Claude: Open the MCP tools dropdown and select Refresh tools list.
+In other AI clients: Disconnect from the beehiiv MCP and reconnect using your MCP settings .
+After refreshing, the new tools should be available in your next prompt.
+How do workspace user roles and permissions affect MCP access?
+All workspace user roles can use the beehiiv MCP. However, the data accessible to each user via the MCP is limited to what that user can view in-app based on their workspace role and permissions.
+Can the beehiiv MCP access payment information?
+No. Stripe billing and payment data is not accessible through the beehiiv MCP.
+Does the beehiiv MCP use the same permissions as my beehiiv account?
+Yes. The beehiiv MCP uses the same workspace user role permissions as your beehiiv account.
+What custom fields might be exposed through the MCP?
+Any custom fields you've configured in your subscribe forms — such as name, company, or other subscriber-provided details — may be accessible via the MCP. To see exactly what data you've collected, go to Subscribers > Custom fields .
+Am I responsible for how AI tools use my subscriber data?
+Yes. You are responsible for ensuring that any third-party tools you connect to your beehiiv workspace comply with applicable privacy laws and your own privacy commitments to subscribers.
+Can I connect the beehiiv MCP to more than one workspace at the same time?
+Yes. Most AI tools allow you to add multiple MCP connections, but the beehiiv MCP URL must be unique for each one. To connect more than one workspace, append a URL parameter to the base MCP URL to differentiate each entry. For example:
+https://mcp.beehiiv.com/mcp?account=1
+https://mcp.beehiiv.com/mcp?account=2
+The parameter value is arbitrary; it just needs to be different for each connection. You can then authenticate each connection with a separate beehiiv account. This lets you access multiple workspaces from the same AI tool without disconnecting and reconnecting between sessions.
+Which plan do I need to schedule and send posts through the beehiiv MCP?
+You need a Pro or Enterprise plan. On Lite, you can create and edit post drafts through the MCP, but you'll need to schedule or send them from the beehiiv app. On Free, the MCP is read-only.
+Why can't my AI tool create or edit content in my beehiiv account?
+Free plans have read-only access to the MCP. To create, edit, and manage content through the MCP, you need a Lite plan or higher. See beehiiv pricing for available plans. Your workspace role and permissions also determine what the MCP can access, because it uses the same permissions as your beehiiv account.
+Was this article helpful?
+0 0
+Related Articles
+Understanding badges as a community member
+Customizing your navbar in the Website Builder
+Creating an embedded subscribe form
+Getting started with the beehiiv MCP | beehiiv Help

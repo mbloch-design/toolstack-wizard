@@ -1,0 +1,154 @@
+Connect Claude, ChatGPT, Codex Cursor, and Grok to Framer with MCP
+Framer MCP lets you design, build, and update your site with AI tools like ChatGPT, Claude, Cursor, and Grok, without giving up the flexibility, reliability, and control of Framer.
+Claude
+Add to Claude
+Claude
+Add to Claude
+Claude Code
+Add to Claude Code
+Claude Code
+Add to Claude Code
+ChatGPT
+Add to ChatGPT
+ChatGPT
+Add to ChatGPT
+Codex
+Add to Codex
+Codex
+Add to Codex
+Cursor
+Add to Cursor
+Cursor
+Add to Cursor
+Grok Bot
+Add to Grok Bot
+Grok Bot
+Add to Grok Bot
+Grok
+View install guide
+Grok
+View install guide
+Muse
+View install guide
+Muse
+View install guide
+Muse
+View install guide
+OpenCode
+View install guide
+OpenCode
+View install guide
+VS Code
+View install guide
+VS Code
+View install guide
+Kiro
+View install guide
+Kiro
+View install guide
+Notion
+View install guide
+Notion
+View install guide
+Antigravity
+Add to Antigravity
+Antigravity
+Add to Antigravity
+Perplexity
+Add to Perplexity
+Perplexity
+Add to Perplexity
+Warp
+View install guide
+Warp
+View install guide
+Devin
+View install guide
+Devin
+View install guide
+Using an app that’s not listed? Follow the manual setup guide and use this server URL.
+https://mcp.framer.com/mcp
+Copy Copy
+https://mcp.framer.com/mcp
+Setup the Framer MCP
+Build with Framer MCP
+See how an AI agent can inspect your project, edit the canvas, and help you build in Framer.
+Watch video
+Set up Framer MCP
+Connect Framer to Codex, Cursor, Claude, Grok Bot or another compatible MCP client.
+Read guide
+Work anywhere, stay in control
+Work from your desktop, browser, or phone
+Use Framer from any supported desktop, browser, or mobile client. There’s no local Framer bridge to install and no need to keep the editor open.
+Review every change before it goes live
+Changes stay in your project or branch until you or your agent publishes them. Review the work, compare it with main, and publish when you’re ready.
+Bring Framer to your AI product
+Connect your MCP client to Framer so users can create, edit, and manage Framer projects from your product.
+Submit your app
+Work directly on your site in the ChatGPT app
+Install in ChatGPT
+Site Redesign 2027
+How does the catalog look on a phone?
+Opened mobile preview
+In the mobile preview , releases stack two per row. No need to scroll sideways.
+Today at 09:40 AM
+Back to desktop. Can I share this with the team before it goes live?
+Opened desktop preview
+Yes. Publishing this branch gives you a review link and keeps the live site as it is.
+OK, publish.
+09:41 AM
+Worked for 1m 1s
+Verified the Halftone homepage
+In-app browser
+View the published Halftone homepage
+Published and verified on the
+redesign-27
+branch.
+Production remains unchanged.
+Add a detail page for each release with the tracklist and streaming links.
+GPT-6.3 Astra
+Ultra
+Preview
+Halftone — 2027
+Halftone
+Record Label
+Releases (16)
+Artists
+Contact
+Catalog
+Shop
+Amsterdam 12:15 PM
+HALDEN
+SECOND SKIN
+Second Skin
+Halden · Debut LP
+Lumen
+Static Choir · Single
+HIGHLAND
+JUNO REYEZ
+HIGHLAND
+Juno Reyez · Album
+FOREVER
+Terra Nova
+Mira Okoye · EP
+MIRA OKOYE
+Aperitif
+Velvet Hours · LP
+Afterglow
+Juno Reyes · EP
+Frequently asked questions
+What is MCP?
+MCP (Model Context Protocol) lets AI agents connect to apps like Framer. Once connected, your agent can work directly in your Framer projects to build pages, update content, and more.
+Why use MCP instead of Framer’s built-in agent?
+You can work from an agent you already use, on your desktop, in your browser, or on your phone where supported. Your Framer project doesn’t need to be open. Your AI usage follows that agent’s plan or credits.
+What can my agent access?
+After you approve the connection, your agent can work with the canvas, components, supported project settings and CMS in projects your Framer account has access to. It uses your account’s permissions.
+Can my agent change my live site?
+Yes, if you explicitly ask it to publish. By default, changes stay in your project and don’t affect the live site until you publish. Ask your agent to work on a branch , so you can review its changes and fix anything that isn’t right before publishing.
+Which AI tools work with Framer MCP?
+Any AI tool that supports remote MCP servers and OAuth can connect to Framer, including Codex, Claude Code, Cursor, Pi, Windsurf, Warp, and Grok. Add the Framer MCP server in your AI tool, approve the connection with your Framer account, and ask your agent to work on your project.
+Can I migrate an existing site to Framer with MCP?
+Yes. Connect Claude, Codex, or Cursor to Framer, then follow the MCP migration guide to move your pages, styles, and CMS content into a Framer project.
+Do I need the local Framer Agent CLI?
+No. Connect Codex, Claude Code, Cursor, and other compatible AI tools through Framer MCP. The local @framer/agent CLI is being retired. Framer MCP supports localization too.
+Connect Claude, Codex and Cursor to Framer with MCP

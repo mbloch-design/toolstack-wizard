@@ -1,0 +1,100 @@
+Skip to content
+Navigation Menu
+Sign in
+Search /
+Sign in
+Sign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+Repository navigation
+Queries consistently take ~4 minutes to respond on Windows, causing Claude Desktop timeout #167
+New issue
+Copy link Open activity panel
+New issue
+Copy link Open activity panel
+Closed
+Queries consistently take ~4 minutes to respond on Windows, causing Claude Desktop timeout #167
+Copy link Open activity panel
+Assignees
+Labels
+bug Something isn't working
+Description
+chapelvillageproducts-ctrl
+opened on May 24, 2026
+Issue body actions
+Environment
+OS: Windows 11
+Package version: 2.0.1 (server reports 1.27.1)
+Python: 3.12 (via pipx)
+Client: Claude Desktop
+Auth: OAuth / Application Default Credentials
+Describe the bug
+Every get_ga4_data query takes approximately 4 minutes and 3–4 seconds to return a response. Claude Desktop has a hardcoded 4-minute MCP timeout, so the cancellation fires before the response arrives — every time.
+Evidence from logs
+The data is returned correctly, just after the timeout:
+05:15:07 — query sent
+05:19:07 — Claude Desktop cancels (McpError: MCP error -32001: Request timed out)
+05:19:10 — server returns valid data (3 seconds too late)
+This pattern is 100% consistent across all queries regardless of date range or number of metrics.
+Additional observation
+One crash occurred with this error:
+OSError: [Errno 22] Invalid argument
+Exception ignored in: <_io.TextIOWrapper name='' mode='w' encoding='cp1252'>
+This suggests a possible stdout encoding issue on Windows that may be related to the delay. Setting PYTHONIOENCODING=utf-8 in the environment did not resolve the timeout.
+Expected behaviour
+Queries should return within seconds, consistent with normal GA4 Data API response times.
+Comments
+Preview Sort comments: Oldest
+pegasusnotunicorn commented on May 24, 2026
+pegasusnotunicorn
+on May 24, 2026
+More actions
+my claude CLI hangs for 10+ minutes...
+jradcliff commented on May 26, 2026
+jradcliff
+on May 26, 2026
+Member
+More actions
+@chapelvillageproducts-ctrl , I noticed that the tool being called in your case is get_ga4_data , but there is no such tool in this MCP. This MCP's pip package is analytics-mcp , but it appears you are using google-analytics-mcp , which is a different GitHub project owned by someone else.
+jradcliff commented on May 26, 2026
+jradcliff
+on May 26, 2026
+Member
+More actions
+@pegasusnotunicorn , could you check which version of analytics-mcp is running? @matt-landers released version v0.6.0 the other day with a fix aimed at preventing these Windows timeouts.
+Thanks,
+Josh, Google Analytics Team
+👍 React with 👍 1 Reacted by Pegasus Games
+pegasusnotunicorn commented on May 26, 2026
+pegasusnotunicorn
+on May 26, 2026
+More actions
+@jradcliff i just updated to 0.6.0 and the issue seems to have been resolved. Thank you!
+jradcliff commented on May 26, 2026
+jradcliff
+on May 26, 2026
+Member
+More actions
+Thanks for the update, @pegasusnotunicorn . That's great to hear!
+Sign up for free to join this conversation on GitHub. Already have an account? Sign in to comment
+Metadata
+Assignees
+jradcliff
+Labels
+bug Something isn't working
+Type
+No type
+Projects
+No projects
+Milestone
+No milestone
+Relationships
+None yet
+Development
+No branches or pull requests
+Issue actions
+Open in GitHub Copilot app
+You can’t perform that action at this time.

@@ -1,0 +1,108 @@
+Help center
+Search
+Help Center
+Get started
+Features
+Integrations
+Guides
+Plans & pricing
+Resources
+FAQ
+Contact support
+What's new
+Roadmap
+Feature requests
+Tally MCP server
+Tally has a dedicated plugin for ChatGPT and a dedicated connectors for Claude and Perplexity, these are the quickest way to create forms, edit them, and pull submission data into those assistants for analysis, visualization, and insights that go far beyond what any form builder dashboard can do. For other AI assistants, like Grok and Cursor, Tally also offers an MCP server built on the Model Context Protocol (MCP).
+Using ChatGPT, Claude or Perplexity? Head straight to the Tally plugin for ChatGPT , the Claude connector guide or the Perplexity connector guide for the quickest, platform-specific setup. This page covers the MCP server itself, which is what you'll need for Grok, Cursor or any other MCP-compatible client.
+No code needed. No switching between tabs. Just describe what you want in plain language.
+Tally's MCP server is free to use on all plans.
+Claude connector
+Build, edit, and analyze your Tally forms through Claude .
+ChatGPT plugin
+Create and manage Tally forms directly inside ChatGPT .
+Perplexity connector
+Create and manage Tally forms directly inside Perplexity .
+What is an MCP? How to set it up What you can do Create forms from a description Edit existing forms Browse and organize Connect webhooks Fetch and analyze submission data Visualize your data Run sentiment analysis on open-ended responses Calculate scores and metrics Qualitative analysis at scale Frequently Asked Questions What is MCP or an MCP server? Is Tally's MCP server free? How do I set up the MCP connection? Which AI assistants work with Tally's MCP? Does Tally's MCP server support OAuth? Does the AI assistant see my respondents' data? How is this different from the Tally API? Why would I use Tally's MCP instead of building with the API? Which is best for form builders with MCP: Tally, Typeform, or Jotform? Related articles and resources
+What is an MCP?
+MCP (Model Context Protocol) is an open standard that lets AI assistants connect to external tools securely. In short: it gives your AI assistant the ability to interact with apps on your behalf.
+Tally's MCP server uses this standard to give your AI assistant direct access to your Tally workspace and forms. Once connected, your assistant can:
+Create and publish forms from a plain-language description
+Edit existing forms: add, remove, or update fields, settings, styling and logic
+Browse your workspace: list, search and organize forms, and delete forms or submissions
+Connect webhooks: send new submissions to another app
+Fetch submission data: to then analyze, visualize, and summarize it right inside the conversation
+Translate forms: add languages to a form and show questions based on the respondent's language
+How to set it up
+Connect any MCP-compatible AI assistant to Tally using this server URL:
+https://api.tally.so/mcp
+For detailed setup instructions per assistant (Claude, Claude Code, ChatGPT, Cursor, Grok, and others), see the Tally MCP Developer Docs or check our Claude connector , ChatGPT plugin , or Perplexity connector guide
+What you can do
+Create forms from a description
+Describe the form you need and your AI assistant builds it in Tally.
+"Create a client intake form with fields for company name, project scope, budget range, timeline, and a file upload for their brief."
+"Build a post-event feedback survey with a 0–10 rating, a dropdown for session name, and a long text field for comments."
+"Make a registration form for a workshop."
+Edit existing forms
+Make changes to live forms without opening the Tally editor.
+"Add a required phone number field to my contact form."
+"Remove the company size question from the partner application form."
+"Make the email field required on my waitlist form."
+"Match the colors and fonts of my form to my website."
+"Only show the company name question when someone picks Business."
+Browse and organize
+Navigate your workspace and manage forms through conversation.
+"Show me all forms I updated in the last week."
+"List my published forms."
+"Delete the test submissions from my waitlist form."
+Connect webhooks
+Send every new submission to another app or URL. Your assistant sets up the webhook for you, and can pause, resume or remove webhooks on your forms, also the ones another app like Zapier, Make or n8n created.
+"Send new submissions from my contact form to my webhook URL."
+"Which webhooks are connected to my waitlist form?"
+"Pause the Zapier webhook on my contact form."
+"Remove the old Make webhook from my waitlist form."
+Fetch and analyze submission data
+This is where Tally's MCP integration becomes much more than a form management shortcut. Your AI assistant doesn't just retrieve submissions, it can work with the data in ways that go far beyond what a built-in dashboard offers.
+Visualize your data
+"Pull all submissions from my customer feedback form and create a bar chart showing the distribution of satisfaction ratings."
+"Show me a trend line of weekly signups from my waitlist form over the past 3 months."
+"Create a pie chart of the most selected options in the 'How did you hear about us?' question."
+Run sentiment analysis on open-ended responses
+"Analyze the tone of responses to the 'Any additional feedback?' field on my product survey. Group them into positive, neutral, and negative."
+"Summarize the key themes across all long-text answers in my onboarding feedback form."
+Calculate scores and metrics
+"Calculate the NPS score from my latest customer satisfaction survey."
+"What's the average rating on my post-workshop feedback form, broken down by session?"
+"Compare the completion rate between my two onboarding forms."
+"Where do people drop off in my signup form?"
+Qualitative analysis at scale
+"Read through all 200 responses to 'What would you improve?' and give me the top 5 recurring suggestions with example quotes."
+"Group the open-ended feedback from my beta testing form into feature requests, bug reports, and general praise."
+"Which responses mention pricing concerns? Summarize what they're saying."
+Frequently Asked Questions
+What is MCP or an MCP server?
+MCP (Model Context Protocol) is an open standard that lets AI assistants connect to external tools securely. Tally's MCP server uses this standard so your AI assistant can create, edit, and manage forms and read submission data using natural language.
+Is Tally's MCP server free?
+Yes. Tally's MCP server is free to use on all plans, including the free plan. There's no separate add-on or upgrade required.
+How do I set up the MCP connection?
+The easiest way to connect is through OAuth, just click "Connect" and follow the prompts. If you prefer, you can also authenticate using an API key. For step-by-step instructions per client, see our Tally MCP Developer docs .
+Which AI assistants work with Tally's MCP?
+Any MCP-compatible client works. This includes Claude ( claude.ai , Claude Desktop, Claude Code), ChatGPT, Perplexity, Grok, Cursor, Windsurf, Zed, Cline, Continue, and any other tool that supports remote MCP servers.
+Does Tally's MCP server support OAuth?
+Yes. OAuth is the recommended authentication method. When you connect, you'll be redirected to Tally to authorize access to your workspace, no need to copy tokens or handle API keys manually.
+Does the AI assistant see my respondents' data?
+Only when you explicitly ask it to. If you run a query like "analyze my survey responses," the assistant fetches those submissions into the conversation to process them. Submissions are not pre-loaded or sent to the AI without a direct request.
+How is this different from the Tally API?
+The Tally API is designed for developers who want to integrate Tally into custom applications using code. MCP is designed for anyone who wants to manage forms through conversation with an AI assistant, no programming needed.
+Why would I use Tally's MCP instead of building with the API?
+MCP is faster for ad-hoc work: analyzing a survey, quickly building a form, pulling a specific slice of submissions. The API is better when you need to embed Tally inside another product or automate at scale.
+Which is best for form builders with MCP: Tally, Typeform, or Jotform?
+Tally offers a free MCP server on all plans, with full read and write access to forms and submissions.
+Related articles and resources
+Tally API
+Claude connector
+ChatGPT plugin
+Perplexity connector
+7 Best MCP Servers for Marketing Teams in 2027
+Best Form Builder with MCP Support in 2027
+→ back to Integrations

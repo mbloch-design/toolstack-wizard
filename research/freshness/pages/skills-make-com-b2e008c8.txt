@@ -1,0 +1,89 @@
+Connect Make
+to your AI tools
+Work with Make from Claude, ChatGPT, Cursor and other AI agents. One install adds Make's MCP server and skills to your agent.
+Install the plugin
+View on GitHub
+Build, run and debug scenarios
+Describe an automation. The agent builds the scenario, runs it and fixes failed executions.
+Manage your Make organizations
+Look after organizations and teams, their members, connections and scenario health.
+Build custom apps
+Create and maintain custom apps with the Make Apps SDK: modules, connections and RPCs.
+What you install
+Your agent works directly in your Make account. Everything it builds stays visible and editable in Make.
+MCP server
+Make’s hosted MCP server gives your agent tools that act in your Make account: scenarios and their executions, organizations and teams, and custom apps.
+Skills
+Instructions the agent loads when it needs them: how scenarios are structured, how to configure modules and connections, how to debug a run and how custom apps work. Without them, the agent guesses.
+Plugin
+Bundles the MCP server and the skills into one install for your agent. You sign in with your Make account once; there is nothing else to configure.
+Install the plugin
+Pick your agent. On first use, sign in with your Make account and choose what the agent may access.
+The plugin acts on your live Make account, including scenarios and connections. Try it in a test team before using it on production workflows.
+ChatGPT and Codex
+Request early access, then select Install plugin and sign in with your Make account.
+Get the ChatGPT plugin
+Cursor
+Open the Make listing in the Cursor Marketplace and add it to Cursor.
+Open in Cursor Marketplace
+Claude
+For Claude on web, desktop and mobile. Open the plugin page, select Add, and connect your Make account.
+Get the Claude plugin
+Claude Code
+Install from your terminal. Then, in Claude Code, run /reload-plugins, and /mcp to sign in to your Make account.
+Terminal Copy
+claude plugin install make
+OpenClaw
+Install from ClawHub
+Terminal Copy
+openclaw plugins install clawhub:@make/openclaw-make
+GitHub Copilot
+Install from GitHub
+Terminal Copy
+copilot plugin install integromat/make-skills:plugins/make-skills-copilot
+OpenCode
+Install the plugin from npm
+Terminal Copy
+opencode plugin add @makehq/skills && opencode mcp auth make
+Set up manually
+For agents that do not have a Make plugin yet.
+Other agents
+No plugin for your agent yet? Set up the two parts of the plugin yourself: the MCP server and the skills.
+Install both. The MCP server on its own gives your agent tools, but not the knowledge of how to use them. Without the skills, agents guess at module parameters, mappings and flow control, and the scenarios they build fail validation or misbehave when they run.
+1 Add the MCP server
+Add a remote MCP server (streamable HTTP) at https://mcp.make.com/v2 . No API key is needed: the agent opens Make's sign-in page the first time it connects. Most agents accept a config like this; check your agent's MCP docs for the exact file and field names.
+MCP config (JSON) Copy
+{
+"mcpServers": {
+"make": {
+"url": "https://mcp.make.com/v2"
+}
+The server is also listed in the MCP Registry as com.make/mcp-server .
+2 Add the skills
+If your agent reads skills from a folder, install them with the skills CLI:
+Terminal Copy
+npx skills add integromat/make-skills
+Or download the skills and unzip them into your agent's skills folder, so that each skill's folder contains its SKILL.md directly:
+All skills (zip) Download
+Agent
+Skills folder
+Codex
+~/.agents/skills/
+Cursor
+.cursor/skills/
+Windsurf
+.windsurf/skills/
+Cline
+.cline/skills/
+Most other agents
+.agents/skills/
+Apps that take skills as uploads need one zip per skill:
+Scenario reference
+Scenario explore
+Scenario building
+Scenario operations
+Functions v2
+Endpoints
+Credential requests
+3 Sign in and check
+Restart or refresh your agent so it picks up the new server and skills. Then ask it to list my Make scenarios . Approve Make's sign-in screen when it opens, and the agent answers with scenarios from your account.

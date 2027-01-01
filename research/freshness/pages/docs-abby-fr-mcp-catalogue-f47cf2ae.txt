@@ -1,0 +1,170 @@
+Aller au contenu
+Docs Rechercher
+Passer au thème sombre Passer au thème clair Obtenir une clé d’API
+Catalogue
+Copier pour une IA Copié Échec
+Voir en Markdown (nouvel onglet) Connecter un assistant
+Les outils du catalogue permettent de gérer vos produits et services. Ces produits peuvent ensuite être utilisés dans les lignes de facturation (voir Facturation ). Les règles communes à tous les outils sont dans Conventions . Les mêmes objets existent côté API REST : voir Catalogue .
+Attention
+Tous les montants sont exprimés en centimes (100€ = 10000). Consultez les conventions pour plus de détails.
+Lecture
+get-products
+Récupère les produits du catalogue avec pagination (100 produits par page).
+Paramètres
+Paramètre
+Type
+Requis
+Description
+page
+number
+Non
+Numéro de page (défaut : 1)
+search
+string
+Non
+Recherche par désignation ou référence
+Scope : catalog:read
+Réponse
+JSON
+{
+"total" : 25 ,
+"page" : 1 ,
+"limit" : 100 ,
+"totalPages" : 1 ,
+"hasNextPage" : false ,
+"hasPrevPage" : false ,
+"products" : [
+{
+"id" : "string" ,
+"designation" : "Développement web" ,
+"reference" : "DEV-001" ,
+"description" : "Prestation de développement web" ,
+"type" : "service_delivery" ,
+"unit" : "hour" ,
+"unitPrice" : 7500 ,
+"priceWithoutTaxes" : 7500 ,
+"priceWithTaxes" : 9000 ,
+"productMargin" : 0 ,
+"vatCode" : "FR_2000" ,
+"vatAmount" : 1500 ,
+"taxesIncluded" : false ,
+"stock" : 0 ,
+"isStockable" : false ,
+"isDeliveryOfGood" : false ,
+"personalServiceActivity" : null
+}
+]
+}
+get-product-by-id
+Récupère le détail complet d'un produit par son identifiant.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+productId
+string
+Oui
+Identifiant du produit
+Scope : catalog:read
+Création et modification
+create-product
+Crée un nouveau produit dans le catalogue.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+designation
+string
+Oui
+Nom du produit ou service
+type
+string
+Oui
+Type : sale_of_goods , service_delivery , commercial_or_craft_services , sale_of_manufactured_goods ou disbursement
+unit
+string
+Oui
+Unité, en minuscules (ex : hour , day , unit , kilogram )
+vatCode
+string
+Oui
+Code TVA : FR_210 , FR_550 , FR_850 , FR_1000 , FR_2000 , FR_00HT , FR_00UE ou FR_0HUE
+unitPrice
+number
+Non
+Prix unitaire en centimes
+purchasePrice
+number
+Non
+Prix d'achat en centimes (pour calcul de marge)
+productMargin
+number
+Non
+Marge en pourcentage (30 = 30%)
+lockUnitPrice
+boolean
+Non
+Prix fixe, non calculé depuis marge (défaut : false )
+taxesIncluded
+boolean
+Non
+Prix TTC (défaut : false = HT)
+isDeliveryOfGood
+boolean
+Non
+Livraison de bien pour la comptabilité (défaut : false )
+description
+string
+Non
+Description détaillée
+reference
+string
+Non
+Référence / SKU
+stock
+number
+Non
+Stock initial (défaut : 0)
+Le prix est obligatoire, même si aucun de ses paramètres ne l'est seul : envoyez unitPrice , ou purchasePrice avec productMargin . Sans l'une de ces deux formes, l'outil répond success: false . Un prix d'achat ou une marge différents de 0 demandent le type sale_of_goods ou sale_of_manufactured_goods .
+Les valeurs de unit sont listées dans le schéma des lignes .
+Information
+Dans les lignes de facturation, le code TVA peut s'écrire fr_20 . Dans le catalogue, il s'écrit avec les codes internes ( FR_2000 ). Voir Facturation .
+Scope : catalog:write
+update-product
+Met à jour un produit existant. Les paramètres designation , type , unit et vatCode sont requis, et le prix suit la même règle que pour create-product : envoyez le produit complet. Les paramètres lockUnitPrice , taxesIncluded et isDeliveryOfGood valent false s'ils sont omis. Aucun outil ne renvoie lockUnitPrice : pour garder un prix fixe, envoyez true , sinon purchasePrice et productMargin recalculent unitPrice . Un stock omis est remis à 0 : pour le conserver, renvoyez la valeur lue avec get-product-by-id . N'envoyez pas description , reference et productMargin s'ils valent null : l'outil refuse cette valeur.
+Paramètres
+Identiques à create-product , sauf stock , avec en plus :
+Paramètre
+Type
+Requis
+Description
+productId
+string
+Oui
+Identifiant du produit
+stock
+number
+Non
+Stock du produit. Omis, il est remis à 0
+Scope : catalog:write
+delete-product
+Supprime définitivement un produit du catalogue. Action irréversible.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+productId
+string
+Oui
+Identifiant du produit
+Scope : catalog:write
+Scopes requis
+Outil
+Scope
+get-products , get-product-by-id
+catalog:read
+create-product , update-product , delete-product
+catalog:write

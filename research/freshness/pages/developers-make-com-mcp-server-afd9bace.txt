@@ -1,0 +1,96 @@
+For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to page URLs.
+Skip to content
+⌘ Ctrl k
+GitBook Assistant
+I'm here to help you with the docs.
+What is this page about? What should I read next? Can you give an example?
+⌘ Ctrl i
+AI Based on your context
+Send
+Make MCP Server
+Connect using OAuth
+Make Cloud MCP Server
+Powered by GitBook
+On this page
+Ask
+On this page
+Make MCP Server
+Make MCP server enables AI applications and agents to run scenarios and manage your Make account. Model Context Protocol (MCP) is a communication standard between AI and external systems that enables safe interactions by defining endpoints and providing authentication.
+How Make MCP server works
+AI systems like Claude and ChatGPT act as MCP clients of Make MCP server. The server gives them access to MCP tools that:
+Run active and on-demand scenarios.
+View and modify scenarios and their related entities, such as connections, webhooks, and data stores.
+View and modify teams and organizations.
+Scopes determine the tools available . Scenario run tools are available to all plans, and management tools are available to paid plans. You select scopes when you connect Make MCP server to an MCP client .
+Make Skills
+Make Skills are Markdown files with instructions on building scenarios, configuring modules, and connecting to Make MCP server or third-party services.
+You can install them in MCP clients to connect to Make MCP server without setting up the connection yourself, and help clients reliably perform Make-specific tasks.
+For installation instructions, see Make Skills .
+Connection methods
+Make MCP server is a Make-hosted, cloud-based server that runs via stateless Streamable HTTP.
+Connect it to MCP clients using OAuth. Optionally, first install Make Skills, which include connection details that AI uses to connect to Make MCP server.
+OAuth
+Use the following URL:
+For more information, see Connect using OAuth .
+To control which scenarios are available as tools, see MCP toolboxes .
+MCP tools
+MCP tools are functions on Make MCP server that MCP clients call to interact with Make, such as running scenarios or updating data stores.
+View available tools
+You can view the tools on Make MCP server in a few ways:
+Method
+Action
+Shown
+MCP client settings
+In your MCP client's connector settings, select Make MCP server.
+Tool names, and in some clients, descriptions and categories
+MCP client command
+In your MCP client, run its MCP command, for example /mcp in Claude Code, then select Make MCP server and a tool.
+Tool names, descriptions, and schemas
+MCP Inspector
+In a terminal, run npx @modelcontextprotocol/inspector --cli https://<MAKE_ZONE>/mcp/v2 --transport http --header "Authorization: Bearer <API_KEY>" .
+Tool names, descriptions, and schemas
+tools/list request
+In your app or agent's code, send a tools/list request to Make MCP server, or use an SDK method, such as list_tools() (Python) or listTools() (TypeScript).
+Tool names, descriptions, and schemas
+Prompt in AI assistant
+In your MCP client's chat, ask something like "What tools do you have from Make MCP server?"
+Tool names and descriptions
+Tool call timeout limits
+Tool calls from MCP clients to Make MCP server have a timeout for returning output. Limits depend on the tool type.
+Scenario run tools
+Wait up to 40 seconds for the scenario's result.
+If the scenario runs longer, it keeps running in Make for up to 40 minutes.
+Management tools
+Tools that edit scenarios, connections, data stores, and other entities take up to about 60 seconds.
+Retrieve outputs after timeout
+If a scenario run tool call exceeds 40 seconds, the scenario continues running in Make for up to 40 minutes. The timeout response includes an executionId that an MCP client can use to get the output after the scenario finishes.
+Example response:
+Select the scenarios:read scope to allow an MCP client to retrieve outputs after a timeout once a scenario run finishes.
+Scenario inputs and outputs
+When an MCP client uses a scenario as a tool, it refers to the scenario's inputs and outputs to know what data to send and what it gets back:
+Inputs are parameters that an MCP client fills with data when the scenario runs.
+Outputs are data the scenario returns to the MCP client.
+Write detailed scenario descriptions to help MCP clients understand what each scenario does and get more reliable results.
+Troubleshooting
+Not found error when connecting
+If your MCP client returns a "not found" error, your connection URL may be outdated. Earlier connections used URLs ending in /sse, /stream, or /stateless, such as https://mcp.make.com/sse . These URLs no longer work.
+To fix the error, replace the URL in your MCP client with the following URL, then reconnect: https://mcp.make.com
+Next Connect using OAuth
+Last updated 3 days ago
+How Make MCP server works
+Make Skills
+Connection methods
+OAuth
+MCP tools
+View available tools
+Tool call timeout limits
+Scenario inputs and outputs
+Troubleshooting
+Ask Copy
+https://mcp.make.com
+Ask Copy
+{
+instruction: 'The Tool execution has started, but did not complete yet. Use a corresponding Tool for getting Execution Results to check for the result asynchronously.',
+executionId: '4eb841b3fe3d48a5b2b59e2eed3f55be',
+scenarioId: 1,
+},

@@ -1,0 +1,44 @@
+What you can do with Framer MCP in Codex, Claude, Cursor, and other AI tools
+Learn how AI tools connected through Framer MCP can create pages, edit content, manage CMS collections, and work with your existing Framer projects.
+Framer MCP connects compatible AI tools such as Codex, Claude, Cursor, and more to your Framer projects. Your agent can create pages, edit layouts and content, manage CMS collections, review SEO, and combine Framer with tools available in the client. Every change remains editable in Framer. For examples from our own projects, see how our team uses Framer MCP to fix site copy, migrate pages, and draft customer stories in the CMS.
+Build and edit pages
+Ask your agent to create new pages or update existing layouts. It can work across desktop, tablet, and phone breakpoints and reuse your project’s styles and components. Open Framer to review the result and make further edits on the canvas.
+Migrate your site to Framer
+Ask your agent to rebuild a page or full site in Framer using your existing site as a reference. Review the result and refine it on the canvas before you launch. Follow the Migrate with MCP guide for the migration workflow and launch checklist.
+Manage content and CMS
+Ask your agent to create CMS collections and items, update structured content, and import content from sources available to your AI client.
+Review SEO and site quality
+Ask your agent to inspect metadata, headings, alt text, page structure, and content issues. If you connect an SEO tool such as Ahrefs to your AI client, the client can combine that source with Framer to inform its review.
+Work with external tools and data
+Your agent can use files, scripts, APIs, research, and other connected tools available in its AI client to work with your Framer project. Access depends on the client you use and the tools and data sources you connect to it.
+Create a branch for review
+Ask your agent to create a Framer branch and make changes there. Review the result in Framer before you merge the branch or publish.
+Get started
+Follow Getting started with Framer MCP to connect your AI client to Framer.
+Current limitations
+Framer MCP supports localization workflows. Use the Framer MCP setup guide .
+FAQ
+Which AI clients work with Framer MCP?
+Any AI client that supports remote Streamable HTTP MCP servers and OAuth can connect to Framer, including Codex, Claude Code, Cursor, Pi, Windsurf, Warp, and Grok.
+Does Framer need to stay open?
+No. Once connected, your agent can work with projects your Framer account can access while the editor is closed. Open Framer to review the result.
+Can Framer MCP work with an existing project?
+Yes. Give the agent the full project link and describe the task.
+Do I need the local Framer Agent CLI?
+No. Connect Codex, Claude Code, Cursor, and other compatible AI tools through Framer MCP. The local @framer/agent CLI is being retired. Framer MCP supports localization workflows.
+Can Framer MCP use other tools and data?
+Your AI client can combine Framer with files, APIs, research, and other tools it can access. Available connections depend on the client.
+Updated
+December 7, 2026
+Related articles
+Getting started with Framer MCP
+Add Framer to Preferred Sources
+Tells Google to show you more from Framer in AI, Search, and Discover, so you can easily find what you need.
+Your next idea starts here
+Get started for free
+GPT 6.1 Sol
+Create personal portfolio
+Build startup site
+Launch landing page
+Start company blog
+Start without AI

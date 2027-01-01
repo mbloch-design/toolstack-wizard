@@ -1,0 +1,748 @@
+Skip to main content
+Workspace
+/
+English
+Deutsch
+Español
+Español – América Latina
+Français
+Indonesia
+Italiano
+Polski
+Português – Brasil
+Tiếng Việt
+Türkçe
+Русский
+עברית
+العربيّة
+فارسی
+हिंदी
+বাংলা
+ภาษาไทย
+中文 – 简体
+中文 – 繁體
+日本語
+한국어
+Sign in
+Home
+Google Workspace
+Guides
+Send feedback
+All Google Workspace MCP server tools
+Stay organized with collections
+Save and categorize content based on your preferences.
+This reference guide brings together all toolsets and tools for the nine
+generally available Google Workspace
+Model Context Protocol (MCP)
+servers on a single page: Gmail, Google Drive, Google Docs,
+Google Sheets, Google Slides, Google Calendar, Google Chat,
+Google Tasks, and the People API.
+Each product also maintains its own setup guide and generated MCP reference
+with full input and output JSON schemas, curl request samples, tool
+annotations, and OAuth 2.0 authorization scopes. Select any tool name on this
+page to open its complete generated reference documentation.
+Note: The Google Classroom and Universal Search MCP
+servers require enrollment in the
+Google Workspace Developer Preview Program and
+aren't listed on this page. For links to those servers and their tool
+references, see Supported products .
+Toolset endpoints
+Most generally available Google Workspace MCP servers expose two
+toolset endpoints. The People API MCP server exposes only the
+/mcp/v1 endpoint and doesn't use form elicitation:
+/mcp/v1 : Primary toolset endpoint. Exposes all tools for the server,
+including actions that require user confirmation through
+MCP form elicitation . Use this endpoint whenever your
+MCP host or client supports form elicitation.
+/mcp/v1self : Fallback self-mode toolset endpoint for MCP hosts and
+clients that don't support form elicitation. Omits tools that always
+require interactive approval under default policy. List and search tools on
+this endpoint return only items accessible without approval.
+All supported authentication methods expose the same generally available toolset
+on /mcp/v1 and /mcp/v1self , including user-delegated AI-agent OAuth 2.0
+clients, Personal mode OAuth clients, and service accounts with domain-wide
+delegation. Individual tool calls still depend on the OAuth 2.0 scopes granted
+to the access token and on user or administrator approval policies. For a
+comparison of authentication methods, credential setup details, and service
+account behavior, see Authentication methods and tool
+access ,
+Troubleshooting , and
+Administrator user review
+policies .
+The following table summarizes all nine generally available
+Google Workspace MCP servers, their base URLs, their tool counts per
+toolset, and links to their setup guides and generated reference overviews:
+Product toolset
+Base server URL
+/mcp/v1
+/mcp/v1self
+Setup and reference
+Gmail
+https://gmailmcp.googleapis.com
+30 tools
+25 tools
+Setup ,
+Reference
+Drive
+https://drivemcp.googleapis.com
+18 tools
+12 tools
+Setup ,
+Reference
+Docs
+https://docsmcp.googleapis.com
+2 tools
+Setup ,
+Reference
+Sheets
+https://sheetsmcp.googleapis.com
+9 tools
+Setup ,
+Reference
+Slides
+https://slidesmcp.googleapis.com
+4 tools
+Setup ,
+Reference
+Calendar
+https://calendarmcp.googleapis.com
+9 tools
+8 tools
+Setup ,
+Reference
+Chat
+https://chatmcp.googleapis.com
+14 tools
+8 tools
+Setup ,
+Reference
+Tasks
+https://tasksmcp.googleapis.com
+12 tools
+11 tools
+Setup ,
+Reference
+People API
+https://people.googleapis.com
+3 tools
+Not applicable
+Setup ,
+Reference
+Gmail toolsets
+The Gmail MCP server lets AI agents search and read threads,
+messages, drafts, labels, and filters, send and forward emails, manage drafts,
+and organize mailboxes. For setup instructions and full schemas, see
+Configure the Gmail MCP server and the
+Gmail MCP reference .
+The Gmail MCP server provides the following toolset endpoints:
+Primary endpoint: https://gmailmcp.googleapis.com/mcp/v1
+Self-mode endpoint: https://gmailmcp.googleapis.com/mcp/v1self
+Note: Calling create_filter requires either the
+https://www.googleapis.com/auth/gmail.settings.basic or
+https://www.googleapis.com/auth/gmail.settings.filters OAuth scope.
+Tool
+Description
+Access
+Toolsets
+apply_sensitive_message_label
+Adds a sensitive label to a single message in the authenticated user's
+Gmail account. Prefer trash_message or
+mark_message_spam instead.
+Write
+/mcp/v1 only
+apply_sensitive_thread_label
+Adds a sensitive label to a single thread in the authenticated user's
+Gmail account. Prefer trash_thread or
+mark_thread_spam instead.
+Write
+/mcp/v1 only
+create_draft
+Creates a new draft email in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+create_filter
+Creates a new email filter and routing rule in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+create_label
+Creates a new label in the authenticated user's Gmail
+account.
+Write
+/mcp/v1 , /mcp/v1self
+forward
+Forwards a specific email message in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 only
+get_draft
+Retrieves a specific draft email from the authenticated user's
+Gmail account by ID, including its viewUrl
+for viewing and editing in the Gmail Web UI.
+Read-only
+/mcp/v1 , /mcp/v1self
+get_message
+Retrieves a single email message in Gmail by
+messageId , including viewUrl , body content,
+and attachment metadata.
+Read-only
+/mcp/v1 , /mcp/v1self
+get_thread
+Retrieves an email thread from the authenticated user's
+Gmail account, including its viewUrl and its
+messages.
+Read-only
+/mcp/v1 , /mcp/v1self
+label_message
+Adds one or more labels to a specific message in the authenticated
+user's Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+label_thread
+Adds labels to an entire thread in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+list_drafts
+Lists draft emails from the authenticated user's Gmail
+account, optionally filtered by a query string.
+Read-only
+/mcp/v1 , /mcp/v1self
+list_filters
+Lists the user-defined email filters and routing rules in the
+authenticated user's Gmail account.
+Read-only
+/mcp/v1 , /mcp/v1self
+list_labels
+Lists all labels available in the authenticated user's
+Gmail account.
+Read-only
+/mcp/v1 , /mcp/v1self
+mark_message_spam
+Marks a specific message as Spam in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+mark_thread_spam
+Marks an entire thread as Spam in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+reply
+Replies to a specific email message in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 only
+search_threads
+Searches and lists email threads in Gmail with search
+query and pagination.
+Read-only
+/mcp/v1 , /mcp/v1self
+send_message
+Sends a new email message immediately from the authenticated user's
+Gmail account.
+Write
+/mcp/v1 only
+trash_message
+Moves a specific message to the Trash in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+trash_thread
+Moves an entire thread to the Trash in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+unlabel_message
+Removes one or more labels from a specific message in the authenticated
+user's Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+unlabel_thread
+Removes labels from an entire thread in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+unmark_message_spam
+Unmarks a specific message as Spam in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+unmark_thread_spam
+Unmarks an entire thread as Spam in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+untrash_message
+Removes a specific message from the Trash in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+untrash_thread
+Removes an entire thread from the Trash in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+update_draft
+Updates an existing draft email in the authenticated user's
+Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+update_label
+Modifies an existing label's name, color, and visibility settings in the
+user's Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+update_message_labels
+Atomically adds and/or removes labels from a specific message in the
+authenticated user's Gmail account.
+Write
+/mcp/v1 , /mcp/v1self
+Drive toolsets
+The Drive MCP server lets AI agents search files and shared
+drives, read and download content, and inspect metadata, permissions, and
+revisions. Agents can also create, copy, update, upload, share, or trash files,
+and reply to or resolve comment threads. For setup instructions, file
+eligibility details, and full schemas, see
+Configure the Drive MCP server ,
+Drive MCP file eligibility , and the
+Drive MCP reference .
+The Drive MCP server provides the following toolset endpoints:
+Primary endpoint: https://drivemcp.googleapis.com/mcp/v1
+Self-mode endpoint: https://drivemcp.googleapis.com/mcp/v1self
+Tool
+Description
+Access
+Toolsets
+add_comment_reply
+Reply to a comment thread in a Drive file.
+Write
+/mcp/v1 only
+copy_file
+Copy an existing File in Drive.
+Write
+/mcp/v1 , /mcp/v1self
+create_file
+Create or upload a File to Drive.
+Write
+/mcp/v1 , /mcp/v1self
+download_file_content
+Download the content of a Drive file as a base64 encoded string.
+Read-only
+/mcp/v1 , /mcp/v1self
+get_file_metadata
+Find general metadata about a user's Drive file.
+Read-only
+/mcp/v1 , /mcp/v1self
+get_file_permissions
+List the permissions of a Drive File.
+Read-only
+/mcp/v1 , /mcp/v1self
+get_shared_drive_metadata
+Find general metadata about a user's shared drive.
+Read-only
+/mcp/v1 , /mcp/v1self
+list_file_revisions
+List the revisions of a Drive file.
+Read-only
+/mcp/v1 , /mcp/v1self
+list_recent_files
+Find recent files for a user specified a sort order.
+Read-only
+/mcp/v1 , /mcp/v1self
+list_shared_drives
+Search for shared drives using a structured query.
+Read-only
+/mcp/v1 only
+read_file_content
+Fetch a natural language representation of a known Drive file, and if
+specified, its comments.
+Read-only
+/mcp/v1 , /mcp/v1self
+request_access
+Request access to a Drive file.
+Write
+/mcp/v1 only
+resolve_comment_thread
+Resolve or re-open a comment thread in a Drive file.
+Write
+/mcp/v1 only
+search_files
+Search for Drive files using a structured query.
+Read-only
+/mcp/v1 , /mcp/v1self
+share_file
+Share a Drive file with a user, group,
+Chat space, or anyone with the link.
+Write
+/mcp/v1 only
+trash_file
+Moves a Drive file to the user's trash.
+Write
+/mcp/v1 , /mcp/v1self
+update_file
+Update the metadata of, or lock/unlock, a Drive file.
+Write
+/mcp/v1 , /mcp/v1self
+upload_file_revision
+Upload a new content revision for an existing blob file in
+Drive.
+Write
+/mcp/v1 only
+Docs toolsets
+The Docs MCP server lets AI agents read document content and
+structure and apply batch updates to documents. For setup instructions and full
+schemas, see Configure the Docs MCP server and the
+Docs MCP reference .
+The Docs MCP server provides the following toolset endpoints:
+Primary endpoint: https://docsmcp.googleapis.com/mcp/v1
+Self-mode endpoint: https://docsmcp.googleapis.com/mcp/v1self
+Tool
+Description
+Access
+Toolsets
+read_doc
+Retrieves a JSON representation of the Docs document
+given its document ID.
+Read-only
+/mcp/v1 , /mcp/v1self
+update_doc
+Updates a document using batch update requests.
+Write
+/mcp/v1 , /mcp/v1self
+Sheets toolsets
+The Sheets MCP server lets AI agents read spreadsheets and cell
+ranges, update, append, and clear values, set formulas, insert rows or columns,
+copy sheets, and apply batch spreadsheet updates. For setup instructions and
+full schemas, see Configure the Sheets MCP server
+and the Sheets MCP reference .
+The Sheets MCP server provides the following toolset endpoints:
+Primary endpoint: https://sheetsmcp.googleapis.com/mcp/v1
+Self-mode endpoint: https://sheetsmcp.googleapis.com/mcp/v1self
+Tool
+Description
+Access
+Toolsets
+append_values
+Appends values to a spreadsheet.
+Write
+/mcp/v1 , /mcp/v1self
+batch_clear_values
+Clears one or more ranges of values from a spreadsheet.
+Write
+/mcp/v1 , /mcp/v1self
+copy_sheet_to_another_spreadsheet
+Copies a single sheet from a spreadsheet to another spreadsheet.
+Write
+/mcp/v1 , /mcp/v1self
+get_spreadsheet
+Returns the spreadsheet content for the given spreadsheet.
+Read-only
+/mcp/v1 , /mcp/v1self
+get_values
+Returns a range of values from a spreadsheet.
+Read-only
+/mcp/v1 , /mcp/v1self
+insert_dimension
+Inserts rows or columns in a sheet at a particular index.
+Write
+/mcp/v1 , /mcp/v1self
+update_formulas
+Sets formulas in a range of a spreadsheet.
+Write
+/mcp/v1 , /mcp/v1self
+update_spreadsheet
+Applies one or more updates to the spreadsheet.
+Write
+/mcp/v1 , /mcp/v1self
+update_values
+Sets values in a range of a spreadsheet.
+Write
+/mcp/v1 , /mcp/v1self
+Slides toolsets
+The Slides MCP server lets AI agents read presentations,
+individual slides, and slide thumbnails, and apply batch updates to edit
+presentations. For setup instructions and full schemas, see
+Configure the Slides MCP server and the
+Slides MCP reference .
+The Slides MCP server provides the following toolset endpoints:
+Primary endpoint: https://slidesmcp.googleapis.com/mcp/v1
+Self-mode endpoint: https://slidesmcp.googleapis.com/mcp/v1self
+Tool
+Description
+Access
+Toolsets
+read_presentation
+Read a JSON representation of a Slides presentation.
+Read-only
+/mcp/v1 , /mcp/v1self
+read_slide_page
+Read a JSON representation of a single slide/page from a
+Slides presentation.
+Read-only
+/mcp/v1 , /mcp/v1self
+read_slide_page_thumbnail
+Reads a thumbnail representation of a single slide page in a
+presentation, returning the thumbnail image URL along with its width and
+height dimensions.
+Read-only
+/mcp/v1 , /mcp/v1self
+update_presentation
+Updates a presentation with set of batchUpdate requests.
+Write
+/mcp/v1 , /mcp/v1self
+Calendar toolsets
+The Calendar MCP server lets AI agents list calendars and
+events, search events, suggest free meeting times, and create, update, respond
+to, or delete events. For setup instructions and full schemas, see
+Configure the Calendar MCP server and the
+Calendar MCP reference .
+The Calendar MCP server provides the following toolset
+endpoints:
+Primary endpoint: https://calendarmcp.googleapis.com/mcp/v1
+Self-mode endpoint: https://calendarmcp.googleapis.com/mcp/v1self
+Tool
+Description
+Access
+Toolsets
+create_event
+Creates an event on the given calendar.
+Write
+/mcp/v1 , /mcp/v1self
+delete_event
+Deletes an event on the given calendar.
+Write
+/mcp/v1 only
+get_event
+Returns a single event on the given calendar.
+Read-only
+/mcp/v1 , /mcp/v1self
+list_calendars
+Returns the calendars this user owns or has subscribed to.
+Read-only
+/mcp/v1 , /mcp/v1self
+list_events
+Returns events on the given calendar matching all specified constraints.
+Read-only
+/mcp/v1 , /mcp/v1self
+respond_to_event
+Responds to an event on a calendar.
+Write
+/mcp/v1 , /mcp/v1self
+search_events
+Searches events on the user's primary calendar using semantic search.
+Read-only
+/mcp/v1 , /mcp/v1self
+suggest_time
+Suggests time periods across one or more calendars.
+Read-only
+/mcp/v1 , /mcp/v1self
+update_event
+Updates an event on the given calendar.
+Write
+/mcp/v1 , /mcp/v1self
+Chat toolsets
+The Chat MCP server lets AI agents search conversations and
+messages, list messages and memberships, send messages, update read states, and
+manage notification preferences. For setup instructions and full schemas, see
+Configure the Chat MCP server and the
+Chat MCP reference .
+The Chat MCP server provides the following toolset endpoints:
+Primary endpoint: https://chatmcp.googleapis.com/mcp/v1
+Self-mode endpoint: https://chatmcp.googleapis.com/mcp/v1self
+Note: Write operations such as send_message require a configured
+Google Chat app in your Google Cloud project. Using the
+participants filter with search_conversations requires a chat.memberships
+scope in addition to a chat.spaces scope.
+Tool
+Description
+Access
+Toolsets
+add_membership
+Adds a human user or Google Group member to a Chat
+conversation.
+Write
+/mcp/v1 only
+add_reaction
+Adds a reaction to a Chat message.
+Write
+/mcp/v1 only
+create_conversation
+Creates a Chat conversation.
+Write
+/mcp/v1 only
+get_notification_settings
+Retrieves space notification preferences and mute state for a
+conversation, or thread follow state when threadId is
+provided, for the authenticated user.
+Read-only
+/mcp/v1 , /mcp/v1self
+list_memberships
+Lists memberships in a Chat conversation.
+Read-only
+/mcp/v1 , /mcp/v1self
+list_messages
+Retrieves messages from a specified Chat conversation in
+Markdown format.
+Read-only
+/mcp/v1 , /mcp/v1self
+mark_as_read
+Marks Chat conversations and threads as read for the
+calling user.
+Write
+/mcp/v1 , /mcp/v1self
+mark_as_unread
+Marks a Chat conversation or thread as unread for the
+calling user.
+Write
+/mcp/v1 , /mcp/v1self
+remove_membership
+Removes a human user or Chat app membership from a Chat
+conversation, or leaves the conversation as the calling user.
+Write
+/mcp/v1 only
+search_conversations
+Searches for Chat conversations to find conversation IDs.
+Read-only
+/mcp/v1 , /mcp/v1self
+search_messages
+Searches for Chat messages using keywords and filters
+returning them in Markdown format.
+Read-only
+/mcp/v1 , /mcp/v1self
+send_message
+Sends a Chat message to a conversation with Markdown
+formatting and optional citations.
+Write
+/mcp/v1 only
+update_membership
+Updates a user's membership role in a Chat conversation.
+Write
+/mcp/v1 only
+update_notification_settings
+Updates space notification preferences and mute state for a
+conversation, or thread follow state for a specific thread, to manage
+conversational noise and protect focus time.
+Write
+/mcp/v1 , /mcp/v1self
+Tasks toolsets
+The Tasks MCP server lets AI agents list task lists and tasks,
+retrieve task details, create and update tasks, mark tasks complete or
+incomplete, and delete or restore tasks. For setup instructions and full
+schemas, see Configure the Tasks MCP server and
+the Tasks MCP reference .
+The Tasks MCP server provides the following toolset endpoints:
+Primary endpoint: https://tasksmcp.googleapis.com/mcp/v1
+Self-mode endpoint: https://tasksmcp.googleapis.com/mcp/v1self
+Note: To use the Tasks MCP server, enable
+tasksmcp.googleapis.com in your Google Cloud project. You don't need to
+enable the Google Tasks API separately.
+Tool
+Description
+Access
+Toolsets
+complete_task
+Marks a task as completed.
+Write
+/mcp/v1 , /mcp/v1self
+create_task
+Creates a new task in a list.
+Write
+/mcp/v1 , /mcp/v1self
+create_task_list
+Creates a new task list with the given title.
+Write
+/mcp/v1 , /mcp/v1self
+delete_task
+Deletes an existing task.
+Write
+/mcp/v1 only
+get_task
+Returns a single task by its ID.
+Read-only
+/mcp/v1 , /mcp/v1self
+list_task_lists
+Returns the task lists of the authenticated user.
+Read-only
+/mcp/v1 , /mcp/v1self
+list_tasks
+Returns the user's tasks.
+Read-only
+/mcp/v1 , /mcp/v1self
+move_task
+Moves a task to another position in its task list, or to another task
+list.
+Write
+/mcp/v1 , /mcp/v1self
+uncomplete_task
+Marks a completed task as uncompleted.
+Write
+/mcp/v1 , /mcp/v1self
+undelete_task
+Restores a deleted task.
+Write
+/mcp/v1 , /mcp/v1self
+update_task
+Updates an existing task.
+Write
+/mcp/v1 , /mcp/v1self
+update_task_list
+Renames an existing task list.
+Write
+/mcp/v1 , /mcp/v1self
+People API toolset
+The People API MCP server lets AI agents retrieve the user's profile
+information and search personal contacts or the organization's directory. For
+setup instructions and full schemas, see
+Configure the People API MCP server and the
+People API MCP reference .
+The People API MCP server provides the following toolset endpoint:
+Primary endpoint: https://people.googleapis.com/mcp/v1
+Tool
+Description
+Access
+Toolsets
+get_user_profile
+Get profile info about yourself.
+Read-only
+/mcp/v1
+search_contacts
+Search user's contacts.
+Read-only
+/mcp/v1
+search_directory_people
+Search for people within your organization's Google Workspace
+directory.
+Read-only
+/mcp/v1
+Get live tool specifications
+To fetch the current tool list and full JSON input and output schemas directly
+from any Google Workspace MCP server, send a tools/list request to
+the server's /mcp/v1 or /mcp/v1self endpoint:
+curl --location \
+'https:// SERVER_HOST /mcp/v1' \
+--header 'Authorization: Bearer ACCESS_TOKEN ' \
+--header 'Content-Type: application/json' \
+--header 'Accept: application/json, text/event-stream' \
+--data '{
+"method": "tools/list",
+"jsonrpc": "2.0",
+"id": 1
+}'
+Replace the following:
+SERVER_HOST : The hostname of
+the target Google Workspace MCP server, such as
+gmailmcp.googleapis.com .
+ACCESS_TOKEN : A valid OAuth 2.0 access token.
+Related topics
+Configure Google Workspace MCP servers
+Configure security for Google Workspace MCP servers
+Handle user approvals with form elicitation
+Use the Google Workspace command-line interface
+(CLI)
+Configure the Universal Search MCP server
+( science Developer Preview)
+Send feedback
+Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
+Last updated 2026-12-17 UTC.

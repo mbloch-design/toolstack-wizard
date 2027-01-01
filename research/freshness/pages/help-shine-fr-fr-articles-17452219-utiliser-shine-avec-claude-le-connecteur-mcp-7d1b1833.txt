@@ -1,0 +1,70 @@
+Passer au contenu principal
+Rechercher un article...
+Utiliser Shine avec Claude : le connecteur MCP
+Cet article vous présente ce qui arrive : vous pourrez suivre les étapes d'installation dès l'ouverture du connecteur.
+Mis à jour il y a plus d'un mois
+Table des matières
+Claude, qu'est-ce que c'est ?
+Claude est un assistant d'intelligence artificielle créé par Anthropic . Vous lui écrivez en langage courant pour qu'il réponde à vos questions, rédige vos messages ou analyse vos documents.
+Avec le connecteur Shine, et uniquement si vous l'autorisez, il peut aussi consulter vos données Shine en lecture seule pour vous aider à piloter votre activité.
+C'est quoi le connecteur MCP Shine ?
+Le connecteur Shine vous permet d' utiliser vos données Shine Compte Pro directement dans vos conversations avec Claude , l'assistant d'intelligence artificielle d'Anthropic. Vous posez vos questions et Claude va chercher l'information dans votre compte Shine.
+Ce connecteur repose sur un protocole appelé MCP ( Model Context Protocol ), qui permet à un assistant comme Claude de se brancher de façon sécurisée à un service externe, ici Shine.
+Dans sa première version, le connecteur est en lecture seule : Claude peut consulter et analyser vos informations Shine, mais il ne peut pas effectuer de paiement, de virement ni aucune autre opération bancaire à votre place . Vous gardez le contrôle de la connexion et pouvez la révoquer à tout moment.
+À quoi ça sert ?
+Le connecteur vous évite de chercher dans Shine, d'exporter vos données puis de les copier ailleurs. Claude accède à vos informations à jour et les met en forme selon votre besoin. Voici ce que vous pourrez faire :
+Comprendre votre activité
+Explorez vos comptes et vos transactions sans naviguer d'écran en écran.
+« Quel est mon solde actuel ? »
+« Résume mon activité financière de ce mois-ci. »
+« Quelles ont été mes plus grosses dépenses le mois dernier ? »
+« Combien ai-je dépensé en logiciels ce trimestre ? »
+Répondre à vos questions sur les paiements et les virements
+Retrouvez les paiements reçus, les opérations passées, vos virements et vos bénéficiaires enregistrés.
+« Est-ce que le client X m'a payé ? »
+« Montre-moi mes derniers virements. »
+« Où en est mon virement vers le fournisseur X ? »
+Retrouver vos factures et vos devis
+« Retrouve la facture du client X. »
+« Montre-moi mes dernières factures. »
+« Résume les factures émises ce mois-ci. »
+Retrouver vos justificatifs
+« Retrouve le justificatif de cette dépense. »
+« Aide-moi à passer en revue mes dépenses et leurs justificatifs. »
+Faire le lien entre factures et transactions
+« Quelle transaction correspond à cette facture ? »
+« Quelle facture est associée à ce paiement ? »
+Utiliser les informations de votre entreprise
+Claude peut aussi s'appuyer sur votre profil et celui de votre entreprise, par exemple pour préparer un document à votre nom.
+« Utilise les informations de mon entreprise pour préparer ce brouillon. »
+Comment combiner Shine avec vos autres outils ?
+Si vous avez connecté d'autres outils à Claude (messagerie, documents, tableurs, outil de comptabilité), Claude peut croiser leurs informations avec celles de Shine. Les actions possibles dépendent des outils que vous avez connectés et des autorisations accordées.
+Avec votre messagerie : « Prépare un e-mail à mon comptable qui résume ces transactions. »
+Avec vos documents : « Compare le budget de ce document avec mes transactions réelles. »
+Avec un tableur : « Analyse mes encaissements sur la période et compare-les à mes prévisions. »
+Avec votre comptabilité : « Repère les transactions Shine qui n'ont pas d'écriture comptable correspondante. »
+Ce que le connecteur ne fait pas
+Le connecteur est en lecture seule . Claude ne peut ni émettre un virement, ni effectuer un paiement, ni modifier les informations de votre compte.
+Comment l'installer ?
+Avant de commencer
+Pour connecter Shine à Claude, vous n'avez besoin que de deux choses :
+d'un compte Shine Compte Pro actif ;
+d'un compte Claude.
+Étapes de connexion
+Dans Claude, ouvrez les paramètres et rendez-vous dans la section Connecteurs .
+Recherchez Shine dans la liste des connecteurs, puis cliquez sur Connecter .
+Vous êtes redirigé vers Shine . Connectez-vous à votre compte Shine Compte Pro avec votre méthode d'authentification habituelle.
+Shine vous présente les autorisations demandées par le connecteur , en lecture seule. Vérifiez-les, puis validez pour autoriser l'accès .
+Vous revenez dans Claude , où le connecteur Shine apparaît comme connecté. Posez votre première question, par exemple : « Quel est mon solde actuel ? »
+Sécurité et confidentialité
+Seul un utilisateur Shine authentifié et autorisé peut connecter les données d'un compte à Claude.
+Vous autorisez explicitement l'accès avant que Claude puisse consulter la moindre donnée.
+Claude n'a pas un accès illimité à votre compte : il utilise uniquement les fonctions en lecture seule du connecteur, dans le périmètre que vous avez autorisé.
+Vos identifiants et votre code d'accès Shine ne sont jamais transmis à Claude.
+Les données ne sont récupérées que pour répondre à vos demandes.
+Une fois qu'une information est renvoyée à Claude, elle fait partie de votre conversation et son traitement est régi par les conditions et les politiques de protection des données d'Anthropic.
+Révoquer l'accès
+Vous pouvez déconnecter Shine à tout moment depuis la section Connecteurs des paramètres de Claude. Claude n'a alors plus accès à vos données Shine .
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déception 😞 Réaction neutre 😐 Smiley de réaction 😃
+Table des matières

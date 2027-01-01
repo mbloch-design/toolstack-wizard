@@ -1,0 +1,89 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Qonto home page
+Search...
+⌘ K
+Search...
+Navigation
+MCP
+Multi-organization
+Home
+Guides
+API
+MCP
+Resources
+Partnerships
+MCP
+Multi-organization
+Copy page Copy page
+Work across several Qonto organizations with a single connection
+Copy page Copy page
+If you belong to several Qonto organizations, the multi-organization endpoint lets one MCP connection span all of them. You authorize once, ticking every organization you want to share, and your assistant can then read data from any of them, and act on any of them, in the same conversation.
+It exposes the same tools as the standard server, with one difference: every organization-scoped tool takes a required organization_id argument that says which organization a call targets.
+Connecting the multi-organization endpoint shares the data of every organization you select with your chosen AI tool. Read the Terms and Disclosures carefully before connecting.
+Endpoint
+Field
+Value
+Server URL
+https://mcp.qonto.com/multi-organization/mcp
+Authentication
+OAuth, see Authentication
+This endpoint is independent of the single-organization server at https://mcp.qonto.com/mcp : you can configure both in the same client side by side, and connecting or revoking one does not affect the other.
+How authorization works
+The first time you connect an MCP client to https://mcp.qonto.com/multi-organization/mcp :
+Your browser opens at Qonto.
+You sign in if you are not already. The consent screen lists the organizations you are a member of, with a checkbox per organization: tick the ones you want to share.
+You review the requested permissions and confirm.
+The client stores the resulting authorization locally and the Qonto tools become available in your chat.
+From the client’s point of view this is standard OAuth; there is nothing extra to configure beyond the URL.
+To add or remove organizations later, disconnect and reconnect, ticking the organizations you want. Revoking from the connected apps section of your Qonto account withdraws access to all selected organizations at once.
+Targeting an organization
+Every organization-scoped tool on this endpoint takes a required organization_id argument (a UUID) naming the organization the call targets. In practice you never type it: the assistant calls list_user_organizations first, matches the company name you mentioned, and threads the id through subsequent calls.
+Two tools take no organization_id , because neither is bound to an organization: list_user_organizations (it is what tells you the ids) and get_qonto_public_pricing (Qonto’s public price list). The registration tools take none either, since they do not act on an existing organization.
+Tool
+What it does
+Upstream
+list_user_organizations
+Lists the organizations you consented to: id, name, legal name, legal number and country, and your role in each. The starting point for every multi-organization conversation.
+Retrieve user organizations
+Only organizations selected at consent time are available on this connection. Calls naming any other organization are rejected, even if you are a member of it. Re-authorize to extend your selection.
+list_user_organizations exists only on this endpoint; the single-organization server does not expose it.
+Try it
+Which of my organizations can you see?
+Compare last month’s spend across my two companies.
+List unpaid client invoices in each of my organizations.
+Create a client called ACME in my consulting company.
+Tool surface
+The endpoint exposes the tools of the standard server, per organization: everything under Read-only insights and Day-to-day operations . On top of those it adds list_user_organizations and the export tools , which exist only here. The registration tools are available too, with no organization_id .
+A write lands only in the organization the call names. Your role is checked in that organization, so the same request can succeed in one company and be refused in another where your role does not allow it. For the same reason this endpoint lists every tool, where the standard server shows only the ones your role can use: the check happens when a tool is called.
+Sensitive actions behave as on the standard server. An operation that needs Strong Customer Authentication prompts you in the Qonto mobile app, and approving a request still happens in the Qonto web app, see Strong Customer Authentication .
+This endpoint used to be read-only. A connection authorized back then keeps the read permissions you granted, so its write and payment-link tools are refused. Disconnect and reconnect to review and grant the new permissions.
+See the Tool reference for per-tool detail; the tools from those pages apply on this endpoint, each with the extra organization_id argument (except the registration tools, which take none).
+Client configuration
+MCP clients that support remote HTTP servers accept the same shape, keyed so it can coexist with the single-organization entry:
+{
+"mcpServers" : {
+"qonto-multi-org" : {
+"type" : "http" ,
+"url" : "https://mcp.qonto.com/multi-organization/mcp"
+}
+Wherever a per-client guide under Install asks you to paste the server URL, paste this one instead. Installs that go through a directory entry rather than a URL (the Qonto connector in Claude, the Qonto plugin in ChatGPT, the one-click Add to Cursor button) always point at the single-organization server, so for this endpoint use your client’s custom connector or add server by URL path.
+Adding it as a custom connector in Claude, step by step in Claude Desktop :
+Because both endpoints share the host mcp.qonto.com , this one advertises its own authorization server one level down, at /.well-known/oauth-authorization-server/multi-organization . Clients that follow the OAuth metadata pointer returned by the server ( RFC 9728 and RFC 8414 ) find it on their own. A client that only probes the root /.well-known paths ends up authorizing against the single-organization server, and its tools then arrive without organization_id , which is how you recognise the case.
+Choosing an endpoint
+Single organization
+Multi-organization
+Server URL
+https://mcp.qonto.com/mcp
+https://mcp.qonto.com/multi-organization/mcp
+Consent
+One organization per connection
+Several organizations in one authorization
+Tools
+Read and vetted write tools
+The same tools, organization-scoped ones take organization_id ; plus list_user_organizations and the export tools
+For the shared security posture, data handling, and rate limits, see Security and limits .
+Was this page helpful?
+Yes No

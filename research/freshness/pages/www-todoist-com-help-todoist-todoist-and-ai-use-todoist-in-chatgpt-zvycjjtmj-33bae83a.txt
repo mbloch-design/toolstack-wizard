@@ -1,0 +1,148 @@
+Get Started
+Features
+Billing
+Teams
+Todoist & AI
+Integrations
+Troubleshooting
+Product Updates
+Automations
+Learn about
+Todoist
+Automations
+Account & billing
+Comms
+Use Todoist in ChatGPT
+Available for
+Beginner
+Pro
+Business
+Table of Contents
+Instructions
+Check requirements
+Connect Todoist to ChatGPT
+Check what ChatGPT can do
+Try example prompts
+Review privacy and data handling
+Disconnect Todoist
+Troubleshoot the connection
+Get in touch
+Related articles
+Use Todoist in Codex
+Use Todoist Comms in ChatGPT
+Use Todoist in Gemini
+Connect Todoist to an AI assistant
+Last updated by
+Samara
+December 20, 2026
+Add the official Todoist plugin in ChatGPT to manage your tasks without leaving the conversation. Once it’s connected, ChatGPT can read, create, and update the tasks, projects, and templates in your Todoist account, so you can plan your week, capture ideas, or tidy your Inbox right in the chat.
+Play
+Note
+For more on the Todoist MCP, connecting to the MCP server, and troubleshooting issues between Todoist and an AI assistant, see Connect Todoist to an AI assistant .
+Check requirements
+You’ll need a ChatGPT account.
+You’ll need a Todoist account to sign in to.
+Note
+Connect once and Todoist stays available everywhere you’re signed in to ChatGPT.
+Connect Todoist to ChatGPT
+Open ChatGPT .
+Select Plugins in the sidebar to open the plugin directory.
+Search the directory for Todoist .
+Select the official Todoist plugin.
+Click the plus icon to connect it. A tab opens in your browser.
+Log in to your Todoist account.
+Choose Full access or Read-only .
+Click Allow access . If you chose Read-only , the button says Allow read-only access .
+With Full access , ChatGPT can read and change your tasks. With read-only access , it can see your tasks and projects, but it can’t add, change, complete, or delete anything.
+Once the plugin is set up, type /todoist in any ChatGPT conversation to bring it up. Describe what you want in plain language.
+Rachel
+·
+Customer Experience
+I use ChatGPT to turn a brain dump into a realistic daily plan and add every task straight to Todoist. See how I do it in my brain dump prompt .
+Check what ChatGPT can do
+Once connected, ChatGPT can work with your Todoist account in multiple ways, including:
+Read your tasks and projects.
+Create new tasks and projects.
+Update what’s already there, such as renaming a task, shifting its date, or moving it to another project.
+Work with your templates, such as listing the ones you’ve saved, drafting a new one, or starting a project from one.
+Note
+This connection can read and make changes to your data. ChatGPT acts only when you ask it to, but it’s worth checking each change before you confirm it.
+Try example prompts
+Once you’re connected, plain language is enough to get things done.
+Category
+Example prompts
+Plan your day
+What’s overdue across my projects? Suggest three tasks to tackle first.
+Pull everything due today and help me put it in a realistic order.
+Review your week
+List my overdue tasks by project and suggest what to reschedule or drop.
+Show me everything due in the next 7 days and help me choose a realistic plan.
+Capture quickly
+Add “Email the venue about parking” to my Events project, due Thursday.
+Create a recurring task to review my goals on the first of every month.
+Shape a project
+Start a project called “Q3 launch” with sections for Research, Build, and Review.
+Move my unscheduled Marketing tasks into a “This month” section.
+Work with templates
+Turn my client onboarding checklist into a Todoist template. Ask me a few questions first.
+Create a new project from my “Weekly Review” template.
+Tidy up
+Find tasks with no date in my Work project and suggest deadlines.
+Turn my vague Inbox tasks into clear next actions.
+Quick tip
+If you can describe it clearly, ChatGPT can usually turn it into the right Todoist action. Glance over its work before you confirm.
+Review privacy and data handling
+Connecting the Todoist plugin means your data moves between Todoist and ChatGPT. On the Todoist side, the data is covered by Todoist’s privacy policy ; once it reaches ChatGPT, it also falls under OpenAI’s privacy policy . In Todoist, open
+Settings >
+Integrations to review the permissions you’ve granted at any time.
+Disconnect Todoist
+If you no longer want to use the Todoist plugin in ChatGPT, disconnect it from both sides.
+Remove the plugin in ChatGPT
+Open ChatGPT in your browser, or open the ChatGPT desktop app .
+Select Plugins in the sidebar.
+Search for Todoist .
+Select Todoist .
+Click the three dots menu (•••) next to the plugin.
+Click Disconnect . In the ChatGPT desktop app, this is labeled Uninstall .
+Remove the connection in Todoist
+Open
+Settings >
+Integrations .
+Select ChatGPT .
+Click Revoke access , then Revoke access again to confirm.
+Troubleshoot the connection
+The OAuth window doesn’t open or keeps failing
+Disable strict pop-up blockers for the sign-in flow, then try again.
+You see “Sorry, something went wrong” after you click Allow access
+This usually means your browser didn’t send a small security token (a CSRF token) that Todoist needs to finish authorizing. It isn’t a problem with your account. The common causes are blocked cookies for todoist.com, or a sign-in page that stayed open too long.
+Try these steps in order:
+Use a normal browser window, not private or incognito, and allow cookies for todoist.com.
+Log in to Todoist in that same browser first.
+Turn off strict tracking protection, ad blockers, and privacy extensions for todoist.com, or try a different browser such as Chrome. Microsoft Edge’s tracking prevention is a common cause.
+Start the connection again and click Allow access without waiting too long.
+Clear todoist.com cookies and try once more if it continues.
+ChatGPT is connected but can’t see or change your tasks
+If ChatGPT can see your tasks but says it only has read-only access, you chose Read-only when you connected. Reconnect using the steps below, and choose Full access .
+Reconnect from both sides:
+Remove the plugin in ChatGPT using the steps in Remove the plugin in ChatGPT above.
+Revoke access in Todoist using the steps in Remove the connection in Todoist above.
+Reconnect using the steps in Connect Todoist to ChatGPT above.
+ChatGPT asks you to approve every change. Can you turn that off?
+That prompt comes from ChatGPT, not Todoist. Because the Todoist plugin can change your data, ChatGPT adds a confirmation step before it writes anything. This isn’t a setting Todoist controls.
+You can still change how often ChatGPT asks. ChatGPT lets you set a permission level for the Todoist plugin, from “Always ask” to “Never ask”:
+In ChatGPT, open the Todoist plugin’s permission settings.
+Choose a less strict level, or “Never ask”, to reduce or remove the per-action prompts.
+Note
+Because this is a safety step, ChatGPT may still pause on sensitive actions, and the exact options depend on your ChatGPT plan.
+Get in touch
+If you have questions about using Todoist in ChatGPT, or want to learn more, get in touch with us .
+Table of Contents
+Instructions
+Check requirements
+Connect Todoist to ChatGPT
+Check what ChatGPT can do
+Try example prompts
+Review privacy and data handling
+Disconnect Todoist
+Troubleshoot the connection
+Get in touch

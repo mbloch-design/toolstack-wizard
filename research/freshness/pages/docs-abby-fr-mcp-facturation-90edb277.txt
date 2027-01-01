@@ -1,0 +1,719 @@
+Aller au contenu
+Docs Rechercher
+Passer au thème sombre Passer au thème clair Obtenir une clé d’API
+Facturation
+Copier pour une IA Copié Échec
+Voir en Markdown (nouvel onglet) Connecter un assistant
+Les outils de facturation permettent de gérer l'ensemble du cycle de vie des documents : factures, devis, bons de commande, acomptes et avoirs. Cette page décrit 21 outils. Le serveur en liste trois autres pour les sections d'un document : add-billing-section , rename-billing-section et move-billing-section . Les sections ne sont pas encore ouvertes : n'utilisez ni ces outils, ni les paramètres sections , sectionId et withoutSections .
+Attention
+Tous les montants envoyés et lus sont exprimés en centimes (100 € = 10000). Les dates passées à l'outil update-billing-timeline sont des timestamps Unix en secondes . Consultez les conventions pour plus de détails.
+Pour voir ces outils enchaînés sur un cas complet, lisez Flux de travail . Pour faire la même chose avec l'API REST, lisez Facturer un client, du brouillon au paiement .
+Consultation
+get-billings
+Récupère les documents de facturation avec pagination et filtres. Les documents sont triés par date croissante : la première page contient les plus anciens. Les documents de test sont exclus.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+page
+number
+Non
+Numéro de page, à partir de 1 (défaut : 1)
+limit
+number
+Non
+Résultats par page, de 1 à 100 (défaut : 10)
+type
+string[]
+Non
+Types : invoice , estimate , advance , asset , purchase_order
+state
+string[]
+Non
+États : draft , finalized , signed , refused , paid
+search
+string
+Non
+Recherche par numéro, titre ou nom client
+customerId
+string
+Non
+Filtrer par identifiant client
+archived
+boolean
+Non
+Filtrer par statut d'archivage
+late
+boolean
+Non
+Uniquement les documents en retard
+rangeFrom
+string
+Non
+Début de la plage de dates, au format YYYY-MM-DD (jour entier, fuseau Europe/Paris)
+rangeTo
+string
+Non
+Fin de la plage de dates, au format YYYY-MM-DD (jour entier, fuseau Europe/Paris)
+rangeType
+string
+Non
+Champ de date : emittedAt ou dueAt . createdAt et updatedAt sont acceptés, mais ne filtrent pas sur ces dates : ne les utilisez pas
+Le filtre de dates ne s'applique que si rangeType vaut emittedAt ou dueAt , avec rangeFrom ou rangeTo .
+Réponse
+JSON
+{
+"total" : 42 ,
+"page" : 1 ,
+"limit" : 10 ,
+"totalPages" : 5 ,
+"hasNextPage" : true ,
+"hasPrevPage" : false ,
+"billings" : [
+{
+"id" : "string" ,
+"type" : "invoice" ,
+"number" : "FA-2025-001" ,
+"title" : "string" ,
+"state" : "finalized" ,
+"emittedAt" : "…" ,
+"customer" : {
+"id" : "string" ,
+"name" : "Dupont SARL" ,
+"email" : "contact@dupont.fr"
+},
+"totalAmountWithTax" : 12000 ,
+"totalAmountWithoutTax" : 10000 ,
+"currencyCode" : "EUR" ,
+"createdAt" : "…" ,
+"updatedAt" : "…" ,
+"dueAt" : "…" ,
+"remainingAmountWithTax" : 12000 ,
+"remainingAmountWithoutTax" : 10000
+}
+]
+}
+Les derniers champs dépendent du type de document. L'exemple montre une facture non payée : dueAt , remainingAmountWithTax et remainingAmountWithoutTax . Une facture payée a aussi paidAt . Un acompte a dueAt et paidAt . Un avoir a refundAt . Un devis ou un bon de commande a signedAt et refusedAt . Tant que le document n'est pas payé, remboursé, signé ou refusé, la date correspondante est absente de la réponse : elle ne vaut pas null .
+Scope : billing:read
+get-billing-by-id
+Récupère le détail complet d'un document par son identifiant. Inclut les lignes, totaux, informations client, mentions légales, ventilation TVA, informations de paiement et pièces jointes.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+billingId
+string
+Oui
+Identifiant du document
+Scope : billing:read
+get-billing-statistics
+Récupère les statistiques de facturation : compteurs et montants par état (brouillon, en retard, en attente, payé, signé, refusé). L'état finalisé n'a qu'un compteur.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+type
+string[]
+Non
+Filtrer par type(s) : invoice , estimate , advance , asset , purchase_order . Sans filtre, tous les types
+Scope : billing:read
+get-last-invoices
+Récupère les 10 factures les plus récentes de l'entreprise, sans paramètre. Pour filtrer ou paginer, utilisez get-billings avec type: ["invoice"] .
+Paramètres : aucun.
+Réponse
+JSON
+{
+"total" : 42 ,
+"page" : 1 ,
+"limit" : 10 ,
+"invoices" : [
+{
+"id" : "string" ,
+"number" : "FA-2025-001" ,
+"title" : "string" ,
+"state" : "finalized" ,
+"emittedAt" : "…" ,
+"dueAt" : "…" ,
+"customer" : { "id" : "string" , "name" : "Dupont SARL" , "email" : "contact@dupont.fr" },
+"totalAmountWithTax" : 12000 ,
+"totalAmountWithoutTax" : 10000 ,
+"remainingAmountWithTax" : 12000 ,
+"remainingAmountWithoutTax" : 10000 ,
+"currencyCode" : "EUR" ,
+"createdAt" : "…" ,
+"updatedAt" : "…"
+}
+]
+}
+Les documents de test sont exclus. paidAt n'est présent que sur une facture payée.
+Scope : billing:read
+get-customers
+Récupère les clients facturables (contacts et organisations) avec pagination et recherche. Retourne l'identifiant client nécessaire pour create-invoice et create-estimate .
+Paramètres
+Paramètre
+Type
+Requis
+Description
+page
+number
+Non
+Numéro de page, à partir de 1 (défaut : 1)
+limit
+number
+Non
+Résultats par page, de 1 à 100 (défaut : 50)
+search
+string
+Non
+Recherche par nom ou email
+Réponse
+JSON
+{
+"total" : 15 ,
+"page" : 1 ,
+"limit" : 50 ,
+"totalPages" : 1 ,
+"hasNextPage" : false ,
+"hasPrevPage" : false ,
+"customers" : [
+{
+"id" : "string" ,
+"legacyId" : "string" ,
+"displayName" : "Dupont & Fils" ,
+"firstname" : null ,
+"lastname" : null ,
+"name" : "Dupont SARL" ,
+"commercialName" : "Dupont & Fils" ,
+"siret" : "12345678901234" ,
+"vatNumber" : "FR12345678901" ,
+"emails" : [ "contact@dupont.fr" ],
+"phoneNumber" : "string" ,
+"currency" : "string" ,
+"language" : "string" ,
+"billingAddress" : {
+"line1" : "string" ,
+"line2" : "string" ,
+"zipCode" : "string" ,
+"city" : "string" ,
+"country" : "string"
+},
+"isContact" : false ,
+"isOrganization" : true ,
+"contactId" : null ,
+"organizationId" : "string"
+}
+]
+}
+Le champ id est celui à passer en customerId . Pour la différence entre contact et organisation, voir Clients .
+Scope : billing:read
+download-billing-document
+Télécharge un document au format PDF. Retourne une URL de téléchargement temporaire valide 7 jours.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+billingId
+string
+Oui
+Identifiant du document
+withAttachments
+boolean
+Non
+Inclure les pièces jointes dans le PDF (défaut : true )
+Réponse
+JSON
+{
+"success" : true ,
+"downloadUrl" : "https://..." ,
+"filename" : "FA-2025-042.pdf" ,
+"expiresIn" : "7 days" ,
+"billingId" : "string"
+}
+Scope : billing:read
+Création
+create-invoice
+Crée une facture en brouillon avec des lignes de facturation. Le brouillon n'a pas encore de numéro : utilisez finalize-billing pour l'obtenir.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+customerId
+string
+Oui
+Identifiant client (depuis get-customers )
+lines
+array
+Oui
+Au moins une ligne (voir schéma des lignes )
+locale
+string
+Non
+Langue du document : fr , en , de , it , nl , pt ou es . Par défaut, la langue du client, puis la configuration de facturation. Changer la valeur par défaut demande l'offre Premium
+discount
+object
+Non
+Remise globale (voir remise )
+title
+string ou null
+Non
+Titre du document. Demande l'offre Start ; sans elle, le titre est ignoré et le document est quand même créé
+headerNote
+string ou null
+Non
+Note d'en-tête (HTML). Omise, elle reprend la configuration de facturation ; null l'efface
+footerNote
+string ou null
+Non
+Note de pied de page (HTML). Même règle que headerNote
+sections
+array
+Non
+Sections du document, dans l'ordre ( id , title et description ). Pas encore ouvert
+Scope : billing:write
+create-estimate
+Crée un devis ou un bon de commande en brouillon.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+customerId
+string
+Oui
+Identifiant client
+lines
+array
+Oui
+Au moins une ligne (voir schéma des lignes )
+estimateType
+string
+Non
+estimate (devis) ou purchase_order (bon de commande). Défaut : estimate
+locale
+string
+Non
+Même règle que pour create-invoice
+discount
+object
+Non
+Remise globale (voir remise )
+title , headerNote , footerNote
+string ou null
+Non
+Mêmes règles que pour create-invoice
+sections
+array
+Non
+Même règle que pour create-invoice
+Scope : billing:write
+create-advance
+Crée un acompte en brouillon à partir d'un devis ou d'un bon de commande.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+estimateId
+string
+Oui
+Identifiant du devis ou du bon de commande
+mode
+string
+Non
+percentage ou amount (défaut : percentage )
+value
+number
+Non
+Pourcentage (30 = 30 %) ou montant hors taxes en centimes selon le mode. Sans valeur, 30 % du devis. À partir du quatrième acompte, 50 % du reste à facturer. Seuls les acomptes finalisés ou payés, et non annulés, comptent
+Information
+Le devis doit être à l'état signed . Sinon, l'outil répond success: false et ne crée rien.
+Scope : billing:write
+create-asset
+Crée un avoir (note de crédit) en brouillon.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+billingCustomerId
+string
+Non
+Identifiant client (depuis get-customers )
+opportunityId
+string
+Non
+Identifiant de l'opportunité
+Information
+Au moins un des deux paramètres ( billingCustomerId ou opportunityId ) doit être fourni.
+Pour annuler une facture finalisée en une seule étape, utilisez plutôt cancel-invoice .
+Scope : billing:write
+Modification d'un brouillon
+Ces outils ne s'appliquent qu'aux documents à l'état draft .
+update-billing-lines
+Met à jour les lignes d'un document en brouillon. Remplace toutes les lignes existantes.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+billingId
+string
+Oui
+Identifiant du document brouillon
+sections
+array ou null
+Non
+Même règle que pour create-invoice
+lines
+array
+Oui
+Nouvelles lignes, au moins une (voir schéma des lignes )
+discount
+object
+Non
+Remise globale (voir remise )
+Scope : billing:write
+update-billing-timeline
+Met à jour les dates d'un brouillon : date d'émission, délai de paiement ou échéance, date de livraison, date de validité d'un devis. Cet outil s'applique aux factures, devis, bons de commande et avoirs. Il ne s'applique pas aux acomptes.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+billingId
+string
+Oui
+Identifiant du document brouillon
+paymentDelay
+string
+Oui
+Délai de paiement (voir ci-dessous)
+customDueDate
+integer
+Selon paymentDelay
+Échéance, en timestamp Unix en secondes . Obligatoire avec paymentDelay: "other" , interdite sinon
+emittedAt
+integer
+Non
+Date d'émission, en timestamp Unix en secondes. Omise, la date actuelle est conservée
+deliveryDate
+integer ou null
+Non
+Date de livraison, en timestamp Unix en secondes. null l'efface. Omise, la valeur actuelle est conservée
+expiredAt
+integer
+Non
+Date de fin de validité, en timestamp Unix en secondes. Concerne les devis et bons de commande. Omise, la valeur actuelle est conservée
+Valeurs de paymentDelay : at_reception , end_of_month , seven_days , ten_days , fifteen_days , thirty_days , thirty_days_end_of_month , forty_five_days , forty_five_days_end_of_month , sixty_days , sixty_days_end_of_month , ninety_days , ninety_days_end_of_month , one_hundred_and_twenty_days , other .
+Pour fixer une échéance précise, envoyez paymentDelay: "other" avec customDueDate .
+Réponse
+JSON
+{
+"success" : true ,
+"message" : "Billing timeline updated successfully." ,
+"billing" : {
+"id" : "string" ,
+"type" : "invoice" ,
+"state" : "draft" ,
+"emittedAt" : "…" ,
+"dueAt" : "…" ,
+"paymentDelay" : "thirty_days" ,
+"deliveryDate" : null ,
+"expiredAt" : null
+}
+Scope : billing:write
+update-billing-texts
+Met à jour le titre, la note d'en-tête et la note de pied de page d'un brouillon (facture, devis, bon de commande, acompte ou avoir). Seuls les champs envoyés changent : un champ omis est conservé, null l'efface. Il faut envoyer au moins un des trois champs.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+billingId
+string
+Oui
+Identifiant du document brouillon
+title
+string ou null
+Non
+Titre. Demande l'offre Start. Il n'apparaît sur le PDF que si l'affichage du titre est activé
+headerNote
+string ou null
+Non
+Note d'en-tête (HTML)
+footerNote
+string ou null
+Non
+Note de pied de page (HTML)
+Réponse
+JSON
+{
+"success" : true ,
+"message" : "Billing texts updated successfully." ,
+"billing" : {
+"id" : "string" ,
+"type" : "invoice" ,
+"state" : "draft" ,
+"title" : null ,
+"headerNote" : "<p>…</p>" ,
+"footerNote" : null
+}
+Si le document n'est plus à l'état draft , l'outil répond success: false avec l'état courant.
+Scope : billing:write
+Finalisation
+finalize-billing
+Finalise un document en brouillon (facture, devis, bon de commande, acompte ou avoir) et lui attribue un numéro définitif. Le document ne peut plus être modifié après finalisation. Pour annuler une facture finalisée, utilisez cancel-invoice , qui crée un avoir.
+Un seul outil finalise tous les types de documents. Il accepte deux appels. Le serveur n'impose pas l'aperçu : un premier appel avec confirm: true finalise le document. C'est à votre client de demander d'abord l'aperçu :
+Aperçu ( confirm absent ou false ) : l'outil ne modifie rien. Il renvoie preview: true , un message CONFIRMATION REQUIRED qui indique le client et le montant, et un résumé du document (type, état, client, total, devise, dates).
+Confirmation ( confirm: true ) : l'outil finalise définitivement le document et renvoie son numéro.
+Dans les deux réponses, total est en centimes de la devise du document, indiquée par currency . Si le document est dans une autre devise que l'euro et que son taux de change manque, total est en centimes d'euros et currency vaut EUR . Le message de l'aperçu donne le même montant, dans la même devise.
+Si le document n'est pas à l'état draft , ou si son type n'est pas géré, l'outil répond success: false sans rien changer.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+billingId
+string
+Oui
+Identifiant du document brouillon
+confirm
+boolean
+Non
+true pour finaliser. Sans confirmation, retourne un aperçu
+Attention
+Montrez l'aperçu à l'utilisateur et attendez son accord avant d'appeler l'outil avec confirm: true . La finalisation est irréversible.
+Information
+La finalisation d'une facture ou d'un acompte avec TVA peut être refusée si l'entreprise n'a pas Abby Plus ou une offre supérieure. L'outil renvoie alors un message d'erreur et le document reste en brouillon. Réessayer sans changer d'offre ne change rien.
+Scope : billing:write
+Actions
+send-invoice-by-email
+Envoie un document par email avec le PDF en pièce jointe.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+billingId
+string
+Oui
+Identifiant du document
+emails
+string[]
+Oui
+Adresses email valides (1 à 10 destinataires)
+subject
+string
+Oui
+Objet de l'email (255 caractères maximum)
+content
+string
+Oui
+Corps de l'email (HTML supporté)
+inCopy
+boolean
+Non
+Envoyer une copie à l'expéditeur (défaut : false )
+Scope : billing:write
+duplicate-billing
+Duplique une facture, un devis ou un bon de commande en nouveau brouillon. Peut optionnellement convertir vers un autre de ces trois types. Un acompte ou un avoir ne se duplique pas : l'outil répond success: false .
+Paramètres
+Paramètre
+Type
+Requis
+Description
+documentId
+string
+Oui
+Identifiant du document à dupliquer
+targetType
+string
+Non
+Type cible : invoice , estimate , purchase_order . Si absent, celui du document à dupliquer
+Scope : billing:write
+cancel-invoice
+Annule une facture finalisée et crée automatiquement un avoir . Action irréversible.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+invoiceId
+string
+Oui
+Identifiant de la facture finalisée
+withoutSections
+boolean
+Non
+true pour créer l'avoir sans les sections de la facture. Pas encore ouvert
+Réponse
+JSON
+{
+"success" : true ,
+"message" : "Invoice cancelled successfully. A credit note (avoir) has been created." ,
+"cancelledInvoice" : {
+"id" : "string" ,
+"number" : "FA-2025-042" ,
+"state" : "finalized" ,
+"customer" : { "id" : "string" , "name" : "Dupont SARL" , "email" : "contact@dupont.fr" },
+"canceledAt" : "…"
+},
+"asset" : {
+"id" : "string" ,
+"number" : "AV-2025-003" ,
+"state" : "finalized" ,
+"total" : {
+"amountWithoutTax" : 10000 ,
+"amountWithTax" : 12000 ,
+"vatAmount" : 2000
+},
+"currency" : "EUR" ,
+"emittedAt" : "…"
+}
+L'annulation ne crée pas d'état cancelled : la facture garde son état ( finalized dans l'exemple) et reçoit une date canceledAt . Elle n'est pas archivée. Pour la procédure avec l'API REST, voir Annuler une facture et émettre un avoir .
+Scope : billing:write
+sign-estimate
+Marque un devis finalisé comme signé ou accepté par le client. N'appelez cet outil qu'avec l'accord explicite du client.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+estimateId
+string
+Oui
+Identifiant du devis finalisé
+Scope : billing:write
+refuse-estimate
+Marque un devis finalisé comme refusé par le client.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+estimateId
+string
+Oui
+Identifiant du devis finalisé
+Scope : billing:write
+archive-billing
+Archive un document. Les documents archivés sont masqués des listes actives mais conservés.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+documentId
+string
+Oui
+Identifiant du document
+Scope : billing:write
+unarchive-billing
+Restaure un document archivé dans les listes actives.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+documentId
+string
+Oui
+Identifiant du document archivé
+Scope : billing:write
+Schéma des lignes
+Les outils create-invoice , create-estimate et update-billing-lines partagent ces champs de ligne :
+Paramètre
+Type
+Requis
+Description
+designation
+string
+Oui
+Nom du produit ou service
+unitPrice
+number
+Oui
+Prix unitaire en centimes
+quantity
+number
+Non
+Quantité (défaut : 1)
+quantityUnit
+string
+Non
+Unité, en minuscules (défaut : unit ). Valeurs listées sous le tableau
+type
+string
+Non
+Type, en minuscules : service_delivery , sale_of_goods , commercial_or_craft_services , sale_of_manufactured_goods , disbursement (défaut : service_delivery )
+vatCode
+string
+Non
+Code TVA : fr_20 , fr_10 , fr_5_5 , fr_2_1 , fr_8_5 , fr_0 , fr_not_applicable , fr_eu (Union européenne), fr_non_eu (hors UE). Les codes internes comme FR_2000 sont aussi acceptés. Omis, le code vient du produit du catalogue ou de la politique de TVA de l'entreprise
+description
+string
+Non
+Description détaillée
+reference
+string
+Non
+Référence produit
+productId
+string
+Non
+Identifiant produit du catalogue
+sectionId
+string ou null
+Non
+Identifiant de la section de la ligne, présente dans sections . Pas encore ouvert
+Valeurs de quantityUnit : unit , gram , hour , day , week , fixed_rate , year , character , line , license , article , month , kilogram , kilometer , liter , batch , meter , square_meter , cubic_meter , linear_meter , person , ton , word , page , leaflet , paragraph , minute , overnight_stay . Les produits du Catalogue utilisent les mêmes unités et les mêmes types.
+Une ligne de update-billing-lines accepte aussi les champs suivants. Un champ omis est réinitialisé : pour le conserver, renvoyez la valeur lue avec get-billing-by-id .
+Paramètre
+Type
+Requis
+Description
+id
+string ou null
+Non
+Identifiant de la ligne. Omettez-le pour une nouvelle ligne
+discount
+object ou null
+Non
+Remise de la ligne ( mode et amount ). Avec PERCENTAGE , amount est le pourcentage, entre 0 et 100, fractions comprises : 10 pour 10 %, 12.5 pour 12,5 %. Avec AMOUNT , il est en centimes hors taxes, pour toute la ligne, même si le prix unitaire est TTC
+isTaxIncluded
+boolean
+Non
+true si unitPrice est un prix TTC
+isDeliveryOfGoods
+boolean
+Non
+true pour une livraison de biens
+personalServiceActivity
+string ou null
+Non
+Activité de services à la personne. Valeurs listées sous le tableau
+Valeurs de personalServiceActivity : GARDE_ENFANT_HANDICAPE , ACCOMPAGNEMENT_ENFANT_HANDICAPE , AIDE_HUMAINE , CONDUITE_VEHICULE_PERSONNEL , AIDE_AU_DEPLACEMENT , ENTRETIEN_DE_LA_MAISON , JARDINAGE , BRICOLAGE , GARDE_ENFANT_PLUS_DE_6_ANS , SOUTIEN_SCOLAIRE_COURS_A_DOMICILE , SOIN_ESTHETIQUE_A_DOMICILE , PREPARATION_REPAS_A_DOMICILE , LIVRAISON_REPAS_A_DOMICILE , COLLECTE_ET_LIVRAISON_DE_LINGE_REPASSE , LIVRAISON_COURSES_A_DOMICILE , ASSISTANCE_INFORMATIQUE , SOINS_ET_PROMENADES_ANIMAUX_DE_COMPAGNIE_POUR_PERSONNES_DEPENDANTES , MAINTENANCE_ENTRETIEN_ET_VIGILANCE_DE_LA_RESIDENCE_PRINCIPALE , ASSISTANCE_ADMINISTRATIVE , ACCOMPAGNEMENT_ENFANT_PLUS_DE_6_ANS , TELEASSISTANCE , INTERPRETE_LANGUE_DES_SIGNES , CONDUITE_VEHICULE_PERSONNEL_EN_CAS_INVALIDITE_TEMPORAIRE , ACCOMPAGNEMENT_DEPLACEMENTS_EN_DEHORS_DU_DOMICILE , ASSISTANCE_PERSONNES_TEMPORAIREMENT_DEPENDANTES_A_DOMICILE , COORDINATION_ET_GESTION , DIVERS_NON_ELIGIBLE .
+Remise
+Le paramètre discount est la remise globale du document. update-billing-lines supprime la remise globale que vous omettez. Pour la conserver, renvoyez-la telle que vous la lisez avec get-billing-by-id .
+C'est un objet à deux champs :
+Champ
+Type
+Description
+mode
+string
+PERCENTAGE pour un pourcentage, AMOUNT pour un montant fixe
+amount
+number
+Avec PERCENTAGE , le pourcentage, entre 0 et 100, fractions comprises (10 = 10 %, 12.5 = 12,5 %). Avec AMOUNT , des centimes (100 € = 10000)
+Scopes requis
+Outil
+Scope
+get-billings , get-billing-by-id , get-billing-statistics , get-last-invoices , get-customers , download-billing-document
+billing:read
+create-invoice , create-estimate , create-advance , create-asset , update-billing-lines , update-billing-timeline , update-billing-texts , finalize-billing , send-invoice-by-email , duplicate-billing , cancel-invoice , sign-estimate , refuse-estimate , archive-billing , unarchive-billing
+billing:write

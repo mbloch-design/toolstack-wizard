@@ -1,0 +1,61 @@
+Skip to main content
+Contact sales Try Claude
+Intuit Mailchimp
+Create marketing campaigns
+Add to Claude
+(opens in new tab)
+Developer tier
+Verified plugins come from developers whose identity Anthropic has verified. Learn more .
+Verified
+Categories Marketing , Designs and media , Email and messages
+Made by Intuit Mailchimp
+(opens in new tab)
+Sign-in Required
+Plugin URL https://ai-inc.mailchimp.com/claude/mcp/v2
+Listed March 2026
+More info Documentation (opens in new tab) Support (opens in new tab) Privacy policy (opens in new tab)
+Go from business goals to omnichannel campaigns in seconds. Provide your business goals, and we'll generate a data-backed omnichannel strategy with ready-to-use layouts, not just the text, to ensure brand consistency while saving you hours of manual work. Ready to send? Simply connect or create a Mailchimp account to import your assets and reach your audience.
+Tools
+campaign-planner
+edit-campaign
+save-to-mailchimp
+get-email-themes
+replace-image
+edit-text
+apply-theme
+set-active-campaign
+get-enrichment
+get-campaign-content
+generate-image
+scrape-product-images
+Only use plugins from developers you trust. Anthropic does not control which tools developers make available and cannot verify that they will work as intended or that they won’t change.
+Related plugins
+View all plugins
+Small Business
+Anthropic verified
+Pre-built small business workflows to help you run and grow your business. Supports a majority of the tools you already use. You approve every step that touches money or customers. Install and then ask Claude to help you get onboarded.
+Add Small Business in Claude (opens in new tab)
+Gmail
+Anthropic verified
+Draft replies, summarize threads, & search your inbox
+Add Gmail in Claude (opens in new tab)
+Microsoft 365
+Anthropic verified
+Access SharePoint, OneDrive, Outlook, and Teams directly in Claude
+Add Microsoft 365 in Claude (opens in new tab)
+Canva
+Anthropic verified
+Auto-connect
+Search, create, autofill, and export Canva designs
+Add Canva in Claude (opens in new tab)
+Slack
+Anthropic verified
+Auto-connect
+Send messages, create canvases, and fetch Slack data
+Add Slack in Claude (opens in new tab)
+Figma
+Anthropic verified
+Auto-connect
+Generate diagrams and better code from Figma context
+Add Figma in Claude (opens in new tab)
+View more

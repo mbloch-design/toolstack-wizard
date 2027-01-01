@@ -1,0 +1,103 @@
+Skip to main content
+On this page
+Set up the desktop server
+note
+We strongly recommend the remote server . The desktop server requires the Figma desktop app and a Dev or Full seat on a Professional, Education, Organization, Government, or Enterprise plan . It doesn't support writing to the canvas or sending UI to Figma.
+Step 1: Enable the desktop server in Figma ​
+Open the Figma desktop app and make sure it’s up to date .
+Create or open a Figma Design file.
+With nothing selected, switch to Dev Mode using the toggle in the toolbar, or press Shift D .
+In the MCP server section of the right sidebar, click Enable desktop MCP server .
+A confirmation message appears at the bottom of the screen when the server is running. The desktop server runs locally at http://127.0.0.1:3845/mcp . You’ll need this address in the next step.
+Step 2: Connect your client ​
+See the steps for your client . For other clients, add the server using this configuration:
+{
+"mcpServers": {
+"figma-desktop": {
+"url": "http://127.0.0.1:3845/mcp"
+}
+Then refresh or restart the server in your client. You should see a successful connection and a list of available tools. If the connection fails or no tools appear, check that the server is still enabled in the Figma desktop app.
+Step 3 (optional): Adjust desktop server settings ​
+In the MCP server section of the right sidebar in Dev Mode, click Open settings modal . You can change:
+Image settings : Choose how image assets are handled.
+Local server : Returns localhost links to images, so you can use the actual image assets wherever your file is rendered.
+Download assets : Lets the MCP server download image assets, such as icons and images, from Figma into your project.
+Enable Code Connect : Includes Code Connect mappings in responses, so generated code can reuse components from your codebase where possible.
+Steps for each client ​
+After you enable the desktop server , follow the steps for your client. Xcode supports the remote server only.
+Claude Code ​
+In your terminal, run:
+claude mcp add --transport http figma-desktop http://127.0.0.1:3845/mcp
+Restart Claude Code so it picks up the change.
+Type /mcp to confirm the Figma MCP server is listed.
+To manage the server from your terminal:
+List all servers: claude mcp list
+See details for the Figma server: claude mcp get figma-desktop
+Remove the Figma server: claude mcp remove figma-desktop
+For more about MCP servers in Claude Code, see Anthropic’s documentation .
+Codex ​
+In the lower-left corner of Codex, click Settings , then click Settings again.
+In the left sidebar, click MCP servers .
+Above the list of servers, click Add server .
+Change the server type from STDIO to Streamable HTTP .
+In the Name field, enter figma-desktop .
+In the URL field, enter http://127.0.0.1:3845/mcp .
+In the lower-right corner, click Save .
+You can use the desktop server in Codex while the Figma desktop app is open and the desktop server is on.
+Cursor ​
+Open the command palette:
+Mac: Cmd Shift P
+Windows: Ctrl Shift P
+Search for Cursor Settings .
+Select Tools & MCP .
+Click Add Custom MCP .
+Add this configuration to the file:
+{
+"mcpServers": {
+"figma-desktop": {
+"url": "http://127.0.0.1:3845/mcp"
+}
+Save the file and go back to Cursor Settings .
+When the Figma MCP server shows as on, you're ready to use the desktop server in Cursor.
+VS Code ​
+Open the command palette and search for MCP: Add Server .
+Select HTTP .
+Paste the server URL http://127.0.0.1:3845/mcp , then press Enter .
+When asked for a server ID, enter figma-desktop , then press Enter .
+Choose where to save the server: for all your projects, or only for the current workspace.
+Open the chat ( Ctrl Cmd I on Mac, or Ctrl Alt I on Windows) and switch to Agent mode.
+Type #get_design_context to check that the Figma MCP server tools are available. If no tools appear, restart the Figma desktop app and VS Code.
+For more about MCP servers in VS Code, see VS Code's documentation .
+Figma for Government ​
+Figma for Government supports the desktop server only. To set it up, follow the desktop server steps using the Figma for Government desktop app instead of the standard Figma desktop app.
+These tools are available:
+get_screenshot
+get_design_context
+get_metadata
+get_figjam
+get_variable_defs
+get_code_connect_map
+add_code_connect_map
+create_design_system_rules
+These features aren't currently available on Figma for Government:
+The remote MCP server
+Writing to the canvas , including use_figma
+Sending UI to Figma , including generate_figma_design
+The Code Connect UI (the Code Connect CLI is supported)
+Agent skills
+caution
+MCP services for Figma for Government aren't included in Figma’s FedRAMP audit. Figma is working to bring them into scope for a future audit. If you're evaluating Figma for Government against FedRAMP requirements, account for this.
+Step 1: Enable the desktop server in Figma
+Step 2: Connect your client
+Step 3 (optional): Adjust desktop server settings
+Steps for each client
+Claude Code
+Codex
+Cursor
+VS Code
+Figma for Government
+Was this page helpful?
+Leave us feedback
+Community Forum
+Discord Server
+GitHub Samples

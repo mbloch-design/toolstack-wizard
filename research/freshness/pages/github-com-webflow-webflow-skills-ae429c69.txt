@@ -1,0 +1,220 @@
+Skip to content
+Navigation Menu
+Sign in
+Search /
+Sign in
+Sign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+Repository navigation
+webflow-skills
+Public
+Notifications You must be signed in to change notification settings
+Fork 31 ( 31 )
+Star 142 ( 142 ) You must be signed in to star a repository
+About
+Official Webflow Agent Skills
+Topics
+agent skills
+Resources
+Readme
+MIT license
+Contributing
+Activity
+Custom properties
+Stars
+142 stars
+Watchers
+3 watching
+Forks
+31 forks
+Report repository
+main
+Branches Tags
+Go to file
+Code
+Open more actions menu
+Latest commit
+History
+221 Commits
+Folders and files
+Name
+Last commit message
+Last commit date
+.agents/ plugins
+.claude-plugin
+.codex
+.cursor-plugin
+.github/ workflows
+agents
+assets
+plugins/ webflow-skills
+.gitignore
+.mcp.json
+AGENTS.md
+CLAUDE.md
+CONTRIBUTING.md
+LICENSE
+README.md
+View all files
+Repository files navigation
+Webflow Skills
+A collection of Agent Skills for working with Webflow sites through the Webflow MCP server. Manage CMS content, audit site health, optimize assets, build in Webflow Designer, create Code Components, run Webflow CLI workflows, and safely publish changes.
+Installing
+These skills work with any agent that supports the Agent Skills standard, including Claude Code, Cursor, and others.
+Claude Code
+Install using the plugin marketplace :
+# Add the marketplace
+claude plugin marketplace add webflow/webflow-skills
+# Install the plugin
+claude plugin install webflow-skills@webflow-skills
+Cursor
+Install from the Cursor Marketplace or add manually via Settings > Rules > Add Rule > Remote Rule (Github) with webflow/webflow-skills .
+Google Antigravity
+Install from the Antigravity Marketplace under Customizations , or install from a local clone by running this in an Antigravity conversation:
+/plugin install /path/to/webflow-skills/plugins/webflow-skills
+Then open the Webflow plugin and click Set up authentication to connect the Webflow MCP server.
+npx skills
+Install using the npx skills CLI:
+npx skills add https://github.com/webflow/webflow-skills
+Clone / Copy
+Clone this repo and copy the skill folders into the appropriate directory for your agent:
+Agent
+Skill Directory
+Docs
+Claude Code
+~/.claude/skills/
+docs
+Cursor
+~/.cursor/skills/
+docs
+OpenCode
+~/.config/opencode/skills/
+docs
+OpenAI Codex
+~/.codex/skills/
+docs
+Pi
+~/.pi/agent/skills/
+docs
+Prerequisites
+Webflow MCP Server and CLI Tooling
+Site, CMS, audit, Designer, and publishing skills require the Webflow MCP server to be installed and configured. CLI and Code Component workflows also require Node.js and the Webflow CLI.
+What You Need
+Webflow Account - Active Webflow account with sites
+Webflow MCP Server - Installed and configured in your MCP environment
+Node.js and Webflow CLI - Required for Webflow CLI and Code Component workflows
+Compatible Agent - Any agent with MCP and skills support enabled
+Quick Setup
+Add the Webflow MCP server to your agent's MCP configuration
+Authenticate with your Webflow account when prompted
+Verify the connection by listing your Webflow sites
+For detailed setup instructions, visit the Webflow MCP Documentation .
+Skills
+All skills ship from the single webflow-skills plugin.
+Webflow MCP Skills
+Skill
+Description
+webflow-mcp:bulk-cms-update
+Batch create/update CMS items with validation and preview
+webflow-mcp:cms-collection-setup
+Create collections with custom fields and relationships (16 field types)
+webflow-mcp:cms-best-practices
+Expert guidance on CMS architecture and optimization
+webflow-mcp:compress-cms-image
+Compress and convert CMS item image fields to webp or avif
+webflow-mcp:site-audit
+Comprehensive health check with scoring (0-100) and recommendations
+webflow-mcp:asset-audit
+Identify optimization opportunities for images and files
+webflow-mcp:link-checker
+Scan and fix broken/insecure links across pages and CMS content
+webflow-mcp:accessibility-audit
+WCAG 2.1 compliance check with detailed reports and fixes
+webflow-mcp:safe-publish
+Preview, confirm, publish workflow with verification
+webflow-mcp:custom-code-management
+Manage tracking scripts and custom code safely
+webflow-mcp:flowkit-naming
+Apply Webflow's official FlowKit CSS naming conventions
+webflow-mcp:designer-tools
+Build and manage page structure, elements, components, and styles in Webflow Designer
+webflow-mcp:interactions
+Create and edit IX3 interactions (click/hover/scroll/…) via MCP
+webflow-mcp:figma-to-webflow
+Build pages, sections, components, or full sites from Figma designs using Figma MCP and Webflow MCP
+webflow-mcp:cloud-apps
+Create and operate GitHub-source Webflow Cloud apps, including environments, deployments, configuration checks, domains, and diagnostics
+webflow-mcp:waf-rules
+Review and change Enterprise sites' WAF rules (IP, country, ASN, User-Agent) and Bot bypass settings with preview and confirmation
+Webflow CLI Skills
+Skill
+Description
+webflow-cli:cloud
+Initialize, build, and deploy full-stack Webflow applications to Webflow Cloud hosting
+webflow-cli:devlink
+Export Webflow Designer components to React/Next.js code for external projects
+webflow-cli:designer-extension
+Build Designer Extensions for custom Webflow Designer functionality
+webflow-cli:code-component
+Create and deploy reusable React components for Webflow Designer
+webflow-cli:troubleshooter
+Diagnose and fix Webflow CLI issues including installation, auth, build, and bundle problems
+Webflow Code Component Skills
+Skill
+Description
+webflow-code-component:component-scaffold
+Generate new Code Component boilerplate with React component and definition file
+webflow-code-component:convert-component
+Convert an existing React component into a Webflow Code Component
+webflow-code-component:component-audit
+Audit Code Components for architecture decisions and Shadow DOM compatibility
+webflow-code-component:deploy-guide
+Step-by-step guide for deploying Code Components to a workspace
+webflow-code-component:local-dev-setup
+Initialize a new Code Components project from scratch
+webflow-code-component:pre-deploy-check
+Pre-deployment validation for bundle size, dependencies, SSR compatibility
+webflow-code-component:troubleshoot-deploy
+Debug deployment failures with root cause analysis and fixes
+Webflow University Skills
+Guided, educational skills from Webflow University that teach MCP workflows hands-on.
+Skill
+Description
+webflow-university:mcp-getting-started
+Guided onboarding for your first Webflow MCP workflow — checks your connection, helps you pick a real task, coaches your prompt, and runs it with you
+webflow-university:new-cms-plan
+Guided activity for planning a new Webflow CMS collection architecture from scratch, then generating a custom portable skill to build it
+webflow-university:migrate-cms
+Guided activity for migrating existing content into a Webflow CMS, then generating a custom portable skill to build and populate it
+Resources
+Webflow MCP Documentation
+Prompt Library - Ready-to-use example prompts
+Available Tools - Complete tool reference
+Agent Skills - Learn about the Agent Skills standard
+License
+MIT
+About
+Official Webflow Agent Skills
+Topics
+agent skills
+Resources
+Readme
+MIT license
+Contributing
+Activity
+Custom properties
+Stars
+142 stars
+Watchers
+3 watching
+Forks
+31 forks
+Report repository
+Releases
+Packages
+Contributors
+You can’t perform that action at this time.

@@ -1,0 +1,95 @@
+Aller au contenu
+Connexion
+Participer à une démo
+Essai gratuit
+Ouvrir le menu
+Connectez ChatGPT, Claude ou Mistral à votre gestion
+Le serveur MCP d’Axonaut donne à votre assistant IA l’accès à vos factures, vos devis et vos clients. La connexion prend quelques minutes, et aucune ligne de code n’est à écrire. Suivez le tutoriel de votre assistant, puis questionnez-le sur votre activité, avec vos propres mots.
+Essayer gratuitement
+Participer à une démo
+15 jours d’essai gratuit, sans engagement.
+Vous êtes une PME ? Voir la version PME
+Un tutoriel par assistant
+Le plugin pour Claude
+Des commandes prêtes à l’emploi
+Que demander à votre assistant IA sur votre activité ?
+Des questions d’indépendant, posées avec vos mots. L’assistant interroge votre compte Axonaut et vous répond avec vos vrais chiffres. Il peut ensuite enchaîner sur un brouillon ou une action.
+Où en sont mes impayés ?
+« Combien de factures impayées ai-je actuellement dans Axonaut ? Donne-moi le total en euros. » C’est la question type du tutoriel ChatGPT.
+Qui dois-je relancer ?
+« Liste les factures impayées de plus de 30 jours », puis demandez à l’assistant de rédiger la relance d’un client d’après ses factures.
+Quels devis ai-je faits ?
+Demandez-lui « Liste les devis créés entre le 1er et le 30 juin ». L’assistant applique lui-même le filtre de dates.
+Qui n’a pas recommandé ?
+« Quels clients n’ont pas commandé depuis six mois ? » L’assistant croise vos données et vous rend la liste des clients à recontacter.
+Quel assistant utilisez-vous ?
+Les menus changent d’un assistant à l’autre. Choisissez le vôtre, et le tutoriel du support vous guide écran par écran, de l’ajout du connecteur à la première question.
+Connecter Axonaut et ChatGPT (tutoriel MCP) Il faut une offre ChatGPT payante. Sur chatgpt.com, Axonaut s’ajoute comme serveur MCP personnalisé, dans les Plugins.
+Connecter Axonaut et Claude (tutoriel MCP) L’offre gratuite suffit pour essayer. Sur claude.ai ou dans l’application de bureau, Axonaut devient un connecteur personnalisé.
+Connecter Axonaut et Mistral (tutoriel MCP) Le connecteur se crée une fois dans Mistral Studio, puis vos questions se posent dans Vibe.
+Voir les intégrations d’Axonaut
+Comment relier votre assistant IA à Axonaut ?
+Le principe est le même pour les trois assistants, seuls les noms des menus changent. Gardez Axonaut ouvert dans un autre onglet, car votre clé API vous sera demandée une fois.
+Ajoutez Axonaut à votre assistant
+Dans les réglages de ChatGPT, de Claude ou de Mistral Studio, créez un connecteur personnalisé avec l’adresse https://mcp.axonaut.com/mcp, en authentification OAuth.
+Créez votre compte MCP
+La page Axonaut MCP s’ouvre. Inscrivez-vous avec Google, ou avec un e-mail et un mot de passe. Ce compte est distinct de votre compte Axonaut, et vos identifiants habituels n’y marchent pas.
+Collez votre clé API
+Dans Axonaut, ouvrez la clé à molette, puis le menu API et l’onglet API v2. Copiez votre clé et collez-la dans la page ouverte par votre assistant.
+Autorisez, puis posez votre question
+Contrôlez le domaine indiqué, chatgpt.com, claude.ai ou mistral.ai, puis cliquez sur Autoriser et ouvrez une nouvelle conversation qui cite Axonaut.
+Le tutoriel ChatGPT, écran par écran
+Votre assistant peut aussi créer à votre place
+Une fois connecté, l’assistant ne se contente pas de lire. Il crée ce que vous lui décrivez, par exemple une tâche de rappel ou un devis. Il peut aussi enregistrer un règlement ou commenter un ticket.
+Ces créations sont réelles dans votre compte. ChatGPT demande confirmation avant d’écrire, et Claude affiche les éléments exacts qu’il va envoyer. Vous gardez la main. Le MCP ne supprime jamais rien. Une suppression se fait dans Axonaut.
+« Crée une tâche de relance pour le client Dupont demain à 10 h »
+« Crée une opportunité de 5 000 € pour la société Atelier Moreau »
+« Rédige une relance pour les factures impayées de ce client »
+Automatiser aussi vos relances de factures
+Trois astuces pour des réponses justes
+Astuce 1
+Citez Axonaut dans votre question
+Au début d’une conversation, nommez Axonaut pour que l’assistant pense à consulter votre compte. Avec ChatGPT, commencez au besoin par « Utilise le connecteur Axonaut pour… ».
+Une réponse tirée de vos données
+Astuce 2
+Filtrez les longues listes
+ChatGPT gère moins bien les réponses de plus de 50 éléments. Précisez par exemple une période, ou demandez la page suivante.
+Des listes complètes et justes
+Astuce 3
+Relisez avant de valider
+Une création validée est enregistrée pour de bon. Vérifiez le montant et la date, surtout pour une facture ou un paiement.
+Des données qui restent fiables
+Pour aller plus loin
+Fonctionnalité IA Serveur MCP, ChatGPT, Claude, Mistral
+Fonctionnalité Devis & factures Devis, factures, situations, relances
+Fonctionnalité CRM client Fichier client, opportunités, agenda, portail
+Connecter votre assistant IA : questions fréquentes
+Une autre question ? Notre équipe répond par écrit, en français, depuis le centre d’aide .
+Comment connecter ChatGPT à Axonaut ?
+Sur chatgpt.com, ouvrez Paramètres puis Plugins, parcourez le catalogue et ajoutez un serveur MCP personnalisé, avec le nom Axonaut, l’adresse https://mcp.axonaut.com/mcp et l’authentification OAuth. Créez ensuite votre compte MCP, collez votre clé API Axonaut et autorisez chatgpt.com. Il faut un abonnement ChatGPT payant.
+Le tutoriel ChatGPT
+Comment connecter Claude à Axonaut ?
+Dans Claude, ouvrez Settings, puis Customize et l’onglet Connectors. Cliquez sur Add, puis Add custom connector, et indiquez le nom Axonaut et l’adresse du serveur MCP. Gardez les options par défaut, connectez-vous à votre compte MCP, collez votre clé API et autorisez claude.ai. L’offre gratuite de Claude suffit pour un premier essai.
+Le tutoriel Claude
+Comment connecter Mistral à Axonaut ?
+Le connecteur se crée une seule fois dans Mistral Studio, sur console.mistral.ai. Passez par la rubrique Contexte, puis Connecteurs et Ajouter un connecteur personnalisé, avec l’adresse du serveur. Vos questions se posent ensuite dans Vibe, l’assistant de Mistral, qui affiche « Utilisé Axonaut » quand il consulte votre compte.
+Le tutoriel Mistral
+Pourquoi mes identifiants Axonaut ne marchent-ils pas sur la page Axonaut MCP ?
+Parce que cette page utilise un compte à part, le compte MCP. La première fois, créez-le avec Google ou avec un e-mail et un mot de passe, puis reliez-le à Axonaut avec votre clé API. Son lien de réinitialisation ne change que le mot de passe MCP, jamais celui de votre compte Axonaut.
+Le menu API n’apparaît pas dans mon compte : que faire ?
+Demandez à l’administrateur du compte Axonaut de vous accorder la permission « API ». Tant qu’elle manque, vous ne pouvez pas afficher votre clé API, indispensable à la première connexion de votre assistant. Une fois la permission donnée, la clé se trouve dans la clé à molette, menu API, onglet API v2.
+Que peut faire mon assistant dans mon compte Axonaut ?
+Il peut lire, créer ou modifier vos clients et contacts, vos devis, vos factures et leurs paiements, vos dépenses et vos produits, ainsi que les opportunités, les tâches, les projets et les tickets. Il agit avec les droits de l’utilisateur dont la clé API a été collée, et ne peut rien supprimer.
+L’assistant ne consulte pas Axonaut : que faire ?
+Ouvrez une nouvelle conversation, vérifiez que le connecteur Axonaut y est activé, depuis le menu situé sous la zone de saisie, et citez Axonaut dans votre demande. Chez Mistral, posez la question dans Vibe et non dans Studio. Si rien ne change, contrôlez l’adresse du serveur, https://mcp.axonaut.com/mcp.
+Comment couper l’accès de mon assistant à Axonaut ?
+Supprimez ou déconnectez le connecteur Axonaut là où vous l’avez créé. C’est Paramètres puis Plugins dans ChatGPT, Settings puis Customize et Connectors dans Claude, Contexte puis Connecteurs dans Mistral Studio. L’assistant ne voit alors plus rien de votre compte. Vous pourrez le reconnecter avec le même compte MCP.
+Posez votre première question à votre gestion
+Ouvrez votre compte Axonaut, gratuit pendant 15 jours, et collez votre clé API dans votre assistant. Demandez-lui ensuite où en sont vos factures.
+Essayer gratuitement
+Participer à une démo
+15 jours d’essai gratuit, avec toutes les fonctionnalités
+189 000 utilisateurs font déjà confiance à Axonaut
+Vous êtes :
+Indépendant ou TPE moins de 10 salariés Session de questions-réponses
+PME 10 salariés et plus Rendez-vous découverte de 30 min

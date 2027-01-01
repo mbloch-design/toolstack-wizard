@@ -1,0 +1,52 @@
+Skip to main content
+Search for articles...
+What is the Photoroom MCP?
+Learn about the Photoroom MCP and how it allows you to generate images using AI assistants, such as Claude and ChatGPT.
+C
+Written by Craig Wright
+Updated over a week ago
+Table of contents
+The Photoroom MCP (Model Context Protocol) lets you use Photoroom from your AI assistant, such as ChatGPT or Claude. Describe what you want in plain language, and the assistant uses Photoroom's tools to create your images.
+​
+Which AI assistants can I use?
+ChatGPT: Install the official Photoroom app.
+Claude: Add the Photoroom MCP as a custom connector.
+Other AI assistants: Add https://mcp.photoroom.com/mcp as a remote MCP server, if your assistant supports this.
+Note: Photoroom has a separate API MCP for API subscriptions. For that, use https://mcp.photoroom.com/mcp-api
+Which subscription do I need?
+The Photoroom MCP works with Pro, Max, and Ultra subscriptions. It uses your plan's credits.
+For API subscriptions, there is a separate Photoroom API MCP.
+Note: If you have an Enterprise subscription, contact your Photoroom account manager to find out which MCP and tools to use.
+What can I do with the Photoroom MCP?
+The Photoroom MCP gives your AI assistant access to many of Photoroom's tools, including AI tools. The list of tools can vary, but typically you can:
+Remove backgrounds
+Add backgrounds
+Show products in a specific scene or location
+Show clothing on AI Fashion Models
+Show clothing laid flat
+Show clothing with fewer creases or wrinkles
+Generate product videos
+Manage your Product catalog (browse your store and products, create and edit listings, optimize listings, publish updates).
+To find out which tools are available today, connect Photoroom to your AI assistant. Then start a chat and ask your assistant "What can you do with Photoroom?".
+​
+Note: If you are using an Enterprise subscription, contact your Photoroom account manager to find out which tools are available.
+What has changed?
+In November 2026, we moved the API tools from the Photoroom MCP to a separate Photoroom API MCP
+The Photoroom MCP now has tools similar to those in the Photoroom apps
+Photoroom is now an official app in ChatGPT.
+If you used an API subscription with the Photoroom MCP before November 2026, you need to reconnect using the Photoroom API MCP.
+Reconnect your API subscription
+If you use an API subscription with your AI assistant, you may need to reconnect it. You can either:
+Reconnect using https://mcp.photoroom.com/mcp-api as a custom connector. You need to be logged in to an API subscription when you reconnect.
+​
+Pass your API key to your AI assistant securely without an MCP.
+Alternatively, if you have a Photoroom Pro, Max, or Ultra subscription, you can connect with that instead. In that case, use this URL: https://mcp.photoroom.com/mcp .
+Ready to get started?
+To get started, see:
+Connect the Photoroom MCP to ChatGPT
+Connect the Photoroom MCP to Claude
+Generate images with the Photoroom MCP
+Image editing in Claude Code
+Did this answer your question?
+Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents

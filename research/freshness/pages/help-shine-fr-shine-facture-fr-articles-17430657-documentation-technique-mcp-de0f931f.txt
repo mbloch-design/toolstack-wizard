@@ -1,0 +1,332 @@
+Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Passer au contenu principal
+Rechercher ⌘ K
+Prise en main
+Gestion de compte
+Ouvrir un compte et se connecter
+Gérer son compte au quotidien
+Connecter Shine MCP à vos outils IA
+Utiliser Shine avec Claude (MCP)
+Documentation technique MCP
+5 façons d'utiliser Shine avec votre assistant IA
+Supprimer mon compte
+Outil de facturation
+Facturation électronique
+Gestion des dépenses
+Connexion bancaire et analyse de trésorerie
+Gestion administrative et analytique
+Collaboration
+Documentation technique MCP
+Écrit par Emma
+Mis à jour il y a plus d’une semaine
+Copier pour LLM
+Vue d'ensemble
+Le serveur Shine MCP connecte directement votre assistant IA à vos données de facturation et de comptabilité Shine. Vous pouvez ainsi consulter vos factures, vérifier ce que vos clients vous doivent et rédiger de nouvelles factures et de nouveaux devis sans quitter la conversation.
+En bref
+Élément
+Détails
+Endpoint
+https://mcp.invoicing-accounting.shine.co/mcp
+Transport
+Streamable HTTP sur HTTPS (distant, hébergé – rien à installer)
+Authentification
+OAuth 2.1 avec PKCE et enregistrement dynamique des clients – ajouté comme connecteur personnalisé
+Accès aux données
+Lecture, ainsi que création et modification de brouillons, de clients, de fournisseurs et de produits
+Marchés
+FR, NL, DE et DK
+💡 Ce que l'assistant peut faire aujourd'hui
+Consulter vos factures, devis, avoirs, clients et fournisseurs, produits, factures fournisseurs, justificatifs, lignes bancaires, écritures comptables, journaux et comptes.
+Télécharger en PDF les factures, devis et avoirs approuvés.
+Créer et modifier des brouillons de factures, devis, avoirs et factures fournisseurs. Vous relisez les brouillons et les finalisez dans Shine. Les modifications apportées aux clients, fournisseurs et produits sont enregistrées directement dans Shine.
+Il ne peut ni envoyer, ni approuver, ni comptabiliser quoi que ce soit (voir section 7).
+Nous travaillons à permettre à l'assistant de prendre en charge davantage d'étapes finales, comme l'envoi, l'approbation et le marquage comme payé, ainsi que des vues d'analyse plus riches.
+2. Clients compatibles
+Le serveur Shine MCP fonctionne avec tout assistant IA compatible MCP. Claude est le client sur lequel nous testons et que nous recommandons. Sa configuration est la plus simple, et c'est celui pour lequel notre équipe support peut vous aider.
+Client
+Configuration
+Claude (web, desktop, mobile, Cowork)
+Connecteur personnalisé – coller une URL
+Claude Code
+Une commande dans le terminal
+Cursor
+Bloc de configuration JSON
+ChatGPT
+Connecteur personnalisé (mode développeur / Plus ou Pro)
+Tout autre client compatible MCP
+URL du serveur + OAuth
+3. Connecter votre assistant
+Vous avez besoin de l'URL du serveur ( https://mcp.invoicing-accounting.shine.co/mcp ) et de vos identifiants Shine. Lors de la première connexion, votre client ouvre une page de connexion Shine. Connectez-vous et validez la connexion. La connexion expire au bout de 30 jours ; vous devez alors vous reconnecter.
+Claude (Web, Desktop, Mobile)
+Allez dans Plugins dans le menu de gauche.
+Sélectionnez Connexions .
+Recherchez Shine .
+Sélectionnez Shine Invoicing & Accounting .
+Sélectionnez Connecter .
+Sélectionnez France .
+Connectez-vous via la page Shine qui s'ouvre dans votre navigateur, avec les mêmes identifiants que pour votre compte Shine, et donnez accès à Claude à Shine. Si vous avez plusieurs organisations, choisissez celle que vous souhaitez relier.
+Vous êtes redirigé vers Claude et pouvez utiliser Shine MCP.
+Vous pouvez gérer l'accès à chaque outil dans Plugins → Vos plugins . Cliquez sur le connecteur Shine et sélectionnez Autorisations .
+ChatGPT
+Activez le mode développeur dans Paramètres → Sécurité et connexion → Mode développeur .
+Allez dans Plugins dans le menu principal et cliquez sur le (+) en haut à droite.
+3. Saisissez le nom Shine et l'URL ci-dessus sous Connexion .
+​
+4. Acceptez « Je comprends et je souhaite continuer », puis cliquez sur Créer .
+5. Cliquez sur « Se connecter avec le connecteur Shine », connectez-vous avec vos identifiants Shine et acceptez l'accès.
+6. Vous êtes redirigé vers ChatGPT et pouvez utiliser Shine MCP.
+​
+Claude Code
+claude mcp add --transport http shine https://mcp.invoicing-accounting.shine.co/mcp
+Lancez Claude, tapez /mcp , choisissez shine → Authenticate , puis connectez-vous dans votre navigateur. Vous devriez alors voir ✔ Connected .
+Cursor
+Ouvrez Settings → Tools & MCP → Add custom MCP , puis ajoutez :
+{
+"mcpServers": {
+"shine": {
+"url": "https://mcp.invoicing-accounting.shine.co/mcp"
+}
+Enregistrez, connectez-vous via le navigateur et validez les autorisations.
+Tester
+Essayez « Liste tous les outils de Shine MCP » , « Montre-moi mes factures impayées » ou « Qui me doit de l'argent en ce moment ? »
+4. Authentification, accès et ce à quoi vous vous connectez
+La connexion utilise OAuth 2.1 avec PKCE . Vous vous connectez avec vos identifiants Shine existants. Il n'y a aucune clé d'API ni aucun mot de passe à copier, coller ou stocker.
+Le serveur est servi en HTTPS avec un certificat valide, via Streamable HTTP. L'enregistrement des clients utilise le Dynamic Client Registration (DCR) ; les Client ID Metadata Documents (CIMD) sont également pris en charge. Les métadonnées du serveur d'autorisation sont publiées à l'adresse https://mcp.invoicing-accounting.shine.co/.well-known/oauth-authorization-server .
+Vous n'accordez l'accès qu'à ce que vous pouvez déjà voir
+L'assistant agit en votre nom, et non en tant qu'administrateur ou compte de service. Il hérite exactement de vos autorisations Shine :
+Si vous ne pouvez pas voir quelque chose dans Shine, l'assistant ne le peut pas non plus.
+Si vous ne pouvez pas modifier quelque chose dans Shine, l'assistant ne le peut pas non plus.
+Il ne peut jamais accéder aux données d'une autre entreprise, ni à celles d'un collègue auquel vous n'avez pas accès.
+Qui peut se connecter
+Toute personne ayant accès à votre organisation Shine peut connecter elle-même le serveur MCP. Ce qu'elle peut faire via ce serveur est limité par son propre niveau d'autorisation. Nous recommandons que le chef d'entreprise se connecte en premier . La plupart des clients IA, Claude compris, ne prennent en charge qu'une seule connexion MCP active à la fois, et celle-ci doit être autorisée par la personne qui la configure.
+Qui peut utiliser le MCP ?
+Le serveur MCP est réservé aux clients des offres payantes Start et Plus (et pendant la période d'essai). Les offres gratuites sont refusées.
+Ce que vous accordez aujourd'hui
+Lecture : vos factures, devis et avoirs (y compris les téléchargements PDF de ceux qui sont approuvés), clients et fournisseurs, produits, factures fournisseurs, justificatifs et pièces jointes importés, lignes bancaires et rapprochements, transactions et écritures du grand livre, écritures de journal, ainsi que les données de référence telles que les taux de TVA, votre plan comptable et les devises.
+Modifications : création et modification de brouillons de factures, devis, avoirs et factures fournisseurs, création et modification de clients, fournisseurs et produits, et import de pièces jointes.
+Impossible : voir section 7.
+Contrôle précis des outils
+Vous n'avez pas à tout accorder d'un coup. Dans Claude, par exemple, le connecteur Shine dispose de sa propre page de paramètres où chaque outil peut être activé ou désactivé. Si vous préférez que l'assistant ne fasse que lire vos données, vous pouvez y désactiver les outils de création, de modification et d'import.
+Vérifier et révoquer l'accès
+Supprimez le connecteur Shine dans les paramètres de votre client IA . C'est actuellement le seul moyen de révoquer l'accès, car nous ne proposons pas encore de déconnexion depuis les paramètres de Shine. La révocation déconnecte immédiatement l'assistant et n'affecte aucune de vos données Shine.
+À savoir avant de vous connecter
+Connecter un assistant IA à vos données comptables est réellement utile, mais cela comporte des compromis qu'il faut comprendre. Veuillez lire ce qui suit avant d'autoriser la connexion.
+Vous connectez un service tiers, et vos données sont partagées avec lui. Le serveur Shine MCP est conçu et hébergé par Shine, et sert de passerelle contrôlée entre votre assistant et votre compte Shine. L'assistant lui-même (Claude, ChatGPT ou un autre) est exploité par une autre entreprise. Les données sur lesquelles vous l'interrogez, notamment les coordonnées de vos clients, les montants des factures et les chiffres financiers, sont envoyées à votre fournisseur d'IA, qui les contrôle et peut les utiliser pour ses propres besoins. Votre utilisation est régie par les conditions et la politique de confidentialité de cette entreprise, et non par les nôtres. Lisez-les avant de vous connecter, vérifiez combien de temps le fournisseur conserve vos données, où elles sont stockées, qui peut y accéder, et si vous pouvez refuser leur utilisation pour l'entraînement.
+​
+Nous contrôlons et limitons ce que la connexion peut faire. Nous décidons des actions disponibles, et nous pouvons les restreindre ou les révoquer à tout moment. Les actions sensibles ne sont volontairement pas disponibles (voir section 7).
+​
+Les assistants IA font des erreurs, et vous devez tout vérifier. Même lorsque nous renvoyons les bonnes données, votre assistant peut les mal interpréter, les résumer de façon incorrecte ou produire une réponse qui paraît sûre d'elle et qui est fausse. Les réponses sont générées par votre fournisseur d'IA et ne sont pas relues par nos soins. Les brouillons sont de vrais enregistrements dans votre compte Shine. Vérifiez dans Shine tout ce qui compte, et relisez les brouillons avant de les approuver ou de les envoyer. Les modifications apportées aux clients, fournisseurs et produits sont enregistrées directement dans Shine, sans étape de brouillon : vérifiez-les ensuite dans Shine.
+​
+La sécurité dépend en partie de votre compte IA et de vos autres outils. Si quelqu'un accède à votre compte d'assistant IA, ou si votre fournisseur d'IA subit une fuite de données, il pourrait accéder aux informations Shine partagées par son intermédiaire. Si vous utilisez la connexion Shine avec d'autres serveurs MCP ou outils auxquels vous ne faites pas confiance, un serveur malveillant de la même session pourrait lire les données renvoyées par le nôtre. Utilisez un compte de confiance et ne connectez que des outils provenant de sources fiables.
+​
+Ceci n'est pas un conseil. Les informations obtenues via cette connexion ne constituent ni un conseil financier, comptable, fiscal ou juridique, ni une recommandation de Shine, et ne remplacent pas la relecture par un professionnel qualifié.
+​
+Vous êtes responsable de l'usage de la connexion. Cela inclut le choix de l'assistant, la décision de vous connecter ou non, et le fait de vous assurer que toute personne l'utilisant au nom de votre organisation est autorisée à consulter les données concernées.
+​
+5. Référence des outils
+Voici tous les outils que l'assistant peut utiliser aujourd'hui.
+Factures
+Outil
+Ce qu'il fait
+invoicing_search_invoices
+Liste les factures brouillons et approuvées, filtrables par statut, client, date, numéro et texte de recherche.
+invoicing_get_invoice
+Renvoie les détails complets d'une facture approuvée, lignes comprises. Les brouillons ne sont pas pris en charge.
+invoicing_get_invoice_summary
+Renvoie le net, la TVA, le brut et le statut de paiement d'une seule facture, et non les totaux globaux.
+invoicing_create_invoice_draft
+Crée une facture brouillon, ou à partir d'un devis existant avec quote_id.
+invoicing_edit_invoice_draft
+Remplace le contact, les dates et les lignes d'une facture brouillon ; tous les champs sont obligatoires.
+Devis
+Outil
+Ce qu'il fait
+invoicing_search_quotes
+Liste les devis brouillons et approuvés, filtrables par statut, client, date, numéro et texte de recherche.
+invoicing_get_quote
+Renvoie les détails complets d'un devis approuvé, lignes comprises. Les brouillons ne sont pas pris en charge.
+invoicing_get_quote_summary
+Renvoie le net, la TVA, le brut et le statut d'un seul devis, et non les totaux du pipeline.
+invoicing_create_quote_draft
+Crée un devis brouillon, avec titre, description et texte de pied de page facultatifs.
+invoicing_edit_quote_draft
+Remplace le contact, les dates et les lignes d'un devis brouillon ; tous les champs sont obligatoires.
+Avoirs
+Outil
+Ce qu'il fait
+invoicing_search_credit_notes
+Liste uniquement les avoirs approuvés ; les brouillons ne peuvent pas être listés.
+invoicing_get_credit_note
+Renvoie les détails complets d'un avoir approuvé, y compris la facture qu'il crédite.
+invoicing_create_credit_note_draft
+Crée un avoir brouillon ; approved_invoice_id est obligatoire, conservez l'identifiant du brouillon renvoyé.
+invoicing_edit_credit_note_draft
+Met à jour un avoir brouillon ; nécessite l'identifiant du brouillon, car les brouillons ne peuvent pas être listés.
+Téléchargement PDF
+Outil
+Ce qu'il fait
+invoicing_download_pdf
+Télécharge en PDF une facture, un devis ou un avoir approuvé. Les brouillons n'ont pas de PDF.
+Clients et fournisseurs
+Les clients et les fournisseurs sont tous deux des contacts. Un contact est un client par défaut et peut aussi être marqué comme fournisseur, ce qui est nécessaire pour l'utiliser sur une facture fournisseur.
+Outil
+Ce qu'il fait
+customer_list_contacts
+Liste les contacts avec adresse, téléphone et e-mail, éventuellement uniquement les clients ou uniquement les fournisseurs. Archivés en option.
+customer_find_contact
+Recherche des contacts par nom, e-mail, téléphone ou numéro d'immatriculation, éventuellement uniquement les clients ou uniquement les fournisseurs.
+customer_create_contact
+Ajoute une société ou une personne comme client, fournisseur ou les deux, avec adresse, numéro de TVA et langue de facturation.
+customer_edit_contact
+Met à jour le nom, l'adresse, le téléphone, le pays, le numéro d'immatriculation/de TVA, la langue, l'e-mail ou le statut du contact (client, fournisseur ou les deux). Modifier un e-mail nécessite aussi l'identifiant de la personne de contact.
+Produits
+Outil
+Ce qu'il fait
+invoicing_list_products
+Liste les produits avec prix et taux de TVA, recherchables par numéro ou nom.
+invoicing_create_product
+Ajoute un produit de type bien ou service, avec unité, prix net et taux de TVA.
+invoicing_edit_product
+Met à jour le nom, le type, l'unité, le prix net, le taux de TVA ou la description.
+Factures fournisseurs
+Outil
+Ce qu'il fait
+expenses_list_bills
+Liste les factures fournisseurs, filtrables par état, fournisseur, période et statut de paiement.
+expenses_get_bill
+Renvoie les détails complets d'une facture fournisseur, lignes comprises.
+expenses_get_bill_summary
+Renvoie le nombre et les montants des factures fournisseurs par état et statut de paiement pour un exercice fiscal.
+expenses_create_bill_draft
+Crée une facture fournisseur brouillon, avec compte de charge et taux de taxe par ligne, et pièces jointes.
+expenses_edit_bill_draft
+Met à jour le fournisseur, les dates, le numéro de facture, les lignes ou les pièces jointes d'une facture fournisseur brouillon.
+Justificatifs
+Outil
+Ce qu'il fait
+invoicing_list_unhandled_attachments
+Liste les justificatifs téléversés non encore liés à une facture fournisseur, avec recherche et tri.
+invoicing_get_attachment
+Renvoie un justificatif avec les données que Shine en a extraites, pour préremplir une facture fournisseur.
+invoicing_get_attachment_summary
+Renvoie le nombre de justificatifs au total, non traités, traités et en doublon.
+invoicing_upload_attachment
+Remplacé par un sélecteur de fichiers affiché directement dans le chat.
+invoicing_get_upload_command
+Renvoie une commande curl de téléversement pour les clients (Claude Desktop, ChatGPT, etc.) qui ne peuvent pas afficher le sélecteur de fichiers.
+Rapprochement bancaire
+Outil
+Ce qu'il fait
+bank_list_bank_lines
+Liste les lignes bancaires d'un compte bancaire, non rapprochées par défaut, avec filtres.
+bank_get_bank_lines_summary
+Renvoie le nombre et le total des lignes non rapprochées d'un compte bancaire.
+bank_list_bank_line_matches
+Liste les rapprochements d'un compte bancaire, filtrables par statut d'approbation.
+Transactions et grand livre
+Outil
+Ce qu'il fait
+accounting_list_transactions
+Liste les transactions du grand livre page par page ; pas de filtre par période.
+accounting_get_transaction
+Renvoie une transaction du grand livre avec ses écritures au débit et au crédit.
+accounting_list_postings
+Liste les écritures du grand livre, filtrables par compte, transaction, dates et statut d'annulation.
+Journal (écritures manuelles)
+Outil
+Ce qu'il fait
+accounting_list_daybooks
+Liste les journaux configurés pour l'organisation.
+accounting_list_daybook_transactions
+Liste les écritures de journal, filtrables par journal, état et période.
+accounting_get_daybook_transaction
+Renvoie les détails complets d'une écriture de journal.
+Données de référence
+Outil
+Ce qu'il fait
+invoicing_list_vat_rate_rules
+Liste les règles de taux de TVA, à utiliser sur les produits et les lignes de facture.
+setting_list_accounts
+Liste le plan comptable, avec un filtre sur les comptes bancaires et une option pour les comptes archivés.
+setting_list_account_groups
+Liste les regroupements de premier niveau du plan comptable.
+setting_list_currencies
+Liste les devises avec leur taux de change par rapport à la devise de base.
+expenses_list_bill_tax_rate_ids
+Liste les identifiants de taux de taxe à utiliser sur les lignes de facture fournisseur, filtrables par taux.
+Ce que vous pouvez concrètement faire
+Demande
+Résultat
+Qui me doit de l'argent ?
+Une liste des factures impayées et des montants restant dus.
+Rédige une facture pour Acme pour 10 heures à 1 200
+Un brouillon que vous pouvez relire et envoyer dans Shine.
+Quelles lignes bancaires dois-je encore rapprocher sur mon compte professionnel ?
+Une liste des lignes du compte qui restent à rapprocher.
+D'autres exemples, notamment sur la façon dont l'assistant travaille avec vos autres outils, figurent dans cet article .
+7. Ce qu'il ne fait pas
+Cette première version bêta ne prend pas encore en charge les actions suivantes. Nous travaillons à ajouter d'autres fonctionnalités.
+Envoyer quoi que ce soit. Ni factures, ni devis, ni avoirs, ni relances de paiement. Il peut les préparer, et vous les envoyez vous-même.
+​
+Approuver ou comptabiliser quoi que ce soit. Vous approuvez vous-même les factures, avoirs et factures fournisseurs, marquez les devis comme acceptés ou refusés, comptabilisez les écritures de journal et approuvez les rapprochements bancaires.
+​
+Approuver une facture créée à partir d'un devis. L'assistant peut créer un brouillon de facture à partir d'un devis existant. Vous relisez et approuvez la facture dans Shine.
+​
+Enregistrer des paiements. Il ne peut pas marquer une facture comme payée, rapprocher ou dissocier une ligne bancaire d'une facture, ni générer un lien de paiement.
+​
+Annuler ou supprimer quoi que ce soit. L'annulation d'une facture ou d'une facture fournisseur se fait directement dans Shine.
+​
+Gérer votre organisation ou vos connexions bancaires. Il ne peut pas inviter un collègue ou un comptable, ni modifier vos connexions bancaires.
+​
+Déposer quoi que ce soit auprès d'une administration. Pas de déclarations de TVA, de dépôts fiscaux ni de transmissions de facturation électronique.
+​
+Produire des rapports financiers. Pas de compte de résultat, de bilan, de tableau de flux de trésorerie ni de balance âgée des créances.
+​
+Faire des prévisions. Il ne vous indiquera pas votre autonomie financière et ne prédira pas de tension de trésorerie. S'il manque des données, demandez à l'assistant de montrer sur quoi repose sa réponse, et vérifiez les informations dans Shine.
+8. Dépannage
+Connexion
+Le connecteur ne s'ajoute pas, ou j'obtiens « couldn't connect to server ».
+Vérifiez l'URL exacte : https://mcp.invoicing-accounting.shine.co/mcp , sans barre oblique finale ni espace superflu.
+Sur les offres Team et Enterprise, un administrateur peut avoir désactivé les connecteurs personnalisés. Demandez à l'administrateur de votre espace de travail.
+La page de connexion s'ouvre, mais l'accès est refusé ou la connexion échoue.
+Connectez-vous avec les mêmes identifiants que ceux de votre compte Shine.
+Shine MCP nécessite l'offre Start ou Plus (ou la période d'essai). Si vous êtes sur l'offre Free, ou si vous êtes passé à Free après votre essai, il cesse de fonctionner. Passez à une offre supérieure et reconnectez-vous si on vous demande de vous connecter.
+Il s'est connecté à la mauvaise entreprise ou au mauvais utilisateur.
+Déconnectez le connecteur Shine dans votre client IA, reconnectez-le et connectez-vous avec le bon utilisateur.
+Mon client indique qu'une autre connexion MCP est déjà active.
+Déconnectez d'abord la connexion actuelle, puis connectez Shine.
+Cela fonctionnait avant, mais plus maintenant
+L'authentification a expiré, ou les outils échouent soudainement.
+La connexion expire au bout de 30 jours. Réauthentifiez-vous dans les paramètres du connecteur. Dans Claude Code : /mcp → shine → Authenticate.
+J'obtiens des erreurs d'autorisation après un changement d'offre ou d'autorisations.
+Déconnectez-vous puis reconnectez-vous pour obtenir une nouvelle autorisation.
+Outils
+Il manque de nouveaux outils, ou je ne vois pas certains des outils annoncés.
+Quittez complètement Claude Desktop et rouvrez-le, ou demandez à l'assistant de lister les outils récemment mis en œuvre. Vous ne voyez que les outils que vos autorisations permettent.
+L'assistant n'utilise pas Shine, ou utilise un autre connecteur.
+Nommez Shine dans votre demande, par exemple « Dans Shine, montre-moi mes factures impayées ». Vérifiez aussi que les outils Shine sont activés.
+La lecture fonctionne mais pas la création ni la modification (ou l'inverse).
+Vérifiez les interrupteurs par outil dans les paramètres de votre connecteur. Les outils de création, de modification et d'import peuvent être désactivés alors que les outils de lecture sont activés.
+L'assistant dit qu'il ne peut pas envoyer, approuver, marquer comme payé ou annuler quelque chose.
+C'est voulu. Voir la section 7, et effectuez l'étape directement dans Shine.
+Les données semblent erronées
+L'outil n'a pas renvoyé toutes mes données.
+Vous ne pouvez accéder qu'aux données que vous avez l'autorisation de voir dans l'application web Shine. Si quelque chose est supprimé ou désactivé et n'y apparaît pas, vous n'y avez pas accès ici non plus.
+J'obtiens des résultats vides, ou les chiffres ne correspondent pas à ceux de Shine.
+Vérifiez la période, les filtres (statut, orthographe du nom du client), la devise et si les montants incluent la TVA. Demandez à l'assistant quels filtres il a utilisés, et vérifiez les factures concernées dans Shine avant d'agir sur les chiffres.
+Je ne retrouve pas le brouillon créé par l'assistant.
+Les brouillons sont de vrais enregistrements. Cherchez-les dans vos brouillons de factures, d'avoirs ou de factures fournisseurs dans Shine, et vérifiez que vous êtes dans la bonne organisation.
+L'import d'un justificatif échoue, ou je ne vois pas le sélecteur de fichier.
+Le sélecteur n'apparaît que dans les clients IA capables de l'afficher. Si le vôtre ne le peut pas, importez le justificatif dans Shine.
+Sinon, réessayez l'import et vérifiez que le fichier est d'un type pris en charge et n'est pas trop volumineux. Les justificatifs importés apparaissent comme pièces jointes non traitées, et non comme factures fournisseurs, tant que vous ne les transformez pas en facture fournisseur.
+Toujours bloqué ?
+Contactez le support Shine en indiquant : votre client IA et sa version, le message d'erreur exact, l'heure approximative de l'incident et votre organisation Shine. N'envoyez pas de captures d'écran montrant des données clients ou financières sensibles.
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déception Réaction neutre Smiley de réaction
+Articles connexes
+Comparer les offres Free, Start et Plus
+Comprendre la différence entre Shine Compte Pro et Shine Facture
+L'Auto-validation devient Partage automatique
+Utiliser Shine avec Claude (MCP)
+5 façons d'utiliser Shine avec votre assistant IA

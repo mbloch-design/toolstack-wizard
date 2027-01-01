@@ -1,0 +1,141 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Qonto home page
+Search...
+⌘ K
+Search...
+Navigation
+Tools
+Invoices and billing
+Home
+Guides
+API
+MCP
+Resources
+Partnerships
+Tools
+Invoices and billing
+Copy page Copy page
+Client invoices, payment reminders, supplier invoices, quotes, credit notes, and products
+Copy page Copy page
+The billing surface covers every document you exchange with your customers and suppliers, plus the reusable product catalog that backs them.
+Client invoices
+Tool
+What it does
+Upstream
+list_client_invoices
+Paginated list of issued invoices. Status filter: draft / unpaid / paid / canceled .
+List client invoices
+get_client_invoice
+Fetch one invoice with the heavier fields the list view drops (regulatory blocks, e-invoicing lifecycle events). After an e-invoice send, einvoicing_status tracks the asynchronous delivery.
+Retrieve a client invoice
+create_client_invoice
+Create an invoice. client_id must exist with a currency; payment_methods.iban must belong to a Qonto account on the organization. Default status is draft .
+Create a client invoice
+update_client_invoice
+Patch a draft. Finalized, canceled, or paid invoices reject updates.
+Update a client invoice
+delete_client_invoice
+Delete a draft. Only draft accepted; cancel finalised invoices through change_client_invoice_status .
+Delete a client invoice
+change_client_invoice_status
+Composite lifecycle transition: finalize (draft to unpaid, locks against update and delete) or cancel (unpaid to canceled, irreversible).
+Finalize / Cancel
+mark_client_invoice_as_paid
+Move unpaid to paid and stamp paid_at (defaults to today). Idempotent on already-paid invoices, updates the date.
+Mark as paid
+send_client_invoice
+Send an invoice over exactly one channel: email recipients, or the e-invoicing network with by_einvoice: true (in France, Qonto’s Plateforme Agréée). The e-invoice channel needs a finalized invoice, a sending organization allowed to send e-invoices (in France, its SIREN registered in the Annuaire ), and a client whose e_invoicing_reachable is true; the submission cannot be recalled. Neither channel changes the invoice status.
+Send by email / Send by e-invoice
+Try it
+Draft a €1,200 + 20% VAT invoice to ACME for “Consulting June 2026”, finalize it, and email it to billing@acme.com .
+Send my latest finalized invoice to ACME as an e-invoice, and fall back to email if they are not reachable on the network.
+Mark the latest unpaid invoice from ACME as paid on 2026-05-15.
+Reminders
+Tool
+What it does
+Upstream
+list_reminders
+Paginated list of payment reminder configurations, one entry per client (a client holds at most one). Requires the Invoice Automation add-on.
+List reminders
+create_reminder
+Configure a client’s reminder schedule: 1 to 5 rules anchored on the invoice due date, each requiring email_title . Calling this again for the same client replaces the configuration wholesale — also how to edit an existing one.
+Create a reminder
+delete_reminder
+Delete a reminder configuration by id.
+Delete a reminder
+Try it
+Set up a reminder for ACME that emails accounting@acme.com 7 days before the due date and again on the due date itself.
+Remove the reminder configuration for client ACME.
+Credit notes
+Tool
+What it does
+Upstream
+list_credit_notes
+List credit notes (partial- or full-refund counter-documents linked to client invoices).
+List credit notes
+get_credit_note
+Fetch one credit note with all fields.
+Retrieve a credit note
+create_credit_note
+Create a credit note tied to an existing invoice. Currency must match the invoice; cumulative total cannot exceed it.
+Create a credit note
+Try it
+Issue a €120 credit note against invoice INV-2026-042.
+Quotes
+Tool
+What it does
+Upstream
+list_quotes
+List client quotes (commercial offers issued before invoicing).
+List quotes
+get_quote
+Fetch one quote with the public quote_url .
+Retrieve a quote
+create_quote
+Create a quote (initial status pending_approval ). Items with vat_rate=0 need a vat_exemption_code .
+Create a quote
+update_quote
+Patch one quote by UUID.
+Patch a quote
+delete_quote
+Permanently delete a quote.
+Delete a quote
+send_quote
+Email a quote to one or more recipients.
+Send a quote
+Try it
+Send the latest draft quote for ACME to ops@acme.com .
+Supplier invoices
+Tool
+What it does
+Upstream
+list_supplier_invoices
+Paginated list of supplier invoices. filter_status narrows to one status server-side ( to_review , to_approve , awaiting_payment , pending , scheduled , paid , archived , rejected , discarded ); query the unpaid statuses one call each for what is still outstanding.
+List supplier invoices
+get_supplier_invoice
+Fetch one supplier invoice (status, supplier, dates, amounts, taxes, IBAN, matched_transactions, approval_workflow, available_actions).
+Retrieve a supplier invoice
+change_supplier_invoice_status
+Composite lifecycle transition: reject (irreversible) or mark_as_paid / unmark_as_paid .
+Reject / Mark as paid / Unmark as paid
+Try it
+Mark supplier invoice INV-3382 as paid on 2026-05-20.
+Which supplier invoices are still unpaid after 60 days?
+Products
+The product catalog backs every line item on a client invoice, quote, or credit note.
+Tool
+What it does
+Upstream
+list_products
+List the reusable catalog of goods and services. Use a product id as a line item on invoices, quotes, or credit notes.
+List products
+create_product
+Create a product. Required: title (max 120 chars), type ( good or service ), unit_price (value + currency), vat_rate .
+Create a product
+Try it
+Add a “Consulting hour” service product at €150 + 20% VAT.
+Was this page helpful?
+Yes No

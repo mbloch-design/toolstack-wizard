@@ -1,0 +1,43 @@
+Help
+Start for free
+Log in
+Contents
+Authorizing AI tool access to your store
+Connecting a third-party AI tool to your store means authorizing that tool to access your store data and take actions on your behalf. You control which store a tool connects to, how much data it can access, and when that access ends.
+The Shopify integrations for AI tools aren't available on the Shopify App Store. You install each one directly from the AI tool. Use the official Shopify integration for each AI tool, and don't create an API access token or build your own integration to connect an AI tool to your store. By using any of these integrations, you agree to the Shopify API Terms .
+On this page
+Data access and user permissions
+Authorizing access to your store
+Connecting and switching stores
+Revoking AI tool access
+Data access and user permissions
+You control the level of data access for each authorized user or staff member in your Shopify admin. An AI tool can only access data, or make changes to your store, within the data access level that you've granted to the user.
+You control the level of access that the tool has in two ways:
+Data access : You decide what access the AI tool has. When you install the integration or upgrade its access, you're asked to approve access. Some access is read-only, which lets the tool view data but not change it. Other access includes write access, which lets the tool edit data and take actions on your behalf. If you don't want to give the tool the requested level of access, then you can decline the request.
+User permissions : Users who interact with the AI tool are limited by their user permissions. For example, a user who can read product data but can't edit product data can't give the tool the ability to edit product data.
+After you authorize sharing your data with the third party, the data that you selected is passed to the AI tool. At that point, your data leaves the Shopify environment and is governed by that provider's terms and privacy policy.
+Review each permission before you confirm it. To decrease the data access scope after you approve it, you have to uninstall the integration.
+Authorizing access to your store
+When you connect a tool, you delegate access to your store, so make sure that you're comfortable with the level of access before you accept it. If a tool requests a higher data access level for a later request, then you're prompted to authorize the increase.
+Connecting an AI tool takes two steps, and each one requires its own confirmation. Some tools prompt you to connect the first time you ask for something that needs your store, rather than during installation. To have an AI tool point you to the right integration, refer to Shopify skill.md for AI tools .
+Steps:
+Set up the Shopify CLI connector , or install any of the following connectors and plugins:
+The Shopify plugin for ChatGPT
+The Shopify connector for Claude
+The Shopify connector for Gemini
+The Shopify connector for Grok
+The Shopify plugin for Microsoft Copilot
+The Shopify connector for Muse
+The Shopify connector for Perplexity
+The third-party tool connects to Shopify and you're redirected to the Shopify admin to authenticate. On the install page, review and approve the data access level that the tool requests.
+After the tool has access, it reads and edits data in your store when you ask it questions, limited by the access that you've granted and by your user permissions.
+Connecting and switching stores
+When you use the Shopify integration for ChatGPT, Claude, Gemini, Grok, Perplexity, Muse, or Microsoft Copilot, you can connect one store at a time, even if your stores are in the same organization.
+To switch stores, ask the AI tool to connect to a different Shopify store. The tool disconnects the current store, and then starts a new authorization for you to choose the next store.
+In some AI tools, switching stores works differently. For tool-specific steps, refer to switching to a different Shopify store in Gemini or switching to a different Shopify store in Microsoft Copilot .
+After you switch stores, start a new conversation in the AI tool. A conversation that started before you switched stores can continue to use the earlier connection, so it can keep asking you to authorize the store that you left.
+Revoking AI tool access
+You can revoke an AI tool's access to your store at any time by uninstalling the integration from your Shopify admin. After you uninstall it, the tool can no longer read or edit your store data.
+Uninstalling is also how you reduce a tool's access. You can't lower a data access level that you already approved, so to give a tool less access, uninstall the integration, and then install it again.
+Leave feedback
+Chat with us

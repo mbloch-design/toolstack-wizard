@@ -1,0 +1,90 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Suggestions
+How do I build a public Zapier integration? What's the difference between the SDK and Platform CLI? How do I connect Zapier MCP to my MCP client?
+Zapier home page
+Search...
+⌘ K Ask Assistant ⌘ I
+Search...
+Navigation
+Get started
+Zapier MCP quickstart: connect your MCP client, build Zaps, and run actions
+Home
+MCP
+Zaps
+SDK
+Account
+Integrations
+Embed
+API
+Get started
+Zapier MCP quickstart: connect your MCP client, build Zaps, and run actions
+Copy page Copy page
+Connect your MCP client to Zapier MCP, automate work with Zaps that run on a schedule (cron), a webhook, or an app event, and run actions in 10,000+ apps. Lists every supported MCP client.
+Copy page Copy page
+By the end of this quickstart, your MCP client can build Zaps that keep running on Zapier after the chat ends, and get one-off work done in your apps right now. Zapier handles each app’s login, so you never paste an API key.
+Before you begin
+A Zapier account
+An MCP client that supports the Model Context Protocol over Streamable HTTP. If your organization manages your MCP client, an admin or owner may need to approve the Zapier connector first.
+To build Zaps on an Enterprise plan, an account owner or super admin must first opt in to Next Gen Zaps on the Beta features page of the Admin Center. Running actions does not need this.
+1. Connect your MCP client
+Find your MCP client below and follow its page. Search by name, or filter by type.
+Already connected? Skip to Set up your tools .
+MCP client not listed
+Zapier MCP works with any MCP client that supports Streamable HTTP. To connect one that is not listed above, use the connection token path .
+Building in code
+Writing your own integration rather than using a chat-based MCP client? The pages under Building in code authenticate with a connection token , so you create the server first.
+Never distribute a connection token or a connection-token URL. A connection token is long-lived, tied to one server, and grants whoever holds it the ability to run the server’s tools and read the data they return.
+2. Set up your tools
+Once authentication completes, Zapier auto-provisions your server and pre-enables actions for the apps already connected to your own Zapier account. If you have no connected apps yet, your server starts empty, and the onboarding skill below sets you up.
+In your MCP client, paste this prompt:
+I just connected to Zapier. Use the list_zapier_skills tool to find the onboarding skill and follow it: tell me what Zapier MCP can do, then show me by putting a few of my apps to work together, live.
+Your MCP client asks you to approve the first Zapier tool run. Approving for the session, rather than once, saves you a prompt on every action.
+The skill checks what is enabled, enables apps for you if nothing is, and gives you the sign-in links in one batch. It then runs a read-only rundown across a few of your apps, such as a morning digest of your email, calendar, and tasks, and asks before saving it as a reusable skill .
+Some MCP clients run this skill as part of their setup prompt. If yours already did, continue to Build a Zap or run an action .
+3. Build a Zap or run an action
+Your agent can work with your apps in two ways:
+Build a Zap: A Zap is an automated workflow that runs on Zapier. It starts on a schedule (cron), a webhook, or an app event, and keeps running after the chat ends, with no server to host. Use it for work that repeats.
+Run an action: Your agent does one task in one of your apps right now, such as finding an email or adding a row to a sheet. Use it for work you need once.
+Start with a Zap. Pick a task you do often that takes up your time, and ask your agent to automate it. If you want to try Zapier MCP on something small first, get one job done now , then come back. Either way, ask for the outcome you want in plain words, and your agent picks the path.
+Build your first Zap
+Keep your first Zap personal: choose a task that sends results only to you, such as a daily list of your meetings. Ask your agent to build it:
+Using Zapier, build a Zap. Every weekday at 9 am, send me a Slack message that lists my meetings for the day. Show me the plan and estimate how many tasks one run uses before you build it.
+Your agent shows you a build plan, tests the Zap as a draft, and publishes it once you approve. Test runs perform real actions in your apps, so a first Zap that messages only you is safe to test. Your Zap is live when your agent confirms that its trigger is active . For each step in detail, read Get started with Zaps .
+If your agent runs a single action instead of showing a build plan, ask it to read the zapier:build-workflows skill by name. If it cannot find the skill, refresh your MCP tools list . On an Enterprise plan, also check that your account has opted in to Next Gen Zaps.
+Keep agentic management on, as it is by default. If a run fails, an agent finds the cause and prepares a fix, and it asks for your approval when a fix is higher risk.
+Once your first Zap is live, build something bigger. Ask for a Zap that connects more apps and steps, such as one that adds each new form response to your CRM, then posts a summary to your team’s Slack channel.
+For more Zap ideas, read When to use a Zap .
+Get one job done now
+For one-off work, ask your agent to do something with one of your connected apps. For example:
+“Find my last email from [name] and summarize it.”
+“What rows are in my [spreadsheet name] spreadsheet?”
+“What meetings do I have tomorrow?”
+If the action is not enabled on your server yet, your agent finds and enables it as part of the same request. To control how an action runs, such as which account it uses or a value it always sends, configure your actions .
+If you find yourself asking for the same thing again, ask your agent to save it as a skill that you can reuse in any MCP client connected to your server. If the job should run on its own, on a schedule or when something happens in an app, ask your agent to turn it into a Zap.
+For more prompts to try, check the Zapier MCP examples . Each example lists the apps it needs and how to adapt it.
+Tasks and billing
+Zapier MCP tool calls are free for a limited time, and failed calls never use tasks. Each Zap run uses tasks, and testing a Zap does not. Check Usage and billing and How Zaps and the Zapier SDK are billed for details.
+Free live help from Zapier Support
+Zapier Support offers free 1:1 sessions to people on a paid plan or Pro trial. A session is a good route if you’re building your first Zap, migrating Classic Zaps across, or stuck on an import or a failing run.
+Book a free building session
+Next steps
+Get started with Zaps
+Build, test, and publish a Zap from your MCP client, step by step.
+Zapier MCP examples
+Prompts and Zaps to try, with the apps each one needs.
+How tools work
+How dynamic tool discovery works, and what each meta-tool does.
+Configure your actions
+Set field values and choose which connection each app uses.
+Tool bundles
+Share your tool configuration with other users.
+Usage and billing
+How tasks are counted, plan limits, and what happens when you reach them.
+Last modified on December 31, 2026
+Was this page helpful?
+Yes No

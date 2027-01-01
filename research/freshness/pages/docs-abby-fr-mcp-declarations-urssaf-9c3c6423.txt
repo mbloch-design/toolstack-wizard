@@ -1,0 +1,160 @@
+Aller au contenu
+Docs Rechercher
+Passer au thème sombre Passer au thème clair Obtenir une clé d’API
+Déclarations URSSAF
+Copier pour une IA Copié Échec
+Voir en Markdown (nouvel onglet) Connecter un assistant
+Les outils de déclaration permettent d'estimer et de déclarer votre chiffre d'affaires à l'URSSAF, et de payer les cotisations sociales directement depuis un assistant IA.
+Attention
+Ces outils effectuent de vraies actions auprès de l'URSSAF. L'utilisateur doit avoir un mandat URSSAF actif autorisant Abby à déclarer en son nom. Sans mandat, complete-urssaf-declaration répond success: false .
+Information
+Ces deux outils n'ont pas d'équivalent dans la référence de l'API REST : la spécification OpenAPI publique ne contient aucune route de déclaration. Les règles communes à tous les outils sont dans Conventions .
+get-turnover-estimations
+Récupère le chiffre d'affaires et une estimation des cotisations pour la période de déclaration en cours, tels qu'Abby les estime. La période (mensuelle ou trimestrielle) est celle que l'URSSAF a enregistrée pour l'entreprise : elle ne se choisit pas.
+Paramètres : aucun.
+Réponse
+JSON
+{
+"period" : {
+"type" : "quarterly" ,
+"label" : "…" ,
+"from" : "YYYY-MM-DD" ,
+"to" : "YYYY-MM-DD" ,
+"periode" : { "annee" : 2025 , "trimestre" : 1 }
+},
+"dueDate" : "YYYY-MM-DD" ,
+"dueDateFormatted" : "…" ,
+"amountUnit" : "euros" ,
+"turnover" : {
+"merchandise" : 0 ,
+"rental" : 0 ,
+"servicePrestations" : 0 ,
+"otherPrestations" : 0 ,
+"cipav" : 0 ,
+"total" : 0
+},
+"contributions" : {
+"montantVente" : 0 ,
+"montantLocation" : 0 ,
+"montantPrestationService" : 0 ,
+"montantPrestationAutres" : 0 ,
+"montantFormationProfessionnelle" : 0 ,
+"montantCipav" : 0 ,
+"taxeCCIVente" : 0 ,
+"taxeCCIService" : 0 ,
+"total" : 0
+},
+"hasUrssafMandat" : true ,
+"hasAcre" : false
+}
+Les zéros et les YYYY-MM-DD ci-dessus montrent la forme de la réponse, pas un cas réel. Pour une période mensuelle, period.type vaut monthly et periode contient mois au lieu de trimestre .
+Sans mandat URSSAF confirmé dans Abby, l'outil ne renvoie pas d'estimation. Il répond isError: true et un objet JSON :
+avec le code PERIOD_ALREADY_DECLARED , si Abby sait que la période est déjà déclarée ou payée ;
+sinon, avec le message No active URSSAF mandate found . Ce message vient aussi quand l'URSSAF ne renvoie pas l'identification de l'entreprise.
+Avec un mandat confirmé, l'outil renvoie l'estimation même si la période est déjà déclarée. Ses autres échecs sont une erreur d'outil avec un message seul.
+Attention
+Cet outil est une exception à la convention des centimes : ses montants ( turnover et contributions ) sont en euros , comme l'indique amountUnit . Ceux de complete-urssaf-declaration aussi. Ne les divisez pas par 100. Voir Conventions .
+Scope : declaration:read
+complete-urssaf-declaration
+Déclare à l'URSSAF le chiffre d'affaires de la période en cours et, si vous le demandez, paie les cotisations. Le chiffre d'affaires déclaré est celui qu'Abby estime (le même que get-turnover-estimations ) : il n'est pas passé en paramètre.
+L'outil accepte deux appels. Le serveur n'impose pas l'aperçu : un premier appel avec execute: true transmet la déclaration. C'est à votre client de demander d'abord l'aperçu :
+Aperçu ( execute absent ou false ) : l'outil ne déclare rien. Il renvoie preview: true , un message CONFIRMATION REQUIRED , la période, le chiffre d'affaires, les cotisations estimées et la date d'échéance.
+Exécution ( execute: true ) : la déclaration est réellement transmise à l'URSSAF.
+Paramètres
+Paramètre
+Type
+Requis
+Description
+execute
+boolean
+Non
+true pour déclarer. Sans cette valeur, l'outil renvoie un aperçu
+pay
+boolean
+Non
+true pour payer les cotisations après la déclaration. Sans execute: true , ne paie rien et change seulement l'aperçu. Sans pay , seule la déclaration est transmise
+Le paiement débite le mandat SEPA actif de l'entreprise : le client ne peut pas en choisir un autre. L'outil refuse tout autre paramètre, et ne transmet alors rien.
+Étape 1 : aperçu
+JSON
+// Appel
+{ "execute" : false , "pay" : true }
+// Réponse (forme)
+{
+"preview" : true ,
+"message" : "CONFIRMATION REQUIRED: …" ,
+"period" : { "type" : "quarterly" , "label" : "…" , "periode" : { "annee" : 2025 , "trimestre" : 1 } },
+"amountUnit" : "euros" ,
+"turnover" : {
+"merchandise" : 0 ,
+"rental" : 0 ,
+"servicePrestations" : 0 ,
+"otherPrestations" : 0 ,
+"cipav" : 0 ,
+"total" : 0
+},
+"estimatedContributions" : 0 ,
+"dueDate" : "YYYY-MM-DD" ,
+"willPay" : true ,
+"hasSepaMandateForPayment" : true
+}
+Les champs turnover et estimatedContributions de l'aperçu sont en euros, comme l'indique amountUnit .
+hasSepaMandateForPayment n'est présent qu'avec pay: true :
+true : un mandat SEPA est actif ;
+false : aucun mandat SEPA n'est actif, donc la période serait déclarée sans être payée ;
+null : Abby ne peut pas lire les mandats pour le moment.
+Étape 2 : exécution
+JSON
+// Appel
+{ "execute" : true , "pay" : true }
+La réponse contient success: true , un message avec le numéro de certificat, un objet declaration (identifiant, période, chiffre d'affaires, cotisations, certificate , dueDate , state , declaredAt ) et, quand le paiement est confirmé, un objet payment ( amount , paidAt ). Les montants sont en euros, comme l'indique amountUnit .
+Si Abby ne peut pas présenter le détail d'une déclaration transmise, la réponse garde success: true . declaration contient alors seulement id et state , sans montant. L'objet payment est absent, même si le paiement est fait : avec pay: true , l'absence de warning signifie que le paiement est confirmé.
+Avec pay: true , la déclaration peut être transmise sans que le paiement soit confirmé. La réponse porte alors success: true , warning: true et paymentStatus . La déclaration est faite : ne déclarez pas de nouveau.
+paymentStatus
+Ce qui s'est passé
+Que faire
+NO_SEPA_MANDATE
+Aucun mandat SEPA actif : les cotisations ne sont pas payées
+Configurez un mandat SEPA dans Abby et payez-les dans Abby, ou payez sur urssaf.fr
+NOT_ATTEMPTED
+Cet appel n'a fait aucun paiement
+Vérifiez dans Abby ou sur urssaf.fr que la période n'est pas déjà payée, puis payez dans Abby ou sur urssaf.fr
+UNCERTAIN
+Le paiement est peut-être passé
+Vérifiez sur urssaf.fr avant de payer
+NOT_RECORDED
+L'URSSAF a reçu le paiement, mais Abby ne l'a pas enregistré
+Ne payez pas de nouveau. Vérifiez sur urssaf.fr
+L'outil ne paie pas une période déjà déclarée. Vérifiez d'abord sur urssaf.fr si les cotisations restent dues. Si c'est le cas, payez-les sur urssaf.fr.
+Un refus a isError: true . Son texte est le plus souvent un objet JSON, avec success: false , message et souvent code . Le code dit si la déclaration est partie :
+Réponse
+Déclaration transmise ?
+Que faire
+PERIOD_ALREADY_DECLARED
+Non : Abby sait que la période est déjà déclarée ou payée, et cet appel n'a rien transmis
+Ne déclarez pas de nouveau. Si la réponse contient paymentHint , vérifiez sur urssaf.fr si les cotisations restent dues avant de payer
+REFUSED , IDENTIFICATION_UNAVAILABLE
+Non
+Corrigez la cause que donne message . S'il n'en donne pas, vérifiez sur urssaf.fr avant de réessayer
+URSSAF_UNREACHABLE
+Non
+Réessayez dans quelques minutes
+Une réponse d'Abby avec isError: true , sans code
+Non
+Corrigez la cause que donne le message, comme un mandat URSSAF absent, ou réessayez plus tard
+SUBMITTED_NOT_RECORDED
+Oui, mais Abby ne l'a pas enregistrée. Aucun paiement n'a été tenté
+Ne déclarez jamais de nouveau. Vérifiez sur urssaf.fr
+SUBMISSION_UNCERTAIN , un code absent de ce tableau, une erreur HTTP 5xx , un délai dépassé, une connexion coupée ou aucune réponse
+Peut-être
+Ne déclarez jamais de nouveau. Vérifiez la déclaration et le paiement sur urssaf.fr
+Abby refuse seulement une période qu'elle a enregistrée comme déclarée ou payée. Dans les deux derniers cas, un nouvel appel peut donc transmettre une seconde déclaration. Si la période a été déclarée sur urssaf.fr, n'appelez pas l'outil avec execute: true .
+Danger
+Avec execute: true , la déclaration est réellement transmise à l'URSSAF. Montrez l'aperçu à l'utilisateur et attendez son accord avant d'exécuter.
+Scope : declaration:write
+Scopes requis
+Outil
+Scope
+get-turnover-estimations
+declaration:read
+complete-urssaf-declaration
+declaration:write

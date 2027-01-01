@@ -1,0 +1,146 @@
+Developers Search Ctrl K
+Get Started
+Guides
+Run in Postman
+Applications
+Login button script
+OAuth 2.0 scopes
+Personal access token
+EU Responses Data Center
+Get hands-on
+Data portability
+MCP Server
+Guides
+Build an MCP connector
+Core concepts
+Supported tools
+Plans and feature access
+Testing
+Submit feedback
+Create API
+Guides
+Walkthroughs
+Translations
+URL Parameters
+Logic Jumps
+Image sizes
+Score and price
+Recall Information
+Workspaces
+Reference
+Retrieve account workspaces
+Create account workspace
+Retrieve workspaces
+Create workspace
+Delete workspace
+Retrieve workspace
+Update workspace
+Retrieve forms
+Create form
+Delete form
+Retrieve form
+Update form (patch)
+Update form
+Retrieve custom form messages
+Update custom messages
+Retrieve translation payload
+Retrieve translation statuses
+Delete form translation
+Retrieve form translation
+Update form translation
+Auto-translate form
+Retrieve images collection
+Create image
+Delete image
+Retrieve image
+Retrieve background by size
+Retrieve choice image by size
+Retrieve image by size
+Upload a video file
+Batch fetch videos with clip configurations
+Retrieve themes
+Create theme
+Delete theme
+Retrieve theme
+Update theme (partial update)
+Update theme (whole definition)
+Responses API
+Guides
+Walkthroughs
+JSON response explanation
+Right To Be Forgotten (RTBF)
+RTBF custom script
+Reference
+Delete responses
+Retrieve responses
+Search responses using advanced filters
+Download all files uploaded by respondents for a form
+Get a file from a response
+Get audio master file (download)
+Request audio master file generation
+Get video master file (download)
+Request video master file generation
+Webhooks API
+Guides
+Walkthroughs
+Example webhook payload
+Secure your webhooks
+Reference
+Retrieve webhooks
+Delete webhook
+Retrieve single webhook
+Create or update webhook
+Embed
+Guides
+Vanilla Embed Library
+-- Inline embed
+-- Modal embeds
+-- Configuration
+-- Hidden Fields
+-- Callbacks
+React Embed Library
+Contributing
+Mobile apps
+Custom embeds
+Typeform MCP server
+The Typeform MCP server lets you build an integration that works with Typeform accounts from an LLM client. It exposes form, page, and automation building, contact management, responses and response analytics, and research studies over the Model Context Protocol — an open standard for connecting AI assistants to external tools — so you can offer Typeform capabilities without building against individual REST endpoints.
+💡 Just want to use Typeform from an AI client yourself? You don't need these docs — start at Connect Typeform to your AI with the Typeform MCP server or connect to the native MCP connectors in Claude or ChatGPT .
+What you can build
+Capability
+Tools
+Create and edit forms — fields, logic, publishing, and an interactive preview
+forms-*
+Read individual responses — answers, metadata, hidden fields, filtered and paginated
+responses-*
+Query response analytics — aggregates, rankings, time series
+insights-*
+Build and publish Typeform Pages — blocks, metadata, settings, and custom-domain routes
+pages-*
+Create and update form and page themes, and read brand kits
+themes-* , brandkit-*
+Build and publish automations with email, webhook, delay, integration, and AI action steps
+automations-*
+Manage contacts and lists, including bulk upsert and form field mapping
+contacts-*
+Read research studies, session transcripts, and favorites
+studies-*
+Look up plans, plan features, and an account's subscription
+packages-* , subscriptions-*
+See Supported tools for the full list, and Not yet supported for the capabilities that still need the REST API.
+Quick start
+Connect an MCP client to:
+https://api.typeform.com/mcp
+Copy
+Streamable HTTP only — there's no SSE endpoint, and clients configured for SSE fail immediately. Authorization is OAuth 2.0, and your client is prompted on first connect.
+To try it without writing any code:
+npx @modelcontextprotocol/inspector
+Copy
+Call accounts-list_accounts first: nearly every other tool needs the account_id it returns.
+EU-hosted accounts use different endpoints, and a hosted connector identifies itself with a client metadata document — see Core concepts and Build an MCP connector .
+Next steps
+Build an MCP connector — register your connector self-service with a client metadata document
+Core concepts — connecting, authentication, call order, form editing, and reading responses
+Supported tools — the full tool list with required scopes
+Plans and feature access — how plan gating surfaces at call time
+Testing — MCP Inspector, and common first-run problems
+Feedback — how to report a gap, and why submit_feedback matters

@@ -1,0 +1,64 @@
+Skip to main content
+Create Topic
+Login
+Community wants to hear from YOU!
+2 months ago
+Home
+Community
+Get Help. Give Help.
+Featured Tips + Tricks
+Connect Calendly to Claude (and other AI tools)
+hilaryyeg
+Employee
+9 months ago
+Mar 11, 2026 7:47 PM UTC
+Connect Calendly to Claude (and other AI tools)
+May 4, 2026 4:43 PM UTC
+0 replies
+887 views
+Hi Calendly Community 👋
+Exciting news: Calendly is now available in Claude
+With the new Calendly connector , you can handle your scheduling through simple prompts, right from your conversations (without switching tabs).
+What you can do with Calendly + Claude
+Here are a few examples to try once you’re connected:
+Find available times
+“Find the top 3 open slots next week for a 30-minute meeting” — checks your actual availability and suggests time slots based on your event types.
+Create a one-time booking link
+“ Create a single-use link for my 30-minute intro call” — creates a new meeting link without opening Calendly in a separate tab.
+Reschedule or cancel a meeting
+“Cancel my 2 pm meeting tomorrow” — updates an existing meeting using a simple request, and the change is reflected immediately in Calendly.
+Review what’s coming up
+“What meetings do I have this week?” — show you what’s already scheduled, including invitee details pulled directly from Calendly.
+How to get started in Claude
+Setting up the Calendly connector takes a few clicks.
+From your sidebar in Claude, select Customize
+Select Connect your tools and search Calendly
+Select Connect , sign into Calendly if prompted and Approve access
+Once connected, start a new chat and prompt Claude to help with your scheduling tasks.
+Connect to ChatGPT or other AI tools
+If you use ChatGPT or another AI tool that supports MCP, you can connect Calendly there too using the Calendly MCP server .
+Setup is quick. For guidance, visit our Help Center article .
+If you want to learn more about the Claude connector, Calendly MCP, use cases, and example prompts, check out our blog post .
+Have questions or feedback? Drop them in the comments below!
+Like
+J
+Z
+2
+Reply
+Follow
+Share
+Powered by Gainsight
+Terms & Conditions Cookie Settings Accessibility statement
+Sign up
+Already have an account? Login
+Not a Calendly user yet? Head on over to Calendly.com to get started before logging into the community.
+Employee Login
+Customer Login
+Login to the community
+Not a Calendly user yet? Head on over to Calendly.com to get started before logging into the community.
+Employee Login
+Customer Login
+Enter your E-mail address. We'll send you an e-mail with instructions to reset your password.
+Enter your e-mail address
+Send
+Back to overview

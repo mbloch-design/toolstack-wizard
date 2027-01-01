@@ -1,0 +1,100 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Tally Developer Docs home page
+Search...
+⌘ K Ask Assistant ⌘ I
+Search...
+Navigation
+Getting started
+MCP server
+API Reference
+Block Schema Reference
+Widgets
+Documentation
+Getting started
+MCP server
+Build, list and delete Tally forms and submissions using AI assistants via the Model Context Protocol
+The Tally MCP server is currently in beta and subject to change.
+What is MCP?
+The Model Context Protocol (MCP) lets you build Tally forms, and retrieve and delete forms or
+submissions using natural language through AI assistants like Claude.
+Server URL
+The Tally MCP server is available at:
+https://api.tally.so/mcp
+Authentication
+The Tally MCP server supports two authentication methods:
+Option 1: OAuth (Recommended)
+The easiest way to connect is through OAuth. Many AI assistants support OAuth authentication for MCP servers, allowing you to connect with just a few clicks without manually managing API keys.
+When your AI assistant prompts for OAuth authentication:
+Click the connect button or authorization link
+Log in to your Tally account (if not already logged in)
+Authorize the connection
+The AI assistant will automatically configure the connection
+Option 2: API Key
+You can also authenticate using an API key in the Authorization header:
+Authorization: Bearer tly-xxxx
+Learn more about how to get your API key .
+Configuration
+Claude Desktop
+This method works for Claude Desktop and claude.ai , and applies across all Claude apps that support connectors, including Claude Chat, Claude Code, and Claude Cowork.
+Open the Tally connector and click Add to Claude . Or, in Claude, go to Customize > Connectors , click + , choose Browse connectors and pick Tally.
+Click Connect . Claude opens an OAuth flow to authenticate with your Tally account.
+Claude Code CLI
+If you sign in to Claude Code with your claude.ai account, the Tally connector you added in Claude is already available. Otherwise, run the following command in your terminal:
+claude mcp add tally --transport http https://api.tally.so/mcp
+Claude Code will handle the OAuth flow automatically when you first use the Tally MCP server. You can verify the connection by running the /mcp command inside Claude Code.
+Cursor
+Open Cursor Settings > Tools & MCP
+Click New MCP Server
+Paste the following JSON to configure the Tally MCP server:
+{
+"mcpServers" : {
+"tally" : {
+"url" : "https://api.tally.so/mcp" ,
+"headers" : {
+"Authorization" : "Bearer YOUR_API_KEY_HERE"
+}
+Example Usage
+Once configured, you can ask your AI assistant to create forms using natural language. Here are some examples:
+Creating a Simple Contact Form
+Create a simple contact form
+The AI assistant will automatically create a contact form with commonly expected fields based on its understanding of what a typical contact form should include. New forms stay private drafts until you ask the assistant to publish them.
+Updating the Contact Form
+If the generated form isn’t exactly what you wanted, you can easily modify it by following up:
+We don't need the Company field, remove the consent checkbox and maybe add a captcha
+The AI assistant should correctly modify the form. Every change is saved right away.
+Creating a form with specific fields
+Alternatively, you can be explicit about exactly what fields you want:
+Create a contact form with these specific fields:
+- Name (required)
+- Email (required)
+- Phone (optional)
+- Message (required)
+- Captcha (required)
+The AI assistant should create a draft form with the specified fields. Ask it to publish the form when you want to share it.
+Updating an existing form
+Update this form https://tally.so/r/a1B2c3
+- Remove the phone number field
+- Also add a captcha
+- Make company field optional
+The AI assistant will use the MCP tools to load your form and make the requested changes. On a live form, changes to questions and content (including the logo, cover image and submit button text) stay unpublished until you ask the assistant to publish them, while settings and other styling apply at once.
+Fetching form submissions
+You can fetch submissions for any form, with optional filters for status and date range:
+Show me all completed submissions for https://tally.so/r/a1B2c3 from January 2025
+The AI assistant will fetch and display the matching submissions for your form, including question labels and response data.
+Deleting submissions
+Delete the test submissions on https://tally.so/r/a1B2c3
+The AI assistant lists the submissions it would delete and waits for your OK. Deleted submissions go to Trash, where you can restore them for up to 90 days.
+Listing forms
+You can list forms across your accessible workspaces and ask for filtering by name, status, or recency:
+Show my 10 most recently updated published forms
+The AI assistant will call the MCP list forms tool and return matching forms with key details such as form name, URL, status, and last updated date.
+Deleting forms
+Delete the two draft forms you just made
+The AI assistant moves the forms to Trash, where you can restore them for 90 days. For forms it did not make in the same chat, it lists them and waits for your OK first.
+Example usage with Claude
+Configuring the Tally MCP server using OAuth with Claude

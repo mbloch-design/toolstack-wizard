@@ -1,0 +1,216 @@
+For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page.
+MCP Server
+Use Webflow APIs with AI agents
+Search
+/
+Ask AI
+Guides Reference Prompt Library Changelog
+Skip to navigation
+On this page
+What are skills?
+Installing skills
+Updating skills
+Available skills
+How skills work with MCP
+Resources
+Scroll to top
+MCP Server
+Skills
+Copy page
+This page is for MCP Server.
+Skills are pre-built agent capabilities that help you accomplish common Webflow tasks through natural language. They work alongside the Webflow MCP server to provide specialized workflows for content management, site optimization, and safe publishing.
+Prerequisites
+Skills require both:
+An agent - An agent that supports skills
+The Webflow MCP server - Installed and configured in the agent
+If you haven’t set up the MCP server yet, see the getting started guide .
+What are skills?
+Skills are specialized agent workflows that combine multiple MCP tools to accomplish specific tasks. Instead of manually orchestrating tool calls, you describe what you want and the skill handles the implementation details.
+For example, rather than:
+Manually fetching collection schemas
+Reading each item individually
+Validating field requirements
+Updating items one by one
+You can use the bulk-cms-update skill with a prompt like:
+Update all blog posts to add a default featured image where missing
+The skill automatically handles validation, generates a preview of changes, and asks for confirmation before applying updates.
+Installing skills
+To open an interactive installer that lets you select skills and the agents to install them in, run this command:
+npx skills add webflow/webflow-skills
+For specific instructions for AI tools, select your AI tool below to begin:
+Claude Desktop
+Claude Code
+Grok Build
+1
+Enable skills
+In Claude Desktop, go to Settings > Capabilities ensure that Code execution and file creation is enabled.
+2
+Download the Webflow skills
+Download and extract the Webflow skills from this link: https://github.com/webflow/webflow-skills/archive/refs/heads/main.zip
+Or go to https://github.com/webflow/webflow-skills and download the repository compressed file or individual SKILL.md files from there.
+3
+Install the skills
+In Claude Desktop, go to Customize > Skills .
+Click the + button and then click Upload a skill .
+From the plugins folder of the file you downloaded and extracted, upload one SKILL.md file at a time.
+These files are in sub-folders in the compressed file.
+4
+Try a skill
+Skills are automatically invoked when they are relevant to your task.
+For example, if you added the Accessibility Audit skill, Claude Desktop invokes it automatically when you give it a prompt that relates ot the skill, like this example:
+Audit my Webflow site for accessibility issues
+If the accessibility-audit skill is working, Claude Code automatically invokes it and runs an accessibility check.
+Use the Claude Code plugin system to install the skills from the marketplace:
+# Add the marketplace
+claude plugin marketplace add webflow/webflow-skills
+# Install the plugins
+claude plugin install webflow-skills@webflow-skills
+You can also clone and install the repository directly:
+# Clone the repository
+git clone git@github.com:webflow/webflow-skills.git ~/webflow-skills
+# Install the plugin
+claude plugin install ~/webflow-skills
+After installation, restart Claude Code.
+Skills are automatically invoked when they are relevant to your task.
+Then, try a skill-related prompt:
+Audit my Webflow site for common issues
+If the site-audit skill is working, Claude Code automatically invokes it and runs a comprehensive health check.
+You can install Webflow from the Grok Build marketplace by clicking Customize in the left sidebar, then Browse Marketplace , and searching for Webflow.
+Then, try a skill-related prompt:
+Audit my Webflow site for common issues
+If the site-audit skill is working, Claude Code automatically invokes it and runs a comprehensive health check.
+Updating skills
+Keep your skills up to date to get the latest features and improvements:
+Claude Desktop
+Claude Code
+Grok Build
+To update a skill in Claude Desktop, upload the new version of the skill and replace the old version.
+# Update the marketplace index
+claude plugin marketplace update
+# Update the plugin
+claude plugin update webflow-skills@webflow-skills
+Or use the interactive plugin manager:
+/plugin
+Keep plugins updated from the Grok Build marketplace.
+Available skills
+Content management
+Site health & optimization
+Publishing & code
+Code Components
+Webflow CLI
+Skill
+Description
+Example prompts
+Bulk CMS update
+Create or update multiple CMS items in a Webflow collection with validation and diff preview. Use when adding multiple blog posts, products, or updating fields across many items.
+Add 2 blog posts about Webflow MCP and update the first blog to say “Top” instead of “Best”
+Update all product prices by increasing them 10%
+CMS collection setup
+Create a new CMS collection in Webflow with specified fields and relationships. Use when setting up blog posts, products, team members, portfolios, or other content types with custom fields.
+Create a team members collection with name, bio, photo, and role fields
+Set up a products collection with pricing, categories, and related items
+CMS best practices
+Expert guidance on Webflow CMS architecture and best practices. Use when planning collections, setting up relationships, optimizing content structure, or troubleshooting CMS issues.
+I’m building a recipe site. How should I structure the CMS?
+My collection list is slow with 500+ items. How do I optimize?
+Skill
+Description
+Example prompts
+Site audit
+Comprehensive audit of a Webflow site including pages, CMS collections, health scoring, and actionable insights. Use for site analysis, migration planning, or understanding site structure.
+Give me a complete inventory of my site
+Audit my site and show me the top issues to fix
+Asset audit
+Analyze assets on a Webflow site for SEO optimization. Identifies assets missing alt text and assets with non-SEO-friendly names, then generates and applies improvements.
+Run an asset audit on my site
+Find all images without alt text and add descriptive alt text
+Link checker
+Find and fix broken or insecure links across an entire site, including CMS content, to improve SEO and user experience. Audits HTTP/HTTPS issues and validates all internal and external links.
+Run a complete link check on my site and fix any issues
+Check all links in my blog posts
+Accessibility audit
+Check the site or individual pages for accessibility problems based on the WCAG 2.1 standard.
+Run an accessibility audit on my homepage
+Check my contact page for critical accessibility issues only
+Site activity log
+Query and summarize site activity logs using natural language. Filter by user, time range, or event type, and export shareable reports. Requires an enterprise plan.
+What happened on my site this week?
+What were the high, medium, and low risk changes in the last week?
+Give me a dashboard of all activities on the site with filters by user and activity type
+Give me a weekly summary I can share with my team
+Skill
+Description
+Example prompts
+Safe publish
+Publish a Webflow site with a plan-confirm-publish workflow. Shows what changed since last publish, runs pre-publish checks, and requires explicit confirmation before going live.
+Publish my site
+Show me what changed and publish if it looks good
+Custom code management
+Add, review, or remove inline custom scripts on a Webflow site (up to 10,000 chars). Use for analytics, tracking pixels, chat widgets, or any custom JavaScript.
+Add Google Analytics tracking to my site
+Review all custom code and remove any unused scripts
+Flowkit naming
+Apply Flowkit CSS naming conventions in Webflow projects using Webflow Designer tools or audit styles for naming conventions.
+Build a hero section with Flowkit naming
+Check these classes: feature-card, FK-Button, fk_hero_title, cardTitle
+Refactor my navigation to use FlowKit naming
+Skill
+Description
+Example prompts
+Code Components
+Create, build, and deploy React components to Webflow Designer with comprehensive validation and deployment verification. Uses the Webflow CLI .
+I have a React project with some components I want to share to Webflow
+Update my Code Components library with new changes
+Component scaffold
+Generate a new Webflow Code Component with proper file structure, React component, and .webflow.tsx definition file.
+Create an accordion component
+Convert component
+Convert an existing React component into a Webflow Code Component by analyzing its structure and generating the appropriate .webflow.tsx definition file.
+Convert this React component to work with Webflow
+Code Component deployment guide
+Guide users through deploying their code component library to Webflow.
+Deploy my components to Webflow
+Code Component development environment
+Set up a Webflow Code Components project from scratch.
+Set up a new project for a Code Component
+Validate Code Components
+Validate code components before deployment to catch issues early.
+Check if my components are ready to deploy
+Troubleshoot Code Component deployment
+Debug and fix deployment issues for Webflow Code Components.
+How can I fix the error “Error: Authentication failed. Please check your API token.”
+My component appears in the Designer but shows nothing
+Skill
+Description
+Example prompts
+Designer extensions
+Create and develop Designer Extensions for Webflow with template selection, local development server, and bundling for distribution.
+Create a new Designer Extension called gallery-manager using React
+Create a new Designer Extension for managing colors
+DevLink commands
+Export Webflow Designer components to React/Next.js code with validation, diffs, and integration guidance.
+Export my Webflow components to my Next.js project
+CLI troubleshooter
+Diagnose and resolve Webflow CLI issues with diagnostic commands and automated fixes.
+Getting “webflow: command not found”
+Bundle is failing with webpack errors
+Webflow Cloud commands
+Initialize new projects from templates, build applications, and deploy to Webflow Cloud with comprehensive validation and deployment verification.
+Create a new Webflow Cloud project with Astro
+Deploy my Webflow Cloud app
+How skills work with MCP
+Skills are implemented using the Agent Skills open format. They work as specialized workflows that:
+Detect relevant tasks - Skills activate automatically when your prompt matches their use case
+Orchestrate MCP tools - Each skill combines multiple Webflow MCP tools in specific sequences
+Provide guardrails - Skills include validation, error handling, and confirmation steps
+Return structured results - You get clear summaries, previews, and actionable recommendations
+The skills layer on top of the MCP server without requiring any changes to your MCP configuration. They simply make common workflows easier by packaging best practices into reusable patterns.
+Resources
+Skill Migration
+Update skills built against an earlier Webflow MCP version to the current tool and action names.
+View on GitHub
+Explore the source code, contribute improvements, or report issues.
+Prompt library
+Browse example prompts that work with skills and the MCP server.
+Getting started
+Learn how to set up and configure the Webflow MCP server.

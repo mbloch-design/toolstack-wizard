@@ -1,0 +1,269 @@
+Skip to main content
+Skip to Ask Learn chat experience
+This browser is no longer supported.
+Upgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support.
+Download Microsoft Edge
+More info about Internet Explorer and Microsoft Edge
+Documentation index: https://learn.microsoft.com/llms.txt
+Table of contents
+Exit editor mode
+Ask Learn
+Reading mode
+Table of contents
+Read in English
+Add
+Add to Plans
+Edit
+Copy Markdown
+Print
+Note
+Access to this page requires authorization. You can try signing in or changing directories .
+Access to this page requires authorization. You can try changing directories .
+MCP Server
+Feedback
+Summarize this article for me
+The Microsoft Clarity MCP (Model Context Protocol) Server connects Microsoft Clarity to Visual Studio Code, Claude for Desktop, and other MCP-compatible clients. Use natural language to explore analytics, session recordings, AI Visibility insights, and Clarity documentation.
+What is MCP (Model Context Protocol)?
+MCP standardizes how AI applications connect to tools and data sources. The Clarity MCP Server uses this protocol to make Clarity data and documentation available through natural language queries.
+Key features
+Analytics data access: Query traffic metrics, user behavior insights, and performance statistics.
+Session recordings: Access recordings to understand user interactions and identify optimization opportunities.
+AI Visibility citations: Query citation overview metrics, top queries, query topics, cited pages, and trends for your verified domain.
+AI Visibility Bot Activity: Query AI crawler activity, requested paths, content and HTTP status code distributions, trends, scrape-to-referral ratios, and connected CDN providers.
+AI Visibility Topic Insights: Review topic simulation reports, citation rate, competitive share, and content strengths and opportunities for your verified domain.
+Natural language queries: Ask questions without learning query syntax or API endpoints.
+Flexible filtering: Filter results by dimensions such as browser, device, and country/region.
+On-demand data access: Retrieve the latest available analytics and insights from your Clarity projects.
+Documentation integration: Get Clarity guidance directly within your workflow.
+MCP client integration: Connect through Visual Studio Code, Claude for Desktop, and other MCP-compatible clients.
+Getting started
+Prerequisites
+Node.js v16 or later.
+A Microsoft Clarity account with admin or member access to at least one project.
+An MCP-compatible client, such as Visual Studio Code or Claude for Desktop .
+Step 1: Install the server
+Choose one of the following installation options.
+Option 1: Run with npx (recommended)
+Use the following command in your MCP client configuration, as described in Step 2: Configure your MCP client :
+npx -y --prefer-online @microsoft/clarity-mcp-server@latest
+@latest selects the latest published version.
+--prefer-online revalidates package metadata with the registry on each launch while reusing cached package contents when possible. You don't need to clear the npm cache.
+-y avoids installation prompts.
+Keep any existing server arguments after the package name, except deprecated authentication arguments described in Migrating from a Data Export API token .
+Note
+A running server doesn't update in place. Restart the MCP server or its client to check for and use updates.
+Option 2: Install globally
+Run the following commands:
+npm install -g @microsoft/clarity-mcp-server
+clarity-mcp-server
+When configuring your MCP client, use clarity-mcp-server as the command instead of npx , without the npm package arguments.
+Option 3: Install manually
+Clone the repository and open its directory:
+git clone https://github.com/microsoft/clarity-mcp-server.git
+cd clarity-mcp-server
+Install the dependencies:
+npm install
+Build the TypeScript code:
+npm run build
+Start the server:
+npm run start
+For client configuration guidance when running from source, see the GitHub repository .
+Alternative: Install through a client
+You can also install the server directly through a supported client.
+Visual Studio Code
+Open the Visual Studio Code installation section in the GitHub README , and select Install in VS Code .
+Claude for Desktop
+Open Claude for Desktop.
+Go to File -> Settings -> Customize .
+Under Connectors , search for Microsoft Clarity .
+Select Install .
+Step 2: Configure your MCP client
+If you installed through your client's installation interface, use the configuration it created. Otherwise, follow the instructions for your client.
+The following examples use the recommended npx installation.
+Visual Studio Code
+Add the following server definition to your VS Code MCP configuration, such as .vscode/mcp.json in your workspace.
+VS Code uses the servers key rather than mcpServers .
+{
+"servers": {
+"microsoft-clarity": {
+"type": "stdio",
+"command": "npx",
+"args": [
+"-y",
+"--prefer-online",
+"@microsoft/clarity-mcp-server@latest"
+]
+}
+Save the configuration and start the server through VS Code's MCP controls.
+Other MCP clients
+For clients that support an mcpServers configuration, use the following:
+{
+"mcpServers": {
+"microsoft-clarity": {
+"command": "npx",
+"args": [
+"-y",
+"--prefer-online",
+"@microsoft/clarity-mcp-server@latest"
+]
+}
+The location and format of the configuration depend on your client.
+Claude for Desktop
+Open the Claude for Desktop configuration file:
+Windows: %AppData%\Claude\claude_desktop_config.json
+macOS: ~/Library/Application Support/Claude/claude_desktop_config.json
+Add the token-free configuration from Other MCP clients .
+Save the file and restart Claude for Desktop.
+Step 3: Sign in and select a project
+The server uses OAuth to authorize access to your Clarity account.
+After the server starts, ask your MCP client to sign in to Microsoft Clarity .
+The server opens the Clarity sign-in page in your browser. If it can't open the browser, open the link returned by the server.
+Complete sign-in in the browser, then return to your MCP client.
+The client automatically checks sign-in status without asking you to confirm completion. It reports any sign-in error or displays the projects your account can access.
+If you have access to multiple projects, select a default project.
+Start asking questions about your Clarity data.
+Explore your Clarity data
+Analytics dashboard
+Retrieve analytics data and dashboard metrics using natural language.
+Example prompts:
+"How many Clarity sessions did we get from Egypt in the past 3 days?"
+"What are the most used browsers in my Clarity project?"
+"Show me traffic metrics from my Clarity project for the last week."
+Session recordings
+Find session recordings using filters such as URL, device type, browser, operating system, country/region, and city.
+Example prompts:
+"List the most recent Clarity sessions from mobile devices."
+"Show the top 5 Clarity sessions with the highest number of user clicks."
+"Get Clarity recordings where users encountered JavaScript errors."
+AI Visibility: Citations
+Explore citation metrics, AI-referred traffic, queries, topics, top cited pages, and trends.
+Citations requires a verified AI Visibility domain for the project. Supported filters include date, branded or non-branded query type, query, topic, and cited page.
+Example prompts:
+"What is my share of authority for non-branded queries over the last 7 days?"
+"Which AI queries cite my domain most often this month?"
+"Show citation trends for my top three cited pages."
+AI Visibility: Bot Activity
+Explore read-only Bot Activity analytics, including AI crawler requests, requested paths, content types, page types, HTTP status codes, trends, and scrape-to-referral ratios.
+Bot Activity requires a CDN integration configured in Clarity. It doesn't require a verified AI Visibility domain. Bot data can cover multiple domains.
+Supported filters include date, bot type, operator, agent, activity, robots.txt violations, CDN provider, domain, path, content type, page type, and HTTP status code.
+Unless you supply dates, Bot Activity requests other than the scrape-to-referral ratio use the last 7 days in the local timezone. Results are automatically scoped to a CDN provider and applicable domains. Specify filters to change the scope.
+Note
+Disconnected integrations can still return historical logs. Check the connection status and data freshness before drawing conclusions.
+Example prompts:
+"Which AI crawlers requested my site most often in the last 7 days?"
+"Which paths did AI bots request most frequently?"
+"Show the distribution of AI bot requests by content type."
+"How many times does OpenAI scrape my site for each visit it sends back?"
+AI Visibility: Topic Insights
+Explore topic simulation reports, including simulated citation rate, competitive share, domain rankings, content strengths, and content opportunities.
+Topic Insights requires a verified AI Visibility domain. Creating, regenerating, or deleting a topic requires OAuth sign-in and sufficient project permissions. Deleting a topic requires confirmation first.
+Use the following workflow when creating or regenerating a report:
+Retrieve the constraints.
+Provide a valid topic name and unique questions with leading and trailing whitespace removed.
+Create or regenerate the report.
+Check the returned generation outcome.
+If a run started, check its status until it finishes.
+Retrieve the completed report.
+Important
+If generated=false , share the returned reason instead of treating generation as successful. A completed report can still have dataReady=false during ingestion. Wait until dataReady=true before interpreting its metrics.
+Failed reports don't count toward the documented project-wide report limit.
+Example prompts:
+"Which topics am I tracking in Topic Insights?"
+"What is my citation rate and competitive share for my top topic?"
+"Show my active Topic Insights and summarize the content opportunities in the latest completed report."
+Documentation resources
+Get answers from Clarity documentation, including setup guidance, step-by-step screenshots, feature information, troubleshooting, and integration instructions.
+Example prompts:
+"How do I track custom events using Microsoft Clarity?"
+"How many labels can I add to a recording in Microsoft Clarity?"
+Examples
+The following responses illustrate how results can be presented. Actual values depend on your project, selected dates, and available data.
+Example 1: Marketing analytics query
+Prompt: "Fetch scroll depth for the past 2 days filtered by device type."
+Example response:
+Here's the scroll depth data from Microsoft Clarity for the past 2 days, broken down by device type:
+Device type
+Average scroll depth
+Mobile
+32.35%
+Tablet
+62.67%
+PC
+43.09%
+Interpretation: Tablet users have the highest average scroll depth. Consider reviewing the mobile experience to identify opportunities to improve engagement.
+Example 2: Web diagnostics for developers
+Prompt: "Give me traffic and engagement time for the past 2 days, segmented by browser."
+Example response:
+Here's the traffic and engagement time data segmented by browser for the past 2 days:
+Traffic by browser
+Browser
+Sessions
+Bot sessions
+Distinct users
+Pages/session
+Chrome
+615
+12
+535
+1.39
+Edge
+123
+2
+101
+2.01
+ChromeMobile
+30
+3
+31
+1.32
+Firefox
+24
+1
+21
+1.38
+Engagement time by browser (in seconds)
+Browser
+Total time
+Active time
+Active time percentage
+Safari
+445
+178
+40.0%
+Edge
+384
+83
+21.6%
+Chrome
+252
+46
+18.3%
+Firefox
+251
+31
+12.4%
+Interpretation: Chrome accounts for the highest traffic in the traffic table. Edge users view more pages per session, and Safari has the highest total engagement time in the engagement table.
+Migrating from a Data Export API token
+Data Export API token authentication for the MCP server is being deprecated. Migrate to OAuth sign-in using your Clarity account.
+Remove --clarity_api_token from the MCP server arguments and remove any CLARITY_API_TOKEN environment variable.
+Restart the MCP server.
+Ask your MCP client to sign in to Microsoft Clarity.
+Complete sign-in and consent in the browser.
+The client automatically checks sign-in status. Select your default project when prompted.
+After confirming that OAuth works for your workflow, delete the old token from Clarity -> Settings -> Data Export .
+Troubleshooting API failures
+For internal server errors (HTTP 5xx), tools include the API's X-Request-Id response header when available. If the issue persists, share this request ID with support so they can trace the failed request.
+Internal error bodies and stack traces aren't exposed.
+For source code and additional information, see the Clarity MCP Server GitHub repository .
+For feedback, support, or questions, contact the Clarity team at clarityms@microsoft.com .
+FAQ
+For answers to common questions, see the FAQ .
+Visit Clarity
+Case studies
+Demo
+Sign in
+Blog
+Benchmarks
+Additional resources
+Last updated on
+2026-11-19

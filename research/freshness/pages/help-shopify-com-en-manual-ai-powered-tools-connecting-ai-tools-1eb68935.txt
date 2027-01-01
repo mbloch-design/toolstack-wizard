@@ -1,0 +1,45 @@
+Help
+Start for free
+Log in
+Contents
+Building and managing your store with third-party AI tools
+You can connect your Shopify store to a third-party AI tool such as ChatGPT, Claude, Gemini, Grok, Perplexity, Muse, or Microsoft Copilot, and then manage your store from inside that tool. Some AI tools and vibe code partners can also create a Shopify store for you.
+This section covers AI tools that you connect to a store you own. To make your products discoverable to shoppers who use AI assistants instead, refer to Shopify agentic storefronts and the Agentic plan .
+Managing your store from an AI tool
+Connect ChatGPT, Claude, Gemini, Grok, Perplexity, Muse, or Microsoft Copilot to your store. To install an integration and set how much data it can access, refer to authorizing AI tool access to your store . To have an AI tool point you to the right integration, refer to Shopify skill.md for AI tools .
+AI tool capabilities
+Shopify works with several AI tools. Depending on the tool, you can create a store, build out your storefront, manage your products, orders, customers, and other store data, sell digital products, or source products from Shopify Collective . To check what a tool supports, choose it from the following list:
+Shopify plugin for ChatGPT
+Shopify connector for Claude
+Shopify connector for Gemini
+Shopify connector for Grok
+Shopify connector for Muse
+Shopify connector for Perplexity
+Shopify plugin for Microsoft Copilot
+Creating a store with an AI tool or vibe code partner
+If an AI tool or a vibe code partner created your store, then save or claim it and finish setup. Refer to setting up a store created with an AI tool or vibe code partner and building a store with a vibe code partner . To create a store from the command line instead, refer to creating a Shopify store with the Stripe Projects CLI .
+Connecting an AI tool from your local device
+If you're a developer connecting from your own machine, then refer to the Shopify CLI connector .
+Reviewing access and resolving issues
+Review what data is shared, what you're responsible for, and what a connected tool can change. Refer to the considerations for using third-party AI tools with your Shopify store .
+In this section
+Setting up a store created with AI Claim a store that an AI tool or vibe code partner built, and finish setup before you launch.
+Creating a store with Stripe Projects Create a new Shopify store in a Stripe project and pay its bills through Stripe.
+Building stores with vibe code partners Compare vibe code partners that build on Shopify, and claim or transfer a generated store.
+Building a store with Lovable Create a store with Lovable and claim it, or connect a store that you already own.
+Building a store with Manus Create a store with Manus and claim it, or connect a store that you already own.
+Building a store with Replit Create a store from your prompts in Replit, and claim it to start your free trial.
+Building a store with v0 by Vercel Create a store with v0 by Vercel and claim it, or connect a store that you already own.
+Authorizing AI tool access Approve how much store data an AI tool can access, and switch stores or revoke its access.
+Shopify skill.md for AI tools Share the skill.md link with an AI tool so it points you to the official Shopify integration.
+Shopify plugin for ChatGPT Create or manage a Shopify store in ChatGPT, and import Shopify Collective products.
+Shopify connector for Claude Create or manage a Shopify store from a Claude chat, and import Shopify Collective products.
+Shopify connector for Gemini Manage a Shopify store that you own from a Gemini chat, and switch to a different Shopify store.
+Shopify connector for Grok Create or manage a Shopify store from a chat in Grok or Grok Bot.
+Shopify plugin for Microsoft Copilot Build or manage a Shopify store in Copilot Cowork and Microsoft 365 Copilot Chat.
+Shopify connector for Muse Create or connect a Shopify store from Muse, Meta's AI agent, and manage it from your chat.
+Shopify connector for Perplexity Create or connect a Shopify store from Perplexity, and manage it from your chat.
+Considerations for AI tools Review who processes data you share with an AI tool, and who's responsible for its changes.
+Selling digital products Turn a file or link into a digital product from a chat with a connected AI tool.
+Leave feedback
+Chat with us

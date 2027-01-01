@@ -1,0 +1,110 @@
+fr
+Rechercher ou demander à l'IA ⌘K
+Comment connecter le MCP de Metricool à Claude
+Aller sur le site web Aller sur Metricool Plus
+Demander à l'IA
+Comment connecter le MCP de Metricool à Claude
+Mis à jour il y a 2 semaines
+Les captures d’écran de l’interface sont en anglais.
+Le MCP de Metricool fonctionne avec Claude Desktop, Claude.ai et Claude Code. Vous pouvez ainsi gérer vos marques, consulter vos analyses et vos publications depuis Claude en langage naturel. Metricool figure dans l’annuaire des connecteurs de Claude : connectez-le une seule fois depuis Claude Desktop ou Claude.ai et la connexion s’appliquera à votre compte sur les deux plateformes, ainsi que sur Claude pour iOS et Android. Claude Code se connecte séparément via HTTP depuis l’interface en ligne de commande (CLI).
+Pour les autres clients, consultez Comment connecter le MCP de Metricool . Pour connaître les limites de forfait qui s’appliquent toujours après la connexion, consultez Limites du MCP et conditions liées au forfait .
+Compatibilité avec Claude
+Utilisez ce tableau pour vérifier à quelle interface Claude vous pouvez vous connecter et connaître les conditions requises pour chacune.
+Interface Claude
+Pris en charge dans la documentation Metricool
+Conditions requises
+Méthode de connexion
+Claude Desktop et Claude.ai
+Oui
+Disponible avec Claude Free, Pro, Max, Team et Enterprise. Avec Free, vous ne pouvez utiliser qu’un seul connecteur à la fois. Une seule connexion couvre les deux interfaces.
+Paramètres → Connecteurs → Parcourir les connecteurs → recherchez Metricool, ou ouvrez directement la fiche Metricool
+Claude Code
+Oui
+Claude Pro ou Max, ainsi que Claude Code installé depuis la page du produit
+CLI : claude mcp add --transport http
+Le MCP de Metricool fonctionne avec tous les forfaits Metricool, y compris Free. Les limites de votre forfait Metricool restent applicables. La limite d’un seul connecteur de Claude Free et l’obligation d’avoir Pro ou Max pour Claude Code sont imposées par Anthropic, et non par la facturation de Metricool.
+Avant de commencer
+Préparez les éléments suivants :
+Un compte Metricool , quel que soit le forfait, y compris Free
+Claude Desktop, Claude.ai ou Claude Code — Claude Code nécessite Pro ou Max et doit être installé depuis Claude Code
+URL du MCP de production : https://ai.metricool.com/mcp — nécessaire uniquement pour Claude Code ou pour la méthode manuelle de secours avec Claude Desktop
+Consultez la politique de confidentialité de Claude avant d’autoriser l’accès à votre compte Metricool.
+Fonctionnalités du MCP
+Une fois le MCP connecté, Claude peut utiliser ces outils dans votre compte Metricool, dans les limites de votre forfait :
+Marques : affichez la configuration de vos marques.
+Analyses : découvrez les métriques disponibles et consultez leurs données, y compris les analyses de vos comptes publicitaires connectés.
+Planner : affichez vos publications programmées, vérifiez le meilleur moment pour publier, créez et modifiez des publications programmées, et créez des publications à vérifier ou envoyez-les pour vérification.
+L’écran des autorisations affiché lorsque vous autorisez la connexion décrit l’accès général que l’application obtient à votre compte, lequel est plus étendu que les possibilités du MCP. Les messages Inbox, les commentaires sur les publications, SmartLinks, les avis Google Business Profile, les listes automatiques, les fichiers Canva ou Drive et la gestion des campagnes Annonces (onglet Annonces) ne sont actuellement pas disponibles via le MCP. Vous pouvez toutefois consulter les analyses de vos comptes publicitaires connectés.
+En autorisant la connexion, vous accordez un accès étendu, similaire à celui obtenu en vous connectant directement. N’autorisez que les outils auxquels vous faites confiance. Déconnectez Metricool de Claude lorsque vous souhaitez révoquer l’accès.
+Connecter Claude Desktop et Claude.ai
+Metricool figure dans l’annuaire des connecteurs de Claude. Vous pouvez donc le connecter en quelques clics, sans modifier de fichier de configuration. Connectez-vous depuis l’une ou l’autre interface : la connexion est liée à votre compte Claude, et non à l’application.
+Cette méthode ne nécessite pas votre clé API Metricool. En cliquant sur Accorder l’accès, vous vous authentifiez via le flux OAuth de Claude. Une clé API est nécessaire uniquement si vous utilisez la méthode de secours manuelle mcp-remote ci-dessous et choisissez l’authentification par en-tête au lieu d’OAuth.
+Ouvrez Paramètres , accédez à Connecteurs , puis cliquez sur Ajouter → Parcourir les connecteurs pour ouvrir l’annuaire — ou accédez directement à la fiche Metricool .
+Si vous avez ouvert l’annuaire, recherchez Metricool .
+Vous ne trouvez pas Metricool dans Connecteurs ? Connectez-le manuellement avec mcp-remote
+Cette méthode est une solution de secours réservée aux cas exceptionnels ; ce n’est pas la méthode de connexion standard. Si la fiche n’est pas encore disponible dans l’annuaire pour votre région ou votre forfait Claude, connectez plutôt Claude Desktop manuellement avec mcp-remote .
+Ouvrez Paramètres depuis votre profil, puis ouvrez Développeur et cliquez sur Modifier la configuration , sous Serveurs MCP locaux , pour ouvrir le fichier de configuration de Claude Desktop.
+Ajoutez cette configuration :
+{
+"mcpServers" : {
+"metricool-mcp" : {
+"command" : "npx" ,
+"args" : [
+"-y" ,
+"mcp-remote" ,
+"https://ai.metricool.com/mcp"
+]
+}
+Cette configuration OAuth ne nécessite pas de clé API. Pour vous authentifier avec une clé API plutôt qu’avec OAuth dans le navigateur, utilisez cette configuration :
+{
+"mcpServers" : {
+"metricool-mcp" : {
+"command" : "npx" ,
+"args" : [
+"-y" ,
+"mcp-remote" ,
+"https://ai.metricool.com/mcp" ,
+"--header" ,
+"X-Mc-Auth: <METRICOOL_API_KEY>"
+]
+}
+Enregistrez le fichier et redémarrez Claude Desktop.
+Si vous avez utilisé la configuration OAuth, terminez l’autorisation dans le navigateur lorsque vous y êtes invité. La configuration avec clé API permet de passer l’étape du navigateur.
+Démarrez une conversation et vérifiez que Metricool apparaît comme connecté dans Connecteurs .
+Cliquez sur le + à côté du résultat ou ouvrez la fiche Metricool et cliquez sur Connecter à Claude . Les deux options ouvrent le même écran d’autorisation.
+Si vous avez créé votre compte Metricool depuis Claude, une étape supplémentaire vous invitant à connecter un réseau social s’affiche avant cet écran.
+Vérifiez les autorisations demandées et cliquez sur Accorder l’accès .
+Vérifiez que Metricool apparaît comme Connecté .
+Une fois Claude connecté, consultez le guide de Metricool sur la gestion des réseaux sociaux avec Claude pour découvrir des invites et des processus de travail.
+Déconnecter Metricool
+Ouvrez Paramètres → Connecteurs , cliquez sur le menu à trois points à côté de Metricool, puis choisissez Déconnecter .
+Connecter Claude Code
+Claude Code nécessite un abonnement Pro ou Max et doit être installé depuis la page du produit Claude Code avant que vous puissiez ajouter Metricool.
+Installez Claude Code depuis Claude Code .
+Dans le terminal où vous utilisez Claude Code, exécutez :
+claude mcp add --transport http metricool https://ai.metricool.com/mcp
+Démarrez Claude Code avec claude .
+Exécutez /mcp , sélectionnez Metricool, puis choisissez Authenticate lorsque vous y êtes invité.
+Autorisez Metricool dans le navigateur et cliquez sur Accorder l’accès .
+Retournez dans Claude Code. Le MCP de Metricool est connecté.
+Claude ne parvient pas à se connecter
+Parmi les problèmes courants avec Claude figurent l’utilisation d’un autre connecteur avec Free et l’absence d’un abonnement Pro ou Max pour Claude Code. Consultez Je n’arrive pas à me connecter au MCP de Metricool pour résoudre ces problèmes.
+Ressources supplémentaires
+📹 Claude pour les réseaux sociaux : automatisez vos rapports avec cette compétence — EN · ES · DE
+📹 6 tâches pour les réseaux sociaux que vous pouvez automatiser avec Claude Cowork — EN · ES · FR · DE
+📹 Comment connecter LinkedIn à Claude — ES
+📹 Analysez votre compte Instagram avec Claude — FR · DE
+📹 Comment connecter Meta Ads à Claude + 32 questions à poser — EN
+📝 Gestion des réseaux sociaux avec Claude : le guide complet
+📝 Comment connecter Claude à Instagram
+📝 Meta Ads dans Claude : analysez vos campagnes, repérez la fatigue et oubliez les tableaux croisés dynamiques - Vérifiez les langues disponibles à l’aide du sélecteur d’articles
+Articles connexes
+Comment connecter le MCP de Metricool
+Limites du MCP et conditions liées au forfait
+Je n’arrive pas à me connecter au MCP de Metricool
+Foire aux questions sur le MCP de Metricool
+Comment connecter le MCP de Metricool à ChatGPT
+Programmer et modifier des publications avec un LLM grâce au MCP de Metricool
+Accès MCP ou API : quelle est la différence ?
+Cela vous a-t-il été utile ?
+Oui Non

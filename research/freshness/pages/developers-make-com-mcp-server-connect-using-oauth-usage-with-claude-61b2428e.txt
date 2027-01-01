@@ -1,0 +1,45 @@
+For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to page URLs.
+Skip to content
+⌘ Ctrl k
+GitBook Assistant
+I'm here to help you with the docs.
+What is this page about? What should I read next? Can you give an example?
+⌘ Ctrl i
+AI Based on your context
+Send
+Make MCP Server
+Connect using OAuth
+Usage with Cursor
+Usage with Claude
+Usage with Claude Code
+Usage with ChatGPT
+Usage with Windsurf
+Usage with Gemini CLI
+Usage with Kiro
+Usage with Warp
+Usage with Mistral AI
+Make Cloud MCP Server
+Powered by GitBook
+On this page
+Ask
+On this page
+Usage with Claude
+Use the Make plugin to build, run, and troubleshoot scenarios, and call third-party apps, without leaving Claude. Install it from the Claude plugin directory .
+This guide outlines how to connect Make MCP server to Claude using OAuth.
+Prerequisites
+A Claude account
+Connect to Claude
+Make is a built-in connector on Claude. To connect Make MCP server to Claude:
+Open your Claude account.
+Go to Customize on the left sidebar.
+Click Connectors .
+Click Discover .
+Search for Make and click the + sign.
+In the OAuth consent screen, select an organization in Organization and its scopes.
+Click Allow to proceed.
+You've now connected Make MCP server to Claude.
+Previous Usage with Cursor
+Next Usage with Claude Code
+Last updated 1 month ago
+Prerequisites
+Connect to Claude

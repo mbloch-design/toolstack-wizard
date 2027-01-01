@@ -1,0 +1,70 @@
+Aller au contenu
+Docs Rechercher
+Passer au thème sombre Passer au thème clair Obtenir une clé d’API
+Flux de travail
+Copier pour une IA Copié Échec
+Voir en Markdown (nouvel onglet) Connecter un assistant
+Cette page décrit les flux de travail typiques pour les tâches les plus courantes avec le serveur MCP d'Abby. Chaque flux cite les outils décrits dans Facturation , Déclarations URSSAF et les règles de Conventions .
+Dans tous les flux, un seul outil, finalize-billing , finalise une facture, un devis, un acompte ou un avoir. Sans confirm: true , il renvoie un aperçu et ne finalise rien. Le serveur n'impose pas cet aperçu : c'est à votre client de le demander, de le montrer à l'utilisateur et d'attendre son accord, avant l'appel avec confirm: true .
+Créer et envoyer une facture
+Texte
+get-customers → create-invoice → finalize-billing (aperçu) → finalize-billing (confirm) → send-invoice-by-email
+Identifier le client : get-customers pour trouver le client à facturer
+Créer la facture : create-invoice avec l'identifiant client et les lignes. La facture est créée en brouillon
+Voir l'aperçu : finalize-billing sans confirm pour afficher le client et le montant, sans rien modifier
+Finaliser : après l'accord de l'utilisateur, finalize-billing avec confirm: true . Le document reçoit son numéro définitif et n'est plus modifiable
+Envoyer par email : send-invoice-by-email pour envoyer la facture au client
+Exemple
+"Crée une facture de 500€ pour Dupont SARL pour du développement web et envoie-la par email"
+L'assistant IA va :
+Chercher "Dupont SARL" dans les clients
+Créer une facture avec une ligne "Développement web" à 50000 centimes
+Demander l'aperçu de la finalisation et vous le montrer
+Finaliser la facture après votre accord : elle reçoit son numéro
+Envoyer la facture par email aux adresses indiquées
+Pour le même scénario avec l'API REST, du brouillon au paiement, lisez Facturer un client, du brouillon au paiement .
+Corriger un brouillon
+Avant la finalisation, trois outils modifient un brouillon :
+update-billing-lines remplace toutes les lignes
+update-billing-timeline change la date d'émission, le délai de paiement ou l'échéance
+update-billing-texts change le titre, la note d'en-tête et la note de pied de page
+Ces outils ne s'appliquent qu'aux brouillons. Pour annuler une facture finalisée, voir plus bas.
+Devis complet avec signature et acompte
+Texte
+create-estimate → finalize-billing → sign-estimate → create-advance → finalize-billing
+Créer le devis : create-estimate avec les lignes détaillant la prestation
+Finaliser le devis : finalize-billing (aperçu, puis confirm: true ) pour obtenir un numéro de devis
+Signature : sign-estimate quand le client accepte. N'appelez cet outil qu'avec son accord explicite
+Créer l'acompte : create-advance en référençant le devis (pourcentage, ou montant fixe en centimes). Le devis doit être signé
+Finaliser l'acompte : finalize-billing (aperçu, puis confirm: true ) pour obtenir un numéro d'acompte
+Exemple
+"Fais un devis de 2000€ pour la refonte du site de Martin SAS avec un acompte de 30%"
+L'assistant IA va :
+Créer un devis avec une ligne "Refonte site web" à 200000 centimes
+Finaliser le devis après votre accord : il reçoit son numéro
+Après acceptation, marquer le devis comme signé
+Créer un acompte de 30% (soit 600€)
+Finaliser l'acompte après votre accord : il reçoit son numéro
+Pour le même scénario avec l'API REST, lisez Du devis à la facture, avec un acompte .
+Annuler une facture
+Texte
+cancel-invoice
+Annuler : cancel-invoice avec l'identifiant de la facture finalisée
+L'annulation crée automatiquement un avoir (note de crédit) associé à la facture. Cet outil n'a pas d'aperçu : il agit dès le premier appel, et l'action est irréversible. Demandez l'accord de l'utilisateur avant de l'appeler.
+Pour la procédure avec l'API REST, lisez Annuler une facture et émettre un avoir .
+Déclarer et payer l'URSSAF
+Texte
+get-turnover-estimations → complete-urssaf-declaration (aperçu) → complete-urssaf-declaration (exécution)
+Estimer le CA : get-turnover-estimations pour obtenir le chiffre d'affaires estimé et les cotisations de la période en cours. Les montants des deux outils URSSAF sont en euros
+Aperçu : complete-urssaf-declaration sans execute pour voir le chiffre d'affaires, les cotisations estimées et l'échéance avant de soumettre
+Soumettre et payer : après confirmation de l'utilisateur, complete-urssaf-declaration avec execute: true et, pour payer, pay: true
+Lire la réponse : vérifiez que la déclaration est transmise et, avec pay: true , que le paiement est confirmé. En cas de doute, ne déclarez pas et ne payez pas de nouveau : suivez Déclarations URSSAF
+Le chiffre d'affaires déclaré est celui qu'Abby estime : on ne le passe pas en paramètre.
+Exemple
+"Déclare mon CA du trimestre à l'URSSAF et paie les cotisations"
+L'assistant IA va :
+Récupérer l'estimation du CA pour la période en cours
+Afficher un aperçu : le chiffre d'affaires, les cotisations estimées et l'échéance, puis demander : "Voulez-vous soumettre ?"
+Après confirmation, soumettre la déclaration et payer les cotisations
+Danger
+La déclaration URSSAF est une action réelle : avec execute: true , elle est transmise à l'URSSAF. Sans execute: true , l'outil ne renvoie qu'un aperçu. Il n'existe pas d'équivalent dans l'API REST publique.

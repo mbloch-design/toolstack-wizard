@@ -1,0 +1,13 @@
+Your browser version is not supported. Try our desktop apps !
+Alternatively, use the latest version of Chrome , Firefox , Safari, or Edge instead.
+Docs
+Claude
+Copy page
+Copy page as markdown Open markdown
+Using the official connector
+1
+Open the Airtable connector for Claude .
+2
+Select Connect and authorize via OAuth.
+OAuth Client ID (only needed for admin allowlisting)
+See more on how to make the most of Airtable with Claude.

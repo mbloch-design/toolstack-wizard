@@ -1,0 +1,162 @@
+For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page.
+Search
+/
+Ask AI
+Guides API Reference Apps Changelog
+Skip to navigation
+On this page
+Before you start
+Claude Code (CLI)
+Codex CLI
+Cursor
+Claude Desktop
+VS Code (GitHub Copilot)
+Cline (VS Code extension)
+Other clients
+Using individual servers
+Troubleshooting
+Scroll to top
+Getting started Brevo MCP
+Connect your AI client
+Step-by-step direct connection of Claude Code, Codex CLI, Cursor, Claude Desktop, VS Code and Cline to Brevo MCP.
+Ask a question | Copy page | View as Markdown | More actions
+Before you start
+Using Claude or ChatGPT? You can install Brevo from their marketplaces instead; see the overview . This guide covers direct connections, which give access to every Brevo tool.
+You need a Brevo MCP key (used as a Bearer token):
+1
+Open API keys
+Log in to your Brevo account and go to Account > SMTP & API > API Keys .
+2
+Generate a new key
+Click Generate a new API key and toggle on Create MCP server API key .
+3
+Copy and store your key
+Copy your key immediately and store it securely. It grants full read/write access to your account.
+Every client below connects to the same endpoint and sends the key as an Authorization: Bearer <key> header:
+https://mcp.brevo.com/v1/brevo/mcp
+Claude Code (CLI)
+Claude Code is Anthropic’s command-line tool for Claude.
+claude mcp add --transport http --scope user brevo https://mcp.brevo.com/v1/brevo/mcp \
+--header " Authorization: Bearer paste-your-mcp-key-here "
+Verify the server is registered:
+claude mcp list
+To share the server with a project instead, commit a .mcp.json file at the project root. Claude Code expands environment variables in headers , so the key never enters the file:
+{
+" mcpServers " : {
+" brevo " : {
+" type " : " http " ,
+" url " : " https://mcp.brevo.com/v1/brevo/mcp " ,
+" headers " : {
+" Authorization " : " Bearer ${BREVO_MCP_KEY} "
+}
+Codex CLI
+Codex CLI is OpenAI’s command-line coding agent.
+Export your key, then add the server. Codex reads the key from the environment variable you name, so it is never written to its config file:
+export BREVO_MCP_KEY = " paste-your-mcp-key-here "
+codex mcp add brevo --url https://mcp.brevo.com/v1/brevo/mcp --bearer-token-env-var BREVO_MCP_KEY
+Or add the server manually to ~/.codex/config.toml :
+[ mcp_servers . brevo ]
+url = " https://mcp.brevo.com/v1/brevo/mcp "
+bearer_token_env_var = " BREVO_MCP_KEY "
+Make sure BREVO_MCP_KEY is set in the environment where Codex runs.
+Cursor
+Cursor is an AI-powered code editor with native MCP support.
+Configuration file: ~/.cursor/mcp.json (global) or .cursor/mcp.json (per project)
+{
+" mcpServers " : {
+" brevo " : {
+" url " : " https://mcp.brevo.com/v1/brevo/mcp " ,
+" headers " : {
+" Authorization " : " Bearer paste-your-mcp-key-here "
+}
+Restart Cursor after saving.
+Claude Desktop
+Claude Desktop is Anthropic’s desktop app for Claude. If you only need the most common use cases, install Brevo from the Claude marketplace instead.
+Custom connector
+Config file
+Add Brevo as a custom connector, which gives Claude access to every Brevo tool:
+Open Claude Desktop settings and click Connectors .
+Click Add , then Add custom connector .
+Enter https://mcp.brevo.com/v1/brevo/mcp as the server URL.
+Sign in with your Brevo account when prompted (OAuth, no key needed). To use your MCP key instead, add a header under Request headers : Authorization with the value Bearer paste-your-mcp-key-here .
+Request headers are available in the custom connector form for fixed credentials such as API keys. See Anthropic’s guide to custom connectors for details.
+Claude Desktop can also run the server through the mcp-remote bridge. Add this to your Claude Desktop configuration file:
+macOS : ~/Library/Application Support/Claude/claude_desktop_config.json
+Windows : %APPDATA%\Claude\claude_desktop_config.json
+{
+" mcpServers " : {
+" brevo " : {
+" command " : " npx " ,
+" args " : [
+" mcp-remote " ,
+" https://mcp.brevo.com/v1/brevo/mcp " ,
+" --header " ,
+" Authorization: Bearer ${BREVO_MCP_KEY} "
+] ,
+" env " : {
+" BREVO_MCP_KEY " : " paste-your-mcp-key-here "
+}
+On Windows, Claude Desktop can mangle spaces in args . If authentication fails, move the space into the environment variable:
+" args " : [
+" mcp-remote " ,
+" https://mcp.brevo.com/v1/brevo/mcp " ,
+" --header " ,
+" Authorization:${BREVO_AUTH_HEADER} "
+] ,
+" env " : {
+" BREVO_AUTH_HEADER " : " Bearer paste-your-mcp-key-here "
+}
+Restart Claude Desktop after saving. Requires Node.js installed on your machine.
+VS Code (GitHub Copilot)
+VS Code supports MCP servers through GitHub Copilot.
+Add this to .mcp.json at the root of your workspace (shared with your team), or to ~/.copilot/mcp-config.json (personal). Header values can reference environment variables, so the key stays out of the file:
+{
+" mcpServers " : {
+" brevo " : {
+" type " : " http " ,
+" url " : " https://mcp.brevo.com/v1/brevo/mcp " ,
+" headers " : {
+" Authorization " : " Bearer ${BREVO_MCP_KEY} "
+}
+Set BREVO_MCP_KEY in the environment where VS Code runs.
+Older setups use .vscode/mcp.json with a servers key. VS Code documents that format as deprecated, with removal planned for February 2027. See the VS Code MCP configuration reference .
+Cline (VS Code extension)
+Cline is a VS Code extension for AI-assisted coding.
+In Cline, open the MCP Servers tab and click Configure MCP Servers . This opens the settings file. Add:
+{
+" mcpServers " : {
+" brevo " : {
+" type " : " streamableHttp " ,
+" url " : " https://mcp.brevo.com/v1/brevo/mcp " ,
+" headers " : {
+" Authorization " : " Bearer paste-your-mcp-key-here "
+}
+Set type to streamableHttp explicitly. Cline falls back to the legacy SSE transport when it is omitted.
+Other clients
+Any MCP client that supports Streamable HTTP servers with custom headers can connect. Use this endpoint and header:
+URL : https://mcp.brevo.com/v1/brevo/mcp
+Header : Authorization: Bearer <your MCP key>
+Windsurf and other editors are configured in their own MCP settings. Follow the client’s documentation for remote servers and supply the URL and header above.
+Using individual servers
+All examples above use the main server ( /v1/brevo/mcp ), which includes all features. To use a specific module, replace the URL with the individual server endpoint.
+Example, contacts server only in Cursor:
+{
+" mcpServers " : {
+" brevo_contacts " : {
+" url " : " https://mcp.brevo.com/v1/brevo_contacts/mcp " ,
+" headers " : {
+" Authorization " : " Bearer paste-your-mcp-key-here "
+}
+See the full list of available servers .
+Troubleshooting
+"Command not found: npx" (Claude Desktop config file)
+Install Node.js on your machine. npx is required for the mcp-remote bridge used in the Claude Desktop config file.
+Tools not appearing
+Restart your application completely (not just reload the window).
+Verify your JSON is valid, with no trailing commas and correct brackets.
+Check that your MCP key is correct and has no extra spaces.
+Authentication errors
+Verify your MCP key is still active in Brevo Dashboard > SMTP & API .
+Confirm you copied the full key without leading or trailing spaces.
+Ensure the Authorization header value is formatted as Bearer <key> with a space between Bearer and the key.
+If you reference ${BREVO_MCP_KEY} , confirm the variable is set in the environment where the client runs.

@@ -1,0 +1,81 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Suggestions
+How do I build a public Zapier integration? What's the difference between the SDK and Platform CLI? How do I connect Zapier MCP to my MCP client?
+Zapier home page
+Search...
+⌘ K Ask Assistant ⌘ I
+Search...
+Navigation
+Connect your MCP client
+Zapier MCP for Claude: setup with the Zapier connector
+Home
+MCP
+Zaps
+SDK
+Account
+Integrations
+Embed
+API
+Connect your MCP client
+Zapier MCP for Claude: setup with the Zapier connector
+Copy page Copy page
+Connect Claude to Zapier MCP by asking Claude to add the Zapier connector, then granting access. Covers reconnecting after a sign-out and Team plan approval.
+Copy page Copy page
+This page shows how to connect Claude to Zapier MCP using the Zapier connector, and how to reconnect if Zapier signs you out.
+Setting up Zapier for your whole organization? An Owner can add it for everyone at once .
+Before you begin
+A Zapier account. You can create one during sign-in.
+If you are new to Zapier, you may have the option to sign up with your Claude account while you connect. Learn more about Sign in with Claude .
+A Claude account on any plan, including Free.
+On Team and Enterprise plans, an Owner must enable Zapier in Organization settings first. Each member still signs in separately. Learn more in Anthropic’s connector documentation .
+One Zapier connection covers Claude chat, Claude Desktop, Claude Cowork, and Claude Duet. These steps use Claude in your browser, and Claude Desktop works the same way. Cowork needs a paid plan: check Connect Claude Cowork to Zapier MCP .
+Connect Zapier MCP to Claude
+1
+Ask Claude to connect
+Paste this into the message box:
+Connect to Zapier MCP for me. If I haven't already connected to Zapier, prompt me to install the connector. After the connector is installed, use the Zapier MCP list skills tool to find the onboarding skill then run it to set me up in a flash!
+Claude searches its connectors and shows a Zapier card.
+2
+Start the connection
+Click Connect on the Zapier card. Zapier’s authorization screen opens.
+3
+Copy the setup prompt
+Zapier shows a setup prompt. Copy the prompt, then continue to the next screen. Keep the copied text. You paste it in the last step.
+4
+Grant access
+Review the access Claude is requesting.
+If you belong to more than one Zapier account, select the account to connect.
+Click Allow .
+5
+Return to Claude
+You land back in Claude, where Zapier shows as Connected . If Claude shows a Continue button, click it. Paste the prompt you copied as your next message. It asks Claude to find and run Zapier’s onboarding skill, which shows what Zapier MCP can do with your apps.
+You’ve now connected Zapier MCP to Claude.
+In Claude Desktop, if the Zapier tools do not appear, close and reopen the app to force a sync.
+Reconnect Zapier MCP
+If Zapier signs you out, Claude asks you to sign in again the next time it uses a Zapier tool. Your Claude connector settings may also show Sign-in expired for Zapier. Reconnecting uses the same screens as your first connection, so you do not need to add the connector again.
+1
+Start the reconnection
+On the Reconnect a connector to keep using it card in your conversation, click Reconnect . You can also reconnect Zapier from your Claude connector settings. Zapier’s authorization screen opens.
+2
+Sign in again
+Follow the rest of the connection setup above. You do not need to paste the setup prompt at the end.
+3
+Retry your request
+You land back in your Claude conversation. Tell Claude you’ve reconnected, and ask it to retry your request.
+Next steps
+Connect your apps
+The prompt you pasted runs Zapier’s onboarding. Use the sign-in links it gives you to connect the apps you use most.
+Turn something you repeat into a Zap
+Pick a task you do often, and ask your agent to automate it. The Zap keeps running on Zapier after the chat ends.
+Zapier MCP examples
+Prompts and Zaps to try, with the apps each one needs.
+Usage and billing
+Zapier MCP tool calls are free for a limited time, including the ones onboarding runs. Check how tasks are counted and what happens at your limit.
+Last modified on December 22, 2026
+Was this page helpful?
+Yes No

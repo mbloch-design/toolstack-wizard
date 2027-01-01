@@ -1,0 +1,119 @@
+For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page.
+MCP Server
+Use Webflow APIs with AI agents
+Search
+/
+Ask AI
+Guides Reference Prompt Library Changelog
+Skip to navigation
+On this page
+What you can do
+Limitations
+Get started
+Scroll to top
+MCP Server
+Webflow MCP server
+Copy page
+This page is for MCP Server.
+The Webflow MCP server connects agents and AI tools directly to your Webflow projects. Import designs, create pages, analyze site activity, optimize AEO and SEO results, work with the CMS and more from your preferred AI environment.
+For developers using AI-powered tools like Claude Code , Claude Desktop , ChatGPT , Codex or Grok Build , the MCP server enhances an agent’s understanding of your Webflow projects. It’s built on Webflow’s APIs, exposing them as tools your AI agent can use to create elements, styles, components, and variables, manage collections, custom code, assets, and other site data, and read your site’s analytics.
+Every agent works within your existing Webflow permissions and roles, and each site can provide its own Agent Instructions to guide how agents work on it.
+Why use the MCP server?
+Skip writing API calls and managing authentication. Just describe what you want in natural language, and your AI agent handles the implementation.
+What you can do
+Design and build
+Manage
+Analyze and Optimize
+Automate
+Governance
+Create and modify a site’s visual design:
+Responsive layouts : Build sections, containers, and grids that adapt across breakpoints
+Elements : Add, arrange, and remove elements like rich text, buttons, form fields, images, and media embeds, and edit their text, tags, attributes, and settings. Find elements by type, text, style, tag, attribute, or component to target changes precisely
+Styles : Reuse or create classes and combo classes, edit CSS properties, build styles from raw CSS, and manage styles across breakpoints
+Components : Create and manage components with full support for props, variants, slots, and metadata
+Page branches : Run a branch through its full lifecycle — create it, pull in the latest main-page changes, publish its preview, merge it into main, or delete it — to work on changes in isolation (requires an Enterprise plan)
+Interactions : Create and manage animations built on GSAP , triggered by click, hover, page load, scroll, mouse move, or custom events
+Custom code : Read and write freeform site- and page-level custom code, and manage registered scripts
+Custom fonts : Upload, replace, update, and remove a site’s custom font files
+Design systems : Define variables, color schemes, typography scales, and spacing systems
+Manage your site’s content, pages, and assets:
+CMS : Create collections, define fields, organize fields into groups, manage items with bulk updates, publish and unpublish CMS items
+Pages : Create pages, bulk-update page settings, and manage schema markup and structured data
+Assets : List, organize, update, and delete assets and folders, and run compression jobs to optimize file sizes
+Webflow Cloud : Manage full-stack apps built from a GitHub repository — environments, deployments, custom domains, and build and runtime logs
+Campaigns : Generate a campaign landing page from a markdown brief, build page variations personalized with text and images, publish the page and its variations, and measure performance ( Early Access )
+Forms : Read forms and their schemas, list submissions, and update or delete them
+Sitemap : Control sitemap inclusion for pages and CMS items, individually or in bulk
+SEO : Update meta titles, descriptions, and Open Graph tags across pages
+Comments : Read and add site and element comments, list threads and replies, reply to threads, and look up workspace users by email
+Content audits : Scan for broken links, missing alt text, and outdated information
+Example: Standardize collection fields
+Ensure all items in my collection have featured images, complete descriptions,
+and SEO metadata. Add placeholder content where fields are empty.
+Your AI agent will:
+Fetch the collection schema and all items
+Identify items with missing featured images, descriptions, or meta tags
+Generate appropriate placeholder content based on existing item data
+Update items with the new content
+Measure how a site performs, validate the tests you run, and improve how AI answer engines see you.
+Analyze : read traffic and engagement data from Webflow Analyze, Webflow’s built-in site analytics:
+Traffic : Track sessions, users, and pageviews over any time window
+Top pages : Rank pages by sessions, users, or pageviews
+Top dimensions : Break down traffic by country, browser, traffic source, and more
+Engagement events : Surface the most frequent events and the pages where they happen
+Time on page : Measure average time on a page or across the whole site
+Scroll depth : See how far visitors scroll
+Browser window height : See the average window height your visitors use
+Page flow : See which pages visitors view immediately before or after a given page
+Goals : List a site’s goals and read their daily conversion counts
+These capabilities require Webflow Analyze , an optional add-on available on paid Site plans.
+Optimize : read results from Webflow Optimize to see which variation is winning:
+Optimizations : List a site’s optimizations with their type, status, and intervals
+Variation results : Compare per-variation results over a report window
+Audience insights : Split results by an audience dimension
+Trends : Track results by day or week
+These capabilities require Webflow Optimize , an optional add-on available on paid Site plans.
+AEO : read answer engine optimization (AEO) data to see how AI bots and answer engines treat your site:
+Crawler traffic : Measure LLM crawler requests and the pages they request most
+Tracked prompts : Review the prompts you track and how answer engines responded
+Brand visibility : Track visibility as one score or over time, by topic or prompt
+Citations : See citation rate, the most-cited domains and pages, and competitor citations
+These capabilities require Webflow AEO , an optional add-on available on paid Site plans.
+Chain multiple steps into repeatable, automated workflows:
+Design to production : Access designs, variables and styles from Figma, Claude Design and other tools and apply them to your site
+Content analysis : Review blog posts, identify trends, and suggest new topics with SEO keywords
+Style refactoring : Migrate legacy styles to design variables and modern breakpoint configurations
+Quality assurance : Run automated checks for accessibility, performance, and SEO best practices
+Cross-site management : Apply consistent changes across multiple Webflow projects
+Example: Site-wide quality audit
+Audit my site for broken links, missing alt text, and incomplete meta descriptions,
+then fix what you can automatically
+Your AI agent will:
+Scan all pages and CMS items for common issues
+Check internal and external links for broken references
+Identify images without alt text
+Find pages missing SEO metadata
+Automatically fix issues where possible
+Generate a detailed report with recommendations
+Control what agents can do on your site and track the changes they make:
+Agent Instructions : Give agents site-specific rules and skills that shape how they work on a site, or have an agent generate a draft from the site’s brand, design system, assets, or CMS. Instructions can reference the site’s own variables, styles, components, pages, CMS collections, and locales, and can travel across a workspace through Shared Libraries
+Permissions and roles : Every agent works within your existing Webflow permissions and roles, including custom roles. An agent can do only what you can do in the Designer, and nothing more
+Team administration : List workspace and site members, invite people, grant or revoke site access, and change workspace and site roles, including custom roles. Requires an Enterprise workspace plan with user management enabled.
+Site activity log : The changes agents make are recorded in your site’s activity log, so you can review exactly what an agent did and when
+Limitations
+The MCP server cannot automate all Webflow developer tools. Here are some of its major limitations:
+Each authorization grants access to a single workspace. To use a different workspace, re-authenticate. For connector-based clients like Claude and ChatGPT, this means removing and reinstalling the connector.
+Users cannot create new website projects via MCP. The website project must be created from the Webflow dashboard before it can be accessed by MCP.
+Campaigns works only on sites in the Early Access program. Agents can build, publish, and measure a campaign, but connecting marketing forms and pushing assets to ad platforms still happen in the Campaigns interface.
+The MCP server can create and edit interactions built on Interactions with GSAP, but not Classic interactions. On a site still using Classic, an agent’s view of that site’s interactions will be empty; build and edit Classic interactions manually in the Designer.
+Webflow Cloud deployments through the MCP server work only for apps connected to a GitHub repository, and the server never accepts or returns secret environment variable values; set those with the Webflow CLI .
+The MCP server manages uploaded custom font files only. Remotely hosted Google and Adobe Fonts are managed in site settings; for Google Fonts, download the files and upload them through the MCP server.
+The MCP server does not support creating new localized CMS items, though it can read and update existing CMS items and static content in secondary locales.
+A few capabilities require the Webflow Designer open with the Bridge App connected: capturing visual snapshots of elements, image uploads, and reading or changing the current selection, page, mode, branch, canvas, and breakpoints. Everything else works without the Designer open.
+Get started
+Explore the prompt library
+Browse ready-to-use prompts for image optimization, SEO audits, style refactoring, and more.
+Use skills
+Install skills that help you accomplish common Webflow tasks through natural language.
+Learn how it works
+Understand the architecture, authentication, and how the MCP server connects to Webflow’s APIs.

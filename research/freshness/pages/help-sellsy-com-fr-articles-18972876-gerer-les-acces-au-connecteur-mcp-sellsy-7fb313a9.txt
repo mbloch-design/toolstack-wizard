@@ -1,0 +1,51 @@
+Copyright 2023. Intercom Inc.
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License. Copyright 2023. Intercom Inc.
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License. Passer au contenu principal
+Rechercher un article...
+Gérer les accès au connecteur MCP Sellsy
+Autorisez vos collaborateurs à utiliser le connecteur MCP Sellsy depuis un assistant IA grâce aux profils de privilèges.
+Mis à jour il y a plus de 2 semaines
+Table des matières
+Le privilège d'accès au connecteur MCP Sellsy
+Le connecteur MCP Sellsy permet à vos collaborateurs d'interagir avec leurs données Sellsy directement depuis un assistant IA compatible, tel que ChatGPT, Claude, Mistral, Gemini ou Copilot.
+En tant qu'administrateur, vous définissez quels collaborateurs sont autorisés à utiliser ce connecteur via les profils de privilèges. Vous pouvez ainsi encadrer l’usage des données Sellsy avec l’intelligence artificielle au sein de votre entreprise, en fonction des besoins de vos équipes et de votre politique interne de gestion des accès.
+Attention : le privilège permettant d'utiliser le connecteur MCP Sellsy est désactivé par défaut.
+Autoriser l'utilisation du connecteur MCP Sellsy
+Pour autoriser vos collaborateurs à utiliser le connecteur MCP Sellsy :
+1. Rendez-vous dans "Menu" > "Réglages" > "Profils de privilèges" , et modifiez le profil de privilèges du collaborateur concerné.
+2. Dans la page de modification d'un profil de privilèges, rendez-vous dans la section "Intégrations" et activez le privilège permettant d'utiliser le connecteur MCP Sellsy.
+3. Enregistrez vos modifications.
+Les collaborateurs associés à ce profil de privilèges sont désormais autorisés à utiliser le connecteur MCP Sellsy, sous réserve de disposer d'une offre et d'un assistant IA compatibles.
+Ils peuvent alors suivre les étapes de configuration décrites dans notre article : Connecter Sellsy sur un assistant IA (Mistral, Claude, ChatGPT, Gemini, Copilot) .
+Bon à savoir : la modification d'un profil de privilèges s'applique à l'ensemble des collaborateurs associés à ce profil.
+Pour en savoir plus sur la création, la modification et l'attribution des profils de privilèges, consultez notre article : Configurer votre équipe : gestion des profils de privilèges .
+Droits d'accès aux données depuis un assistant IA
+L'autorisation d'utiliser le connecteur MCP Sellsy ne donne pas accès à des données ou à des fonctionnalités supplémentaires dans Sellsy. Les assistants IA respectent les droits d'accès définis dans le profil de privilèges de chaque collaborateur.
+Exemples :
+Un collaborateur qui n'a pas accès aux factures dans Sellsy ne peut pas les consulter depuis son assistant IA.
+Un collaborateur disposant d'un accès restreint aux données commerciales conserve ces mêmes restrictions lorsqu'il utilise le connecteur MCP.
+Un collaborateur non autorisé à utiliser le connecteur MCP ne peut pas interagir avec ses données Sellsy par son intermédiaire.
+Vous conservez ainsi la maîtrise des accès à vos données, y compris lorsque vos collaborateurs utilisent un assistant IA.
+Articles complémentaires
+Configurer votre équipe : introduction aux profils de privilèges
+Configurer votre équipe : gestion des profils de privilèges
+Connecter Sellsy sur un assistant IA
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déception 😞 Réaction neutre 😐 Smiley de réaction 😃
+Table des matières

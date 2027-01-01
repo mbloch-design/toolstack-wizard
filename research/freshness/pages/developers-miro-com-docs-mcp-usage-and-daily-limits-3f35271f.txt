@@ -1,0 +1,46 @@
+For AI agents: the docs index is at https://developers.miro.com/llms.txt. Append .md to any documentation page URL to get its markdown version.
+Jump to Content
+MCP Documentation Resources Marketplace Community
+main
+Documentation API Reference Changelog MCP Documentation Resources Marketplace Community Build your app
+Documentation
+Build your app
+MCP Usage and Daily Limits
+Understand MCP tool-call limits by plan and how to get more.
+📊 MCP Usage & Daily Limits
+Every Miro plan includes a daily allowance of MCP tool calls. This page explains the limits for each plan, what happens when you reach them, and how to increase them.
+📘
+What counts toward your limit?
+Every call your AI agent makes to a Miro MCP tool counts toward your daily allowance.
+Limits reset at 00:00 UTC .
+🎟️ Daily limits by plan
+Plan
+Daily MCP tool calls
+Free
+100
+Starter
+500
+Business
+2,000
+Enterprise
+10,000
+🔐
+Enterprise: need more than 10,000?
+Enterprise customers can request More MCP Tools calls . Admins enable it under Admin settings → Apps and integrations → MCP .
+Reach out to your Miro account team if you need more.
+⬆️ How to increase your limit
+Upgrade your plan — moving up a tier raises your daily allowance (see the table above).
+Enterprise — Reach out to your Miro account team and ask to increase your MCP Tool Call limits.
+❓ What happens when I hit the limit?
+Once you reach your daily allowance, further MCP tool calls are blocked until the limit resets. Your agent receives an error message letting you know you've hit the daily limit and prompting you to upgrade your plan for a higher allowance.
+📈 Checking your usage
+Enterprise: Admins can review current MCP usage in the admin panel, under Admin settings → Apps and integrations → MCP .
+On all other plans (Free, Starter, Business), usage isn't currently visible in-product. You'll be notified via an error message once you hit the daily limit.
+🤝 Support
+Feedback: Submit Feedback Form
+Issues: Report bugs on the GitHub Repo .
+Community: Join the Miro Developer Community Discord .
+Updated about 2 months ago
+Did this page help you?
+Yes
+No

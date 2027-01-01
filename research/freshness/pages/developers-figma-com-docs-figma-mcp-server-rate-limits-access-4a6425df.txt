@@ -1,0 +1,63 @@
+Skip to main content
+On this page
+Rate limits & access
+Who can use the MCP server, and what are the rate limits? ​
+How often you can use the MCP server depends on your plan and seat.
+Seat
+Starter
+Professional
+Organization
+Enterprise
+View, Collab
+Up to 20 per month
+Full
+—
+Up to 5,000 per day
+Up to 7,500 per day
+Up to 10,000 per day
+Dev
+—
+Up to 200 per day
+Up to 600 per day
+Education plans have the same limits as the Professional plan: up to 5,000 tool calls per day for Full seats and 200 per day for Dev seats.
+Rate limits apply to tools that read data from Figma. Some tools are exempt, including tools that write to Figma files, such as:
+add_code_connect_map
+create_new_file
+generate_figma_design
+send_feedback
+whoami
+Actions that use Figma AI credits, like generating images or sending prompts to Figma Make, don't count toward MCP rate limits.
+Figma may change rate limits at any time.
+What can I do if I'm rate limited? ​
+You can get higher limits by upgrading your seat or plan:
+Starter plan (20 per month): Upgrade to a Professional, Organization, or Enterprise plan with a Full or Dev seat.
+View or Collab seat (20 per month): Upgrade to a Full or Dev seat.
+Dev seat (200 or 600 per day): Upgrade to a Full seat for up to 5,000 per day on a Professional or Education plan, 7,500 on an Organization plan, or 10,000 on an Enterprise plan.
+Full seat on a Professional or Education plan (5,000 per day): Upgrade to an Organization plan for up to 7,500 per day, or an Enterprise plan for up to 10,000 per day.
+Full seat on an Organization plan (7,500 per day): Upgrade to an Enterprise plan for up to 10,000 per day.
+Does the MCP server use Figma AI credits? ​
+Most MCP server tools don't use Figma AI credits . These do:
+generate_image uses credits for each image, like generating an image in Figma Design. The cost depends on the image model.
+generate_vector_illustration uses credits for each vector graphic from the destination file's plan.
+send_prompt uses credits when the Figma Make agent creates or changes code.
+Importing a project with send_code_to_figma doesn't use credits for the first upload. Prompting and later changes do. Plan, seat, and file permissions still apply.
+Figma Weave tools use your Weave credits instead of Figma AI credits.
+Does the MCP server support enterprise-managed authorization? ​
+Yes, for Claude through Okta Cross App Access (XAA). Usually, each person signs in to Figma separately to use the MCP server. With Okta XAA, members sign in once through Okta, and Claude can then use the Figma MCP server without asking them to sign in again.
+Learn how to set up OIDC for Okta XAA .
+Why am I getting permission errors? ​
+create_branch is supported only for Figma Design files on Organization and Enterprise plans.
+You can only use the MCP server with Figma files you already have access to. If you get an error saying a file or resource can't be accessed:
+Check the link. Make sure it's a link to a Figma Design, FigJam, or Figma Make file.
+Check which account you're using. Ask your agent to run whoami . It shows the email you're signed in with, your plans, and your seat on each plan.
+Check your access. Make sure that account belongs to the plan that owns the file.
+Who can use the MCP server, and what are the rate limits?
+What can I do if I'm rate limited?
+Does the MCP server use Figma AI credits?
+Does the MCP server support enterprise-managed authorization?
+Why am I getting permission errors?
+Was this page helpful?
+Leave us feedback
+Community Forum
+Discord Server
+GitHub Samples

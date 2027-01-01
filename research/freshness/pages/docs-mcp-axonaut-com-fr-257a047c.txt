@@ -1,0 +1,61 @@
+Aller au contenu
+Initialisation de la recherche
+Retour sur Axonaut
+Ce que vous pouvez faire
+Plateformes d'automatisation
+Sécurité et conformité
+Connecter une IA
+Catalogue des outils
+Automatisation
+English
+Ce que vous pouvez faire
+Plateformes d'automatisation
+Sécurité et conformité
+Votre IA, connectée à Axonaut. ¶
+Le MCP Axonaut permet à votre IA de récupérer ou d'effectuer des actions dans Axonaut.
+Quelle IA souhaitez-vous connecter ? ¶
+Claude ChatGPT Plan Plus ou supérieur Mistral AI
+Guide complet Claude · Vous automatisez sans conversation IA ? Make, n8n, Zapier ↓
+Qu'est-ce que MCP ? ¶
+Le Model Context Protocol (MCP) est le protocole standard qui laisse les assistants IA (Claude, ChatGPT et compagnie) accéder à vos données métier de manière sécurisée. Le serveur MCP Axonaut expose 104 outils couvrant l'essentiel du CRM : entreprises, contacts, factures, devis, opportunités, tickets, événements, produits, projets, dépenses, contrats, adresses, bons de commande, temps passés, etc.
+Vous parlez à Claude ou ChatGPT en français. L'IA choisit le bon outil, l'appelle sur votre compte Axonaut avec votre clé API, et vous répond avec les vraies données.
+Connecter votre IA en 4 étapes ¶
+Les trois premières ne se font qu'une seule fois.
+Ajoutez le connecteur dans votre IA ¶
+Dans les paramètres de votre IA, ajoutez un connecteur personnalisé avec cette URL :
+Text Only
+https://mcp.axonaut.com/mcp
+Cette URL est la seule chose que vous collerez dans Claude ou ChatGPT.
+Créez votre compte MCP ¶
+Sur la page Axonaut MCP : Continue with Google ou Sign up . Vos identifiants Axonaut ne fonctionnent pas ici, c'est un compte dédié.
+Collez votre clé API Axonaut ¶
+Copiez-la depuis axonaut.com/utilities/api (onglet API v2), collez-la puis Enregistrer & Connecter . Vérifiez le domaine de votre IA et cliquez sur Autoriser .
+Posez votre question ¶
+Activez le connecteur Axonaut dans la conversation. L'IA choisit le bon outil et vous montre ce qu'elle va faire avant d'écrire.
+Il vous faut un compte Axonaut et un compte Claude ( claude.ai ) ou ChatGPT payant ( chatgpt.com ). Rien à activer dans Axonaut, pas d'installation, pas de code, pas de serveur à héberger. Pas-à-pas détaillé : le guide Claude , le plus populaire.
+Ce que vous pouvez faire ¶
+Explorer le catalogue des 104 outils →
+Interroger votre CRM
+Combien de factures impayées ai-je ce mois-ci ?
+Trouve les 5 dernières opportunités de + de 10k€.
+Créer et mettre à jour
+Ajoute un ticket urgent sur l'entreprise Acme.
+Marque l'opportunité Migration Cloud comme gagnée.
+Automatiser en langage naturel
+Chaque lundi, résume-moi les tickets ouverts et envoie-le à toute l'équipe.
+Plateformes d'automatisation ¶
+Pour intégrer Axonaut dans Make, n8n ou Zapier : utile pour des scénarios déclenchés sans conversation IA. La clé API se colle en Bearer token.
+Make Workflows visuels + AI Agents n8n Solution open-source auto-hébergeable Zapier No-code, 5000+ intégrations
+Sécurité et conformité ¶
+RGPD
+Hébergement AWS en région Paris (eu-west-3), aucune donnée transitant hors UE.
+Authentification
+OAuth 2.0 (PKCE S256) via Auth0 pour Claude/ChatGPT, ou Bearer token direct pour l'automatisation.
+Isolation par utilisateur
+Chaque appel utilise votre clé API : vos données restent invisibles pour les autres utilisateurs du serveur.
+Aucune persistance
+Le serveur MCP ne stocke ni vos requêtes ni vos réponses. Les logs sont anonymisés (clé API retirée à l'émission).
+Aucune suppression
+Les 104 outils sont en lecture ou en création/mise à jour. Aucun delete n'est exposé : les suppressions restent dans l'interface Axonaut pour audit.
+Besoin d'aide ? Support : support@axonaut.com · Documentation MCP officielle : modelcontextprotocol.io
+Retour en haut de la page

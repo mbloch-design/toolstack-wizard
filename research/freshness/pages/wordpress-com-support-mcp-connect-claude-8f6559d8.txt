@@ -1,0 +1,286 @@
+Build and run your site from ChatGPT
+Build
+Website
+Ecommerce
+AI website builder
+Publish
+Blog
+Newsletter
+Hosting
+Managed hosting
+Agency hosting
+Site migration
+Enterprise hosting
+WordPress VIP
+Domains
+Find a domain
+Transfer a domain
+Email
+Professional email
+Affiliates
+Affiliate program
+AI New
+AI tools
+MCP
+WordPress Agent
+WordPress Studio
+Tools & Services
+Business name generator
+Logo generator
+Hire an expert
+Site profiler
+Newspack
+For Developers
+Developer tools
+Developer blog
+REST API
+Docs
+Features
+Themes
+Plugins
+View all features
+Discover
+Latest news
+Browse blogs
+Back
+Products
+Resources
+Support
+Pricing
+Build
+Website
+Ecommerce
+AI website builder
+Publish
+Blog
+Newsletter
+Hosting
+Managed hosting
+Agency hosting
+Site migration
+Enterprise hosting
+WordPress VIP
+Domains
+Find a domain
+Transfer a domain
+Email
+Professional email
+Affiliates
+Affiliate program
+AI New
+AI tools
+MCP
+WordPress Agent
+WordPress Studio
+Tools & Services
+Business name generator
+Logo generator
+Hire an expert
+Site profiler
+Newspack
+For Developers
+Developer tools
+Developer blog
+REST API
+Docs
+Features
+Themes
+Plugins
+View all features
+Discover
+Latest news
+Browse blogs
+Get Jetpack app
+Manage your site on mobile
+Download
+Log in
+Get started
+Guides / Plugins and tools / AI / Edit your site with Claude
+Edit your site with Claude
+Last reviewed on December 15, 2026
+Ask AI to do this
+Works with:
+ChatGPT Starts a chat for this guide Also works in Codex
+Claude Starts a chat for this guide Also works in Claude Code
+Cursor Opens the setup page
+VS Code Copies a setup command
+Microsoft Copilot Opens the setup steps Needs Microsoft 365 Copilot Cowork
+Google Antigravity Opens the setup page
+More AI tools Claude Code, or copy instructions for any AI tool
+Choose your AI tool
+We copy instructions for this guide. Your AI tool can then do the steps for you.
+ChatGPT Starts a chat for this guide Copy instructions Paste them into any AI tool Claude Starts a chat for this guide Cursor Opens the setup page VS Code Copies a setup command Microsoft Copilot Opens the setup steps Google Antigravity Opens the setup page Claude Code Copies a setup command
+1
+Copy command
+2
+Copy instructions
+Show instructions
+Help me with the WordPress.com guide “Edit your site with Claude”: https://wordpress.com/support/mcp/connect-claude/. Use the WordPress.com connector (MCP) to do the steps for me, and ask before buying anything. If WordPress.com isn’t connected yet, help me connect it first: https://public-api.wordpress.com/wpcom/v2/mcp/v1
+Copy page
+Claude is an AI assistant made by Anthropic. Connect Claude to your WordPress.com account with the WordPress connector for Claude to manage your sites, create content, and monitor your site’s activity using natural language.
+In this guide
+Video tutorial
+Before you start
+Connect Claude
+Manage your site with Claude
+View site information
+Create and edit content
+Manage comments
+Update media
+Clean up content
+Troubleshoot connection issues
+Have a question?
+Ask our Support Assistant Copy page
+Back to top
+Video tutorial
+In this video, you will learn how to connect Claude to your WordPress.com website and configure access permissions. We also explore two practical examples of using Claude to recreate a homepage design from a screenshot and refine existing blog content.
+Before you start
+Claude connects to your WordPress.com account through MCP (Model Context Protocol), the protocol that allows AI assistants to securely interact with your sites. If MCP access is off, you can turn it on when you approve the connection, or first follow the steps in Connect an external AI agent to WordPress.com .
+MCP access is included on every WordPress.com site, including free sites.
+Self-hosted WordPress sites connected through Jetpack can also use MCP, with no Jetpack plan required.
+Connect Claude
+We have an official connector in the Claude Connectors Directory . You can connect either the Claude Desktop app or Claude in a web browser at claude.ai. To connect, follow these steps:
+Open the WordPress connector in Claude and log in to your Claude account.
+Click the Connect button to open the WordPress.com authorization page.
+Under Access , select one of these options:
+“ Full access ” lets Claude create, update, and manage your sites. It turns on all Read and Write tools in your MCP settings, except tools marked Turn on separately .
+“ Read only ” lets Claude view your sites and account information. It turns on all Read tools and turns off all Write tools in your MCP settings.
+“ Keep existing access ” appears if MCP access is on and you have customized your MCP tools. It keeps your current tool settings.
+Click the Allow button. If MCP access is off on your account, click the “ Allow & turn on agent access ” button instead to turn it on.
+After you complete these steps, Claude can access your WordPress.com sites through the MCP tools you enabled.
+Your access choice updates the MCP tool settings for your whole WordPress.com account, so it also applies to any other AI agent you have connected. You can turn individual tools on or off at any time in your AI and MCP settings .
+Manage your site with Claude
+Once connected, you can ask Claude to read and manage your WordPress.com sites. Claude accesses your sites through the MCP tools you enabled in your account settings.
+View site information
+Claude can retrieve information about your sites, including settings, traffic data, posts, and comments. Here are some prompts to try:
+“Which of my sites gets the most traffic?”
+“Show me my latest posts.”
+“Suggest 10 new blog post topics to write about.”
+“Summarize recent comments on my blog.”
+Create and edit content
+Claude can create, edit, and organize your posts, pages, categories, and tags. Here are some prompts to try:
+“Write and save a draft post about [topic] in my usual style.”
+“Create a new page called ‘About Me’ with a short bio.”
+“Update the title of my most recent post to [new title].”
+“Add a new category called ‘[name]’ to my site.”
+“Add an excerpt to my latest draft post.”
+“Change the status of my draft post ‘[title]’ to published.”
+Manage comments
+Claude can approve, reply to, and remove comments on your sites. Here are some prompts to try:
+“Approve the pending comments on my blog.”
+“Reply to the latest comment on my post ‘[title].'”
+“Mark the comment from [author] as spam.”
+“Delete the most recent comment on my site.”
+Update media
+Claude can update metadata on images and other media you have uploaded. Here are some prompts to try:
+“Update the alt text on my most recently uploaded image.”
+“Update the caption on the image titled ‘[name].'”
+Clean up content
+Claude can help you organize and tidy your existing content. Here are some prompts to try:
+“Move my post ‘[title]’ back to draft from published.”
+“Trash all posts that have been in draft for over a year.”
+Whether Claude checks with you before it changes or deletes content depends on your settings in Claude. Deleted posts and pages can be recovered from trash for 30 days. Deleted media, categories, and tags are permanent.
+If you’re interested in the full list of tools included in your connection, refer to the comprehensive MCP tools reference .
+Troubleshoot connection issues
+If Claude stops responding to requests about your WordPress.com sites, the MCP connection may have dropped. To reconnect, follow these steps:
+Click the tools icon in the Claude message bar (in either the desktop app or your browser).
+Click Retry Connection next to the WordPress connector.
+If the connection still fails, check that MCP access is enabled in your WordPress.com account settings .
+Was this guide helpful for you?
+Yay
+Nay
+Not quite what you're looking for? Get Help!
+Get Help
+What can we do to make this guide more helpful? (Optional)
+This form is not monitored for support.
+Need support? Get help here .
+Get help here.
+Related guides
+WordPress.com MCP tools reference for developers 24 min read WordPress.com MCP server for developers 8 min read Use skills with AI agents 7 min read Manage MCP access for a specific site 4 min read
+In this guide
+Video tutorial
+Before you start
+Connect Claude
+Manage your site with Claude
+View site information
+Create and edit content
+Manage comments
+Update media
+Clean up content
+Troubleshoot connection issues
+Have a question?
+Ask our Support Assistant Copy page
+Back to top
+Couldn't find what you needed?
+Contact us
+Get answers from our AI assistant, with access to 24/7 expert human support on paid plans.
+Ask a question in our forum
+Browse questions and get answers from other experienced users.
+Copied to clipboard!
+WordPress.com
+Products
+Websites
+Blog
+AI website builder
+Newsletter
+Ecommerce
+Managed hosting
+Agency hosting
+WordPress VIP
+Domains
+Site migration
+Affiliate program
+Professional email
+WordPress.com education
+AI
+AI tools
+MCP
+WordPress Agent
+WordPress Studio
+Features
+Themes
+Plugins
+Patterns
+Resources
+Latest news
+Browse blogs
+Business name generator
+Logo generator
+Hire an expert
+Developer resources
+Support
+Support center
+Guides
+Courses
+Forums
+Contact
+Remove Subscriptions
+Company
+About
+Accessibility
+Security
+Sitemap
+Status
+Compare
+Careers
+Press
+Deutsch Español Français Bahasa Indonesia Italiano Nederlands Português do Brasil Svenska Türkçe Русский العربية עִבְרִית 日本語 한국어 简体中文 繁體中文 English Deutsch Español Français Bahasa Indonesia Italiano Nederlands Português do Brasil Svenska Türkçe Русский العربية עִבְרִית 日本語 한국어 简体中文 繁體中文 English
+Download our app
+Download on the App Store
+Get it on Google Play
+WordPress.com on Facebook
+WordPress.com on X (Twitter)
+WordPress.com on Instagram
+WordPress.com on YouTube
+Terms of service
+Privacy policy
+Report abuse
+Privacy notice for California users
+Do not sell or share my personal information
+© Automattic Inc. 2027
+Automattic
+Loading Comments...
+Write a Comment...
+Email
+Name
+Website

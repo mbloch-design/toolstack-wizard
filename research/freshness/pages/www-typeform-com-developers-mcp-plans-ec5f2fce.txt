@@ -1,0 +1,139 @@
+Developers Search Ctrl K
+Get Started
+Guides
+Run in Postman
+Applications
+Login button script
+OAuth 2.0 scopes
+Personal access token
+EU Responses Data Center
+Get hands-on
+Data portability
+MCP Server
+Guides
+Build an MCP connector
+Core concepts
+Supported tools
+Plans and feature access
+Testing
+Submit feedback
+Create API
+Guides
+Walkthroughs
+Translations
+URL Parameters
+Logic Jumps
+Image sizes
+Score and price
+Recall Information
+Workspaces
+Reference
+Retrieve account workspaces
+Create account workspace
+Retrieve workspaces
+Create workspace
+Delete workspace
+Retrieve workspace
+Update workspace
+Retrieve forms
+Create form
+Delete form
+Retrieve form
+Update form (patch)
+Update form
+Retrieve custom form messages
+Update custom messages
+Retrieve translation payload
+Retrieve translation statuses
+Delete form translation
+Retrieve form translation
+Update form translation
+Auto-translate form
+Retrieve images collection
+Create image
+Delete image
+Retrieve image
+Retrieve background by size
+Retrieve choice image by size
+Retrieve image by size
+Upload a video file
+Batch fetch videos with clip configurations
+Retrieve themes
+Create theme
+Delete theme
+Retrieve theme
+Update theme (partial update)
+Update theme (whole definition)
+Responses API
+Guides
+Walkthroughs
+JSON response explanation
+Right To Be Forgotten (RTBF)
+RTBF custom script
+Reference
+Delete responses
+Retrieve responses
+Search responses using advanced filters
+Download all files uploaded by respondents for a form
+Get a file from a response
+Get audio master file (download)
+Request audio master file generation
+Get video master file (download)
+Request video master file generation
+Webhooks API
+Guides
+Walkthroughs
+Example webhook payload
+Secure your webhooks
+Reference
+Retrieve webhooks
+Delete webhook
+Retrieve single webhook
+Create or update webhook
+Embed
+Guides
+Vanilla Embed Library
+-- Inline embed
+-- Modal embeds
+-- Configuration
+-- Hidden Fields
+-- Callbacks
+React Embed Library
+Contributing
+Mobile apps
+Custom embeds
+Plans and feature access
+Every account sees the same tool list, so tools/list is stable and safe to cache. You don't need to negotiate capabilities per user.
+Access to the underlying features is subject to their availability in the account's subscription plan, and is enforced when a tool is called — not when the tool list is fetched. Visit the Pricing page for more information.
+What a plan-gated failure looks like
+The error comes from the service behind the tool, so its exact shape depends on which service that is. Both of these are real responses to a publish call from an account whose plan didn't cover the feature.
+Publishing an automation, where the plan's action allowance is exhausted:
+{
+"code" : "FEATURE_UNAVAILABLE" ,
+"description" : "Payment is required to perform this action" ,
+"help" : "Upgrade your plan to access this feature" ,
+"details" : [
+{ "code" : "FEATURE_UNAVAILABLE" , "field" : "actions-executed" }
+]
+}
+Copy
+Publishing a form that uses a field type the plan doesn't include:
+{
+"code" : "PAYMENT_REQUIRED" ,
+"description" : "The account is not authorised to use some of the features" ,
+"details" : [
+{
+"code" : "NOT_ALLOWED_VIDEO-ANSWERS" ,
+"description" : "The 'video-answers' feature can not be used by this account"
+}
+]
+}
+Copy
+Two things to take from these:
+Branch on the top-level code , never on the prose. FEATURE_UNAVAILABLE and PAYMENT_REQUIRED both mean "this account's plan doesn't cover it". The description and help strings are written for a model to relay to the user and may change — and help isn't always present.
+details says what is gated , as a field or a NOT_ALLOWED_* code. That's the part worth surfacing to your own users: "video answers isn't on your plan" is actionable in a way that "payment required" isn't.
+Some tools check a feature before writing anything and say so in the error. For example, pages-public_set_settings with hide_typeform_branding: true fails with FEATURE_UNAVAILABLE when the page owner's plan doesn't include branding removal, and with FEATURE_CHECK_UNAVAILABLE when the entitlement couldn't be checked — the second is transient and safe to retry.
+Answering questions about a plan
+Don't check the plan before each call to decide whether to attempt it. Make the call the user asked for: if their plan doesn't cover it, the error tells them what is gated and how to upgrade, and steering around it would hide a feature they may want.
+Use the plan tools when the user asks about their plan, or after a gated error to explain their options. packages-public_plan_features with intent: get_account_features returns the account's effective features after overrides, add-ons and disabled features. get_feature_availability tells you which plans include a feature. subscriptions-public_subscriptions with intent: get_order_summary previews the cost of an upgrade and returns a checkout link to give the user. See Plans and billing .
+Gating is per feature, not per tool. The same tool can succeed for one account and fail for another — and can fail for one form and succeed for another on the same account.

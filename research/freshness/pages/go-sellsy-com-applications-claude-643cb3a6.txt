@@ -1,0 +1,97 @@
+Retour sur go.sellsy API
+Retour à la liste des apps
+Claude
+Retrouvez toutes vos données de compte dans Claude via le MCP Sellsy
+Sellsy Vente
+Sellsy Facturation
+Intelligence Artificielle
+Essayer Sellsy
+Activer l'intégration
+🔄 Abonnement Sellsy requis
+Sellsy Vente
+Sellsy Facturation
+🔄 Abonnement partenaire requis
+Disponible à partir du plan Evolution Sellsy
+🧑‍💻 Développée par
+Sellsy
+🛟 Support client assuré par
+Le partenaire
+💶 Coût d'intégration
+Gratuit
+💰 Tarif de la solution
+⏱️ Fréquence de synchronisation
+Temps réel
+🇫🇷 entreprise souveraine
+Hors France/Europe
+🏷️ Offre pour les clients sellsy
+Non
+Préparez vos rendez-vous, pilotez votre activité commerciale et alimentez votre CRM grâce à votre assistant IA Claude.
+Claude, qu'est-ce que c'est ?
+Claude est un assistant IA développé par Anthropic. Il vous accompagne dans vos tâches quotidiennes : analyse de données, synthèse d'informations, rédaction de contenus et organisation du travail.
+Principales fonctionnalités de l'intégration
+‍
+Connectez votre compte Sellsy à Claude et échangez avec votre CRM aussi naturellement qu'avec un collègue.
+Préparation de rendez-vous : retrouvez en quelques secondes les coordonnées, contacts, opportunités, devis et derniers échanges de vos clients.
+Suivi commercial : consultez votre pipeline, identifiez les opportunités en négociation et retrouvez les devis en attente de réponse.
+Suivi des encaissements : identifiez les factures en retard de paiement et les montants restant à encaisser.
+Création de données : ajoutez des sociétés, contacts, opportunités et devis depuis une simple conversation.
+Organisation du suivi client : créez des tâches, planifiez des rendez-vous et consignez vos échanges commerciaux.
+Quelques exemples de demandes à adresser à Claude
+« Prépare mon rendez-vous avec la société Dupont. »
+« Fais-moi une synthèse de mes opportunités en cours de négociation. »
+« Crée un devis de trois jours de conseil à 750 € HT par jour pour mon client Dupont. »
+Gardez le contrôle sur vos données
+Claude accède uniquement aux informations autorisées par vos droits Sellsy. Chaque création nécessite votre validation. Aucune donnée existante n'est modifiée ou supprimée, et les devis sont enregistrés en brouillon.
+Tarif
+L'utilisation du connecteur nécessite un compte Sellsy Evolution ou Elite, ainsi qu'un compte Claude compatible.
+Vous êtes client Sellsy Standard et souhaitez faire évoluer votre offre ? Contactez votre chargé de compte Sellsy pour mettre à niveau votre plan.
+Guide d'installation
+Connectez-vous à votre compte Claude et accédez au connecteur Sellsy .
+Cliquez sur « Connecter à Claude » , puis autorisez l'accès à Sellsy.
+Identifiez-vous avec vos identifiants Sellsy habituels.
+Sélectionnez le compte Sellsy que vous souhaitez connecter.
+Validez les autorisations d'accès pour finaliser la connexion.
+Cette configuration ne s'effectue qu'une seule fois et nécessite un accès administrateur à votre compte Claude.
+Retrouvez toutes les étapes de configuration dans notre centre d'aide .
+Pas encore de compte Sellsy ?
+Testez notre solution gratuitement pendant 15 jours, ou demandez votre démo avec un expert !
+Essayer Sellsy gratuitement
+Demander une démo
+⚡
+Je suis déjà client Sellsy & Claude
+Je suis déjà client Sellsy
+Alors c'est parti, cliquez ici pour intégrer nos deux solutions !
+Activer l'intégration
+Vous avez besoin d'aide avec cette intégration ?
+Retrouvez notre guide d'installation dans le centre d'aide Sellsy.
+Liens utiles
+Notre expertise
+Par métier
+Commercial Marketing Service Administratif
+Bon à savoir
+Qu'est-ce qu'un CRM ? Guide facturation électronique Meilleurs logiciels CRM Meilleurs logiciels de facturation
+Nos solutions
+Vente Facturation
+Marketing
+Trésorerie
+Fonctionnalités
+Facturation électronique
+Sellsy IA
+Facturation d'avancement
+Gestion des stocks
+Application mobile
+La RSE chez Sellsy
+Partenaires
+Parrainage Programmes de partenariat Experts comptables
+Connecter Sellsy
+Toutes nos intégrations API Google Workspace
+À propos
+Nous contacter Qui sommes-nous ? Nos engagements RSE Nos initiatives Rejoignez-nous
+Langue
+Français English Español
+Rejoignez-nous
+Inscrivez-vous à notre newsletter.
+Les données que vous nous fournissez sont traitées par les services clients et marketing de Sellsy aux fins de vous envoyer des offres commerciales et marketing. Pour en savoir plus sur le traitement de vos données et vos droits, consultez notre politique de confidentialité .
+Gérer mes consentements
+Conditions générales Mentions légales Confidentialité des données Confidentialité des données candidat Vulnérabilité Sécurité des données
+Sellsy © 2026. Tous droits réservés.

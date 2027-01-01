@@ -1,0 +1,71 @@
+Skip to main content
+Contact sales Try Claude
+PayPal
+Access PayPal payments platform
+Add to Claude
+(opens in new tab)
+Developer tier
+Verified plugins come from developers whose identity Anthropic has verified. Learn more .
+Verified
+Categories Finance , Finances
+Made by PayPal
+(opens in new tab)
+Sign-in Required
+Plugin URL https://mcp.paypal.com/mcp
+Listed November 2025
+More info Documentation (opens in new tab) Support (opens in new tab) Privacy policy (opens in new tab)
+The PayPal MCP server enables AI agents to interact with the PayPal platform. PayPal is a global online payments system that supports online money transfers and serves as an electronic alternative to traditional paper methods like checks and money orders. This MCP server allows AI assistants to programmatically access and manage PayPal account information, transaction details, payment processing, and potentially other financial services offered by PayPal.
+Tools
+create_product
+list_product
+show_product_details
+list_disputes
+get_dispute
+accept_dispute_claim
+create_invoice
+list_invoices
+get_invoice
+send_invoice
+send_invoice_reminder
+cancel_sent_invoice
+generate_invoice_qr_code
+create_order
+create_refund
+get_order
+get_refund
+pay_order
+list_transaction
+create_shipment_tracking
+get_shipment_tracking
+cancel_subscription
+create_subscription
+create_subscription_plan
+Show all 28
+Only use plugins from developers you trust. Anthropic does not control which tools developers make available and cannot verify that they will work as intended or that they won’t change.
+Related plugins
+View all plugins
+Small Business
+Anthropic verified
+Pre-built small business workflows to help you run and grow your business. Supports a majority of the tools you already use. You approve every step that touches money or customers. Install and then ask Claude to help you get onboarded.
+Add Small Business in Claude (opens in new tab)
+Stripe
+Anthropic verified
+Payment processing and financial infrastructure tools
+Add Stripe in Claude (opens in new tab)
+[Retiring] Intuit QuickBooks
+Anthropic verified
+Retiring January 2027. Send QuickBooks invoices, estimates, payment links; get reports, bills, customers, leads, payroll, benchmarks and loans. Move to Intuit QuickBooks to keep working in Claude.
+Add [Retiring] Intuit QuickBooks in Claude (opens in new tab)
+Xero
+Anthropic verified
+Access your Xero financials from any conversation
+Add Xero in Claude (opens in new tab)
+NetSuite
+Anthropic verified
+Connect Claude to NetSuite data for analysis & insights
+Add NetSuite in Claude (opens in new tab)
+freee
+Anthropic verified
+freeeの各種プロダクトへのデータ下書作成、自動登録、登録済みデータの分析 / Draft, register, and analyze data across freee products
+Add freee in Claude (opens in new tab)
+View more

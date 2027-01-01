@@ -1,0 +1,74 @@
+Skip to main content
+Contact sales Try Claude
+Zoom for Claude
+Search, recap, and act on your Zoom meetings
+Add to Claude
+(opens in new tab)
+Developer tier
+Verified plugins come from developers whose identity Anthropic has verified. Learn more .
+Verified
+Categories Files and documents , Notes and memory
+Made by Zoom
+(opens in new tab)
+Sign-in Required
+Plugin URL https://mcp.zoom.us/mcp/zoom/streamable
+Listed April 2026
+More info Documentation (opens in new tab) Support (opens in new tab) Privacy policy (opens in new tab)
+The Zoom for Claude connector allows users to search their Zoom meetings using natural language, retrieve meeting assets such as AI summaries, docs, recordings, and whiteboards, and access recording-specific resources including transcripts, summaries, next steps, and playback links. Users can ask questions to quickly locate the exact moment a topic was discussed in a meeting recording, generate agendas, capture notes, identify action items, and follow up using the transcript, summary, and shared materials.
+Tools
+search_meetings
+recordings_list
+get_meeting_assets
+get_recording_resource
+create_new_file_with_markdown
+get_file_content
+hub_create_file_from_content
+hub_get_file_content
+search
+my_notes_get_note_content
+search_describe_capabilities
+ask
+meeting_create
+meeting_update
+capabilities_invoke_read
+capabilities_invoke_write
+capabilities_describe
+capabilities_discover
+meeting_delete
+canvas_add_file_collaborators
+canvas_list_file_collaborators
+canvas_modify_file_collaborator_role
+canvas_remove_file_collaborator
+in_meeting_control
+Only use plugins from developers you trust. Anthropic does not control which tools developers make available and cannot verify that they will work as intended or that they won’t change.
+Related plugins
+View all plugins
+Notion
+Anthropic verified
+Auto-connect
+Connect your Notion workspace to search, update, and power workflows across tools
+Add Notion in Claude (opens in new tab)
+Google Drive
+Anthropic verified
+Search, read, and upload files instantly
+Add Google Drive in Claude (opens in new tab)
+Microsoft 365
+Anthropic verified
+Access SharePoint, OneDrive, Outlook, and Teams directly in Claude
+Add Microsoft 365 in Claude (opens in new tab)
+Slack
+Anthropic verified
+Auto-connect
+Send messages, create canvases, and fetch Slack data
+Add Slack in Claude (opens in new tab)
+Atlassian
+Anthropic verified
+Auto-connect
+Search, read and update Jira, Confluence, Bitbucket, Loom and other Atlassian apps with your existing Atlassian permissions.
+Add Atlassian in Claude (opens in new tab)
+Linear
+Anthropic verified
+Auto-connect
+Manage issues, projects & team workflows in Linear
+Add Linear in Claude (opens in new tab)
+View more

@@ -1,0 +1,61 @@
+Skip to main content
+Contact sales Try Claude
+Semrush
+SEO, keyword research, competitor analysis, traffic and market analytics, backlink analysis, domain analysis, and PPC
+Add to Claude
+(opens in new tab)
+Developer tier
+Verified plugins come from developers whose identity Anthropic has verified. Learn more .
+Verified
+Categories Marketing , Websites
+Made by Semrush Holdings, Inc.
+(opens in new tab)
+Sign-in Required
+Plugin URL https://mcp.semrush.com/claude/v1/mcp
+Listed May 2026
+More info Documentation (opens in new tab) Enterprise setup guide (opens in new tab) Support (opens in new tab) Privacy policy (opens in new tab)
+Semrush gives you access to 28.6B keywords, 808M domain profiles, 142 geo databases, and 43T backlinks: the data behind every SEO, competitor, and market decision worth making. Target the right keywords, audit domains, track competitor performance, close backlink gaps, and fix technical issues. Track paid search moves and catch market shifts early. All in natural language: ask a question, get a structured answer built on real data. Built for SEO analysts, content strategists, marketers, and growth teams.
+Tools
+execute_report
+get_report_schema
+audience_research
+backlinks_research
+competitors_research
+domain_overview
+keyword_research
+organic_research
+paid_search_research
+position_tracking
+projects
+shopping_research
+site_audit
+traffic_overview
+Only use plugins from developers you trust. Anthropic does not control which tools developers make available and cannot verify that they will work as intended or that they won’t change.
+Related plugins
+View all plugins
+Shopify
+Anthropic verified
+Build, manage, and analyze your Shopify store
+Add Shopify in Claude (opens in new tab)
+HubSpot
+Anthropic verified
+Auto-connect
+CRM context for every answer, insight, and action
+Add HubSpot in Claude (opens in new tab)
+Metricool Social Media Management
+Anthropic verified
+Schedule posts, analyze, and manage social media with AI
+Add Metricool Social Media Management in Claude (opens in new tab)
+Firecrawl
+Anthropic verified
+Search and extract web data
+Add Firecrawl in Claude (opens in new tab)
+Playwright
+Anthropic verified
+Browser automation and end-to-end testing MCP server by Microsoft. Enables Claude to interact with web pages, take screenshots, fill forms, click elements, and perform automated browser testing workflows.
+Add Playwright in Claude (opens in new tab)
+Windsor.ai
+Anthropic verified
+Instagram, Meta Ads, Google Ads, Google Analytics, Google Search Console, Google Business Profile, YouTube, TikTok, LinkedIn & 350+ sources. Report on them and manage ads and posts.
+Add Windsor.ai in Claude (opens in new tab)
+View more

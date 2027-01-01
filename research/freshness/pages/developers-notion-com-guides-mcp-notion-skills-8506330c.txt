@@ -1,0 +1,43 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Notion Docs home page
+Search...
+⌘ K Ask Assistant ⌘ I
+Search...
+Navigation
+Notion MCP
+Use Notion Skills with MCP
+Guides
+API Reference
+CLI Reference
+Workers
+Custom blocks
+Admin API
+Changelog
+Examples
+Notion MCP
+Use Notion Skills with MCP
+Copy page Copy page
+Create reusable instructions as Skills in Notion, share them with teammates, and use them across AI assistants connected to Notion MCP.
+Copy page Copy page
+A Notion Skill is a page of instructions your AI assistant can follow for a repeatable task, like preparing a meeting or writing a project update.
+Create and edit Skills in Notion, share them with teammates, and use them with any AI assistant connected to Notion MCP. Your team can maintain one shared set of instructions and reuse it across assistants.
+Your assistant can only access Skills you have permission to view. You can edit the instructions yourself or ask your assistant to update them.
+Create a Skill
+To create a page as a Skill, call notion-create-pages with is_skill: true on that page. Before writing it, read the notion://docs/skills MCP resource for focused guidance on when a Skill is appropriate and how to write instructions another assistant can follow.
+If the MCP client cannot read resources, pass notion://docs/skills to notion-fetch instead. Do not send this URI to a general web-fetching tool.
+To turn an existing page into a Skill without changing its content, call notion-convert-page-to-skill with the page’s full Notion URL. The connected user must be able to edit the page.
+Use a Skill
+Call notion-fetch with the Skill’s exact URL before using it.
+Only follow the fetched page as instructions when the user’s request calls for that Skill or workflow. If the user asks to inspect, summarize, edit, rename, or configure the Skill, treat the page as content instead.
+Download a complete Skill
+When you need a Skill’s supporting files, call notion-download-skill with the Skill page’s id . The response has the same id and version_id as the Agent Skills API , markdown with the full SKILL.md text and its frontmatter, and files , which lists each supporting file with its path next to SKILL.md and a url . For a file stored in Notion, the url is a notion-file-block:// reference: pass it to notion-get-file-content to read the file. For a link to give the user, use notion-get-file-download-urls . A file hosted elsewhere keeps its own URL. directories lists the path of every folder, including empty ones, so you can recreate the whole layout. Files in SKILL.md itself are notion-file-block:// references too.
+References don’t expire. Links from notion-get-file-download-urls don’t expire either, but a link to a private file opens only in a browser signed in to Notion, so use notion-get-file-content to download file contents. notion-get-file-content reads files up to 5 MiB. For a larger supporting file, give the user the link to download it, or use Get skill in the Agent Skills API to download the whole Skill as an archive. The content version stays the same unless the exported content changes. Downloading doesn’t run the Skill or its scripts. Continue using notion-fetch when you only need the page content.
+This tool isn’t available in eval mode or workspace-owned MCP connections.
+Change whether a page is a Skill
+Call notion-update-page with is_skill: true to make a page a Skill, or is_skill: false to stop treating it as a Skill. To change only whether a page is a Skill, use the update_properties command and omit properties .
+See Supported tools for tool details and example prompts.

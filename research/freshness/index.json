@@ -1,0 +1,2843 @@
+{
+  "https://abby.fr/tarifs": {
+    "file": "abby-fr-tarifs-9f436e24.txt",
+    "used_by": [
+      "abby-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://ahrefs.com/blog/mcp-use-cases/": {
+    "file": "ahrefs-com-blog-mcp-use-cases-d5ba8e75.txt",
+    "used_by": [
+      "ahrefs-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://ahrefs.com/mcp": {
+    "file": "ahrefs-com-mcp-e77129c8.txt",
+    "used_by": [
+      "ahrefs-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://airtable.com/developers/agents/mcp/claude": {
+    "file": "airtable-com-developers-agents-mcp-claude-4aa496e0.txt",
+    "used_by": [
+      "airtable-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://airtable.com/developers/agents/mcp/getting-started": {
+    "file": "airtable-com-developers-agents-mcp-getting-started-f0b31ad3.txt",
+    "used_by": [
+      "airtable-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://airtable.com/developers/agents/mcp/tools": {
+    "file": "airtable-com-developers-agents-mcp-tools-a337881f.txt",
+    "used_by": [
+      "airtable-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://aitoolsreview.co.uk/insights/ahrefs-claude-connector": {
+    "file": "aitoolsreview-co-uk-insights-ahrefs-claude-connector-75d7b609.txt",
+    "used_by": [
+      "ahrefs-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://axonaut.com/aide/connectez-axonaut/connecter-axonaut-et-claude-tutoriel-mcp": {
+    "file": "axonaut-com-aide-connectez-axonaut-connecter-axonaut-et-claude-tutoriel-mcp-3b7dccdb.txt",
+    "used_by": [
+      "axonaut-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://axonaut.com/fonctionnalites/api/mcp": {
+    "file": "axonaut-com-fonctionnalites-api-mcp-11c44e52.txt",
+    "used_by": [
+      "axonaut-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://axonaut.com/tarifs": {
+    "file": "axonaut-com-tarifs-d532d796.txt",
+    "used_by": [
+      "axonaut-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://bitovi.com/blog/figma-just-opened-the-canvas-to-agents.-heres-what-actually-happens": {
+    "file": "bitovi-com-blog-figma-just-opened-the-canvas-to-agents-heres-what-actually-happens-e40837c2.txt",
+    "used_by": [
+      "figma-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://buffer.com/integrations/claude": {
+    "file": "buffer-com-integrations-claude-019e2cc5.txt",
+    "used_by": [
+      "buffer-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://buffer.com/mcp": {
+    "file": "buffer-com-mcp-23593fa0.txt",
+    "used_by": [
+      "buffer-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://buffer.com/resources/how-to-post-on-social-media-from-claude/": {
+    "file": "buffer-com-resources-how-to-post-on-social-media-from-claude-13361815.txt",
+    "used_by": [
+      "buffer-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://cal.com/docs/mcp-server": {
+    "file": "cal-com-docs-mcp-server-13b40f7e.txt",
+    "used_by": [
+      "cal-com-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://calendly.com/help/connect-calendly-to-your-ai-tools": {
+    "file": "calendly-com-help-connect-calendly-to-your-ai-tools-86bbfe0b.txt",
+    "used_by": [
+      "calendly-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://claude.ai/directory/ahrefs": {
+    "file": "claude-ai-directory-ahrefs-44c82fb0.txt",
+    "used_by": [
+      "ahrefs-mcp"
+    ]
+  },
+  "https://claude.ai/directory/airtable": {
+    "file": "claude-ai-directory-airtable-3890f90b.txt",
+    "used_by": [
+      "airtable-mcp"
+    ]
+  },
+  "https://claude.ai/directory/buffer": {
+    "file": "claude-ai-directory-buffer-ac9a7bd2.txt",
+    "used_by": [
+      "buffer-mcp"
+    ]
+  },
+  "https://claude.ai/directory/calendly": {
+    "file": "claude-ai-directory-calendly-c482ec8a.txt",
+    "used_by": [
+      "calendly-mcp"
+    ]
+  },
+  "https://claude.ai/directory/canva": {
+    "file": "claude-ai-directory-canva-a7beef49.txt",
+    "used_by": [
+      "canva-mcp"
+    ]
+  },
+  "https://claude.ai/directory/clickup": {
+    "file": "claude-ai-directory-clickup-d728d299.txt",
+    "used_by": [
+      "clickup-mcp"
+    ]
+  },
+  "https://claude.ai/directory/figma": {
+    "file": "claude-ai-directory-figma-14e7705e.txt",
+    "used_by": [
+      "figma-mcp"
+    ]
+  },
+  "https://claude.ai/directory/hubspot": {
+    "file": "claude-ai-directory-hubspot-6a9bc2e9.txt",
+    "used_by": [
+      "hubspot-mcp"
+    ]
+  },
+  "https://claude.ai/directory/make": {
+    "file": "claude-ai-directory-make-4ea69e6d.txt",
+    "used_by": [
+      "make-mcp"
+    ]
+  },
+  "https://claude.ai/directory/miro": {
+    "file": "claude-ai-directory-miro-9de6ce1b.txt",
+    "used_by": [
+      "miro-mcp"
+    ]
+  },
+  "https://claude.ai/directory/notion": {
+    "file": "claude-ai-directory-notion-69f303f8.txt",
+    "used_by": [
+      "notion-mcp"
+    ]
+  },
+  "https://claude.ai/directory/shopify": {
+    "file": "claude-ai-directory-shopify-e4b4c595.txt",
+    "used_by": [
+      "shopify-mcp"
+    ]
+  },
+  "https://claude.ai/directory/slack": {
+    "file": "claude-ai-directory-slack-76e6433d.txt",
+    "used_by": [
+      "slack-mcp"
+    ]
+  },
+  "https://claude.ai/directory/stripe": {
+    "file": "claude-ai-directory-stripe-f9f228fb.txt",
+    "used_by": [
+      "stripe-mcp"
+    ]
+  },
+  "https://claude.ai/directory/tally": {
+    "file": "claude-ai-directory-tally-17462c3e.txt",
+    "used_by": [
+      "tally-mcp"
+    ]
+  },
+  "https://claude.ai/directory/webflow": {
+    "file": "claude-ai-directory-webflow-7b96252d.txt",
+    "used_by": [
+      "webflow-mcp"
+    ]
+  },
+  "https://claude.ai/directory/zapier": {
+    "file": "claude-ai-directory-zapier-adcc7e39.txt",
+    "used_by": [
+      "zapier-mcp"
+    ]
+  },
+  "https://claude.com/docs/connectors/slack": {
+    "file": "claude-com-docs-connectors-slack-e5521c1a.txt",
+    "used_by": [
+      "slack-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://claude.com/marketplace/plugins/asana-connector": {
+    "file": "claude-com-marketplace-plugins-asana-connector-e291fe42.txt",
+    "used_by": [
+      "asana-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://claude.com/marketplace/plugins/github": {
+    "file": "claude-com-marketplace-plugins-github-1d9f9d57.txt",
+    "used_by": [
+      "github-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://claude.com/marketplace/plugins/granola": {
+    "file": "claude-com-marketplace-plugins-granola-73b4c5b9.txt",
+    "used_by": [
+      "granola-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://claude.com/marketplace/plugins/intuit-mailchimp": {
+    "file": "claude-com-marketplace-plugins-intuit-mailchimp-d29c19cb.txt",
+    "used_by": [
+      "mailchimp-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://claude.com/marketplace/plugins/jotform": {
+    "file": "claude-com-marketplace-plugins-jotform-f7972c16.txt",
+    "used_by": [
+      "jotform-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://claude.com/marketplace/plugins/microsoft-clarity": {
+    "file": "claude-com-marketplace-plugins-microsoft-clarity-6ea5afe5.txt",
+    "used_by": [
+      "microsoft-clarity-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://claude.com/marketplace/plugins/monday": {
+    "file": "claude-com-marketplace-plugins-monday-d6bff934.txt",
+    "used_by": [
+      "monday-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://claude.com/marketplace/plugins/paypal-connector": {
+    "file": "claude-com-marketplace-plugins-paypal-connector-560ac926.txt",
+    "used_by": [
+      "paypal-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://claude.com/marketplace/plugins/semrush": {
+    "file": "claude-com-marketplace-plugins-semrush-ebd2856b.txt",
+    "used_by": [
+      "semrush-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://claude.com/marketplace/plugins/small-business": {
+    "file": "claude-com-marketplace-plugins-small-business-06d069c2.txt",
+    "used_by": [
+      "contract-review",
+      "invoice-chase",
+      "proposal-builder",
+      "social-content-engine"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://claude.com/marketplace/plugins/squarespace": {
+    "file": "claude-com-marketplace-plugins-squarespace-98878e0d.txt",
+    "used_by": [
+      "squarespace-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://claude.com/marketplace/plugins/wix-connector": {
+    "file": "claude-com-marketplace-plugins-wix-connector-f05c15a6.txt",
+    "used_by": [
+      "wix-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://claude.com/marketplace/plugins/zoom-for-claude": {
+    "file": "claude-com-marketplace-plugins-zoom-for-claude-4fca3d71.txt",
+    "used_by": [
+      "zoom-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://clickup.com/blog/how-to-use-clickup-mcp-server/": {
+    "file": "clickup-com-blog-how-to-use-clickup-mcp-server-a199ef18.txt",
+    "used_by": [
+      "clickup-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://code.claude.com/docs/en/skills": {
+    "file": "code-claude-com-docs-en-skills-542f21c1.txt",
+    "used_by": [
+      "docx",
+      "pptx",
+      "xlsx"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://community.calendly.com/featured-tips-tricks-32/connect-calendly-to-claude-and-other-ai-tools-5451": {
+    "file": "community-calendly-com-featured-tips-tricks-32-connect-calendly-to-claude-and-other-ai-tools-5451-8b546ba1.txt",
+    "used_by": [
+      "calendly-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://community.hubspot.com/t/claude-connector-error/155274": {
+    "file": "community-hubspot-com-t-claude-connector-error-155274-5d5564af.txt",
+    "used_by": [
+      "hubspot-mcp"
+    ]
+  },
+  "https://community.make.com/t/failing-to-access-my-scenario-from-claude-desktop-via-makes-mcp-server/101061": {
+    "file": "community-make-com-t-failing-to-access-my-scenario-from-claude-desktop-via-makes-mcp-server-101061-50352b54.txt",
+    "used_by": [
+      "make-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://community.make.com/t/make-mcp-server-chatgpt-mcp-app-connects-but-scenarios-never-execute/102464": {
+    "file": "community-make-com-t-make-mcp-server-chatgpt-mcp-app-connects-but-scenarios-never-execute-102464-cbf0856f.txt",
+    "used_by": [
+      "make-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://community.openai.com/t/trusted-approval-policy-for-repeated-connector-write-actions/1381447": {
+    "file": "community-openai-com-t-trusted-approval-policy-for-repeated-connector-write-actions-1381447-a97d5746.txt",
+    "used_by": [
+      "notion-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://community.zapier.com/troubleshooting-99/zapier-says-i-m-over-my-100-task-limit-after-using-25-task-53856": {
+    "file": "community-zapier-com-troubleshooting-99-zapier-says-i-m-over-my-100-task-limit-after-using-25-task-5-79835ccc.txt",
+    "used_by": [
+      "zapier-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp": {
+    "file": "dev-wix-com-docs-sdk-articles-use-the-wix-mcp-about-the-wix-mcp-49c29bf1.txt",
+    "used_by": [
+      "wix-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developer.calendly.com/docs/mcp/calendly-mcp-server": {
+    "file": "developer-calendly-com-docs-mcp-calendly-mcp-server-c3904984.txt",
+    "used_by": [
+      "calendly-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developer.calendly.com/docs/mcp/supported-tools": {
+    "file": "developer-calendly-com-docs-mcp-supported-tools-0aef4f15.txt",
+    "used_by": [
+      "calendly-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server": {
+    "file": "developer-clickup-com-docs-connect-an-ai-assistant-to-clickups-mcp-server-e08bbf8a.txt",
+    "used_by": [
+      "clickup-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server-1": {
+    "file": "developer-clickup-com-docs-connect-an-ai-assistant-to-clickups-mcp-server-1-8edbcf22.txt",
+    "used_by": [
+      "clickup-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developer.clickup.com/docs/mcp-tools": {
+    "file": "developer-clickup-com-docs-mcp-tools-a7111cfe.txt",
+    "used_by": [
+      "clickup-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developer.paypal.com/ai-tools/mcp-server": {
+    "file": "developer-paypal-com-ai-tools-mcp-server-6080b52e.txt",
+    "used_by": [
+      "paypal-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developer.semrush.com/api/introduction/semrush-mcp/": {
+    "file": "developer-semrush-com-api-introduction-semrush-mcp-6becfe88.txt",
+    "used_by": [
+      "semrush-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.asana.com/docs/mcp-tools-reference": {
+    "file": "developers-asana-com-docs-mcp-tools-reference-2e8f5f4f.txt",
+    "used_by": [
+      "asana-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.asana.com/docs/using-asanas-mcp-server": {
+    "file": "developers-asana-com-docs-using-asanas-mcp-server-87cb2b1d.txt",
+    "used_by": [
+      "asana-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.brevo.com/docs/brevo-skills": {
+    "file": "developers-brevo-com-docs-brevo-skills-15a9fb13.txt",
+    "used_by": [
+      "brevo-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.brevo.com/docs/integration-guide": {
+    "file": "developers-brevo-com-docs-integration-guide-85f4db6c.txt",
+    "used_by": [
+      "brevo-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.brevo.com/docs/mcp-protocol": {
+    "file": "developers-brevo-com-docs-mcp-protocol-fc4edbff.txt",
+    "used_by": [
+      "brevo-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.buffer.com/guides/integrations/mcp.html": {
+    "file": "developers-buffer-com-guides-integrations-mcp-html-1378cd39.txt",
+    "used_by": [
+      "buffer-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.deepl.com/docs/mcp": {
+    "file": "developers-deepl-com-docs-mcp-25532682.txt",
+    "used_by": [
+      "deepl-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.figma.com/docs/figma-mcp-server/local-server-installation/": {
+    "file": "developers-figma-com-docs-figma-mcp-server-local-server-installation-ed2ea0bf.txt",
+    "used_by": [
+      "figma-mcp-desktop",
+      "figma-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/": {
+    "file": "developers-figma-com-docs-figma-mcp-server-rate-limits-access-4a6425df.txt",
+    "used_by": [
+      "figma-mcp-desktop",
+      "figma-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/": {
+    "file": "developers-figma-com-docs-figma-mcp-server-remote-server-installation-7775cd19.txt",
+    "used_by": [
+      "figma-mcp-desktop",
+      "figma-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/": {
+    "file": "developers-figma-com-docs-figma-mcp-server-tools-and-prompts-14da1544.txt",
+    "used_by": [
+      "figma-mcp-desktop",
+      "figma-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.figma.com/docs/figma-mcp-server/write-to-canvas": {
+    "file": "developers-figma-com-docs-figma-mcp-server-write-to-canvas-3e2e4c68.txt",
+    "used_by": [
+      "figma-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.google.com/analytics/devguides/agent-skills": {
+    "file": "developers-google-com-analytics-devguides-agent-skills-5896d9e8.txt",
+    "used_by": [
+      "google-analytics-admin-api-basics",
+      "google-analytics-data-api-basics"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.google.com/analytics/devguides/MCP": {
+    "file": "developers-google-com-analytics-devguides-mcp-7b470a79.txt",
+    "used_by": [
+      "google-analytics-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.google.com/workspace/guides/configure-mcp-servers": {
+    "file": "developers-google-com-workspace-guides-configure-mcp-servers-7c05c060.txt",
+    "used_by": [
+      "google-workspace-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.google.com/workspace/guides/mcp-elicitation": {
+    "file": "developers-google-com-workspace-guides-mcp-elicitation-226c9d9b.txt",
+    "used_by": [
+      "google-workspace-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.google.com/workspace/guides/mcp-server-tools": {
+    "file": "developers-google-com-workspace-guides-mcp-server-tools-ff5e494f.txt",
+    "used_by": [
+      "google-workspace-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.google.com/workspace/guides/quota-pricing": {
+    "file": "developers-google-com-workspace-guides-quota-pricing-17659f48.txt",
+    "used_by": [
+      "google-workspace-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.heygen.com/docs/mcp": {
+    "file": "developers-heygen-com-docs-mcp-41f8fe1f.txt",
+    "used_by": [
+      "heygen-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.heygen.com/docs/mcp/claude": {
+    "file": "developers-heygen-com-docs-mcp-claude-a013850b.txt",
+    "used_by": [
+      "heygen-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.hubspot.com/changelog/remote-hubspot-mcp-server-is-now-generally-available": {
+    "file": "developers-hubspot-com-changelog-remote-hubspot-mcp-server-is-now-generally-available-a093f044.txt",
+    "used_by": [
+      "hubspot-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server": {
+    "file": "developers-hubspot-com-docs-apps-developer-platform-build-apps-integrate-with-the-remote-hubspot-mcp-5ed05c1f.txt",
+    "used_by": [
+      "hubspot-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.kit.com/mcp/kit-mcp": {
+    "file": "developers-kit-com-mcp-kit-mcp-cbea313a.txt",
+    "used_by": [
+      "kit-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.mailerlite.com/mcp": {
+    "file": "developers-mailerlite-com-mcp-f493fd00.txt",
+    "used_by": [
+      "mailerlite-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.mailerlite.com/mcp/examples": {
+    "file": "developers-mailerlite-com-mcp-examples-319ab4eb.txt",
+    "used_by": [
+      "mailerlite-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.make.com/mcp-server/": {
+    "file": "developers-make-com-mcp-server-afd9bace.txt",
+    "used_by": [
+      "make-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.make.com/mcp-server/connect-using-oauth/usage-with-claude": {
+    "file": "developers-make-com-mcp-server-connect-using-oauth-usage-with-claude-61b2428e.txt",
+    "used_by": [
+      "make-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.miro.com/docs/connecting-miro-mcp-to-ai-coding-tools": {
+    "file": "developers-miro-com-docs-connecting-miro-mcp-to-ai-coding-tools-6de49fe2.txt",
+    "used_by": [
+      "miro-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.miro.com/docs/mcp-usage-and-daily-limits": {
+    "file": "developers-miro-com-docs-mcp-usage-and-daily-limits-3f35271f.txt",
+    "used_by": [
+      "miro-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.miro.com/docs/miro-mcp": {
+    "file": "developers-miro-com-docs-miro-mcp-cb40e9c2.txt",
+    "used_by": [
+      "miro-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.miro.com/docs/miro-mcp-server-frequently-asked-questions": {
+    "file": "developers-miro-com-docs-miro-mcp-server-frequently-asked-questions-8ae3ad9d.txt",
+    "used_by": [
+      "miro-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.miro.com/docs/miro-mcp-tools": {
+    "file": "developers-miro-com-docs-miro-mcp-tools-b055e7bf.txt",
+    "used_by": [
+      "miro-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.notion.com/guides/mcp/get-started-with-mcp": {
+    "file": "developers-notion-com-guides-mcp-get-started-with-mcp-f8e79f87.txt",
+    "used_by": [
+      "notion-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.notion.com/guides/mcp/mcp-supported-tools": {
+    "file": "developers-notion-com-guides-mcp-mcp-supported-tools-c7ce5243.txt",
+    "used_by": [
+      "notion-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.notion.com/guides/mcp/notion-skills": {
+    "file": "developers-notion-com-guides-mcp-notion-skills-8506330c.txt",
+    "used_by": [
+      "notion-skills"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.notion.com/guides/mcp/overview": {
+    "file": "developers-notion-com-guides-mcp-overview-6328c9f6.txt",
+    "used_by": [
+      "notion-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.notion.com/guides/mcp/rate-limits": {
+    "file": "developers-notion-com-guides-mcp-rate-limits-abcc3ef8.txt",
+    "used_by": [
+      "notion-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.openai.com/api/docs/guides/developer-mode": {
+    "file": "developers-openai-com-api-docs-guides-developer-mode-b72da2d7.txt",
+    "used_by": [
+      "stripe-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.tally.so/api-reference/mcp": {
+    "file": "developers-tally-so-api-reference-mcp-89f6408c.txt",
+    "used_by": [
+      "tally-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.webflow.com/mcp/reference/getting-started": {
+    "file": "developers-webflow-com-mcp-reference-getting-started-8d8f74dd.txt",
+    "used_by": [
+      "webflow-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.webflow.com/mcp/reference/overview": {
+    "file": "developers-webflow-com-mcp-reference-overview-815042d5.txt",
+    "used_by": [
+      "webflow-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.webflow.com/mcp/reference/skills": {
+    "file": "developers-webflow-com-mcp-reference-skills-2dc15c8e.txt",
+    "used_by": [
+      "webflow-mcp",
+      "accessibility-audit",
+      "bulk-cms-update",
+      "site-audit",
+      "webflow-asset-audit",
+      "webflow-cli-troubleshooter",
+      "webflow-cloud-commands",
+      "webflow-cms-best-practices",
+      "webflow-cms-collection-setup",
+      "webflow-code-component-deployment-guide",
+      "webflow-code-component-dev-environment",
+      "webflow-code-components",
+      "webflow-component-scaffold",
+      "webflow-convert-component",
+      "webflow-custom-code-management",
+      "webflow-designer-extensions",
+      "webflow-devlink-commands",
+      "webflow-flowkit-naming",
+      "webflow-link-checker",
+      "webflow-safe-publish",
+      "webflow-site-activity-log",
+      "webflow-troubleshoot-code-component-deployment",
+      "webflow-validate-code-components"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.webflow.com/mcp/tools/data-tools": {
+    "file": "developers-webflow-com-mcp-tools-data-tools-3923b258.txt",
+    "used_by": [
+      "webflow-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.zoom.us/docs/mcp/": {
+    "file": "developers-zoom-us-docs-mcp-537ad84c.txt",
+    "used_by": [
+      "zoom-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://developers.zoom.us/docs/mcp/llms-full.txt": {
+    "file": "developers-zoom-us-docs-mcp-llms-full-txt-1d708091.txt",
+    "used_by": [
+      "zoom-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.abby.fr/mcp/catalogue": {
+    "file": "docs-abby-fr-mcp-catalogue-f47cf2ae.txt",
+    "used_by": [
+      "abby-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.abby.fr/mcp/clients": {
+    "file": "docs-abby-fr-mcp-clients-5aa5a98d.txt",
+    "used_by": [
+      "abby-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.abby.fr/mcp/declarations-urssaf": {
+    "file": "docs-abby-fr-mcp-declarations-urssaf-9c3c6423.txt",
+    "used_by": [
+      "abby-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.abby.fr/mcp/demarrer": {
+    "file": "docs-abby-fr-mcp-demarrer-4497894d.txt",
+    "used_by": [
+      "abby-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.abby.fr/mcp/facturation": {
+    "file": "docs-abby-fr-mcp-facturation-90edb277.txt",
+    "used_by": [
+      "abby-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.abby.fr/mcp/flux-de-travail": {
+    "file": "docs-abby-fr-mcp-flux-de-travail-7c4622eb.txt",
+    "used_by": [
+      "abby-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.ahrefs.com/en/mcp/docs/introduction": {
+    "file": "docs-ahrefs-com-en-mcp-docs-introduction-3ef3a12a.txt",
+    "used_by": [
+      "ahrefs-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.fireflies.ai/getting-started/mcp-configuration": {
+    "file": "docs-fireflies-ai-getting-started-mcp-configuration-f565fa12.txt",
+    "used_by": [
+      "fireflies-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.fireflies.ai/mcp-tools/overview": {
+    "file": "docs-fireflies-ai-mcp-tools-overview-5b9e67e2.txt",
+    "used_by": [
+      "fireflies-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server": {
+    "file": "docs-github-com-en-copilot-how-tos-copilot-in-your-ide-customize-copilot-extend-copilot-with-tools-a-83ea009e.txt",
+    "used_by": [
+      "github-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.granola.ai/help-center/sharing/integrations/mcp": {
+    "file": "docs-granola-ai-help-center-sharing-integrations-mcp-8d098643.txt",
+    "used_by": [
+      "granola-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.mcp.axonaut.com/fr/": {
+    "file": "docs-mcp-axonaut-com-fr-257a047c.txt",
+    "used_by": [
+      "axonaut-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.mcp.axonaut.com/fr/clients/catalogue-outils/": {
+    "file": "docs-mcp-axonaut-com-fr-clients-catalogue-outils-e153925f.txt",
+    "used_by": [
+      "axonaut-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.n8n.io/connect/connect-to-n8n-mcp-server": {
+    "file": "docs-n8n-io-connect-connect-to-n8n-mcp-server-67d67a36.txt",
+    "used_by": [
+      "n8n-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-client-examples": {
+    "file": "docs-n8n-io-connect-connect-to-n8n-mcp-server-mcp-client-examples-8fde9096.txt",
+    "used_by": [
+      "n8n-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference": {
+    "file": "docs-n8n-io-connect-connect-to-n8n-mcp-server-mcp-server-tools-reference-9c090fd3.txt",
+    "used_by": [
+      "n8n-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.qonto.com/mcp/authentication": {
+    "file": "docs-qonto-com-mcp-authentication-dafed5a7.txt",
+    "used_by": [
+      "qonto-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.qonto.com/mcp/capabilities": {
+    "file": "docs-qonto-com-mcp-capabilities-d25a78df.txt",
+    "used_by": [
+      "qonto-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.qonto.com/mcp/multi-organization": {
+    "file": "docs-qonto-com-mcp-multi-organization-3eb6ffa0.txt",
+    "used_by": [
+      "qonto-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.qonto.com/mcp/overview": {
+    "file": "docs-qonto-com-mcp-overview-99f429ab.txt",
+    "used_by": [
+      "qonto-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.qonto.com/mcp/security": {
+    "file": "docs-qonto-com-mcp-security-b696d477.txt",
+    "used_by": [
+      "qonto-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.qonto.com/mcp/terms-and-disclosures": {
+    "file": "docs-qonto-com-mcp-terms-and-disclosures-7de192bc.txt",
+    "used_by": [
+      "qonto-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.qonto.com/mcp/tools/invoices": {
+    "file": "docs-qonto-com-mcp-tools-invoices-e34d90c4.txt",
+    "used_by": [
+      "qonto-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.slack.dev/ai/slack-mcp-server/": {
+    "file": "docs-slack-dev-ai-slack-mcp-server-6c5eedff.txt",
+    "used_by": [
+      "slack-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.slack.dev/changelog/2026/02/17/slack-mcp/": {
+    "file": "docs-slack-dev-changelog-2026-02-17-slack-mcp-7bb6ebd7.txt",
+    "used_by": [
+      "slack-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.stripe.com/.well-known/skills/index.json": {
+    "file": "docs-stripe-com-well-known-skills-index-json-fae068eb.txt",
+    "used_by": [
+      "connect-recommend",
+      "connect-required-verification-information",
+      "metronome",
+      "stripe-apps",
+      "stripe-best-practices",
+      "stripe-directory",
+      "stripe-docs",
+      "stripe-implementation-planner",
+      "stripe-pay",
+      "stripe-projects"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.stripe.com/account/approvals.md": {
+    "file": "docs-stripe-com-account-approvals-md-3bc63edc.txt",
+    "used_by": [
+      "stripe-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.stripe.com/agents/plugin.md": {
+    "file": "docs-stripe-com-agents-plugin-md-271ef595.txt",
+    "used_by": [
+      "stripe-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.stripe.com/invoicing/send-email": {
+    "file": "docs-stripe-com-invoicing-send-email-2fc040ce.txt",
+    "used_by": [
+      "stripe-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.stripe.com/mcp": {
+    "file": "docs-stripe-com-mcp-ee420df4.txt",
+    "used_by": [
+      "stripe-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.stripe.com/skills.md": {
+    "file": "docs-stripe-com-skills-md-0416d7f1.txt",
+    "used_by": [
+      "stripe-mcp",
+      "connect-recommend",
+      "connect-required-verification-information",
+      "metronome",
+      "stripe-apps",
+      "stripe-best-practices",
+      "stripe-directory",
+      "stripe-docs",
+      "stripe-implementation-planner",
+      "stripe-pay",
+      "stripe-projects"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.zapier.com/mcp/get-started/connect/claude": {
+    "file": "docs-zapier-com-mcp-get-started-connect-claude-aa9b65b8.txt",
+    "used_by": [
+      "zapier-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.zapier.com/mcp/get-started/quickstart": {
+    "file": "docs-zapier-com-mcp-get-started-quickstart-292c6a70.txt",
+    "used_by": [
+      "zapier-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.zapier.com/mcp/manage/configure-your-actions": {
+    "file": "docs-zapier-com-mcp-manage-configure-your-actions-5c9d79ee.txt",
+    "used_by": [
+      "zapier-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.zapier.com/mcp/overview/how-tools-work": {
+    "file": "docs-zapier-com-mcp-overview-how-tools-work-2fa6e073.txt",
+    "used_by": [
+      "zapier-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://docs.zapier.com/mcp/overview/usage": {
+    "file": "docs-zapier-com-mcp-overview-usage-7c4347de.txt",
+    "used_by": [
+      "zapier-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp": {
+    "file": "elevenlabs-io-docs-eleven-agents-operate-hosted-mcp-e59a574f.txt",
+    "used_by": [
+      "elevenlabs-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://elevenlabs.io/docs/eleven-api/resources/mcp-server": {
+    "file": "elevenlabs-io-docs-eleven-api-resources-mcp-server-1e18f735.txt",
+    "used_by": [
+      "elevenlabs-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://feedback.clickup.com/feature-requests/p/mcp-feature-request-thread": {
+    "file": "feedback-clickup-com-feature-requests-p-mcp-feature-request-thread-c29d79c4.txt",
+    "used_by": [
+      "clickup-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://forum.cursor.com/t/slack-mcp-oauth-requests-may-2026-scopes-but-slack-marks-them-unapproved-so-cursor-only-exposes-old-14-tools/165743": {
+    "file": "forum-cursor-com-t-slack-mcp-oauth-requests-may-2026-scopes-but-slack-marks-them-unapproved-so-curso-cf004684.txt",
+    "used_by": [
+      "slack-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://forum.figma.com/report-a-problem-6/dev-mode-mcp-server-shows-connected-but-isn-t-actually-working-57726": {
+    "file": "forum-figma-com-report-a-problem-6-dev-mode-mcp-server-shows-connected-but-isn-t-actually-working-57-61683188.txt",
+    "used_by": [
+      "figma-mcp-desktop"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://forum.figma.com/report-a-problem-6/use-figma-write-to-canvas-tool-missing-read-tools-work-fine-full-seat-56176": {
+    "file": "forum-figma-com-report-a-problem-6-use-figma-write-to-canvas-tool-missing-read-tools-work-fine-full--729ac784.txt",
+    "used_by": [
+      "figma-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/Airtable/skills": {
+    "file": "github-com-airtable-skills-49f496fd.txt",
+    "used_by": [
+      "airtable-marketing-ops",
+      "airtable-sales-ops"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops": {
+    "file": "github-com-airtable-skills-tree-main-plugins-airtable-skills-marketing-ops-c64117b3.txt",
+    "used_by": [
+      "airtable-marketing-ops"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops": {
+    "file": "github-com-airtable-skills-tree-main-plugins-airtable-skills-sales-ops-4ae20a17.txt",
+    "used_by": [
+      "airtable-sales-ops"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/claude-code/issues/61139": {
+    "file": "github-com-anthropics-claude-code-issues-61139-2effd787.txt",
+    "used_by": [
+      "shopify-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique": {
+    "file": "github-com-anthropics-knowledge-work-plugins-tree-main-design-skills-design-critique-a1abfd56.txt",
+    "used_by": [
+      "design-critique"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief": {
+    "file": "github-com-anthropics-knowledge-work-plugins-tree-main-marketing-skills-competitive-brief-4cf5bb07.txt",
+    "used_by": [
+      "competitive-brief"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content": {
+    "file": "github-com-anthropics-knowledge-work-plugins-tree-main-marketing-skills-draft-content-ede702e9.txt",
+    "used_by": [
+      "draft-content"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence": {
+    "file": "github-com-anthropics-knowledge-work-plugins-tree-main-marketing-skills-email-sequence-32c193ef.txt",
+    "used_by": [
+      "email-sequence"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit": {
+    "file": "github-com-anthropics-knowledge-work-plugins-tree-main-marketing-skills-seo-audit-e8596b99.txt",
+    "used_by": [
+      "seo-audit"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report": {
+    "file": "github-com-anthropics-knowledge-work-plugins-tree-main-operations-skills-status-report-45d76974.txt",
+    "used_by": [
+      "status-report"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep": {
+    "file": "github-com-anthropics-knowledge-work-plugins-tree-main-sales-skills-call-prep-9412a80a.txt",
+    "used_by": [
+      "call-prep"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review": {
+    "file": "github-com-anthropics-knowledge-work-plugins-tree-main-small-business-skills-contract-review-a6969da4.txt",
+    "used_by": [
+      "contract-review"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase": {
+    "file": "github-com-anthropics-knowledge-work-plugins-tree-main-small-business-skills-invoice-chase-5015c505.txt",
+    "used_by": [
+      "invoice-chase"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder": {
+    "file": "github-com-anthropics-knowledge-work-plugins-tree-main-small-business-skills-proposal-builder-387ef537.txt",
+    "used_by": [
+      "proposal-builder"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine": {
+    "file": "github-com-anthropics-knowledge-work-plugins-tree-main-small-business-skills-social-content-engine-356d9d51.txt",
+    "used_by": [
+      "social-content-engine"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md": {
+    "file": "github-com-anthropics-skills-blob-main-skills-skill-creator-skill-md-38dd0276.txt",
+    "used_by": [
+      "skill-creator"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/skills/tree/main/skills/docx": {
+    "file": "github-com-anthropics-skills-tree-main-skills-docx-ca93444c.txt",
+    "used_by": [
+      "docx"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/skills/tree/main/skills/frontend-design": {
+    "file": "github-com-anthropics-skills-tree-main-skills-frontend-design-e23d438a.txt",
+    "used_by": [
+      "frontend-design"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/skills/tree/main/skills/pdf": {
+    "file": "github-com-anthropics-skills-tree-main-skills-pdf-ea80f09e.txt",
+    "used_by": [
+      "pdf"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/skills/tree/main/skills/pptx": {
+    "file": "github-com-anthropics-skills-tree-main-skills-pptx-7ef71285.txt",
+    "used_by": [
+      "pptx"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/skills/tree/main/skills/skill-creator": {
+    "file": "github-com-anthropics-skills-tree-main-skills-skill-creator-8a778477.txt",
+    "used_by": [
+      "skill-creator"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/skills/tree/main/skills/theme-factory": {
+    "file": "github-com-anthropics-skills-tree-main-skills-theme-factory-8caa7ed6.txt",
+    "used_by": [
+      "theme-factory"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/anthropics/skills/tree/main/skills/xlsx": {
+    "file": "github-com-anthropics-skills-tree-main-skills-xlsx-4ee2ee85.txt",
+    "used_by": [
+      "xlsx"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/atlassian/trello-mcp-server": {
+    "file": "github-com-atlassian-trello-mcp-server-678b5f93.txt",
+    "used_by": [
+      "trello-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer": {
+    "file": "github-com-canva-sdks-canva-skills-tree-main-plugins-canva-skills-canva-create-flyer-31c626fc.txt",
+    "used_by": [
+      "canva-create-flyer"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media": {
+    "file": "github-com-canva-sdks-canva-skills-tree-main-plugins-canva-skills-canva-resize-for-social-media-b9601b91.txt",
+    "used_by": [
+      "canva-resize-for-social-media"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/figma/mcp-server-guide": {
+    "file": "github-com-figma-mcp-server-guide-4a806a43.txt",
+    "used_by": [
+      "figma-code-connect",
+      "figma-code-workflows",
+      "figma-create-new-file",
+      "figma-generate-design",
+      "figma-generate-diagram",
+      "figma-generate-library",
+      "figma-spec",
+      "figma-swiftui",
+      "figma-use-figjam",
+      "figma-use-slides",
+      "figma-use"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-connect": {
+    "file": "github-com-figma-mcp-server-guide-tree-main-skills-figma-code-connect-41e7ffa7.txt",
+    "used_by": [
+      "figma-code-connect"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-workflows": {
+    "file": "github-com-figma-mcp-server-guide-tree-main-skills-figma-code-workflows-4f47f5fd.txt",
+    "used_by": [
+      "figma-code-workflows"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-create-new-file": {
+    "file": "github-com-figma-mcp-server-guide-tree-main-skills-figma-create-new-file-5d672524.txt",
+    "used_by": [
+      "figma-create-new-file"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-design": {
+    "file": "github-com-figma-mcp-server-guide-tree-main-skills-figma-generate-design-36804474.txt",
+    "used_by": [
+      "figma-generate-design"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram": {
+    "file": "github-com-figma-mcp-server-guide-tree-main-skills-figma-generate-diagram-ea21d320.txt",
+    "used_by": [
+      "figma-generate-diagram"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library": {
+    "file": "github-com-figma-mcp-server-guide-tree-main-skills-figma-generate-library-16befca4.txt",
+    "used_by": [
+      "figma-generate-library"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-spec": {
+    "file": "github-com-figma-mcp-server-guide-tree-main-skills-figma-spec-7ee302fb.txt",
+    "used_by": [
+      "figma-spec"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-swiftui": {
+    "file": "github-com-figma-mcp-server-guide-tree-main-skills-figma-swiftui-177a7ab3.txt",
+    "used_by": [
+      "figma-swiftui"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use": {
+    "file": "github-com-figma-mcp-server-guide-tree-main-skills-figma-use-ded65900.txt",
+    "used_by": [
+      "figma-use"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam": {
+    "file": "github-com-figma-mcp-server-guide-tree-main-skills-figma-use-figjam-2cf177fd.txt",
+    "used_by": [
+      "figma-use-figjam"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides": {
+    "file": "github-com-figma-mcp-server-guide-tree-main-skills-figma-use-slides-c70cdc39.txt",
+    "used_by": [
+      "figma-use-slides"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/github/github-mcp-server": {
+    "file": "github-com-github-github-mcp-server-faa31886.txt",
+    "used_by": [
+      "github-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/github/github-mcp-server/blob/main/docs/installation-guides/install-claude.md": {
+    "file": "github-com-github-github-mcp-server-blob-main-docs-installation-guides-install-claude-md-d9f373bc.txt",
+    "used_by": [
+      "github-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md": {
+    "file": "github-com-github-github-mcp-server-blob-main-docs-remote-server-md-9588d6f1.txt",
+    "used_by": [
+      "github-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/google/skills/tree/main/skills/analytics/google-analytics-admin-api-basics": {
+    "file": "github-com-google-skills-tree-main-skills-analytics-google-analytics-admin-api-basics-d92817ca.txt",
+    "used_by": [
+      "google-analytics-admin-api-basics"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/google/skills/tree/main/skills/analytics/google-analytics-data-api-basics": {
+    "file": "github-com-google-skills-tree-main-skills-analytics-google-analytics-data-api-basics-889a243f.txt",
+    "used_by": [
+      "google-analytics-data-api-basics"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/googleanalytics/google-analytics-mcp": {
+    "file": "github-com-googleanalytics-google-analytics-mcp-228d4564.txt",
+    "used_by": [
+      "google-analytics-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/googleanalytics/google-analytics-mcp/issues/106": {
+    "file": "github-com-googleanalytics-google-analytics-mcp-issues-106-1957b6e9.txt",
+    "used_by": [
+      "google-analytics-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/googleanalytics/google-analytics-mcp/issues/167": {
+    "file": "github-com-googleanalytics-google-analytics-mcp-issues-167-34c27ed4.txt",
+    "used_by": [
+      "google-analytics-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/HubSpot/agent-cli-skills": {
+    "file": "github-com-hubspot-agent-cli-skills-21c4686b.txt",
+    "used_by": [
+      "hubspot-crm-data-quality",
+      "hubspot-sales-reporting"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality": {
+    "file": "github-com-hubspot-agent-cli-skills-tree-main-crm-data-quality-f7128e5c.txt",
+    "used_by": [
+      "hubspot-crm-data-quality"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting": {
+    "file": "github-com-hubspot-agent-cli-skills-tree-main-sales-reporting-4aba78ba.txt",
+    "used_by": [
+      "hubspot-sales-reporting"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/integromat/make-skills": {
+    "file": "github-com-integromat-make-skills-8c38d8a7.txt",
+    "used_by": [
+      "make-credential-requests",
+      "make-endpoints",
+      "make-functions-v2",
+      "make-scenario-building",
+      "make-scenario-explore",
+      "make-scenario-operations",
+      "make-scenario-reference"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/integromat/make-skills/tree/main/skills/make-credential-requests": {
+    "file": "github-com-integromat-make-skills-tree-main-skills-make-credential-requests-5896e170.txt",
+    "used_by": [
+      "make-credential-requests"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/integromat/make-skills/tree/main/skills/make-endpoints": {
+    "file": "github-com-integromat-make-skills-tree-main-skills-make-endpoints-28765f92.txt",
+    "used_by": [
+      "make-endpoints"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/integromat/make-skills/tree/main/skills/make-functions-v2": {
+    "file": "github-com-integromat-make-skills-tree-main-skills-make-functions-v2-d24cf092.txt",
+    "used_by": [
+      "make-functions-v2"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-building": {
+    "file": "github-com-integromat-make-skills-tree-main-skills-make-scenario-building-ad7d5c93.txt",
+    "used_by": [
+      "make-scenario-building"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-explore": {
+    "file": "github-com-integromat-make-skills-tree-main-skills-make-scenario-explore-56a12d84.txt",
+    "used_by": [
+      "make-scenario-explore"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-operations": {
+    "file": "github-com-integromat-make-skills-tree-main-skills-make-scenario-operations-77c4e5a6.txt",
+    "used_by": [
+      "make-scenario-operations"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-reference": {
+    "file": "github-com-integromat-make-skills-tree-main-skills-make-scenario-reference-8a98bcff.txt",
+    "used_by": [
+      "make-scenario-reference"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture": {
+    "file": "github-com-makenotion-claude-code-notion-plugin-tree-main-skills-notion-knowledge-capture-d13d7125.txt",
+    "used_by": [
+      "notion-knowledge-capture"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/microsoft/clarity-mcp-server": {
+    "file": "github-com-microsoft-clarity-mcp-server-52d6cfb9.txt",
+    "used_by": [
+      "microsoft-clarity-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md": {
+    "file": "github-com-miroapp-miro-ai-blob-main-docs-agent-skills-overview-md-7cc7244c.txt",
+    "used_by": [
+      "miro-code-explain-on-board",
+      "miro-code-review",
+      "miro-code-spec"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-explain-on-board": {
+    "file": "github-com-miroapp-miro-ai-tree-main-skills-miro-code-explain-on-board-c829f468.txt",
+    "used_by": [
+      "miro-code-explain-on-board"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-review": {
+    "file": "github-com-miroapp-miro-ai-tree-main-skills-miro-code-review-d350d8b0.txt",
+    "used_by": [
+      "miro-code-review"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-spec": {
+    "file": "github-com-miroapp-miro-ai-tree-main-skills-miro-code-spec-2261f6a0.txt",
+    "used_by": [
+      "miro-code-spec"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/mondaycom/mcp": {
+    "file": "github-com-mondaycom-mcp-6382a7f6.txt",
+    "used_by": [
+      "monday-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/Shopify/Shopify-AI-Toolkit/tree/main/skills/shopify": {
+    "file": "github-com-shopify-shopify-ai-toolkit-tree-main-skills-shopify-4dd21ff2.txt",
+    "used_by": [
+      "shopify-ai-toolkit"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/stripe/ai/issues/600": {
+    "file": "github-com-stripe-ai-issues-600-55a03adf.txt",
+    "used_by": [
+      "stripe-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/stripe/ai/tree/main/skills/connect-recommend": {
+    "file": "github-com-stripe-ai-tree-main-skills-connect-recommend-8f99bb11.txt",
+    "used_by": [
+      "connect-recommend"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/stripe/ai/tree/main/skills/connect-required-verification-information": {
+    "file": "github-com-stripe-ai-tree-main-skills-connect-required-verification-information-d2b9c1d4.txt",
+    "used_by": [
+      "connect-required-verification-information"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/stripe/ai/tree/main/skills/metronome": {
+    "file": "github-com-stripe-ai-tree-main-skills-metronome-9fd1175b.txt",
+    "used_by": [
+      "metronome"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/stripe/ai/tree/main/skills/stripe-apps": {
+    "file": "github-com-stripe-ai-tree-main-skills-stripe-apps-ea226df8.txt",
+    "used_by": [
+      "stripe-apps"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/stripe/ai/tree/main/skills/stripe-directory": {
+    "file": "github-com-stripe-ai-tree-main-skills-stripe-directory-fda64d24.txt",
+    "used_by": [
+      "stripe-directory"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/stripe/ai/tree/main/skills/stripe-docs": {
+    "file": "github-com-stripe-ai-tree-main-skills-stripe-docs-b37fb970.txt",
+    "used_by": [
+      "stripe-docs"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/stripe/ai/tree/main/skills/stripe-implementation-planner": {
+    "file": "github-com-stripe-ai-tree-main-skills-stripe-implementation-planner-56c152d6.txt",
+    "used_by": [
+      "stripe-implementation-planner"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/stripe/ai/tree/main/skills/stripe-pay": {
+    "file": "github-com-stripe-ai-tree-main-skills-stripe-pay-8d2864f3.txt",
+    "used_by": [
+      "stripe-pay"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/stripe/ai/tree/main/skills/stripe-projects": {
+    "file": "github-com-stripe-ai-tree-main-skills-stripe-projects-5a27a2be.txt",
+    "used_by": [
+      "stripe-projects"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/todoist/todoist-mcp": {
+    "file": "github-com-todoist-todoist-mcp-75573d67.txt",
+    "used_by": [
+      "todoist-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills": {
+    "file": "github-com-webflow-webflow-skills-ae429c69.txt",
+    "used_by": [
+      "webflow-safe-publish"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-accessibility-audit-edc6ffa6.txt",
+    "used_by": [
+      "accessibility-audit"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-asset-audit-a79e64cc.txt",
+    "used_by": [
+      "webflow-asset-audit"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/bulk-cms-update": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-bulk-cms-update-ff4004f8.txt",
+    "used_by": [
+      "bulk-cms-update"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-cms-best-practices-c2d57d36.txt",
+    "used_by": [
+      "webflow-cms-best-practices"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-collection-setup": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-cms-collection-setup-bfbba52f.txt",
+    "used_by": [
+      "webflow-cms-collection-setup"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/code-component-command": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-code-component-command-095cf389.txt",
+    "used_by": [
+      "webflow-code-components"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/component-scaffold": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-component-scaffold-1be16d6f.txt",
+    "used_by": [
+      "webflow-component-scaffold"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/convert-component": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-convert-component-5550671c.txt",
+    "used_by": [
+      "webflow-convert-component"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/custom-code-management": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-custom-code-management-28d6a467.txt",
+    "used_by": [
+      "webflow-custom-code-management"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/deploy-guide": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-deploy-guide-8cab91fa.txt",
+    "used_by": [
+      "webflow-code-component-deployment-guide"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/designer-extension-command": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-designer-extension-command-ef103d4c.txt",
+    "used_by": [
+      "webflow-designer-extensions"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/devlink-command": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-devlink-command-0a33ef2d.txt",
+    "used_by": [
+      "webflow-devlink-commands"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/flowkit-naming": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-flowkit-naming-c73f77c6.txt",
+    "used_by": [
+      "webflow-flowkit-naming"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-link-checker-a7387ff2.txt",
+    "used_by": [
+      "webflow-link-checker"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/local-dev-setup": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-local-dev-setup-b0ed8333.txt",
+    "used_by": [
+      "webflow-code-component-dev-environment"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/pre-deploy-check": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-pre-deploy-check-3d7dd00b.txt",
+    "used_by": [
+      "webflow-validate-code-components"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/safe-publish": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-safe-publish-b7b16797.txt",
+    "used_by": [
+      "webflow-safe-publish"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-activity": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-site-activity-5147b62a.txt",
+    "used_by": [
+      "webflow-site-activity-log"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-site-audit-32c6333f.txt",
+    "used_by": [
+      "site-audit"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/troubleshoot-deploy": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-troubleshoot-deploy-6c3d87fb.txt",
+    "used_by": [
+      "webflow-troubleshoot-code-component-deployment"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cli-troubleshooter": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-webflow-cli-troubleshooter-11f9b8fa.txt",
+    "used_by": [
+      "webflow-cli-troubleshooter"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cloud-command": {
+    "file": "github-com-webflow-webflow-skills-tree-main-plugins-webflow-skills-skills-webflow-cloud-command-d8ae012a.txt",
+    "used_by": [
+      "webflow-cloud-commands"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://go.sellsy.com/applications/claude": {
+    "file": "go-sellsy-com-applications-claude-643cb3a6.txt",
+    "used_by": [
+      "sellsy-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://guide.fireflies.ai/articles/8272956938-learn-about-the-fireflies-mcp-server": {
+    "file": "guide-fireflies-ai-articles-8272956938-learn-about-the-fireflies-mcp-server-44913b7e.txt",
+    "used_by": [
+      "fireflies-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp": {
+    "file": "help-ahrefs-com-en-articles-13913559-getting-started-with-ahrefs-mcp-8fcf1645.txt",
+    "used_by": [
+      "ahrefs-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.clickup.com/hc/en-us/articles/33335772678423-What-is-ClickUp-MCP": {
+    "file": "help-clickup-com-hc-en-us-articles-33335772678423-what-is-clickup-mcp-e6beb519.txt",
+    "used_by": [
+      "clickup-mcp"
+    ]
+  },
+  "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server": {
+    "file": "help-figma-com-hc-en-us-articles-32132100833559-guide-to-the-figma-mcp-server-020a280c.txt",
+    "used_by": [
+      "figma-mcp-desktop",
+      "figma-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.figma.com/hc/en-us/articles/39166810751895": {
+    "file": "help-figma-com-hc-en-us-articles-39166810751895-89288af6.txt",
+    "used_by": [
+      "figma-code-connect",
+      "figma-code-workflows",
+      "figma-create-new-file",
+      "figma-generate-design",
+      "figma-generate-diagram",
+      "figma-generate-library",
+      "figma-spec",
+      "figma-swiftui",
+      "figma-use-figjam",
+      "figma-use-slides",
+      "figma-use"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools": {
+    "file": "help-kit-com-en-articles-14827557-how-to-connect-the-kit-mcp-to-your-ai-tools-4b6394ef.txt",
+    "used_by": [
+      "kit-mcp"
+    ]
+  },
+  "https://help.make.com/make-mcp-server": {
+    "file": "help-make-com-make-mcp-server-aa0e696f.txt",
+    "used_by": [
+      "make-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.make.com/mcp-toolboxes": {
+    "file": "help-make-com-mcp-toolboxes-00c2a6d5.txt",
+    "used_by": [
+      "make-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0": {
+    "file": "help-metricool-com-faqs-about-the-metricool-mcp-1i3w0-ed2e6571.txt",
+    "used_by": [
+      "metricool-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.metricool.com/fr/comment-connecter-le-mcp-de-metricool-a-claude-0l84v": {
+    "file": "help-metricool-com-fr-comment-connecter-le-mcp-de-metricool-a-claude-0l84v-f6eab98f.txt",
+    "used_by": [
+      "metricool-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.metricool.com/how-to-connect-metricools-mcp-eqp9h": {
+    "file": "help-metricool-com-how-to-connect-metricools-mcp-eqp9h-16e9ba7b.txt",
+    "used_by": [
+      "metricool-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.metricool.com/how-to-connect-metricools-mcp-with-chatgpt-0lrl3": {
+    "file": "help-metricool-com-how-to-connect-metricools-mcp-with-chatgpt-0lrl3-436545a3.txt",
+    "used_by": [
+      "metricool-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.metricool.com/mcp-limits-and-plan-requirements-h72jg": {
+    "file": "help-metricool-com-mcp-limits-and-plan-requirements-h72jg-62cb4779.txt",
+    "used_by": [
+      "metricool-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt": {
+    "file": "help-openai-com-en-articles-12584461-connecting-custom-mcp-servers-in-chatgpt-cf77a180.txt",
+    "used_by": [
+      "axonaut-mcp",
+      "shine-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp": {
+    "file": "help-photoroom-com-en-articles-15271958-generate-images-with-the-photoroom-mcp-b86f2528.txt",
+    "used_by": [
+      "photoroom-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp": {
+    "file": "help-photoroom-com-en-articles-15277320-what-is-the-photoroom-mcp-d1434b02.txt",
+    "used_by": [
+      "photoroom-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.photoroom.com/en/articles/18851236-connect-the-photoroom-mcp-to-claude": {
+    "file": "help-photoroom-com-en-articles-18851236-connect-the-photoroom-mcp-to-claude-3fbce45b.txt",
+    "used_by": [
+      "photoroom-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot": {
+    "file": "help-sellsy-com-fr-articles-16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gem-c18f8257.txt",
+    "used_by": [
+      "sellsy-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.sellsy.com/fr/articles/18972876-gerer-les-acces-au-connecteur-mcp-sellsy": {
+    "file": "help-sellsy-com-fr-articles-18972876-gerer-les-acces-au-connecteur-mcp-sellsy-7fb313a9.txt",
+    "used_by": [
+      "sellsy-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.shine.fr/fr/articles/17452219-utiliser-shine-avec-claude-le-connecteur-mcp": {
+    "file": "help-shine-fr-fr-articles-17452219-utiliser-shine-avec-claude-le-connecteur-mcp-7d1b1833.txt",
+    "used_by": [
+      "shine-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.shine.fr/shine-facture/fr/articles/13419459-comparer-les-offres-free-start-et-plus": {
+    "file": "help-shine-fr-shine-facture-fr-articles-13419459-comparer-les-offres-free-start-et-plus-da1f7db3.txt",
+    "used_by": [
+      "shine-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.shine.fr/shine-facture/fr/articles/17430566-utiliser-shine-avec-claude-mcp": {
+    "file": "help-shine-fr-shine-facture-fr-articles-17430566-utiliser-shine-avec-claude-mcp-ceb9a535.txt",
+    "used_by": [
+      "shine-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp": {
+    "file": "help-shine-fr-shine-facture-fr-articles-17430657-documentation-technique-mcp-de0f931f.txt",
+    "used_by": [
+      "shine-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools": {
+    "file": "help-shopify-com-en-manual-ai-powered-tools-connecting-ai-tools-1eb68935.txt",
+    "used_by": [
+      "shopify-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/authorizing-access": {
+    "file": "help-shopify-com-en-manual-ai-powered-tools-connecting-ai-tools-authorizing-access-2bf4d0fc.txt",
+    "used_by": [
+      "shopify-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/considerations": {
+    "file": "help-shopify-com-en-manual-ai-powered-tools-connecting-ai-tools-considerations-c52e9e03.txt",
+    "used_by": [
+      "shopify-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude": {
+    "file": "help-shopify-com-en-manual-ai-powered-tools-connecting-ai-tools-shopify-connector-for-claude-9c95ab8f.txt",
+    "used_by": [
+      "shopify-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://help.webflow.com/hc/en-us/articles/52536562285203-Webflow-MCP-server-overview": {
+    "file": "help-webflow-com-hc-en-us-articles-52536562285203-webflow-mcp-server-overview-78699e4c.txt",
+    "used_by": [
+      "webflow-mcp"
+    ]
+  },
+  "https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt": {
+    "file": "knowledge-hubspot-com-integrations-connect-your-hubspot-account-to-chatgpt-2cb63afa.txt",
+    "used_by": [
+      "hubspot-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude": {
+    "file": "knowledge-hubspot-com-integrations-set-up-and-use-the-hubspot-connector-for-claude-cd32a6df.txt",
+    "used_by": [
+      "hubspot-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server": {
+    "file": "learn-microsoft-com-en-us-clarity-third-party-integrations-clarity-mcp-server-940dae99.txt",
+    "used_by": [
+      "microsoft-clarity-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://linear.app/docs/mcp": {
+    "file": "linear-app-docs-mcp-e7558534.txt",
+    "used_by": [
+      "linear-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://mailchimp.com/developer/mcp/": {
+    "file": "mailchimp-com-developer-mcp-675cc2c4.txt",
+    "used_by": [
+      "mailchimp-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://mailchimp.com/developer/mcp/available-tools/core-catalog": {
+    "file": "mailchimp-com-developer-mcp-available-tools-core-catalog-e169f098.txt",
+    "used_by": [
+      "mailchimp-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://mailchimp.com/developer/mcp/guides/connect": {
+    "file": "mailchimp-com-developer-mcp-guides-connect-13519a98.txt",
+    "used_by": [
+      "mailchimp-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://mailchimp.com/developer/mcp/guides/getting-started": {
+    "file": "mailchimp-com-developer-mcp-guides-getting-started-5b185254.txt",
+    "used_by": [
+      "mailchimp-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://mailchimp.com/developer/mcp/guides/permissions": {
+    "file": "mailchimp-com-developer-mcp-guides-permissions-6c797541.txt",
+    "used_by": [
+      "mailchimp-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://monday.com/w/mcp": {
+    "file": "monday-com-w-mcp-1aea1fae.txt",
+    "used_by": [
+      "monday-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://n8n.io/pricing/": {
+    "file": "n8n-io-pricing-9c31625d.txt",
+    "used_by": [
+      "n8n-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://pennylane-mcp.readme.io/docs/getting-started": {
+    "file": "pennylane-mcp-readme-io-docs-getting-started-8556f398.txt",
+    "used_by": [
+      "pennylane-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://qonto.com/fr/tarifs": {
+    "file": "qonto-com-fr-tarifs-ac85c863.txt",
+    "used_by": [
+      "qonto-mcp"
+    ]
+  },
+  "https://rahulsrivathsa-website.pages.dev/thoughts/mcp-learnings": {
+    "file": "rahulsrivathsa-website-pages-dev-thoughts-mcp-learnings-222eca6f.txt",
+    "used_by": [
+      "notion-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://shopify.dev/docs/apps/build/ai-toolkit": {
+    "file": "shopify-dev-docs-apps-build-ai-toolkit-b99a1794.txt",
+    "used_by": [
+      "shopify-ai-toolkit"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://skills.make.com/": {
+    "file": "skills-make-com-b2e008c8.txt",
+    "used_by": [
+      "make-mcp",
+      "make-credential-requests",
+      "make-endpoints",
+      "make-functions-v2",
+      "make-scenario-building",
+      "make-scenario-explore",
+      "make-scenario-operations",
+      "make-scenario-reference"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://slack.com/blog/news/feature-drop-feb26": {
+    "file": "slack-com-blog-news-feature-drop-feb26-fa616f24.txt",
+    "used_by": [
+      "slack-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://status.webflow.com/incidents/xfkjg1vw4y8j": {
+    "file": "status-webflow-com-incidents-xfkjg1vw4y8j-79dab067.txt",
+    "used_by": [
+      "webflow-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://studiomeyer.io/en/blog/ahrefs-api-units-cost": {
+    "file": "studiomeyer-io-en-blog-ahrefs-api-units-cost-4a69efae.txt",
+    "used_by": [
+      "ahrefs-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://support.airtable.com/docs/using-the-airtable-mcp-server": {
+    "file": "support-airtable-com-docs-using-the-airtable-mcp-server-6c984c5b.txt",
+    "used_by": [
+      "airtable-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/": {
+    "file": "support-atlassian-com-trello-docs-connect-trello-to-ai-assistants-with-trello-mcp-b45e73a0.txt",
+    "used_by": [
+      "trello-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors": {
+    "file": "support-claude-com-en-articles-10166901-use-google-workspace-connectors-1c8d78b1.txt",
+    "used_by": [
+      "google-workspace-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities": {
+    "file": "support-claude-com-en-articles-11176164-use-connectors-to-extend-claude-s-capabilities-d041e844.txt",
+    "used_by": [
+      "airtable-mcp",
+      "calendly-mcp",
+      "clickup-mcp",
+      "miro-mcp",
+      "notion-mcp",
+      "slack-mcp",
+      "stripe-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://support.claude.com/en/articles/12512180-using-skills-in-claude": {
+    "file": "support-claude-com-en-articles-12512180-using-skills-in-claude-a1bdb5a9.txt",
+    "used_by": [
+      "call-prep",
+      "canva-create-flyer",
+      "canva-resize-for-social-media",
+      "competitive-brief",
+      "design-critique",
+      "docx",
+      "draft-content",
+      "email-sequence",
+      "frontend-design",
+      "notion-knowledge-capture",
+      "pdf",
+      "pptx",
+      "seo-audit",
+      "skill-creator",
+      "status-report",
+      "theme-factory",
+      "xlsx"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills": {
+    "file": "support-claude-com-en-articles-12512198-how-to-create-custom-skills-2e0933f1.txt",
+    "used_by": [
+      "skill-creator"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://support.claude.com/en/articles/13837440-use-plugins-in-claude": {
+    "file": "support-claude-com-en-articles-13837440-use-plugins-in-claude-11628e8f.txt",
+    "used_by": [
+      "contract-review",
+      "invoice-chase",
+      "proposal-builder",
+      "social-content-engine"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://support.pipedrive.com/en/article/mcp": {
+    "file": "support-pipedrive-com-en-article-mcp-c4618012.txt",
+    "used_by": [
+      "pipedrive-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://support.pipedrive.com/en/article/mcp-claude": {
+    "file": "support-pipedrive-com-en-article-mcp-claude-b3f96be9.txt",
+    "used_by": [
+      "pipedrive-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://support.pipedrive.com/en/article/mcp-tools": {
+    "file": "support-pipedrive-com-en-article-mcp-tools-1707901c.txt",
+    "used_by": [
+      "pipedrive-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant": {
+    "file": "support-squarespace-com-hc-en-us-articles-49678454269197-connect-squarespace-to-an-ai-assistant-63b16186.txt",
+    "used_by": [
+      "squarespace-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://tally.so/help/chatgpt-integration": {
+    "file": "tally-so-help-chatgpt-integration-2a736046.txt",
+    "used_by": [
+      "tally-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://tally.so/help/claude-connector": {
+    "file": "tally-so-help-claude-connector-947fd8c0.txt",
+    "used_by": [
+      "tally-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://tally.so/help/mcp": {
+    "file": "tally-so-help-mcp-e585666b.txt",
+    "used_by": [
+      "tally-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://wordpress.com/support/mcp/": {
+    "file": "wordpress-com-support-mcp-f537c370.txt",
+    "used_by": [
+      "wordpress-com-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://wordpress.com/support/mcp/connect-claude/": {
+    "file": "wordpress-com-support-mcp-connect-claude-8f6559d8.txt",
+    "used_by": [
+      "wordpress-com-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://wordpress.com/support/mcp/mcp-server/": {
+    "file": "wordpress-com-support-mcp-mcp-server-d1e3de62.txt",
+    "used_by": [
+      "wordpress-com-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://wordpress.com/support/mcp/tools-reference/": {
+    "file": "wordpress-com-support-mcp-tools-reference-9f6d86fe.txt",
+    "used_by": [
+      "wordpress-com-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.beehiiv.com/features/mcp": {
+    "file": "www-beehiiv-com-features-mcp-a4db13d9.txt",
+    "used_by": [
+      "beehiiv-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp": {
+    "file": "www-beehiiv-com-support-article-39255979546263-getting-started-with-the-beehiiv-mcp-0a6ae665.txt",
+    "used_by": [
+      "beehiiv-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.calendly.com/blog/mcp-server": {
+    "file": "www-calendly-com-blog-mcp-server-3de5bf07.txt",
+    "used_by": [
+      "calendly-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.canva.com/help/connect-chatgpt-to-canva/": {
+    "file": "www-canva-com-help-connect-chatgpt-to-canva-c50907bc.txt",
+    "used_by": [
+      "canva-mcp"
+    ]
+  },
+  "https://www.canva.com/help/mcp-agent-setup/": {
+    "file": "www-canva-com-help-mcp-agent-setup-0a9ad6fa.txt",
+    "used_by": [
+      "canva-mcp"
+    ]
+  },
+  "https://www.canva.com/help/mcp-canva-usage/": {
+    "file": "www-canva-com-help-mcp-canva-usage-92dad7a2.txt",
+    "used_by": [
+      "canva-mcp"
+    ]
+  },
+  "https://www.canva.dev/docs/apps/mcp/": {
+    "file": "www-canva-dev-docs-apps-mcp-eeec39ce.txt",
+    "used_by": [
+      "canva-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.canva.dev/docs/apps/mcp/access/": {
+    "file": "www-canva-dev-docs-apps-mcp-access-4bc4b3c1.txt",
+    "used_by": [
+      "canva-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.canva.dev/docs/apps/mcp/tools/": {
+    "file": "www-canva-dev-docs-apps-mcp-tools-fda05a77.txt",
+    "used_by": [
+      "canva-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.canva.dev/docs/apps/quickstart/": {
+    "file": "www-canva-dev-docs-apps-quickstart-e4d2f646.txt",
+    "used_by": [
+      "canva-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.deepl.com/fr/pro": {
+    "file": "www-deepl-com-fr-pro-b9c106a3.txt",
+    "used_by": [
+      "deepl-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.framer.com/help/articles/getting-started-with-framer-mcp/": {
+    "file": "www-framer-com-help-articles-getting-started-with-framer-mcp-f7a1631b.txt",
+    "used_by": [
+      "framer-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/": {
+    "file": "www-framer-com-help-articles-what-you-can-do-with-framer-mcp-8b02b57e.txt",
+    "used_by": [
+      "framer-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.framer.com/mcp/": {
+    "file": "www-framer-com-mcp-59101dc3.txt",
+    "used_by": [
+      "framer-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.jotform.com/mcp/": {
+    "file": "www-jotform-com-mcp-eb9fd0cb.txt",
+    "used_by": [
+      "jotform-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.mejba.me/blog/claude-canva-connector-design-workflow": {
+    "file": "www-mejba-me-blog-claude-canva-connector-design-workflow-67704b2c.txt",
+    "used_by": [
+      "canva-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.notion.com/help/notion-mcp": {
+    "file": "www-notion-com-help-notion-mcp-3a74935e.txt",
+    "used_by": [
+      "notion-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.pennylane.com/fr/mcp": {
+    "file": "www-pennylane-com-fr-mcp-8b71ea35.txt",
+    "used_by": [
+      "pennylane-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.pennylane.com/fr/tarifs": {
+    "file": "www-pennylane-com-fr-tarifs-ee4d5717.txt",
+    "used_by": [
+      "pennylane-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.photoroom.com/mcp": {
+    "file": "www-photoroom-com-mcp-977a5846.txt",
+    "used_by": [
+      "photoroom-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.pipedrive.com/en/features/mcp-server": {
+    "file": "www-pipedrive-com-en-features-mcp-server-1d23157f.txt",
+    "used_by": [
+      "pipedrive-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.pipedrive.com/en/features/mcp-skills": {
+    "file": "www-pipedrive-com-en-features-mcp-skills-e18f7b8e.txt",
+    "used_by": [
+      "pipedrive-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.pipedrive.com/en/newsroom/pipedrive-launches-native-mcp-server-bringing-crm-workflows-directly-into-ai-assistants": {
+    "file": "www-pipedrive-com-en-newsroom-pipedrive-launches-native-mcp-server-bringing-crm-workflows-directly-i-8188c74f.txt",
+    "used_by": [
+      "pipedrive-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace": {
+    "file": "www-pipedrive-com-en-newsroom-pipedrive-mcp-connector-is-now-available-in-claudes-official-marketpla-1ac570c2.txt",
+    "used_by": [
+      "pipedrive-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.shine.fr/facture-mcp/": {
+    "file": "www-shine-fr-facture-mcp-cb6acd7e.txt",
+    "used_by": [
+      "shine-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.shine.fr/tarifs-shine-facture/": {
+    "file": "www-shine-fr-tarifs-shine-facture-fa96b10d.txt",
+    "used_by": [
+      "shine-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng": {
+    "file": "www-todoist-com-help-todoist-todoist-and-ai-connect-todoist-to-an-ai-assistant-xmszffhng-7fcf50de.txt",
+    "used_by": [
+      "todoist-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-chatgpt-ZvyCjjtmj": {
+    "file": "www-todoist-com-help-todoist-todoist-and-ai-use-todoist-in-chatgpt-zvycjjtmj-33bae83a.txt",
+    "used_by": [
+      "todoist-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q": {
+    "file": "www-todoist-com-help-todoist-todoist-and-ai-use-todoist-in-claude-anlg7v13q-5512b5e9.txt",
+    "used_by": [
+      "todoist-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.typeform.com/developers/mcp/": {
+    "file": "www-typeform-com-developers-mcp-e4fc7b57.txt",
+    "used_by": [
+      "typeform-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.typeform.com/developers/mcp/plans/": {
+    "file": "www-typeform-com-developers-mcp-plans-ec5f2fce.txt",
+    "used_by": [
+      "typeform-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  },
+  "https://www.typeform.com/developers/mcp/tools/": {
+    "file": "www-typeform-com-developers-mcp-tools-7a374277.txt",
+    "used_by": [
+      "typeform-mcp"
+    ],
+    "first_read": "2027-01-01",
+    "changed_on": "2027-01-01"
+  }
+}

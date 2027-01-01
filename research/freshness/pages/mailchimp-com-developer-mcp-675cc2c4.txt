@@ -1,0 +1,34 @@
+For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page.
+Mailchimp MCP
+Connect AI agents and assistants to your audience data and campaigns with the Model Context Protocol.
+Search
+/
+Overview Guides Available tools
+Skip to navigation
+This page is for Mailchimp MCP.
+Mailchimp MCP
+Bring Mailchimp into the AI tools you already use
+Connect any AI tool that supports MCP to your Mailchimp account. Get performance answers, act on your audience, and draft and schedule campaigns, with permissions you set and a preview before any change runs.
+Connect your AI tool See available tools
+Get performance answers
+Campaign reports, clicks and opens, and audience growth, from the same data behind your in-product reports.
+Tools for performance answers
+Try asking: “How did my Spring Sale email do, and which links got the most clicks?”
+Find and act on your audience
+Find audiences, segments, and contacts. Create or update a segment and preview it before saving.
+Tools for your audience
+Try asking: “Create a segment of people who opened my last campaign but did not click.”
+Draft and schedule campaigns
+Import a draft, run the send checklist, send a test, then schedule it. Scheduling always asks you to confirm.
+Tools for campaigns
+Try asking: “Import this as a draft called Summer News, run the checklist, and send me a test.”
+See what your customers buy
+Products and product sales from a connected store, next to the campaign that drove them.
+Tools for store data
+Try asking: “Which products sold the most from my Spring Sale email?”
+Looking for something else?
+Use a Mailchimp connector
+Mailchimp has a connector for several AI tools. If you use one of these, install it from the tool’s own directory instead of setting up the MCP server: Claude , ChatGPT , Gemini , or Perplexity .
+Send transactional messages
+This server works with your marketing account. To send transactional email or SMS from an AI tool, use the Transactional Messaging MCP .
+Built with

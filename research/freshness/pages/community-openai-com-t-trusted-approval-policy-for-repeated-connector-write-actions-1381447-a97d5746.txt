@@ -1,0 +1,63 @@
+OpenAI Developer Community
+Trusted approval policy for repeated connector write actions
+ChatGPT
+Feature requests
+connector ,
+feature-request ,
+chatgpt
+samiralibabic
+May 21, 2026, 8:27pm
+1
+ChatGPT currently asks for manual confirmation every time it updates Notion page properties.
+For users who repeatedly approve the same kind of low-risk action, this creates heavy friction. In my case, I use ChatGPT for backlog and story maintenance in Notion. It often updates properties like Goal, Sprint, Status, Estimates, and related URLs. I approve these requests every time, but the repeated modal makes the workflow unnecessarily slow.
+Please add a trusted approval setting for connector write actions, for example:
+Always allow this specific action for this connector
+Always allow updates to selected Notion databases/pages
+Allow bulk property updates for the next 30 minutes
+Require confirmation only for destructive actions
+This should be opt-in, visible, and revocable from settings.
+A useful safety model would distinguish between:
+Non-destructive property updates
+Creating new records/pages
+Deleting data
+External sharing
+Payment or financial actions
+The current all-or-nothing confirmation flow makes sense for risky actions, but it is too heavy for repeated, non-destructive Notion maintenance tasks that the user has already approved many times.
+OpenAI_Support
+September 8, 2026, 3:52am
+2
+Thanks for the suggestion! There are now app permission options that can reduce repeat prompts, depending on your account and workspace: https://help.openai.com/en/articles/20001495. The page-specific and 30-minute controls you described go further. We’ll pass those details along; we don’t have a timeline to share.
+Related topics
+Topic
+Replies
+Views
+Activity
+More autonomous workflows and fewer approval interruptions in regular ChatGPT
+Feature requests
+chatgpt
+0
+74
+October 26, 2026
+Feature Request: Permanent Approval for GPT Actions in MyGPT
+Feature requests
+0
+81
+March 10, 2025
+Fewer confirmation prompts without blanket permissions: an optional agent approval mode
+Feature requests
+chatgpt
+1
+89
+October 30, 2026
+Persistent standing authorization for governed unattended workflows
+ChatGPT
+chatgpt
+0
+55
+October 8, 2026
+Add per-action approval for third-party use of ChatGPT plans
+Feature requests
+chatgpt
+4
+60
+January 1, 2027

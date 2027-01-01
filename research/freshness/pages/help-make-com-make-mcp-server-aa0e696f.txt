@@ -1,0 +1,131 @@
+llms.txt
+Navigate through spaces
+Search K Ask AI
+Get started
+Learn the basics
+Create your first scenario
+Expand your scenario
+Key concepts
+Credits & operations
+Scenarios & connections
+Apps & modules
+Data & mapping
+Tools
+Resources
+Canvas interaction model
+Error handling
+Introduction to errors and warnings
+Overview of error handling
+Error handlers
+Exponential backoff
+Throw
+Common errors and warnings and their fixes
+Explore more
+Scenarios
+Connections
+Tools
+Functions
+Securing data with Make
+Data stores
+Developers
+AI providers and data zones in Make
+Make AI Agent (New)
+Introduction to Make AI Agent (New)
+Create your first AI agent
+Sales outreach AI agent use case
+Create AI agents for different triggers
+Input files and knowledge files for AI agents
+Make AI Agent (New) app
+Make AI Agent (New) best practices
+Credit usage for AI agents
+Make AI Agents
+Introduction to AI agents
+Manage AI agents
+Tools for AI agents
+AI agent best practices
+AI Agents configuration
+Make AI Agents app
+AI agent use case
+Make Knowledge
+Get started with Make Knowledge
+Add sources and keep them in sync
+Use Knowledge with agents and MCP
+Control access to Knowledge
+View and restore document versions
+Sync activity and document usage
+Knowledge limits and plans
+AI Search in Knowledge
+Make Knowledge use cases
+Model Context Protocol
+Introduction to MCP
+Make MCP server
+MCP toolboxes
+Make Skills
+Make Grid
+Introduction to Make Grid
+Access Make Grid
+Explore Make Grid
+How to use Make Grid
+Connect external providers
+Tutorial: How to replace a dependency
+Best practices to use Make Grid
+Maia by Make
+Introduction to Maia by Make
+Maia by Make best practices
+Maia by Make pricing
+Maia by Make system card
+Your organization
+Organizations & teams
+Subscription
+Administration
+Access management
+Make Managed Services (MMS)
+Event subscriptions
+Your profile
+Profile settings
+Make programs
+Switch between appearance modes
+Release notes
+2026
+2025
+2024
+Docs powered by Archbee
+Model Context Protocol
+Make MCP server
+3 min
+Copy
+To connect to Make MCP server, see the Make Developer Hub .
+Make MCP server allows MCP clients, such as Claude and ChatGPT, to access tools and resources in your Make account and perform actions for you, such as running scenarios , checking data stores, or inviting members to an organization.
+In this guide, learn when to use Make MCP server, its setup requirements, and how to connect to an MCP client.
+Why use Make MCP server
+Use Make MCP server when:
+You want to run scenarios and manage your Make account from an MCP client.
+You want minimal setup when connecting to a client.
+You don't require granular control over which scenarios the client uses as tools.
+Alternatively, use MCP toolboxes to limit the scenarios used. To learn more, see MCP toolboxes .
+Permissions for MCP tools
+Scopes determine the tools available to MCP clients. Make MCP server scopes include:
+Scenario run scopes allow clients to view and run activated scenarios with on-demand scheduling.
+Management scopes allow clients to view and modify the contents of your Make account, such as scenarios , teams, connections, webhooks, and data stores.
+The scopes available to you depend on your plan : users on all plans can use scenario run scopes, and those on paid plans can use management scopes.
+You select scopes when you connect to an MCP client, either in an OAuth consent screen or MCP token dialog. Only OAuth allows you to restrict access to a specific Make organization.
+Requirements for scenarios as MCP tools
+To turn your scenarios into tools for MCP clients:
+Set your scenarios to active with on-demand scheduling.
+Select the scenario run scope (the Run your scenarios scope when connecting using OAuth, and the mcp:use scope when connecting using an MCP token).
+Configure scenario inputs and outputs scenario inputs and outputs to define the data exchanged between Make and MCP clients.
+Connect Make MCP server to MCP clients
+When you connect Make MCP server to an MCP client, you allow the client to use Make resources to respond to requests.
+To connect Make MCP server to MCP clients:
+Prepare the scenarios that you want to use as MCP tools.
+Choose an MCP client, such as Claude and ChatGPT.
+Choose your connection type: OAuth or an MCP token .
+Follow the steps in the client's Usage page in OAuth or MCP token . If you don't see your client, refer to its documentation for connecting to remote MCP servers.
+For a guided example, see Get started with Make MCP server .
+Updated 23 Sep 2026
+PREVIOUS
+Introduction to MCP
+NEXT
+Get started with Make MCP server
+Docs powered by Archbee
+&times;

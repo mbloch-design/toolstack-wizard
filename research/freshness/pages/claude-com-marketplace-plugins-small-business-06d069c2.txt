@@ -1,0 +1,79 @@
+Skip to main content
+Contact sales Try Claude
+Small Business
+Pre-built small business workflows to help you run and grow your business. Supports a majority of the tools you already use. You approve every step that touches money or customers. Install and then ask Claude to help you get onboarded.
+Add to Claude
+(opens in new tab)
+Developer tier
+Verified plugins come from developers whose identity Anthropic has verified. Learn more .
+Verified
+Install in Claude
+Categories Operations , APIs , Contacts and leads , Databases , Designs and media , Email and messages , Files and documents , Finances , Tickets and tasks
+Installs 0
+Source GitHub
+Version v1.35.4 (Dec 18, 2026)
+Listed May 2026
+Claude for Small Business gives owners 43 ready-to-run workflows for running and growing the business, inside the tools you already use. Describe the job in plain English or run a command, and Claude does the work. Every workflow starts in approval mode: Claude drafts and stages the work, and nothing sends, posts, or pays until you say so. Once you trust a workflow, you can let it run on its own schedule. Full spec here: https://academy.claude.com/tutorials/how-to-install-the-claude-for-small-business-plugin
+Run the business
+- /monday-brief : cash, sales, pipeline, your calendar, and the one thing that most needs you, on one page
+- /close-month : reconciles your books against your payment processors and writes the close packet for your accountant
+- /plan-payroll : checks you'll have the cash, chases overdue invoices, and gets the run ready for you to submit
+- /pay-the-bills , /restock , and /tax-prep handle bills, reorders, and quarterly taxes or 1099s
+Grow the business
+- /speed-to-lead : answers new inquiries on nights and weekends with real meeting times and logs them to your CRM
+- /grow-pipeline and /call-list : find prospects that look like your best customers, write outreach in your voice, and tell you who to call today
+- /marketing-monday : what's working, what customers are saying, and what competitors changed
+- Ask Claude to "turn this into a proposal," "plan next week's content," or "win back customers who stopped buying"
+Make it yours
+Run /smb-onboard (or say "set me up") and Claude learns your business and helps you connect your tools. If a tool you rely on doesn't have a connector, `build-connector` links it through Zapier. `build-agent` turns a task you do by hand every week into a workflow you can run by name or on a schedule.
+Connectors ‍
+Works with 37 partner connectors, including Intuit QuickBooks, PayPal, HubSpot, Shopify, Salesforce, Gusto, Square, Stripe, Xero, Canva, Docusign, Google Workspace, Microsoft 365, Slack, and Zapier. No connectors? Upload a spreadsheet or statement and most workflows still run.
+What’s included
+Connectors ( 35 )
+Airwallex Connects to mcp.airwallex.com Connect Airwallex (opens in new tab)
+Apollo Io Auto-connect Connects to mcp.apollo.io Connect Apollo Io (opens in new tab)
+Atlassian Auto-connect Connects to mcp.atlassian.com Connect Atlassian (opens in new tab)
+Canva Auto-connect Connects to mcp.canva.com Connect Canva (opens in new tab)
+Clay Connects to api.clay.com Connect Clay (opens in new tab)
+DocuSign Connects to mcp.docusign.com Connect DocuSign (opens in new tab)
+Show all 35
+Skills ( 44 )
+ad-manager The ads consultant that becomes an ads agent. Reads paid-ad performance natively through the TikTok Ads connector, or via a build-connector Zapier connection for other ad platforms, explains in plain…
+ap-processor Works the bill pile end to end: reads bills and vendor statements out of the AP inbox or from uploaded PDFs and phone photos, pulls out vendor, amount, due date, and line detail, codes each one to the…
+brand-style Sets and updates the owner's brand look and output preferences, which every page and document the plugin produces then follows automatically. Captures the brand from a pasted website link or a plain-w…
+build-agent Turns a task the owner keeps doing by hand into a named, reusable skill they can trigger by name or put on a schedule. Watches them do it once or listens to them describe it, works out what varies and…
+build-connector Gets Claude talking to a tool nobody built an official connector for. Works out what the system is, checks the Claude connector directory for an existing connector first, and when there isn't one conn…
+business-pulse Produces a one-page cross-functional business snapshot for SMB owners — cash position (the ledger: MYOB, NetSuite, QuickBooks, Xero, or Zoho Books), sales trend (PayPal/Square/Stripe), pipeline moveme…
+Show all 44
+Related plugins
+View all plugins
+ClickUp
+Anthropic verified
+Auto-connect
+Project management & collaboration for teams & agents
+Add ClickUp in Claude (opens in new tab)
+monday.com
+Anthropic verified
+Auto-connect
+monday.com project management & CRM for projects, tasks, portfolios, boards, workflows, milestones, dependencies, forms, dashboards, cross-project portfolio status, and critical paths.
+Add monday.com in Claude (opens in new tab)
+Microsoft 365
+Anthropic verified
+Access SharePoint, OneDrive, Outlook, and Teams directly in Claude
+Add Microsoft 365 in Claude (opens in new tab)
+Slack
+Anthropic verified
+Auto-connect
+Send messages, create canvases, and fetch Slack data
+Add Slack in Claude (opens in new tab)
+Notion
+Anthropic verified
+Auto-connect
+Connect your Notion workspace to search, update, and power workflows across tools
+Add Notion in Claude (opens in new tab)
+Atlassian
+Anthropic verified
+Auto-connect
+Search, read and update Jira, Confluence, Bitbucket, Loom and other Atlassian apps with your existing Atlassian permissions.
+Add Atlassian in Claude (opens in new tab)
+View more

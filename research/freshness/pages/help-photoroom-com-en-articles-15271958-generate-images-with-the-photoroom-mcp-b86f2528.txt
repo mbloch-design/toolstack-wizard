@@ -1,0 +1,73 @@
+Skip to main content
+Search for articles...
+Generate images with the Photoroom MCP
+How to use natural language prompts to generate product images with the Photoroom MCP in your AI assistant.
+C
+Written by Craig Wright
+Updated over a week ago
+Table of contents
+After you connect the Photoroom MCP to your AI assistant, you can use natural language prompts to generate images in your chats. Each generation uses credits from your Photoroom subscription.
+Note: This article is for Pro, Max, and Ultra subscriptions. For API subscriptions, see the Photoroom API documentation .
+Before you start
+Make sure you have:
+A Photoroom Pro, Max, or Ultra subscription
+Connected the Photoroom MCP to your AI assistant.
+For connection steps, see:​
+Connect the Photoroom MCP to Claude
+Connect the Photoroom MCP to ChatGPT
+​
+Steps
+To generate images using the Photoroom MCP and an AI assistant:
+Sign in to your AI assistant using the account that you used to connect the Photoroom MCP.
+Start a new chat.
+Make sure the Photoroom MCP is turned on for the chat.
+​
+In ChatGPT, type @Photoroom .
+In Claude, turn on the Photoroom connector (ask Claude for steps).
+​
+For other AI assistants, ask the AI assistant what it needs to turn on the Photoroom MCP.
+​
+Enter a prompt that describes what you want Photoroom to create:
+​
+In ChatGPT, start your prompt with @Photoroom. In other AI assistants, begin with "Use the Photoroom MCP to".
+​
+Describe what you want Photoroom to do. Include any details you want, for example, an AI Fashion Models character or a background style.
+​
+Add source images for the AI to use as a starting point. For example, add a product photo.
+​
+Send your prompt and wait for your images.
+Download the images.
+In some cases, the images are stored in Photoroom. For example, if you use Photoroom and an AI assistant to create a product in your Product catalog.
+Tip: You can use the Photoroom MCP as one step in a longer prompt that uses other apps too. This lets you build automated workflows.
+Example prompt
+This example shows how you can:
+Describe what you want using natural language
+Choose details, such as the character you want to use in AI Fashion Model images
+Generate several images using different AI tools, all from the same prompt.
+We used this prompt in ChatGPT to generate 3 images. In other AI assistants, start the prompt with "Use the Photoroom MCP to" instead of @Photoroom.
+@Photoroom Create an AI Fashion Models image showing Alex on a balcony of a luxurious hotel in the Middle East. She is wearing a high-quality maxi dress in a pastel shade of blue. It is daytime and there is lots of natural light. The desert can be seen in the distance. Also generate a Ghost Mannequin image of the dress and a Flat Lay image of the dress. Ghost Mannequin and Flat Lay on pure white background.
+Note how we are able to:
+Use natural language to describe what we want
+Specify the parameters we wanted, such as the particular AI Fashion Models character to use
+Generate 3 images at the same time using the AI assistant.
+Where are images made with the Photoroom MCP stored?
+Images generated through the Photoroom MCP are:
+Saved to your AI tools history , the same as images made in the app.
+For example, if the MCP used AI Fashion Models, the generated images are saved in the AI Fashion Models history.
+​
+Saved as products in your Product catalog if you explicitly ask for that .
+Nothing is added automatically.
+​
+Saved as "storeless" products if you ask for them to be added to your store, but you don't have a store connected. You can access them from the Product catalog.
+​
+Available to download . Your AI assistant should provide links.
+Be aware that:
+Images made by the Photoroom MCP are not saved as designs
+Download links the assistant gives you are short-lived (about 5 minutes), but the image itself is saved, so the assistant can give you a fresh link.
+Related content
+What is the Photoroom MCP?
+Connect the Photoroom MCP to Claude
+Connect the Photoroom MCP to ChatGPT
+Did this answer your question?
+Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
+Table of contents

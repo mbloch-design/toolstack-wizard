@@ -1,0 +1,54 @@
+Skip to content
+Navigation Menu
+Sign in
+Search /
+Sign in
+Sign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+Repository navigation
+MCP OAuth: live account greyed out on "Choose an environment" with no explanation #600
+New issue
+Copy link
+New issue
+Copy link
+Open
+MCP OAuth: live account greyed out on "Choose an environment" with no explanation #600
+Copy link
+Description
+qhkm
+opened on Nov 1, 2026
+Issue body actions
+When connecting the Stripe MCP server ( https://mcp.stripe.com ) through OAuth, the "Choose an environment" screen lists my live account but it is greyed out and can't be selected. Only sandboxes can be picked. No reason is shown (role, account setting, or MCP restriction), so I couldn't tell what to change.
+What I was trying to do: create a live 20%-off, duration-once coupon from an AI coding agent.
+Expected: either live mode can be selected, or the screen explains why not and what to change (e.g. "requires Administrator role" or "live mode is disabled for this app").
+Workaround: created the coupon by hand in the Dashboard. The Stripe CLI on the same machine was only logged in to a sandbox, so it couldn't help either.
+Stripe CLI 1.33.0, macOS.
+Activity
+ShivamJuyal24 commented on Nov 7, 2026
+ShivamJuyal24
+on Nov 7, 2026
+More actions
+Hi! I’m new to OSS and interested in helping with this issue. Before I dig in, could a maintainer confirm the intended scope? Is the fix expected to be frontend-only (e.g., show a static explanation when live mode is greyed out), or would the OAuth/backend response need to expose a specific reason code? If there’s a preferred wording or a small first step, I’d be happy to propose a focused PR.
+Sign up for free to join this conversation on GitHub. Already have an account? Sign in to comment
+Metadata
+Assignees
+No one assigned
+Labels
+No labels
+Type
+No type
+Projects
+No projects
+Milestone
+No milestone
+Relationships
+None yet
+Development
+No branches or pull requests
+Issue actions
+Open in GitHub Copilot app
+You can’t perform that action at this time.

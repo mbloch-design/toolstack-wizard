@@ -1,0 +1,597 @@
+Skip to main content
+Analytics
+/
+English
+Deutsch
+Español
+Español – América Latina
+Français
+Indonesia
+Italiano
+Polski
+Português – Brasil
+Tiếng Việt
+Türkçe
+Русский
+עברית
+العربيّة
+فارسی
+हिंदी
+বাংলা
+ภาษาไทย
+中文 – 简体
+中文 – 繁體
+日本語
+한국어
+Sign in
+Developer documentation
+Connect your Google Analytics data to AI agents and large language models with the Model Context Protocol (MCP). Try the Google Analytics MCP server or explore the source code on GitHub .
+Home
+Products
+Google Analytics
+Developer documentation
+Send feedback
+Try the Google Analytics MCP server
+Stay organized with collections
+Save and categorize content based on your preferences.
+Page Summary
+outlined_flag
+The Google Analytics Model Context Protocol (MCP) server connects your Analytics data to a Large Language Model (LLM) like Gemini.
+The MCP server allows you to interact with your data through chat and build custom agents with data access.
+The MCP server can answer questions about your data, including user counts and top-selling products, and help with data-driven marketing plans.
+The MCP server is currently for read-only requests and cannot modify your Google Analytics settings.
+The Google Analytics Model Context Protocol (MCP) server connects your
+Google Analytics data to large language models (LLMs) and AI agents. Designed for
+developers and analysts, this guide shows you how to run the server locally over
+the stdio transport or deploy it as a
+remote multi-tenant HTTP service . Use the MCP server to query
+reports in natural language, inspect property configurations, build custom
+analytics agents, and optionally create property annotations, custom dimensions,
+and key events.
+Set up the MCP server
+View on GitHub
+Note: By default, the MCP server runs in read-only mode. To enable the
+create_property_annotation , create_custom_dimension , and create_key_event
+write tools, start the server with the --allow-write flag or set the
+ANALYTICS_MCP_ALLOW_WRITE environment variable to true . Also include the
+https://www.googleapis.com/auth/analytics.edit OAuth 2.0 scope in your
+credentials.
+Prerequisites
+Before you configure the Google Analytics MCP server, complete the following
+prerequisites:
+Install Python 3.10 or later , and then install either
+the pipx package runner or the uv ( uvx )
+tool to run the MCP server in an isolated Python environment.
+Create or select a Google Cloud project ,
+and then enable both the Google Analytics Admin API
+( analyticsadmin.googleapis.com ) and the
+Google Analytics Data API ( analyticsdata.googleapis.com )
+in the Google Cloud console.
+Alternatively, if you have the gcloud CLI
+installed, enable both APIs from the command line:
+gcloud services enable analyticsadmin.googleapis.com \
+analyticsdata.googleapis.com \
+--project = PROJECT_ID
+Replace PROJECT_ID with the
+Google Cloud project ID where you want to
+enable the Google Analytics APIs.
+In Google Analytics , grant your Google user account (or the
+service account that you plan to use) the required
+minimum role on the target Google Analytics property:
+Read-only tools. Grant at least the Viewer role.
+create_property_annotation tool. Grant at least the Analyst
+role.
+create_key_event tool. Grant the Marketer or Editor role.
+create_custom_dimension tool. Grant the Editor role.
+For instructions, see Access and data-restriction management .
+Set up authentication
+When running locally over the stdio transport, the Google Analytics MCP server
+authenticates by using Application Default Credentials (ADC) with
+the following Google Analytics OAuth 2.0 scopes:
+Read-only mode (default). Include the
+https://www.googleapis.com/auth/analytics.readonly scope.
+Write mode (with the --allow-write flag or the
+ANALYTICS_MCP_ALLOW_WRITE environment variable set to true ). Include
+both the https://www.googleapis.com/auth/analytics.readonly scope and the
+https://www.googleapis.com/auth/analytics.edit scope.
+Configure ADC by using either your Google user account or a service account. For
+remote multi-tenant HTTP deployments that use per-user OAuth instead of local
+ADC, see Deploy as a remote multi-tenant HTTP server .
+Option 1: Authenticate with user credentials
+Google restricts Google Analytics OAuth 2.0 scopes on the default gcloud CLI
+client ID. To authenticate with user credentials by using your own OAuth 2.0
+client ID, follow these steps:
+Install and initialize the gcloud CLI .
+Create an OAuth 2.0 desktop app client ID in your
+Google Cloud project and download the client JSON file. For
+instructions, see Manage OAuth clients .
+Generate a user ADC file with your client ID file and the required scopes:
+gcloud auth application-default login \
+--scopes = "https://www.googleapis.com/auth/analytics.readonly,https://www.googleapis.com/auth/cloud-platform" \
+--client-id-file = CLIENT_JSON_FILE
+Replace CLIENT_JSON_FILE with the path to your
+downloaded OAuth 2.0 client JSON file.
+If you plan to enable write tools, append
+,https://www.googleapis.com/auth/analytics.edit to the --scopes flag
+value before you run the command.
+The output is similar to the following, where
+PATH_TO_CREDENTIALS_JSON is the expanded absolute path
+to your saved ADC file:
+Credentials saved to file: [ PATH_TO_CREDENTIALS_JSON ]
+Copy the full credentials path from the output to use for the
+GOOGLE_APPLICATION_CREDENTIALS environment variable when you configure
+your MCP client. Don't abbreviate your home directory with the ~ shortcut.
+Option 2: Authenticate with a service account
+Authenticate with a service account that has the required
+role on your Google Analytics property by using one of the following methods:
+Service account JSON key file. Copy the absolute path to your service
+account JSON key file to use for the GOOGLE_APPLICATION_CREDENTIALS
+environment variable in your MCP client configuration.
+Service account impersonation. Generate a local ADC file by
+impersonating the service account with the gcloud CLI:
+gcloud auth application-default login \
+--impersonate-service-account = SERVICE_ACCOUNT_EMAIL \
+--scopes = "https://www.googleapis.com/auth/analytics.readonly,https://www.googleapis.com/auth/cloud-platform"
+Replace SERVICE_ACCOUNT_EMAIL with the email address of
+the service account to impersonate.
+If you plan to enable write tools, append
+,https://www.googleapis.com/auth/analytics.edit to the --scopes flag
+value before you run the command.
+After the command completes, copy the credentials path from the
+Credentials saved to file line in the output to use for the
+GOOGLE_APPLICATION_CREDENTIALS environment variable in your MCP client
+configuration.
+Configure your MCP client
+The analytics-mcp package on PyPI provides the
+analytics-mcp console script (and the legacy google-analytics-mcp alias).
+The examples in the following sections run the server with the pipx package
+runner in read-only mode. To change these defaults, use the following options:
+Run with the uv ( uvx ) tool instead of pipx . Replace
+"command": "pipx" and "args": ["run", "analytics-mcp"] with
+"command": "uvx" and "args": ["analytics-mcp"] . In Claude Code, replace
+-- pipx run analytics-mcp with -- uvx analytics-mcp .
+Enable write tools. Append the "--allow-write" argument to the args
+array (for example, "args": ["run", "analytics-mcp", "--allow-write"] ), or
+set "ANALYTICS_MCP_ALLOW_WRITE": "true" in the server's env object. In
+Claude Code, append the --allow-write flag after the analytics-mcp
+argument or pass the --env ANALYTICS_MCP_ALLOW_WRITE=true flag.
+Antigravity
+Install Antigravity (App, IDE, or CLI). For more
+information about MCP support across Antigravity surfaces, see the
+Antigravity MCP documentation .
+Add the analytics-mcp server entry to your global
+~/.gemini/config/mcp_config.json file (or to the
+.agents/mcp_config.json file in your project's root directory for
+workspace-specific configuration):
+{
+"mcpServers" : {
+"analytics-mcp" : {
+"command" : "pipx" ,
+"args" : [ "run" , "analytics-mcp" ],
+"env" : {
+"GOOGLE_APPLICATION_CREDENTIALS" : " PATH_TO_CREDENTIALS_JSON " ,
+"GOOGLE_CLOUD_QUOTA_PROJECT" : " PROJECT_ID " ,
+"GOOGLE_CLOUD_PROJECT" : " PROJECT_ID "
+}
+Replace the following:
+PATH_TO_CREDENTIALS_JSON : the absolute path to your
+ADC or service account JSON file.
+PROJECT_ID : the
+Google Cloud project ID where you
+enabled the Google Analytics APIs.
+To check the connection, open the MCP server list in your Antigravity
+surface:
+Antigravity CLI. To view your configured MCP servers, run the agy
+command, and then enter the /mcp command.
+Antigravity IDE. In the Agent panel, click the Additional
+options more_horiz button, and
+then select MCP Servers > Manage MCP Servers .
+Antigravity App. Open Plugins in the left sidebar, select the
+Installed tab, and then expand MCP Servers .
+Note: Gemini CLI is deprecated. To migrate an existing Gemini CLI configuration
+to Antigravity, see Migrating from Gemini CLI .
+Gemini Code Assist
+If you use Gemini Code Assist in VS Code, add the mcpServers
+configuration block shown in the Antigravity section of this
+document to your ~/.gemini/settings.json file. If you use IntelliJ or another
+JetBrains IDE, add the same mcpServers configuration block to an mcp.json
+file in your IDE's configuration directory.
+Claude Desktop and Claude Code
+For Claude Desktop, add the server configuration to your
+claude_desktop_config.json file
+( ~/Library/Application Support/Claude/claude_desktop_config.json on macOS or
+%APPDATA%\Claude\claude_desktop_config.json on Windows):
+{
+"mcpServers" : {
+"analytics-mcp" : {
+"command" : "pipx" ,
+"args" : [ "run" , "analytics-mcp" ],
+"env" : {
+"GOOGLE_APPLICATION_CREDENTIALS" : " PATH_TO_CREDENTIALS_JSON " ,
+"GOOGLE_CLOUD_QUOTA_PROJECT" : " PROJECT_ID " ,
+"GOOGLE_CLOUD_PROJECT" : " PROJECT_ID "
+}
+Replace the following:
+PATH_TO_CREDENTIALS_JSON : the absolute path to your ADC
+or service account JSON file.
+PROJECT_ID : the
+Google Cloud project ID where you enabled
+the Google Analytics APIs.
+For Claude Code, register the server by using the claude mcp add command:
+claude mcp add analytics-mcp \
+--scope user \
+--env GOOGLE_APPLICATION_CREDENTIALS = " PATH_TO_CREDENTIALS_JSON " \
+--env GOOGLE_CLOUD_QUOTA_PROJECT = " PROJECT_ID " \
+--env GOOGLE_CLOUD_PROJECT = " PROJECT_ID " \
+-- pipx run analytics-mcp
+Replace the following:
+PATH_TO_CREDENTIALS_JSON : the absolute path to your ADC
+or service account JSON file.
+PROJECT_ID : the
+Google Cloud project ID where you enabled
+the Google Analytics APIs.
+Cursor
+Add the server configuration to the .cursor/mcp.json file in your project
+directory (or the ~/.cursor/mcp.json file for global configuration):
+{
+"mcpServers" : {
+"analytics-mcp" : {
+"command" : "pipx" ,
+"args" : [ "run" , "analytics-mcp" ],
+"env" : {
+"GOOGLE_APPLICATION_CREDENTIALS" : " PATH_TO_CREDENTIALS_JSON " ,
+"GOOGLE_CLOUD_QUOTA_PROJECT" : " PROJECT_ID " ,
+"GOOGLE_CLOUD_PROJECT" : " PROJECT_ID "
+}
+Replace the following:
+PATH_TO_CREDENTIALS_JSON : the absolute path to your ADC
+or service account JSON file.
+PROJECT_ID : the
+Google Cloud project ID where you enabled
+the Google Analytics APIs.
+Optional: Run the development version from GitHub
+To test unreleased changes from the main branch on GitHub in any MCP client,
+point your package runner to the Git repository URL instead of the PyPI package.
+With the pipx package runner, set the command and args fields in your
+server entry to the following values:
+{
+"command" : "pipx" ,
+"args" : [
+"run" ,
+"--spec" ,
+"git+https://github.com/googleanalytics/google-analytics-mcp.git" ,
+"analytics-mcp"
+]
+}
+With the uvx tool, set the command and args fields in your server entry to
+the following values:
+{
+"command" : "uvx" ,
+"args" : [
+"--from" ,
+"git+https://github.com/googleanalytics/google-analytics-mcp.git" ,
+"analytics-mcp"
+]
+}
+Optional: Equip your AI coding agent with skills
+To help your AI coding agent configure APIs, check dimension and metric
+compatibility, and generate client library code, pair the MCP server with
+Google Analytics AI agent skills . The skill suite includes the
+google-analytics-data-api-basics and google-analytics-admin-api-basics
+skills for the Google Analytics Data API and Google Analytics Admin API.
+Install the skills in your project directory by using the npx command
+(requires Node.js ), or see Google Analytics AI agent skills
+for Google Antigravity, Claude Code, Codex, and Cursor options:
+npx skills add google/skills/skills/analytics
+Available MCP tools
+The Google Analytics MCP server uses the Google Analytics Admin API and the
+Google Analytics Data API to expose tools to your MCP
+client. By default, the server omits write tools from its tool list unless you
+start the server with the --allow-write flag or set the
+ANALYTICS_MCP_ALLOW_WRITE environment variable to true . All exposed tools
+include MCP tool annotations (such as the readOnlyHint annotation) so that
+your client can distinguish read-only queries from write operations.
+Account and property management (Admin API)
+get_account_summaries . Lists the Google Analytics accounts and properties that your
+credentials can access
+( accountSummaries.list ).
+get_property_details . Returns configuration details for a specific Google Analytics
+property ( properties.get ).
+list_google_ads_links . Lists links to Google Ads accounts for a property
+( properties.googleAdsLinks.list ).
+list_property_annotations . Lists reporting data annotations configured for
+a property ( properties.reportingDataAnnotations.list
+in the v1alpha API).
+list_key_events . Lists key events (formerly conversions) defined on a
+property ( properties.keyEvents.list ).
+create_property_annotation . Creates a reporting data annotation on a
+property for a single date or an inclusive date range in YYYY-MM-DD format
+( properties.reportingDataAnnotations.create in the
+v1alpha API). Specify a title (up to 60 characters), an optional
+description (up to 150 characters), and an optional color ( BLUE by
+default, or PURPLE , BROWN , GREEN , RED , or CYAN ). Google Analytics reserves
+the ORANGE color for system-generated annotations. This tool requires the
+--allow-write flag (or the ANALYTICS_MCP_ALLOW_WRITE environment
+variable set to true ), the
+https://www.googleapis.com/auth/analytics.edit OAuth 2.0 scope, and at
+least the Analyst role on the property.
+create_custom_dimension . Creates a custom dimension on a property
+( properties.customDimensions.create ). Specify
+a parameter_name value that starts with a letter and contains only
+letters, digits, and underscores. The parameter_name value can be up to 40
+characters long, or up to 24 characters for USER scope. You can also
+specify optional display_name (up to 82 characters), scope ( EVENT by
+default, or USER or ITEM ), and description (up to 150 characters)
+fields. For USER scope, you can set the disallow_ads_personalization
+field.
+The parameter_name and scope fields are immutable after creation. This
+tool requires the --allow-write flag (or the ANALYTICS_MCP_ALLOW_WRITE
+environment variable set to true ), the
+https://www.googleapis.com/auth/analytics.edit OAuth 2.0 scope, and the
+Editor role on the property.
+create_key_event . Creates a key event on a property
+( properties.keyEvents.create ). Specify an
+event_name value that starts with a letter, contains only letters, digits,
+and underscores, and is up to 40 characters long. You can also specify the
+optional counting_method field ( ONCE_PER_EVENT by default, or
+ONCE_PER_SESSION ). To set a default value, specify both the
+default_value field and an ISO 4217 code in the default_currency_code
+field.
+The event_name field is immutable after creation. This tool requires the
+--allow-write flag (or the ANALYTICS_MCP_ALLOW_WRITE environment
+variable set to true ), the
+https://www.googleapis.com/auth/analytics.edit OAuth 2.0 scope, and the
+Marketer or Editor role on the property.
+Reporting and schema inspection (Data API v1)
+get_custom_dimensions_and_metrics . Retrieves custom dimensions and custom
+metrics defined for a property ( getMetadata ).
+run_report . Runs a standard Google Analytics report ( runReport ).
+run_realtime_report . Runs a Google Analytics realtime report
+( runRealtimeReport ), with support for the optional
+minute_ranges parameter.
+run_funnel_report . Runs a Google Analytics funnel exploration report
+( runFunnelReport in the v1alpha API).
+run_conversions_report . Runs a conversion report on
+eligible properties by calling the v1alpha runReport
+method with the conversionSpec field populated.
+Sample prompts
+After you connect your MCP client, enter prompts such as the following in your
+AI assistant:
+"How many users did I have yesterday?"
+"What were my top-selling products yesterday?"
+"I have a marketing budget of $5,000 a month and need to generate more
+revenue. Help me create a data-driven marketing plan."
+"What custom dimensions and custom metrics are configured in my property?"
+"What are the most popular events in my Google Analytics property over the last 90
+days?"
+"Create a blue annotation on my property for yesterday titled 'Fall campaign
+rollout'." (This prompt requires either the --allow-write flag or the
+ANALYTICS_MCP_ALLOW_WRITE environment variable set to true , along with
+at least the Analyst role.)
+"Create an event-scoped custom dimension named 'Plan tier' for the
+plan_tier parameter on my property." (This prompt requires either the
+--allow-write flag or the ANALYTICS_MCP_ALLOW_WRITE environment variable
+set to true , along with the Editor role.)
+Deploy as a remote multi-tenant HTTP server
+To share a single Google Analytics MCP server across multiple users, run the server with
+the --transport http flag. In HTTP mode, the server exposes the Streamable
+HTTP MCP endpoint at the /mcp path. Each request requires an OAuth 2.0 Bearer
+token from the caller, and the server never falls back to local ADC or the
+GOOGLE_APPLICATION_CREDENTIALS environment variable.
+For example, to start the server in stateless HTTP mode on port 8080 , run the
+following command:
+pipx run analytics-mcp \
+--transport http \
+--stateless-http \
+--host 0 .0.0.0 \
+--port 8080
+Choose an HTTP authentication mode
+HTTP deployments support two per-user OAuth authentication modes:
+Upstream agent OAuth (pass-through Bearer tokens). Use this mode when an
+upstream agent framework such as Agent Development Kit (ADK) manages user
+OAuth and forwards each user's Google OAuth Bearer token on every request.
+Start the server with the --transport http and --stateless-http flags.
+Stateless mode stores no session state in memory and scales horizontally
+across instances.
+Built-in MCP OAuth 2.1 Authorization Server ( --oauth ). Use this mode
+for MCP clients that authenticate directly against the MCP server, including
+desktop and hosted web clients. Start the server with the --transport http
+flag and either pass the --oauth flag or set the ANALYTICS_MCP_OAUTH
+environment variable to true . With the --oauth flag enabled, the server
+issues opaque MCP access and refresh tokens so that upstream Google OAuth
+tokens stay server-side. The server also enforces capacity limits, idle time
+to live (TTL) limits, and per-IP rate limiting ( 429 Too Many Requests HTTP
+status codes). Configure the following settings:
+Set the GOOGLE_OAUTH_CLIENT_ID and GOOGLE_OAUTH_CLIENT_SECRET
+environment variables from a web OAuth 2.0 client in your
+Google Cloud project. In production, store the
+GOOGLE_OAUTH_CLIENT_SECRET value in Secret Manager rather
+than in plain environment variables.
+Set the ANALYTICS_MCP_ISSUER_URL environment variable to your server's
+public HTTPS base URL or pass that URL with the --issuer-url flag.
+Register SERVICE_URL /oauth/callback as an
+authorized redirect URI in the Google Cloud console,
+where SERVICE_URL matches the
+ANALYTICS_MCP_ISSUER_URL value.
+Run the server as a single instance (for example, with the
+--max-instances 1 flag on Cloud Run) or behind sticky
+sessions. The server stores Dynamic Client Registration (DCR) records,
+OAuth state, and issued tokens in process memory, so server restarts
+require clients to reauthenticate.
+Optional: To support hosted web MCP clients such as claude.ai , specify
+a comma-separated exact-match allowlist (for example,
+https://claude.ai/api/mcp/auth_callback ) by passing the
+--allowed-redirect-uris flag or by setting the
+ANALYTICS_MCP_ALLOWED_REDIRECT_URIS environment variable. By default,
+DCR and the /authorize endpoint allow only loopback HTTP redirect URIs
+( http://localhost , http://127.0.0.1 , and http://[::1] on any
+port).
+Optional: To require an RFC 7591 Bearer initial access token on
+POST /register requests, pass the --dcr-token flag or set the
+ANALYTICS_MCP_DCR_TOKEN environment variable.
+HTTP and OAuth configuration reference
+The following table lists the CLI flags and environment variables for HTTP and
+OAuth deployments. CLI flags take precedence over environment variables.
+Environment variable
+CLI flag
+Default
+Description
+Not applicable
+--transport
+stdio
+Transport protocol: stdio for local clients or http for Streamable HTTP at the /mcp endpoint.
+Not applicable
+--host
+127.0.0.1 ( 0.0.0.0 in the Dockerfile )
+Host interface to bind to in HTTP mode.
+PORT
+--port
+8000 ( 8080 in the Dockerfile )
+Port to listen on in HTTP mode.
+ANALYTICS_MCP_STATELESS_HTTP
+--stateless-http
+false ( true in the Dockerfile )
+Runs HTTP transport without in-memory sessions for horizontal scaling with pass-through Bearer tokens.
+ANALYTICS_MCP_ALLOW_WRITE
+--allow-write
+false
+Enables write tools ( create_property_annotation , create_custom_dimension , and create_key_event ).
+ANALYTICS_MCP_OAUTH
+--oauth
+false
+Enables the built-in MCP OAuth 2.1 Authorization Server.
+ANALYTICS_MCP_ISSUER_URL
+--issuer-url
+http:// HOST : PORT
+Public HTTPS base URL of the server when the --oauth flag is enabled.
+ANALYTICS_MCP_ALLOWED_REDIRECT_URIS
+--allowed-redirect-uris
+Loopback HTTP only
+Comma-separated exact-match redirect URI allowlist for hosted web MCP clients.
+ANALYTICS_MCP_DCR_TOKEN
+--dcr-token
+Not applicable
+Optional RFC 7591 Bearer initial access token required for POST /register requests.
+GOOGLE_OAUTH_CLIENT_ID
+Not applicable
+OAuth 2.0 client ID for --oauth mode.
+GOOGLE_OAUTH_CLIENT_SECRET
+Not applicable
+OAuth 2.0 client secret for --oauth mode. In production, store this secret in Secret Manager.
+For complete Docker and Cloud Run deployment commands, see the
+Dockerfile , the
+multi-tenant ADK agent example , and the
+Google Analytics MCP server repository on GitHub.
+Troubleshooting
+Use the following sections to resolve common setup and runtime errors.
+403 PERMISSION_DENIED error
+If a tool call returns a 403 PERMISSION_DENIED error because of disabled APIs,
+insufficient scopes, or missing property permissions, check the following:
+Enable both the Google Analytics Admin API
+( analyticsadmin.googleapis.com ) and the
+Google Analytics Data API ( analyticsdata.googleapis.com )
+in the Google Cloud project specified by the
+GOOGLE_CLOUD_QUOTA_PROJECT environment variable.
+In Google Analytics , grant your user account or service account the required
+minimum role on the target Google Analytics property:
+Read-only tools. Grant at least the Viewer role.
+create_property_annotation tool. Grant at least the Analyst
+role.
+create_key_event tool. Grant the Marketer or Editor role.
+create_custom_dimension tool. Grant the Editor role.
+If the error output includes the Request had insufficient authentication
+scopes message, rerun the gcloud auth application-default login command
+with the --client-id-file flag and include the
+https://www.googleapis.com/auth/analytics.readonly and
+https://www.googleapis.com/auth/cloud-platform scopes. If you enabled
+write tools with the --allow-write flag or the
+ANALYTICS_MCP_ALLOW_WRITE environment variable set to true , also include
+the https://www.googleapis.com/auth/analytics.edit scope.
+Access blocked: Authorization Error message during login
+Google restricts Google Analytics scopes on the default gcloud CLI OAuth 2.0
+client ID. Create an OAuth 2.0 desktop app client ID in your
+Google Cloud project and pass the downloaded JSON file with the
+--client-id-file flag. For instructions, see
+Option 1: Authenticate with user credentials . For more
+information, see Access blocked when using scopes .
+Write tools missing or disabled
+By default, the MCP server omits write tools ( create_property_annotation ,
+create_custom_dimension , and create_key_event ) from its tool list. If your
+AI assistant reports that no tool exists to create annotations, custom
+dimensions, or key events, or if a tool call returns an
+is a write tool and is disabled by default error, complete the following
+steps:
+Append the --allow-write flag to your server arguments (for example,
+"args": ["run", "analytics-mcp", "--allow-write"] ), or set the
+ANALYTICS_MCP_ALLOW_WRITE environment variable to true .
+Include the https://www.googleapis.com/auth/analytics.edit OAuth 2.0 scope
+in your credentials.
+Restart the MCP server in your client.
+Missing quota project ( GOOGLE_CLOUD_QUOTA_PROJECT ) or 403 ACCESS_NOT_CONFIGURED error
+Requests authenticated with a user ADC file require a
+Google Cloud quota project where the Google Analytics APIs are enabled.
+Set the GOOGLE_CLOUD_QUOTA_PROJECT environment variable to
+PROJECT_ID in your MCP server's env configuration object,
+or save the quota project directly to your ADC file:
+gcloud auth application-default set-quota-project PROJECT_ID
+Replace PROJECT_ID with the
+Google Cloud project ID where you enabled the
+Google Analytics APIs.
+401 UNAUTHENTICATED error or credentials file not found
+If a tool call returns a 401 UNAUTHENTICATED error or reports that your
+credentials file isn't found, check the following:
+Specify an absolute path for the GOOGLE_APPLICATION_CREDENTIALS
+environment variable. Avoid the ~ shortcut or the $HOME variable because
+many MCP clients don't expand shell variables inside JSON configuration
+files. Use the full path format for your operating system:
+# macOS
+/Users/ USERNAME /.config/gcloud/application_default_credentials.json
+# Linux
+/home/ USERNAME /.config/gcloud/application_default_credentials.json
+Replace USERNAME with your local operating system
+username.
+If your user credentials have expired, rerun the gcloud auth
+application-default login command.
+Server fails to start
+If the server fails to start with a spawn pipx ENOENT error, a
+uvx: command not found error, or a Python version error, check the following:
+To check that Python 3.10 or later is installed, run the
+python3 --version command.
+Replace the "pipx" or "uvx" value in the command field with the
+absolute binary path returned by the which pipx or which uvx command.
+For example, use /opt/homebrew/bin/pipx or
+/Users/ USERNAME /.local/bin/pipx . Desktop applications
+(such as Claude Desktop and Cursor) often don't inherit your interactive
+shell PATH variable.
+macOS gRPC DNS resolution errors
+On macOS systems with VPNs or split DNS, the default c-ares resolver in the
+grpcio library can fail with errors such as
+Failed to resolve analyticsadmin.googleapis.com . This error can occur even when the
+hostname resolves normally from your terminal.
+To work around this issue, set "GRPC_DNS_RESOLVER": "native" in the MCP
+server's env object. In Claude Code, pass the --env GRPC_DNS_RESOLVER=native
+flag when you run the claude mcp add command instead. After you update the
+configuration, restart the MCP server. Set the GRPC_DNS_RESOLVER environment
+variable only if you encounter this error. For more details, see the
+Google Analytics MCP server troubleshooting guide .
+400 invalid_redirect_uri error in hosted --oauth deployments
+When the built-in MCP OAuth 2.1 Authorization Server ( --oauth ) is enabled,
+Dynamic Client Registration (DCR) and the /authorize endpoint accept only
+loopback HTTP redirect URIs ( http://localhost , http://127.0.0.1 , and
+http://[::1] on any port) by default. Hosted web MCP clients such as
+claude.ai receive a 400 invalid_redirect_uri error unless you add their
+redirect URI to the allowlist.
+To authorize hosted web MCP clients, specify a comma-separated list of exact
+redirect URIs (for example, https://claude.ai/api/mcp/auth_callback ) by
+setting the ANALYTICS_MCP_ALLOWED_REDIRECT_URIS environment variable or by
+passing the --allowed-redirect-uris flag. After you update the configuration,
+restart the server.
+Next steps
+Use Google Analytics AI agent skills to guide your AI coding agent
+when enabling APIs, checking field compatibility, and writing client library
+code.
+Complete the Google Analytics Data API quickstart or
+the Google Analytics Admin API quickstart .
+Send feedback
+Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
+Last updated 2026-12-15 UTC.

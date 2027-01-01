@@ -1,0 +1,101 @@
+Make Community
+Failing to access my scenario from Claude Desktop via make's MCP Server
+Beginner Questions
+api ,
+ai ,
+connections
+dushkin
+January 16, 2026, 2:52pm
+1
+What is your goal?
+To be able to access my Make scenario from Claude Desktop.
+What is the problem?
+Failing to get the Make tools.
+What have you tried so far?
+Whichever configurations I have tried to set on claude_desktop_config.json, with the help of Claude itself, it failed to get the tools.
+One of the examples:
+“make”: {
+“command”: “npx”,
+“args”: [
+“-y”,
+“@makehq/mcp-server”
+],
+“env”: {
+“MAKE_API_KEY”: “a70f82e3-rest of my key”,
+“MAKE_ZONE”: “``eu1.make.com``”,
+“MAKE_TEAM”: “81xx95”
+}
+The API token was generated with all the abilities possible.
+Log:
+2026-01-16T14:40:01.800Z [make] [info] Server started and connected successfully { metadata: undefined }
+2026-01-16T14:40:02.123Z [make] [info] Message from client: {“method”:“initialize”,“params”:{“protocolVersion”:“2025-06-18”,“capabilities”:{},“clientInfo”:{“name”:“claude-ai”,“version”:“0.1.0”}},“jsonrpc”:“2.0”,“id”:0} { metadata: undefined }
+2026-01-16T14:40:06.524Z [make] [info] Message from server: {“jsonrpc”:“2.0”,“id”:0,“result”:{“protocolVersion”:“2025-06-18”,“capabilities”:{“tools”:{}},“serverInfo”:{“name”:“Make”,“version”:“0.1.0”}}} { metadata: undefined }
+2026-01-16T14:40:06.573Z [make] [info] Message from client: {“method”:“notifications/initialized”,“jsonrpc”:“2.0”} { metadata: undefined }
+2026-01-16T14:40:06.575Z [make] [info] Message from client: {“method”:“tools/list”,“params”:{},“jsonrpc”:“2.0”,“id”:1} { metadata: undefined }
+2026-01-16T14:40:07.092Z [make] [info] Message from server: {“jsonrpc”:“2.0”,“id”:1,“error”:{“code”:-32603,“message”:“Forbidden to use token authorization for this organization.”}} { metadata: undefined }
+I am on a free plan - is that the issue?
+Henk-Blue_Marker
+January 16, 2026, 5:48pm
+3
+Hi @dushkin ,
+Why are you editing the config? You can add a custom connection are per these instructions and use SSE ( Usage with Claude Code | MCP Server | Make Developer Hub )
+Scherm­afbeelding 2026-01-16 om 18.44.29 912×732 57.2 KB
+Cheers,
+Henk
+dushkin
+January 16, 2026, 8:51pm
+4
+Awesome! Thank you very much!
+dushkin
+January 17, 2026, 2:31pm
+5
+Hi Henk.
+My celebration was too early…
+I get
+”MakeError: Forbidden to use token authorization for this organization.”
+error, although my token had the complete permissions set.
+Henk-Blue_Marker
+January 18, 2026, 9:11am
+6
+Have you removed everything from the config file? And were you redirected to the auth flow after adding the connector?
+Please make sure your config file doesn’t contain anything related to Make, then restart Claude, add the connector and try again.
+Or try the url without sse: Usage with Claude Desktop | MCP Server | Make Developer Hub
+Related topics
+Topic
+Replies
+Views
+Activity
+Connecting Claude to Make.com with MCP server, but it shows "disabled"
+Questions
+error
+1
+399
+June 5, 2025
+Claude mcp
+Questions
+connections
+,
+error
+,
+anthropic-claude
+2
+61
+October 24, 2026
+Make MCP to Claude desktop (Internal Sever Error)
+Questions
+api
+0
+94
+June 4, 2025
+Connect make to claude wihe API
+Beginner Questions
+api
+1
+40
+August 10, 2026
+MCP Server with Claude
+Questions
+error
+0
+134
+July 26, 2025

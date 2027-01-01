@@ -1,0 +1,602 @@
+# mcp: full documentation
+---
+Source: https://developers.zoom.us/docs/mcp.md
+# Getting started with Zoom MCP
+Zoom's MCP servers let AI assistants and agents work with Zoom meetings, recordings, transcripts, notes, chat, and docs through the [Model Context Protocol (MCP)](https://modelcontextprotocol.io/docs/), an open standard for connecting AI applications to tools and data. There are three ways to use Zoom with MCP:
+1. **Use a Zoom-built integration** in Claude, ChatGPT, Codex, Slackbot, or Microsoft 365 Copilot. No code needed.
+2. **Connect your own MCP client or agent** to Zoom's remote MCP servers.
+3. **Connect external MCP servers to Zoom** so Zoom AI Companion custom agents can use them. See [Zoom as client](/docs/mcp/connect-3p-mcp-to-zoommate/)
+## Option 1: Install Official Zoom MCP Integrations (Claude, ChatGPT, Codex, Slackbot, Copilot)
+Zoom builds and maintains integrations for these assistants. Install the integration from the assistant's directory and sign in to Zoom.
+| AI assistant | Zoom integration | Customer guide |
+| --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Claude | [Zoom connector for Claude](/docs/mcp/plug-ins-and-connectors/claude-connector/), from Claude's connector directory | [KB0085220](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085220) |
+| ChatGPT and Codex | [Zoom plugin for ChatGPT and Codex](/docs/mcp/plug-ins-and-connectors/codex-plugin/), from ChatGPT's Plugins directory | [KB0083574](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083574) |
+| Slack (Slackbot) | [Zoom MCP for Slack](/docs/mcp/plug-ins-and-connectors/slackbot/), in Slackbot > Manage apps | [KB0086051](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0086051) |
+| Microsoft 365 Copilot | [Zoom for Microsoft 365 Copilot](/docs/mcp/plug-ins-and-connectors/microsoft-365-copilot/), listed as **Zoom Connector** in the Microsoft 365 admin center | [KB0088547](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0088547) |
+To learn what each integration can do, see [Zoom integrations for AI assistants](/docs/mcp/plug-ins-and-connectors/).
+## Option 2: Connect a Custom MCP Client to Zoom Remote MCP Servers
+To connect an MCP client or agent that you build or run, such as Cursor, VS Code, or a custom agent, follow these steps.
+1. **Create a Zoom app.** In the [Zoom App Marketplace](https://marketplace.zoom.us/), select **Developers**, click the plus (+) icon and **Build app**, then select **General app** and click **Create**. Zoom MCP servers use manual client registration.
+2. **Add scopes.** Add the scopes for the tools you need. Each server page lists its tools and scopes, for example the [Zoom MCP server](/docs/mcp/zoom/).
+3. **Authenticate.** Use OAuth 2.1 with the authorization code grant and PKCE. Send the access token as a Bearer token.
+4. **Connect.** Point your client at the server's streamable HTTP endpoint, for example `https://mcp.zoom.us/mcp/zoom/streamable`.
+5. **Make a first call.** List the server's tools, then call `search` with a query such as "pricing meeting last week".
+For the full steps, see [Connect to Zoom MCP servers](/docs/mcp/servers/connect-to-zoom-mcp-servers/).
+## Option 3: Connect External MCP Servers to Zoom AI Companion (Zoom as Client)
+### Zoom MCP Regional Gateway Base URLs (US, EU, AU, CA, IN, SA, SG)
+| Region | Gateway URL |
+| -------------- | ------------------------- |
+| Global | `https://mcp.zoom.us/` |
+| Australia | `https://mcp-au.zoom.us/` |
+| Canada | `https://mcp-ca.zoom.us/` |
+| European Union | `https://mcp-eu.zoom.us/` |
+| India | `https://mcp-in.zoom.us/` |
+| Saudi Arabia | `https://mcp-sa.zoom.us/` |
+| Singapore | `https://mcp-sg.zoom.us/` |
+| United States | `https://mcp-us.zoom.us/` |
+## Zoom MCP Glossary: Client, Server, Plugin, and Connector
+Terms vary across the industry, and companies may call the same thing a plugin or a connector.
+| Term | What it means | Zoom example |
+| ---------- | -------------------------------------------------- | ------------------------------------------------------- |
+| MCP client | An app or agent that calls MCP tools | Claude, ChatGPT, Codex, Slackbot, Microsoft 365 Copilot |
+| MCP server | Exposes tools and data over MCP | The [Zoom MCP server](/docs/mcp/zoom/) |
+| Plugin | Packages tools, skills, and workflows for a client | The Zoom plugin for ChatGPT and Codex |
+| Connector | Handles sign-in and the connection to a server | The Zoom connector for Claude |
+## Zoom MCP Support, Changelog, and Developer Resources
+Use these resources to get help with Zoom MCP.
+- [Zoom developer forum](https://devforum.zoom.us/)
+- [Developer Support](/support/), including Premier Developer Support
+- [Zoom Support](https://support.zoom.com/hc/en/contact?id=contact_us) for help using an integration
+- [Zoom status](https://status.zoom.us/)
+- [MCP changelog](/changelog/mcp/)
+_Last updated: November 2026_
+---
+Source: https://developers.zoom.us/docs/mcp/apis-vs-mcp.md
+# Zoom APIs vs. MCP
+## When to use which
+Zoom APIs and model context protocol (MCP) solve different, but complementary, problems. Choosing the right one upfront helps you move faster and avoid unneeded complexity.
+## Use Zoom APIs when you need direct platform control
+Zoom APIs are best when you're building deterministic, system-driven integrations. Use APIs if you want to:
+- Retrieve or update Zoom data programmatically (meetings, users, phone settings, calendars, mail, workspaces).
+- Automate account or user configuration at scale.
+- Build backend services, admin tooling, or scheduled jobs.
+- Maintain precise control over request logic, error handling, and retries.
+### Typical examples
+- Provisioning users and licenses automatically.
+- Pulling call logs or meeting metrics into a data warehouse.
+- Updating account settings or phone assignments programmatically.
+- Building internal tools that require predictable, repeatable behavior.
+### Why this matters
+APIs give you full control and clarity. They are ideal when correctness, repeatability, and explicit logic matter more than flexibility.
+## Use MCP when you're building AI-driven or tool-based experiences
+MCP is designed for AI systems that need to discover and use tools dynamically. Use MCP if you want to:
+- Expose tools or data to custom agents or Zoom AI Companion within Zoom AI Studio.
+- Let AI agents choose when and how to call tools based on context.
+- Access Zoom data from external AI platforms using a standard interface.
+- Avoid building custom connectors for each AI system.
+### Typical examples
+- Allowing AI Companion to query internal knowledge bases or third-party systems.
+- Enabling an external AI platform to retrieve Zoom meeting summaries or chat context.
+- Building AI workflows that span Zoom and other MCP-compliant services.
+- Rapidly iterating on AI capabilities without rewriting integrations.
+### Why this matters
+MCP optimizes for flexibility and interoperability. It lets AI reason about available tools instead of hard-coding integrations.
+## Use APIs and MCP together for the best results
+In many real-world systems, APIs and MCP work best in combination.
+### A common pattern
+- Use **Zoom APIs** to handle core platform access, configuration, and automation.
+- Use **MCP** to expose higher-level tools and context to AI systems.
+### For example
+- APIs manage user provisioning and data ingestion.
+- MCP exposes curated tools that AI Companion or external agents can invoke safely.
+### Why this matters
+This layered approach lets you keep your core systems stable while enabling rapid AI utility on top.
+## Quick decision guide
+If your primary goal is:
+- **Automation, configuration, or reporting** → use **Zoom APIs**
+- **AI interaction, tool discovery, or cross-platform AI workflows** → use **MCP**
+- **Enterprise AI experiences at scale** → use **both**
+In essence, Zoom APIs provide **control, reliability, and scale** while MCP provides **intelligence, flexibility, and interoperability**. This lets teams move from traditional integrations to AI-powered experiences without re-architecting their foundation.
+---
+Source: https://developers.zoom.us/docs/mcp/connect-3p-mcp-to-zoommate.md
+# Connect a third-party MCP server to ZoomMate
+Connect ZoomMate to a third-party MCP server. Bring tools and information from other services into ZoomMate so it can provide more relevant answers and help you get work done across apps.
+## Procedure
+1. Go to ZoomMate → **Settings** → **Connectors** → **Add MCP Tool**.
+2. Enter the **MCP server URL** for the third-party MCP server and select **Add**. The request goes to your Zoom administrator for approval.
+3. After approval, you can add it as an available connector for ZoomMate.
+## Supported MCP connections
+The Zoom platform follows the authorization and transport protocols for MCP connections.
+**Authorization**
+- No Auth
+- OAuth 2.0 Dynamic Client Registration
+- OAuth 2.0 Static Client Registration
+**Transport Protocol**
+- Streamable HTTP (includes SSE fallback)
+- HTTP+SSE
+---
+Source: https://developers.zoom.us/docs/mcp/connect-3p-mcp-to-zva.md
+# Connect a third-party MCP server to Zoom Virtual Agent
+Connecting Zoom Virtual Agent (ZVA) to a third-party MCP server allows your virtual agent to access external applications, business data, and tools that aren't natively available in Zoom. The primary benefit is that you can extend ZVA beyond answering questions and handling predefined conversational workflows. It can retrieve real-time information and perform actions in external systems as part of a customer service interaction.
+This article walks you through integrating third-party MCP tools with ZVA in AI Studio.
+**Example: Customer service interaction**
+Consider an organization that uses ZVA for customer support and Salesforce for customer relationship management.
+A customer asks a question: "Can you check the status of my order?"
+ZVA understands the question. queries the Salesforce MCP server, and provides the customer with the order status.
+## Supported MCP Integration Types
+AI Studio currently supports three types of MCP integrations, depending on the authentication model of the third-party MCP server:
+1. **No authentication** — For MCP servers that do not require any authentication to connect.
+2. **Dynamic client registration** — For MCP servers that support OAuth 2.0 dynamic client registration, where the client credentials are provisioned automatically.
+3. **Static client registration** — For MCP servers that require you to manually register a client application in the third-party developer console before connecting.
+> **Compatibility with AI Studio**
+>
+> The integration type, and compatibility, depends entirely on the third-party MCP server.
+## Requirements
+- Zoom account owner or admin privileges.
+- An eligible Zoom account (Business, Education, or Enterprise plan).
+- Zoom Virtual Agent enabled on the account.
+- Access to Zoom AI Studio.
+- A valid MCP server URL from a supported third-party provider.
+- (Optional) Developer console access for the third-party service if static client registration is required.
+## Step 1: Validate the third-party MCP Server
+Before integrating an MCP server with AI Studio, we recommend validating it using the **MCP Inspector tool**.
+If the MCP server fails in the Inspector, it will likely fail in AI Studio as well.
+1. Review the official [MCP Inspector documentation](https://modelcontextprotocol.io/docs/tools/inspector).
+2. Open a terminal and run the following command to launch the inspector:
+```bash
+npx @modelcontextprotocol/inspector
+```
+3. Enter the MCP server URL you want to test and verify that the server responds correctly and the available tools are listed. Resolve any connection or authentication issues before proceeding.
+## Step 2: Enable the MCP integration for AI Studio
+1. Sign in to the **Zoom web portal** as an account owner or admin.
+2. Navigate to **AI Studio** settings.
+3. Locate the **MCP Integration** option and enable it for Zoom Virtual Agent.
+If you do not see the MCP Integration option, contact your Zoom account representative to have the feature enabled.
+## Step 3: Add an MCP tool source
+1. In AI Studio, navigate to the **Tools** section for your ZVA configuration.
+2. Select **Add MCP Tool** and enter the **MCP server URL** from your third-party provider.
+3. Select the appropriate **authentication type**:
+- **No Auth** — Simply provide the URL and connect.
+- **Dynamic Registration** — The system will handle client registration automatically via OAuth 2.0.
+- **Static Registration** — Provide the **Client ID** and **Client Secret** obtained from the third-party provider's developer console.
+4. Click **Connect** and verify that the tools from the MCP server appear in your tool list.
+5. Select the specific tools you want your ZVA to use during conversations.
+## Step 4: Test the integration
+1. Open the ZVA testing console in AI Studio.
+2. Initiate a test conversation that would trigger one of the connected MCP tools.
+3. Verify that the AI Runtime correctly selects and executes the appropriate tool, and that the response is returned to the conversation.
+---
+Source: https://developers.zoom.us/docs/mcp/faqs.md
+# Zoom MCP frequently asked questions
+## FAQ: Using Official Zoom Integrations (Claude, ChatGPT, Codex, Slack, Copilot)
+These questions cover the Zoom-built integrations for AI assistants.
+### Which AI assistants work with Zoom?
+Zoom builds its own integrations for Claude (the Zoom connector), ChatGPT and Codex (the Zoom plugin), Slack's Slackbot (Zoom MCP for Slack), and Microsoft 365 Copilot (Zoom for Microsoft 365 Copilot). Any other MCP client, such as Cursor or VS Code, can connect to Zoom's MCP servers directly. See [Zoom integrations for AI assistants](/docs/mcp/plug-ins-and-connectors/).
+### How do I add Zoom to Claude?
+Add Zoom from [Claude's connector directory](https://claude.com/marketplace/connectors/zoom-for-claude) and sign in to Zoom. See [Zoom connector for Claude](/docs/mcp/plug-ins-and-connectors/claude-connector/) and [KB0085220](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085220).
+### How do I add Zoom to ChatGPT?
+Install the Zoom plugin from [ChatGPT's Plugins directory](https://chatgpt.com/plugins/zoom) and sign in to Zoom. You don't need developer mode or your own Zoom app. Zoom is no longer under **Settings** > **Apps & Connectors**. See [Zoom plugin for ChatGPT and Codex](/docs/mcp/plug-ins-and-connectors/codex-plugin/) and [KB0083574](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083574).
+### How do I use Zoom in Codex?
+The same Zoom plugin works in Codex. Install it from the Plugins directory in the ChatGPT desktop app, or run `/plugins` in the Codex CLI. See [Zoom plugin for ChatGPT and Codex](/docs/mcp/plug-ins-and-connectors/codex-plugin/#in-codex).
+### How do I use Zoom in Slackbot?
+Install the Zoom app for Slack, then in Slackbot open **Apps** > **Manage apps** and connect **Zoom MCP**. See [Zoom MCP for Slack](/docs/mcp/plug-ins-and-connectors/slackbot/) and [KB0086051](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0086051).
+### How do I use Zoom in Microsoft 365 Copilot?
+A Microsoft 365 admin deploys **Zoom Connector** (Zoom for Microsoft 365 Copilot) from the Microsoft 365 admin center. Then each user turns on Zoom in Copilot Cowork and signs in. See [Zoom for Microsoft 365 Copilot](/docs/mcp/plug-ins-and-connectors/microsoft-365-copilot/) and [KB0088547](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0088547).
+### Is Zoom for Microsoft 365 Copilot the same as Microsoft's Zoom Meetings connector?
+No. Zoom builds Zoom for Microsoft 365 Copilot, and it works live with each user's Zoom sign-in. It covers meetings, transcripts, recordings, AI meeting notes, chat, and docs, plus Ask, and it can create docs and meetings. Microsoft builds the Zoom Meetings connector, which indexes meeting transcripts and metadata into Microsoft 365 for meeting owners. [Compare them](/docs/mcp/plug-ins-and-connectors/microsoft-365-copilot/#zoom-for-microsoft-365-copilot-and-microsofts-zoom-meetings-connector).
+### Do I need to build anything to use Zoom in Claude or ChatGPT?
+No. Install the official Zoom integration from the assistant's directory. You only need to build your own Zoom app and custom connector for custom setups.
+### Do the Zoom integrations have the same requirements?
+Yes. Zoom's integrations for Claude, ChatGPT and Codex, Slackbot, and Microsoft 365 Copilot use the same Zoom MCP server and have the same Zoom requirements. You need a licensed user on a Zoom Workplace Pro, Pro Plus, Business, Business Plus, Enterprise, Enterprise Plus, or Enterprise Bundle account, with Meeting summary or Smart Recording turned on. See [What you need](/docs/mcp/plug-ins-and-connectors/#what-you-need).
+### What does the Ask tool require?
+A ZoomMate license. Search and the other tools don't need one.
+### What needs to be turned on in Zoom?
+Meeting summary or Smart Recording for the meetings you want to search. Video features, such as jumping to a moment, need cloud recording with Smart Recording.
+## Developing Custom MCP Clients & Servers (Auth, Transport, Rate Limits)
+These questions cover connecting your own MCP client or agent to Zoom.
+### What is MCP?
+The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/docs) is an open standard for connecting AI applications to tools and data.
+### What's the Zoom MCP server URL?
+`https://mcp.zoom.us/mcp/zoom/streamable`. For regional gateways, such as `https://mcp-eu.zoom.us/`, see [Getting started](/docs/mcp/#regional-gateway-urls).
+### Which transport do Zoom MCP servers use?
+#### Server Endpoint & Transport
+Zoom MCP servers support streamable HTTP (`.../streamable`) and server-sent events (SSE) connections.
+### How does authentication work on Zoom MCP servers? (OAuth 2.1, PKCE, No DCR)
+Zoom MCP servers use OAuth 2.1, as the MCP specification requires, with the authorization code grant and PKCE. They support manual client registration. Create a General app in the Zoom App Marketplace and add the scopes for the tools you need. Zoom MCP servers don't support Dynamic Client Registration. See [Connect to Zoom MCP servers](/docs/mcp/servers/connect-to-zoom-mcp-servers/).
+### Which tools and scopes are available?
+Each server page lists its tools, the scope each tool needs, and its rate-limit tier. For example, see the [Zoom MCP server](/docs/mcp/zoom/).
+### How do rate limits work?
+Zoom MCP servers share rate limits with Zoom APIs. Zoom applies them at the account level, and they depend on your plan. Each tool has a rate-limit tier, such as LIGHT or MEDIUM. See [rate limits](/docs/api/rate-limits/).
+### Can Zoom AI Companion use other MCP servers?
+Yes. Connect an external MCP server to a custom agent in AI Studio. See [Zoom as client](/docs/mcp/connect-3p-mcp-to-zoommate/)
+### How is my data protected?
+Integrations reach only content your Zoom account can already access, and they store user-level OAuth credentials in an encrypted database. See the [Trust Center](https://www.zoom.com/en/trust/), [Privacy statement](https://www.zoom.com/en/trust/privacy/), and [Terms of service](https://www.zoom.com/en/trust/terms/).
+### Where do I get help?
+Ask on the [Zoom developer forum](https://devforum.zoom.us/) or contact [Developer Support](/support/). For help using an integration, contact [Zoom Support](https://support.zoom.com/hc/en/contact?id=contact_us). Zoom posts tool and permission changes in the [MCP changelog](/changelog/mcp/).
+_Last updated: November 2026_
+---
+Source: https://developers.zoom.us/docs/mcp/plug-ins-and-connectors.md
+# Official Zoom MCP Integrations (Connectors & Plugins for AI Assistants)
+Use Zoom in Claude, ChatGPT, Codex, Slackbot, and Microsoft 365 Copilot with integrations that Zoom builds and maintains. Each integration connects the assistant to the Zoom MCP server so you can find a Zoom meeting, bring its transcript, summary, recording, and notes into your workflow, and ask what was decided. You don't need to build anything to use them. Install the integration from the assistant's directory and sign in to Zoom.
+Each AI assistant uses its own name for these integrations. Claude calls them connectors, ChatGPT and Codex call them plugins, Slack lists them as apps, and the Microsoft 365 admin center lists them as integrated apps. In this documentation, they're all called integrations.
+To connect a different MCP client, or to build your own integration, see [Connect to Zoom MCP servers](/docs/mcp/servers/connect-to-zoom-mcp-servers/).
+## Supported AI Assistants and Official Zoom Integrations
+The following table lists each integration, where to get it, and its customer guide.
+| AI assistant | Zoom integration | Where to get it | Customer guide |
+| ------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------- |
+| Claude (web, desktop, mobile, Claude Code, and Cowork) | [Zoom connector for Claude](/docs/mcp/plug-ins-and-connectors/claude-connector/) | Claude connector directory: [Zoom for Claude](https://claude.com/marketplace/connectors/zoom-for-claude) | [KB0085220](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085220) |
+| ChatGPT and Codex | [Zoom plugin for ChatGPT and Codex](/docs/mcp/plug-ins-and-connectors/codex-plugin/) | ChatGPT Plugins directory: [Zoom plugin](https://chatgpt.com/plugins/zoom). In Codex, use the Plugins directory or `/plugins`. | [KB0083574](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083574) |
+| Slack (Slackbot) | [Zoom MCP for Slack](/docs/mcp/plug-ins-and-connectors/slackbot/) | In Slack, **Slackbot** > **Apps** > **Manage apps** > **Zoom MCP**. Requires the Zoom app for Slack. | [KB0086051](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0086051) |
+| Microsoft 365 Copilot (Copilot Cowork) | [Zoom for Microsoft 365 Copilot](/docs/mcp/plug-ins-and-connectors/microsoft-365-copilot/) | Microsoft 365 admin center > **Integrated apps**, listed as **Zoom Connector** | [KB0088547](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0088547) |
+Zoom builds all four integrations on the same Zoom MCP server. They have the same Zoom requirements, use your own Zoom sign-in (OAuth), and can only reach content your Zoom account can already access.
+## Core Capabilities Across Official Zoom MCP Integrations
+Each Zoom-built integration gives the assistant these capabilities.
+- **Find a meeting and its transcript.** Search Zoom meetings by topic, attendees, or date and bring in the full transcript, AI summary, next steps, and recording.
+- **Get the answer, not just the file.** Ask what was decided, who said what, and who owns the follow-ups.
+- **Jump to the moment.** Open a cloud recording at the point a topic came up.
+- **Use your AI meeting notes.** Bring in notes and transcripts from My Notes, including notes from Microsoft Teams, Google Meet, Webex, and in-person meetings.
+- **Search across Zoom.** Find Zoom Chat messages, docs, and other Zoom content, not just meetings.
+- **Ask across your work.** The Ask tool returns one cited answer across Zoom and connected apps. It requires a ZoomMate license.
+- **Create docs and manage meetings.** Turn a recap into a Canvas doc, and create, update, or cancel meetings. The assistant asks before write actions unless you or your admin allow them.
+What's available can differ by assistant, and admins can turn individual tools off. See each integration's page for details.
+## Account, License, and Recording Prerequisites (Zoom Workplace & ZoomMate)
+The requirements are the same for all four integrations.
+- A licensed user on a Zoom Workplace Pro, Zoom Workplace Pro Plus, Zoom Workplace Business, Zoom Workplace Business Plus, Zoom Workplace Enterprise, Zoom Workplace Enterprise Plus, or Enterprise Bundle account.
+- A Zoom account owner or admin with privileges to approve the app, if your account requires approval.
+- Meeting summary or Smart Recording turned on for meetings you want to search. Video features need cloud recording with Smart Recording. See [Enabling or disabling Smart Recording with AI](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058511) and [Using Meeting Summary with AI](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058013) for details.
+- The Ask tool requires a ZoomMate license. Search and the other tools don't.
+## Build a Custom MCP Integration Using Zoom's Remote MCP Server
+The Zoom-built integrations use the same remote Zoom MCP server that's available to developers.
+- **Server** - `https://mcp.zoom.us/mcp/zoom/streamable` (streamable HTTP). For regional gateways, see [Getting started](/docs/mcp/#regional-gateway-urls).
+- **Authentication** - OAuth 2.1 with PKCE, using a Zoom app you create on the Zoom App Marketplace.
+- **Tools and scopes** - see the [Zoom MCP server](/docs/mcp/zoom/).
+## Get help
+Use these resources to get help with the Zoom integrations.
+- **Using an integration** - the customer guide in the [Zoom-built integrations](#zoom-built-integrations) table, or [Zoom Support](https://support.zoom.com/hc/en/contact?id=contact_us).
+- **Building with Zoom MCP** - the [Zoom developer forum](https://devforum.zoom.us/) or [Developer Support](/support/).
+- **Changes to tools and permissions** - the [MCP changelog](/changelog/mcp/).
+- **Zoom policies** - [Zoom Trust Center](https://www.zoom.com/en/trust/), [Privacy statement](https://www.zoom.com/en/trust/privacy/privacy-statement/), [Terms of service](https://www.zoom.com/en/trust/terms/)
+_Last updated: November 2026_
+---
+Source: https://developers.zoom.us/docs/mcp/plug-ins-and-connectors/claude-connector.md
+# Zoom connector for Claude
+The Zoom connector for Claude lets you find any Zoom meeting and bring its transcript, summary, recording, and notes into Claude, then ask what was decided. Zoom builds the connector, it uses your own Zoom sign-in, and it works in Claude on the web, desktop, and mobile. Connectors you add in Claude are also available in Claude Code and Cowork when you sign in with the same Claude account.
+- **Install** - [Zoom for Claude](https://claude.com/marketplace/connectors/zoom-for-claude) in the Claude Marketplace connector directory
+- **Customer guide** - [KB0085220](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085220)
+## Install the Zoom connector
+Install the connector from Claude and sign in to Zoom.
+1. In Claude, open **Customize** > **Connectors** and select **Discover**, or go to [the Zoom listing in the connector directory](https://claude.com/marketplace/connectors/zoom-for-claude).
+2. Find **Zoom** and select **Connect**.
+3. Sign in to Zoom. If the Zoom App Marketplace prompts you, select **Add**, review the permissions, and select **Allow**.
+You don't need to build a custom connector or create your own Zoom app to use the official connector. To build a custom one, see [Connect to Zoom MCP servers](/docs/mcp/servers/connect-to-zoom-mcp-servers/).
+## What you can do
+With the Zoom connector, you can do the following in Claude.
+- **Find a meeting and its transcript.** Search Zoom meetings by topic, attendees, or date and bring in the full transcript, AI summary, next steps, and recording.
+- **Get the answer.** Ask what was decided, who said what, and who owns the follow-ups, for one meeting or across many.
+- **Jump to the moment.** Claude opens an embedded player at the point a topic came up in a cloud recording.
+- **Use your AI meeting notes.** Bring in notes and transcripts from My Notes, including from Microsoft Teams, Google Meet, Webex, and in-person meetings.
+- **Search across Zoom.** Find Zoom Chat messages and threads, phone calls and voicemail, docs, whiteboards, and calendar events.
+- **Ask across your work.** Get one cited answer across Zoom and connected apps with the Ask tool (requires a ZoomMate license).
+- **Create docs and manage meetings.** Turn a recap into a Canvas doc and share it, create, update, or cancel meetings, and use in-meeting controls when you host. Claude asks for approval before write tools run unless you set them to **Always allow**.
+## Example prompts
+Try these prompts to get started.
+| Prompt | What you get |
+| -------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| "Find last week's pricing meeting and pull the transcript and summary." | The meeting, its transcript, AI summary, and next steps. If several meetings match, Claude asks which one. |
+| "What did we decide about the launch date, and who owns the follow-ups?" | One answer with citations to the meetings, notes, or messages it came from. |
+| "Find where the budget came up in this week's recordings and play that moment." | An embedded player at that point in the cloud recording. |
+| "Pull my notes from today's 1:1, including the transcript." | Your AI meeting notes and transcript. |
+| "Turn the action items from yesterday's standup into a doc and share it with the attendees." | Claude asks before creating and sharing the doc. |
+## Requirements and limits
+The connector has the same Zoom requirements as the other [Zoom-built integrations](/docs/mcp/plug-ins-and-connectors/#what-you-need).
+- Meeting summary or Smart Recording must be on for the meetings you want to search. Video features need cloud recording with Smart Recording.
+- You can access meetings you hosted or that the host shared with you, and notes you created or that were shared with you.
+- A Zoom account owner or admin with privileges may need to approve the app. Claude organization owners can control which Zoom tools are available.
+## Tools
+The connector uses the [Zoom MCP server](/docs/mcp/zoom/), including `search`, `ask`, `search_describe_capabilities`, `get_meeting_assets`, `get_recording_resource`, `recordings_list`, `my_notes_get_note_content`, `hub_get_file_content`, `hub_create_file_from_content`, the doc collaborator tools, `meeting_create`, `meeting_update`, `meeting_delete`, and `in_meeting_control`. See the Zoom MCP server page for the scope each tool uses.
+## Get help
+Use these resources to get help with the Zoom connector for Claude.
+- **Customer guide** - [KB0085220](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085220)
+- **Support** - [Zoom Support](https://support.zoom.com/hc/en/contact?id=contact_us), the [Zoom developer forum](https://devforum.zoom.us/), and the [MCP changelog](/changelog/mcp/)
+- **Claude directory** - [Anthropic connectors directory FAQ](https://support.claude.com/en/articles/11596036-anthropic-connectors-directory-faq)
+_Last updated: November 2026_
+---
+Source: https://developers.zoom.us/docs/mcp/plug-ins-and-connectors/codex-plugin.md
+# Zoom plugin for ChatGPT and Codex
+The Zoom plugin brings your Zoom meetings into ChatGPT and Codex. Find any Zoom meeting by topic, attendees, or date, bring its full transcript, AI summary, next steps, and recording into your workflow, and ask what was decided. Zoom builds one plugin that serves both ChatGPT and Codex.
+- **Install** - [Zoom in the ChatGPT Plugins directory](https://chatgpt.com/plugins/zoom)
+- **Customer guide** - [KB0083574](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083574)
+## Install the Zoom plugin
+Install the plugin once and use it in ChatGPT or Codex.
+### In ChatGPT
+These steps work in ChatGPT on the web, desktop, and mobile.
+1. Select **Plugins** in the sidebar.
+2. Search for **Zoom** and open it.
+3. Select **Install plugin**, then **Connect**.
+4. Sign in to Zoom. If the Zoom App Marketplace prompts you, select **Add**, review the permissions, and select **Allow**.
+### In Codex
+Install the plugin from the Plugins directory in the ChatGPT desktop app, or run `/plugins` in the Codex CLI and start a new session. Plugins aren't available in the Codex IDE extension.
+### Installation notes
+You don't need ChatGPT developer mode or your own Zoom app to use the official plugin. Older instructions that use **Settings** > **Apps & Connectors** are out of date, because Zoom is now in the Plugins directory. To build a custom connector instead, see [Connect to Zoom MCP servers](/docs/mcp/servers/connect-to-zoom-mcp-servers/).
+## What you can do
+With the Zoom plugin, you can do the following in ChatGPT and Codex.
+- **Find a meeting and its transcript.** Use ChatGPT or Codex to search your Zoom meetings and bring in the full transcript, AI summary, next steps, and recording.
+- **Get the answer.** Ask what was decided, who said what, and which action items are open for one meeting or across many.
+- **Jump to the moment.** Open a cloud recording at the point a topic came up.
+- **Use your AI meeting notes.** Bring in notes and transcripts from My Notes, including from Microsoft Teams, Google Meet, Webex, and in-person meetings.
+- **Search across Zoom.** Find Zoom Chat messages, phone calls, docs, whiteboards, and calendar events.
+- **Ask across your work.** Get one cited answer across Zoom and connected apps with the Ask tool (requires a ZoomMate license).
+- **Create docs and manage meetings.** Turn a recap into a Canvas doc and share it, or create, update, or cancel a meeting. ChatGPT asks before using write actions.
+## Use Zoom in Codex
+In Codex, pull a Zoom meeting transcript into your session, ask what happened, and turn the call into follow-up notes, a spec, or next steps. Combine it with your other plugins, for example to draft a follow-up email or update a CRM record, and review each action before it runs.
+Try these starter prompts.
+- "Find last week's pricing meeting and pull the transcript and summary."
+- "What did we decide about the launch date, and who owns the follow-ups?"
+- "Use my most recent Zoom meeting with Acme to draft a follow-up email and a list of next steps. Don't send anything until I approve."
+## Requirements
+The plugin has the same Zoom requirements as the other [Zoom-built integrations](/docs/mcp/plug-ins-and-connectors/#what-you-need).
+- Meeting summary or Smart Recording turned on for the meetings you want to search. Video features need cloud recording with Smart Recording.
+- You can access meetings you hosted or that the host shared with you, and notes you created or that were shared with you.
+- If you see **Request** instead of **Add** in the Zoom App Marketplace, a Zoom admin must approve the app. In ChatGPT workspaces, admins can turn individual Zoom actions on or off, and disabled actions show as **Disabled by admin**.
+## Tools and permissions
+The plugin uses the [Zoom MCP server](/docs/mcp/zoom/). For the full list of tools and the scope each one uses, see the Zoom MCP server page and the scope table in [KB0083574](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083574).
+## Get help
+Use these resources to get help with the Zoom plugin for ChatGPT and Codex.
+- **Customer guide** - [KB0083574](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083574)
+- **Support** - [Zoom Support](https://support.zoom.com/hc/en/contact?id=contact_us), the [Zoom developer forum](https://devforum.zoom.us/), and the [MCP changelog](/changelog/mcp/)
+_Last updated: November 2026_
+---
+Source: https://developers.zoom.us/docs/mcp/plug-ins-and-connectors/microsoft-365-copilot.md
+# Zoom for Microsoft 365 Copilot
+**Zoom for Microsoft 365 Copilot** is Zoom's own integration for Microsoft 365 Copilot. It lets Copilot users find a Zoom meeting, bring its transcript, summary, recording, and notes into Copilot, and ask what was decided. Zoom built it. It runs in Copilot Cowork, and it uses each user's own Zoom sign-in. The Microsoft 365 admin center and Microsoft Marketplace list it as **Zoom Connector**. Its previous name was Zoom for Cowork.
+- **Get it** - Microsoft 365 admin center > **Settings** > **Integrated apps** > search for **Zoom Connector**
+- **Customer guide** - [KB0088547](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0088547)
+- **Microsoft Marketplace** - [Zoom Connector](https://marketplace.microsoft.com/en-us/product/WA200012332)
+## Set up Zoom in Microsoft 365 Copilot
+A Microsoft 365 admin deploys the app, then each user turns it on and signs in to Zoom.
+### Microsoft 365 admin
+Deploy the app from the Microsoft 365 admin center.
+1. Sign in to the Microsoft 365 admin center and select **Show all**.
+2. Go to **Settings** > **Integrated apps**, then **Get apps**.
+3. Search for **Zoom Connector** (publisher - Zoom Communications, Inc.) and select it.
+4. Review the permissions and terms, choose **Everyone** or **Specific users/groups**, and select **Deploy**.
+### Each user
+After the admin deploys the app, turn on Zoom in Copilot.
+1. Open Microsoft 365 Copilot and select **Cowork**.
+2. Select the plugins icon (puzzle piece) and turn **Zoom** on.
+3. Sign in to Zoom and select **Allow**.
+## What you can do
+With Zoom for Microsoft 365 Copilot, you can do the following in Copilot.
+- **Find a meeting and its transcript.** Search Zoom meetings by topic, attendees, or date and bring in the full transcript, AI summary, next steps, and recording.
+- **Get the answer.** Ask what was decided, who said what, and who owns the follow-ups.
+- **Jump to the moment.** Open a cloud recording at the point a topic came up.
+- **Use your AI meeting notes.** Bring in your notes and transcripts from My Notes.
+- **Search across Zoom.** Find Zoom Chat messages and docs as well as meetings.
+- **Ask across your work.** Get one cited answer with the Ask tool. The Ask tool requires a ZoomMate license.
+- **Create docs and manage meetings.** Turn action items into a Canvas doc, and create, update, or cancel Zoom meetings. Copilot asks you to confirm first.
+## Zoom for Microsoft 365 Copilot and Microsoft's Zoom Meetings connector
+Microsoft also offers a separate [Zoom Meetings connector](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/zoom-connector), built by Microsoft. They work differently, and you can use either or both.
+| | Zoom for Microsoft 365 Copilot (built by Zoom) | Zoom Meetings connector (built by Microsoft) |
+| -------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| How it works | Live. Copilot calls Zoom with each user's own Zoom sign-in. | Indexes Zoom meeting data into Microsoft 365 on a schedule |
+| Whose meetings | Meetings you hosted or that the host shared with you | Meeting owners only |
+| Content | Meetings, transcripts, summaries, recordings, AI meeting notes (My Notes), chat, and docs, plus Ask | Meetings, transcripts, meeting metadata, and recording links |
+| Actions | Can create docs and create, update, or cancel meetings | Read-only search |
+| Setup | A Microsoft 365 admin deploys the app, then each user signs in to Zoom | A Microsoft 365 admin deploys the connector, and a Zoom admin authorizes it |
+## Requirements
+Zoom for Microsoft 365 Copilot has the same Zoom requirements as the other [Zoom-built integrations](/docs/mcp/plug-ins-and-connectors/#what-you-need) for Claude, ChatGPT, and Slackbot.
+- A licensed user on a Zoom Workplace Pro, Zoom Workplace Pro Plus, Zoom Workplace Business, Zoom Workplace Business Plus, Zoom Workplace Enterprise, Zoom Workplace Enterprise Plus, or Enterprise Bundle account.
+- A Zoom account owner or admin with privileges.
+- A Microsoft 365 administrator to deploy the app.
+- Meeting summary or Smart Recording turned on. Video features need cloud recording with Smart Recording.
+- The Ask tool requires a ZoomMate license. Search and the other tools don't.
+## Tools
+Zoom for Microsoft 365 Copilot uses the [Zoom MCP server](/docs/mcp/zoom/). [KB0088547](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0088547) lists the scopes it requests.
+## Get help
+Use these resources to get help with Zoom for Microsoft 365 Copilot.
+- **Customer guide** - [KB0088547](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0088547)
+- **Support** - [Zoom Support](https://support.zoom.com/hc/en/contact?id=contact_us), the [Zoom developer forum](https://devforum.zoom.us/), and the [MCP changelog](/changelog/mcp/)
+_Last updated: November 2026_
+---
+Source: https://developers.zoom.us/docs/mcp/plug-ins-and-connectors/slackbot.md
+# Zoom MCP for Slack (Slackbot)
+Zoom MCP for Slack lets you ask Slackbot about your Zoom meetings. Find a Zoom meeting, bring its transcript, summary, recording, and action items into Slack, and ask what was decided, without leaving Slack. Zoom built it as part of the Zoom app for Slack.
+- **Set up in Slack** - Go to **Slackbot** > **Apps** > **Manage apps** > **Zoom MCP**
+- **Customer guide** - [KB0086051](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0086051)
+- **Zoom App Marketplace** - [Zoom MCP for Slack](https://marketplace.zoom.us/apps/c_simjJLTFKSjfm-JpHxug)
+## Set up Zoom in Slackbot
+Zoom MCP for Slack is part of the [Zoom app for Slack](https://slack.com/marketplace/A5GE9BMQC-zoom). You set it up and use it inside Slack.
+### New to the Zoom app for Slack
+If you don't use the Zoom app for Slack yet, follow these steps.
+1. Install the Zoom app for Slack.
+2. As a Slack admin, open **Slackbot** (under **Agents & apps**).
+3. In the message box, click the **Apps** icon, then **Manage apps**.
+4. Next to **Zoom MCP**, click **Connect**, then **Continue to Zoom MCP**.
+5. Sign in to Zoom and authorize the app.
+### Already using the Zoom app for Slack
+Type `/zoom config` in the Zoom app, and under **Zoom AI**, select the option to grant Slack MCP permissions for your organization or workspace. Then follow steps 2 to 5 in [New to the Zoom app for Slack](#new-to-the-zoom-app-for-slack).
+## What you can do
+With Zoom MCP for Slack, you can do the following in Slackbot.
+- **Find a meeting and its transcript.** Ask Slackbot for a Zoom meeting by topic, attendees, or date and get its transcript, AI summary, next steps, and recording.
+- **Get the answer.** Ask what was decided and who owns the follow-ups.
+- **Jump to the moment.** Open a cloud recording at the point a topic came up.
+- **Use your AI meeting notes.** Bring in your notes and transcripts from My Notes.
+- **Search across Zoom.** Find Zoom Chat messages and docs as well as meetings.
+- **Ask across your work.** Get one cited answer with the Ask tool. The Ask tool requires a ZoomMate license.
+- **Create docs and manage meetings.** Turn action items into a Canvas doc, and create, update, or cancel Zoom meetings. Slackbot asks first unless the tool is set to **Always allow**.
+## Control which tools Slackbot can use
+In Slackbot, click the **Apps** icon > **Manage apps** > **Manage** next to **Zoom MCP**. Under **Tool permissions**, choose **Always allow**, **Needs approval**, **Blocked**, or **Custom** to set each Zoom tool individually.
+## Requirements
+Zoom MCP for Slack has the same Zoom requirements as the other [Zoom-built integrations](/docs/mcp/plug-ins-and-connectors/#what-you-need).
+- A licensed user on a Zoom Workplace Pro, Zoom Workplace Pro Plus, Zoom Workplace Business, Zoom Workplace Business Plus, Zoom Workplace Enterprise, Zoom Workplace Enterprise Plus, or Enterprise Bundle account.
+- A Zoom account owner or admin with privileges.
+- Meeting summary or Smart Recording turned on. Video features need cloud recording with Smart Recording.
+- You can access meetings you hosted or that the host shared with you.
+## Tools
+Zoom MCP for Slack uses the [Zoom MCP server](/docs/mcp/zoom/). Its [Zoom App Marketplace listing](https://marketplace.zoom.us/apps/c_simjJLTFKSjfm-JpHxug) and [KB0086051](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0086051) list the scopes it requests.
+## Get help
+Use these resources to get help with Zoom MCP for Slack.
+- **Customer guide** - [KB0086051](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0086051)
+- **Support** - [Zoom Support](https://support.zoom.com/hc/en/contact?id=contact_us), the [Zoom developer forum](https://devforum.zoom.us/), and the [MCP changelog](/changelog/mcp/)
+_Last updated: November 2026_
+---
+Source: https://developers.zoom.us/docs/mcp/servers.md
+# Overview - Zoom as MCP Server
+Zoom MCP servers map to specific Zoom product areas, such as Meetings, Chat, or Whiteboard.
+Users can use external MCP clients (AI agents) to connect to Zoom product-specific MCP servers, and interact with Zoom resources through natural language—for example, to schedule meetings, generate summaries, and automate Zoom workflows.
+## Requirements
+- A Zoom account with admin or developer authorizations.
+- Authentication credentials for Zoom MCP servers.
+## Supported HTTP connections
+Zoom MCP servers support both _server-sent events_ (SSE) and _streamable_ HTTP connections.
+**Endpoint Examples:**
+- Streamable HTTP: `https://zoom.us/mcp/meeting/streamable`
+- Server-Sent Events (SSE): `https://zoom.us/mcp/meeting/sse`
+## Authentication
+Zoom MCP servers follow the [MCP specification](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) and use OAuth 2.1 for authentication.
+For MCP clients to use the authorization code grant, [Proof of Key Code Exchange](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization#authorization-code-protection) (PKCE) is required.
+## Rate limit details
+- Rate limits are shared with Zoom Open APIs and can vary between tools within a Zoom MCP server.
+- **Rate limits are applied at the account level**. These rate limits are shared by users for all apps installed on the account.
+- **Rate limits are applied based on your account plan**. Increased rate limits are available for all Business, Enterprise, Education, and Partner accounts. See [pricing](https://zoom.us/pricing?ampDeviceId=9e18b61d-2d45-4310-ae4c-9e649bf3aa59&ampSessionId=1765400677722&_gl=1*17td95y*_gcl_au*MjE0NTUwMzA0MC4xNzYxNzYwOTU3LjEwNzUxNzE3MjYuMTc2MzUwNzczOC4xNzYzNTA3NzM3*_ga*MjEzMDQ0NzQzOC4xNzUzOTc1Mzk1*_ga_L8TBF28DDX*czE3NjU0MDA2NzYkbzEzOCRnMSR0MTc2NTQwMTg0MiRqNjAkbDAkaDA.) for details.
+- Some tools have special rate limits at the **user-level**.
+- Some tools have **limits on concurrent operations** performed on a single resource.
+---
+Source: https://developers.zoom.us/docs/mcp/servers/connect-to-zoom-mcp-servers.md
+# Connect to Zoom MCP Servers
+Zoom MCP servers map to specific Zoom product areas, such as Meetings, Chat, or Whiteboard.
+External MCP clients (AI agents) connect to Zoom MCP servers, and enable users to interact with Zoom resources through natural language—for example, to schedule meetings, generate summaries, and automate Zoom workflows.
+## Prerequisites for Connecting Custom MCP Clients to Zoom
+- A Zoom account with admin or developer authorizations.
+- Authentication credentials for Zoom MCP servers.
+- Licenses for respective Zoom products.
+## Authentication & Connection Architecture (OAuth 2.1 + PKCE)
+1. Create an integration point for the MCP client on the Zoom App Marketplace.
+2. Define OAuth scopes to define the data and actions each client can access.
+3. Get an [OAuth 2.0](/docs/integrations/oauth/#request-an-access-token) access token.
+4. Connect external MCP clients to Zoom's MCP endpoints.
+---
+## Step 1: Create a General OAuth App in Zoom App Marketplace
+To create an integration point on Zoom, create an app on the Zoom App Marketplace:
+1. Log into the [Zoom App Marketplace](https://marketplace.zoom.us/) as a developer or admin.
+2. Click **Develop** > **Build app**.
+3. Select **General app** and click **Create**.
+> **Manual registration**
+>
+> Zoom remote MCP servers only support manual client registration through app creation and do not support other client registration methods such as Dynamic Client Registration (DCR) or Client ID Metadata Documents (CIMD).
+---
+## Step 2: Configure Required Tool OAuth Scopes
+Zoom app scopes define the specific permissions or access levels that an app has when interacting with Zoom.
+1. In your Zoom app's configuration screen, click **Scopes** and then **Add scopes**.
+2. The scopes required for your integration are listed in the respective **tools** section of the product-specific [Zoom MCP servers](/docs/mcp/zoom/).
+3. After you add the required scopes, click **Done**.
+---
+## Step 3: Obtain an OAuth 2.1 Bearer Token and Connect via Streamable HTTP
+MCP clients must follow the MCP standard in order to connect to MCP servers. We include some examples below, but recommend you follow the instructions provided by the MCP client provider.
+Zoom remote MCP servers require manual client registration. This means the MCP client must perform a standard OAuth flow to obtain an access token before communicating with the MCP server endpoint.
+1. To get the access token, send a POST request to `https://zoom.us/oauth/token`.
+> **Note**
+>
+> While Zoom uses traditional OAuth 2.0, the MCP specification mandates OAuth 2.1 compliance, so ensure your client includes the required **code_verifier (PKCE)** during the exchange.
+2. Once you have the access token, your MCP client must include it as a Bearer token in the Authorization header for all requests to the Zoom MCP server.
+## Client Setup Example: Connect Zoom MCP to Claude (Custom Connector)
+### Prerequisites
+- Access to the Claude Custom Connector.
+- A Zoom account with admin or developer authorizations.
+- A Zoom app as an [integration point](#1-create-an-integration-point-on-zoom) in the Zoom App Marketplace.
+- Licenses for respective Zoom products.
+### Step 1: Add Custom Connector Credentials in Claude Settings
+1. Log into Claude.ai.
+2. Select **Customize** > **Connectors** > **+ (plus)**, and **Add custom connector**.
+3. Enter information for the following:
+**Name**:
+_Get from respective_ [Zoom MCP servers](/docs/mcp/zoom/).
+**Remote MCP server URL:**
+_Get from respective_ [Zoom MCP servers](/docs/mcp/zoom/).
+**OAuth Client ID**:
+Get from your Zoom app's configuration page on the Zoom App Marketplace. Go to the **Basic information** page, under the **App Credentials** section.
+**OAuth Client Secret**:
+Get from your Zoom app's configuration page on the Zoom App Marketplace. Go to the **Basic information** page, under the **App Credentials** section.
+4. Click **Add** and complete the connector setup.
+### Step 2: Register Claude's OAuth Callback URL in Zoom Marketplace
+Add Claude's `auth_callback` URL to your Zoom integration point.
+1. Log into the Zoom App Marketplace, open your app.
+2. Navigate to **Basic Information** → **OAuth Information**.
+3. In the **OAuth redirect URL** field enter: `https://claude.ai/api/mcp/auth_callback`.
+4. Click **Continue** to apply the changes.
+---
+## Client Setup Example: Connect Zoom MCP to ChatGPT Developer Mode
+### Prerequisite
+- Access to ChatGPT Developer Mode.
+- A Zoom account with admin or developer authorizations.
+- A Zoom app as an [integration point](#1-create-an-integration-point-on-zoom) in the Zoom App Marketplace.
+- Licenses for respective Zoom products.
+### 1 Enable ChatGPT Developer Mode
+1. In ChatGPT, click **Settings** > **Apps**, and **Advanced settings**.
+2. Toggle **Developer mode** to **ON**.
+3. Review the prompt and then click **Confirm**.
+### 2 Create and configure ChatGPT connector
+1. In ChatGPT, click **Create app**.
+2. In the New App dialog, enter the requested values:
+**Name**:
+_Get from respective_ [Zoom MCP servers](/docs/mcp/zoom/).
+**Description**: (optional)
+**MCP server URL:**
+_Get from respective_ [Zoom MCP servers](/docs/mcp/zoom/).
+**Authentication**: Select **OAuth**.
+### 3 OAuth advanced settings
+In **OAuth** > **Advanced settings** > **Client registration**, configure the following:
+- **Registration method**: `User-Defined OAuth Client`
+- **OAuth Client ID**:
+You get this from your Zoom app. Log into Zoom App Marketplace > **Manage**, and select your app. Go to the **Basic information** page, under the **App Credentials** section.
+- **OAuth Client Secret**:
+You get this from your Zoom app. Log into Zoom App Marketplace > **Manage**, and select your app. Go to the **Basic information** page, under the **App Credentials** section.
+- **Token endpoint auth method**: `client_secret_basic`
+### 4 Configure OAuth redirect URL in Zoom
+Add ChatGPT's `callback` URL to your Zoom app integration point.
+1. Log into the Zoom App Marketplace, open your app.
+2. Navigate to **Basic Information** → **OAuth Information**.
+3. In the **OAuth redirect URL** field, enter the **Call back** value from ChatGPT connector **Advanced settings** > **Client registration** page.
+4. Click **Continue** to apply the changes.
+---
+Source: https://developers.zoom.us/docs/mcp/zoom-mcp-server.md
+# MCP Server
+The Zoom MCP Server connects Zoom Workplace to AI tools, enabling AI agents and assistants to access workspace data, manage environments and collections, evaluate APIs, and automate workflows—all through natural language interactions.
+## Remote server
+The serverless Zoom MCP Server is hosted by Zoom over streamable HTTP, offering the fastest way to get started with minimal setup.
+### Use cases
+Understanding when to enable AI applications to access key information and perform tasks in the Zoom Workplace environment helps you achieve the best results for your specific workflows. Below are common use cases:
+| Use case | Description |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------- |
+| Document summarization | Automatically summarize Zoom Canvas content or generate meeting briefs from shared documents. |
+| Chat automation | Build AI-powered Zoom Chat bots that answer questions, summarize threads, or assist with task tracking. |
+| Meeting follow-ups | Use AI to generate follow-up emails, action items, and whiteboard snapshots from Zoom Meetings. |
+| Calendar intelligence | Analyze Zoom Calendar data to suggest optimal meeting times, detect conflicts, or auto-schedule events. |
+| Clip indexing and search | Transcribe and tag Zoom Clips for fast contextual search and content summarization. |
+| Whiteboard analysis | Extract and summarize key insights or action items from Zoom Whiteboards. |
+| Email drafting | Draft context-aware emails based on meeting transcripts, calendar events, or document activity. |
+| Workspace and environment management | Manage workspaces, environments, and environment variables. |
+These features are ideal for users integrating AI agents with Zoom Workplace tools such as Zoom Canvas, Zoom Chat, Zoom Clips, Zoom Meetings, Zoom Calendar, Zoom Email, and Zoom Whiteboard. Support ranges from quick natural language queries to complex multi-agent workflows.
+---
+Source: https://developers.zoom.us/docs/mcp/zoom-mcp-tools.md
+# Tools
+Tools are the powerhouse of your MCP server - they let AI models interact with external services, process data, and perform complex operations with type safety.
+## Expose and ingest Zoom data for AI applications
+Zoom REST APIs allow access to a broad set of workplace datasets. When integrated via the MCP server, these APIs become streamable tools that AI agents can use for ingestion and to take action.
+| Data type | Description |
+| --------------------------- | ------------------------------------------------------------------- |
+| **Meetings** | Access meeting metadata, participants, recordings, and transcripts. |
+| **Users** | Retrieve user profiles, settings, and presence data. |
+| **Chat messages** | Ingest chat threads for contextual understanding or summarization. |
+| **Recordings** | Analyze meeting recordings and associated metadata. |
+| **Calendar and scheduling** | Automate meeting creation, reminders, and follow-ups. |
+These tools allow AI applications to ingest real-time data from Zoom, perform intelligent analysis, and trigger workflow actions.
+### Benefits of exposing Zoom data to external systems
+| Benefit | Description |
+| ------------------------------ | --------------------------------------------------------------------------------------------------- |
+| **Streamlined workflows** | Automate multi-step tasks like summarizing meetings, assigning follow-ups, or updating CRM systems. |
+| **LLM-driven decision making** | Use real-time context from meetings and messages to guide AI decisions. |
+| **Cross-platform automation** | Integrate Zoom data into broader enterprise systems (e.g., help desks, project tools). |
+| **Context-rich AI agents** | Empower LLMs with direct access to Zoom data for personalized, relevant interactions. |
+The MCP server provides a scalable, serverless bridge between Zoom's collaboration platform and modern AI-driven applications.

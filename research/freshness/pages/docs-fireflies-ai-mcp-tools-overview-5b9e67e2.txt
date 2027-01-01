@@ -1,0 +1,708 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Fireflies home page
+Search...
+⌘ K Ask Assistant ⌘ I
+Search...
+Navigation
+MCP
+MCP Tools
+MCP
+MCP Tools
+Copy page Copy page
+Read and write tools for the Fireflies MCP server, with parameters and availability.
+Copy page Copy page
+Overview
+The Fireflies MCP server at https://api.fireflies.ai/mcp can read transcripts, summaries, channels, soundbites, and account data. Write tools can share meetings, change meeting details or access, create clips, and import recordings or transcripts.
+The tools your client lists can vary by client, Fireflies plan, and feature rollout. Check your client’s tool list (the MCP tools/list response) for the tools available on your connection. A listed tool may still require specific permissions to run. Write tools act as the signed-in user. Confirm the specific action before calling one.
+The same connection can also ask Fred, the Fireflies AI assistant, to work across your meetings and connected data through the fred_session_ tools, so you don’t need a separate Fred connection. They are listed on OAuth connections where you keep the Fred read or Fred write permission on the consent screen. See Fred Tools .
+For setup and configuration instructions, see MCP Server Configuration .
+Available Tools
+Meeting & Transcript Tools
+fireflies_search and fireflies_fetch are experimental tools that may not be available to all users. They are being progressively rolled out and may require feature flag enablement.
+fireflies_search
+Tool
+Description: Keyword search with mini grammar syntax. Returns matching meetings and summaries, not transcript excerpts. (Experimental) Parameters:
+query (string, required) - Search query with grammar syntax
+format (string) - Response format: “toon” (default), “json”, or “text”
+Query Grammar:
+keyword:"term" - Search keywords
+scope:title|sentences|all - Match titles, spoken content, or both (default)
+from:YYYY-MM-DD - Filter from date
+to:YYYY-MM-DD - Filter to date
+limit:N - Max results (50)
+skip:N - Pagination offset
+organizers:email1,email2 - Filter by organizers
+participants:email1,email2 - Filter by participants
+mine:true|false - User’s meetings only
+channel:CHANNEL_ID - Filter by channel/folder ID (find IDs with fireflies_list_channels )
+Example:
+{
+"query" : "keyword: \" performance \" scope:sentences from:2024-12-01 limit:20"
+}
+fireflies_get_transcripts
+Tool
+Description: Query multiple meetings with structured filters. Returns metadata and summaries. Parameters:
+keyword (string) - Search term (max 255 chars)
+scope (enum) - “title” (default), “sentences”, or “all”
+fromDate (string) - ISO date (YYYY-MM-DD)
+toDate (string) - ISO date (YYYY-MM-DD)
+limit (number) - Max results (max 50)
+skip (number) - Pagination offset
+organizers (array) - Organizer emails (at most 50)
+participants (array) - Participant emails (at most 50)
+mine (boolean) - Only user’s meetings
+channelId (string) - Only meetings in this channel/folder (find IDs with fireflies_list_channels )
+format (string) - “toon” (default), “json”, or “text”
+date (number) - Deprecated. Use fromDate and toDate instead.
+Example:
+{
+"keyword" : "product roadmap" ,
+"fromDate" : "2024-12-01" ,
+"limit" : 20
+}
+Returns: Meeting IDs, titles, dates, participants, summaries (excludes detailed transcript content).
+fireflies_get_transcript
+Tool
+Description: Fetch detailed transcript by ID with sentences, speakers, and timestamps. Excludes summary data. If the meeting is currently live ( is_live: true ), returns a point-in-time snapshot of the live transcript with sentences captured so far. Parameters:
+transcriptId (string, required) - Meeting ID
+Example:
+{
+"transcriptId" : "meeting-id-12345"
+}
+Returns: Sentences with speaker attribution and metadata. Each sentence is prefixed with a [start - end] timestamp range (e.g. [00:05 - 00:08] Speaker: text , switching to h:mm:ss past an hour) so moments can be anchored back to the recording.
+fireflies_fetch
+Tool
+Description: Retrieve complete meeting data including transcript, summary, and metadata. (Experimental) Parameters:
+id (string, required) - Meeting ID
+Example:
+{
+"id" : "meeting-id-12345"
+}
+Returns: Complete meeting data with transcript content, summary, analytics, and metadata.
+fireflies_get_summary
+Tool
+Description: Fetch meeting summary by ID with action items, keywords, and overview. Excludes transcript content. Parameters:
+transcriptId (string, required) - Meeting ID
+Example:
+{
+"transcriptId" : "meeting-id-12345"
+}
+Returns: Keywords, action items, overview, topics discussed, meeting type, and outline.
+fireflies_get_active_meetings
+Tool
+Description: Retrieves a list of currently active (in-progress) meetings. Returns meeting details including ID, title, organizer, meeting link, start/end time, privacy, and state. Admins can query active meetings for any user; regular users can only query their own. Parameters:
+email (string, optional) - Email address to filter active meetings by a specific user. Admins can query any team member; regular users can only use their own email or omit this field.
+states (array, optional) - Array of meeting states to filter by. Possible values: "active" (currently in progress), "paused" (meeting has been paused). If omitted, returns meetings in both states.
+Example:
+{
+"email" : "user@example.com" ,
+"states" : [ "active" ]
+}
+Returns: List of active meetings with ID, title, organizer, meeting link, start time, privacy, and state.
+fireflies_get_analytics
+Tool
+Description: Retrieves team and per-user meeting and conversation analytics. Returns meeting counts, durations, conversation metrics (filler words, questions, monologues, sentiment, talk-listen ratio, words per minute), and comparison data against previous periods. Team-level analytics require admin privileges. Parameters:
+startTime (string, optional) - Start date/time filter in ISO 8601 format (e.g. "2024-01-01T00:00:00.000Z" ). Limits analytics to meetings after this time.
+endTime (string, optional) - End date/time filter in ISO 8601 format (e.g. "2024-12-31T23:59:59.999Z" ). Limits analytics to meetings before this time.
+Example:
+{
+"startTime" : "2024-01-01T00:00:00.000Z" ,
+"endTime" : "2024-12-31T23:59:59.999Z"
+}
+Returns: Team and per-user meeting counts, durations, and conversation metrics with period-over-period comparisons.
+Meeting Management Tools
+fireflies_share_meeting
+Tool
+Description: Shares a meeting transcript with specified email addresses. The authenticated user must be the owner of the meeting or a team admin. Up to 100 emails can be provided. Optionally set an expiry period for the shared access. Parameters:
+meetingId (string, required) - The meeting ID / transcript ID to share
+emails (array, required) - Array of email addresses to share the meeting with (max 100)
+expiryDays (number, optional) - Expiry period in days for the shared access. Must be one of: 7 , 14 , 30
+Example:
+{
+"meetingId" : "meeting-id-12345" ,
+"emails" : [ "user1@example.com" , "user2@example.com" ],
+"expiryDays" : 14
+}
+Returns: Confirmation of the sharing operation.
+fireflies_revoke_meeting_access
+Tool
+Description: Revokes a previously shared meeting access for a specific email address. The authenticated user must be the owner of the meeting or a team admin. Parameters:
+meetingId (string, required) - The meeting ID / transcript ID to revoke access from
+email (string, required) - The email address to revoke access for
+Example:
+{
+"meetingId" : "meeting-id-12345" ,
+"email" : "user@example.com"
+}
+Returns: Confirmation of the access revocation.
+fireflies_update_meeting_title
+Tool
+Description: Updates the title of a meeting transcript. The authenticated user must be the owner of the meeting or a team admin. The title must be between 5 and 256 characters. Parameters:
+meetingId (string, required) - The meeting ID / transcript ID to update
+title (string, required) - The new title for the meeting (5-256 characters)
+Example:
+{
+"meetingId" : "meeting-id-12345" ,
+"title" : "Q1 Product Roadmap Review"
+}
+Returns: Confirmation of the title update.
+fireflies_update_meeting_privacy
+Tool
+Description: Updates who can view a meeting transcript. The authenticated user must be the owner of the meeting or a team admin. The connection needs meetings.write.user to change the user’s own meetings, and meetings.write.team to change a teammate’s. Works like the updateMeetingPrivacy mutation. Parameters:
+meetingId (string, required) - The meeting ID / transcript ID to update
+privacy (enum, required) - Who can view the meeting:
+"owner" - only the owner
+"participants" - meeting participants
+"participatingteammates" - participants who are teammates (beta, API and MCP only, not yet in the dashboard)
+"teammates" - all teammates
+"teammatesandparticipants" - teammates and participants
+"link" - teammates and anyone with the link. If the team has turned off public meeting sharing, only a team admin can choose link and anyone else is refused
+Example:
+{
+"meetingId" : "meeting-id-12345" ,
+"privacy" : "teammates"
+}
+Returns: Confirmation of the privacy update, naming the meeting and its new privacy setting.
+fireflies_move_meeting
+Tool
+Description: Moves up to five meetings to an existing channel or folder, replacing their current channel assignments. The authenticated user must be the meeting owner or a team admin. Parameters:
+meetingIds (array, required) - Array of meeting IDs / transcript IDs to move (max 5)
+channelId (string, required) - The target channel/folder ID to move the meetings to
+Example:
+{
+"meetingIds" : [ "meeting-id-1" , "meeting-id-2" ],
+"channelId" : "channel-id-12345"
+}
+Returns: Confirmation of the move operation.
+Channel Tools
+fireflies_list_channels
+Tool
+Description: Lists all channels/folders available to the authenticated user. Returns channel details including ID, title, privacy setting, and members. Parameters: None Example:
+{}
+Returns: List of channels with ID, title, privacy setting, and member details.
+fireflies_get_channel
+Tool
+Description: Retrieves details of a specific channel/folder by its ID. Returns channel title, privacy setting, and member list. Parameters:
+channelId (string, required) - The ID of the channel to retrieve
+Example:
+{
+"channelId" : "channel-id-12345"
+}
+Returns: Channel title, privacy setting, and member list.
+Soundbite Tools
+fireflies_get_soundbites
+Tool
+Description: Fetches soundbites (short shareable audio/transcript clips from meetings). Can filter by transcript, ownership, or team. At least one of mine , transcript_id , or my_team must be provided. Parameters:
+transcript_id (string, optional) - Transcript/meeting ID to get soundbites for a specific meeting
+mine (boolean, optional) - Filter to only include soundbites owned by the authenticated user
+my_team (boolean, optional) - Filter to include soundbites from the authenticated user’s team
+limit (number, optional) - Limit for the number of soundbites to return (max 50)
+skip (number, optional) - Number of soundbites to skip for pagination
+format (string) - “toon” (default), “json”, or “text”
+Example:
+{
+"mine" : true ,
+"limit" : 10
+}
+Returns: List of soundbites with IDs, names, start/end times, summaries, and associated meeting details.
+fireflies_create_soundbite
+Tool
+Description: Creates a soundbite (clip) from a meeting transcript. A soundbite is a short audio/video segment extracted from a meeting. The authenticated user must have write access to the meeting. Parameters:
+transcriptId (string, required) - The transcript ID / meeting ID to create the soundbite from
+startTime (number, required) - Start time of the soundbite in seconds (must be >= 0)
+endTime (number, required) - End time of the soundbite in seconds (must be > 0 and > startTime)
+name (string, optional) - Name/title for the soundbite (max 256 characters)
+mediaType (string, optional) - Media type (e.g. “audio”, “video”)
+privacies (array, optional) - Privacy settings. Values: "public" , "team" , "participants"
+summary (string, optional) - Summary text for the soundbite (max 500 characters)
+Example:
+{
+"transcriptId" : "meeting-id-12345" ,
+"startTime" : 120 ,
+"endTime" : 180 ,
+"name" : "Key product decision"
+}
+Returns: Created soundbite details including ID and share URL.
+File Upload Tools
+Direct upload tools are listed when direct upload is enabled for your account and client and your organization allows file uploads. Only paid accounts can create upload URLs. If you downgrade after creating a URL, you can still confirm the upload before it expires. Scoped connections also need meetings.upload to call these tools. Use a client that can read the local file and send it to the upload URL. The file contents do not pass through the MCP server.
+fireflies_create_upload_url
+Tool
+Description: Step 1 of uploading a local audio or video file for transcription. Creates an empty meeting and returns a pre-signed upload_url valid for 1 hour with the form fields it was signed with, plus a curl command for a POSIX shell (bash, zsh or Git Bash) that reads the file path from the shell variable FILE . In PowerShell or another shell, the agent sends the same form from the returned fields with any HTTP client. The tool always asks createUploadUrl for the size-limited form POST ( upload_method: POST ), never the PUT URL the mutation returns by default. Parameters:
+contentType (enum, required) - MIME type of the file, e.g. audio/mpeg , audio/x-m4a , audio/wav , video/mp4 , video/quicktime . See supported content types
+fileSize (integer, required) - Exact file size in bytes (audio up to 400 MB, video up to 2 GB)
+title (string, optional) - Meeting title (max 256 characters)
+customLanguage (string, optional) - Language code, e.g. es (max 5 characters)
+meetingDate (string, optional) - When the recording took place, RFC 3339 ( YYYY-MM-DD or YYYY-MM-DDTHH:MM:SSZ / ±HH:MM ); not in the future
+Example:
+{
+"contentType" : "audio/mpeg" ,
+"fileSize" : 19252182 ,
+"title" : "Customer interview"
+}
+Returns: meeting_id , upload_url , expires_at , and upload ( method: "POST" , fields , the signed form fields as a name-to-value map, and a curl command that sends them; set FILE to the file’s path, quoted for your shell, before running it). Upload the file with an HTTP multipart form POST to upload_url : every fields entry as a form field, unchanged, then the file last, as the field named file . Storage refuses a file over the size limit (400 MB for audio, 2 GB for video). Then call fireflies_confirm_upload . Each user can create at most 50 upload URLs per day (UTC). After that the tool answers with a rate-limit error and the time to retry.
+fireflies_confirm_upload
+Tool
+Description: Step 3 of the upload: verifies the file arrived in storage and starts transcription. Only the user who created the upload URL can confirm it. Parameters:
+meetingId (string, required) - The meeting_id returned by fireflies_create_upload_url
+Example:
+{
+"meetingId" : "meeting-id-12345"
+}
+Returns: success , meeting_id , a status message and url , the link to the meeting in Fireflies, which opens right away. Transcription takes a few minutes; the transcript then appears at that link and through fireflies_get_transcript . Each upload is processed once: until the upload URL expires (1 hour after fireflies_create_upload_url ), a second confirm for the same meetingId answers that it was already confirmed, with the meeting link. If a confirm fails saying processing may already have started, check that link before uploading the file again.
+Send-to Tools (Transcript Import)
+These tools are listed on paid plans when transcript import is enabled for your account and client and your organization allows uploads. Scoped connections need meetings.upload . The tools copy a text transcript from another app into a new Fireflies meeting. They do not import audio, video, or chat, and do not sync later changes.
+Transcript format (one utterance per line, in order): [HH:MM:SS] Speaker Name: what they said . The time is elapsed from the start of the meeting and kept as written: [00:10:00] is ten minutes in. A time with two parts is minutes and seconds ( [10:03] is 10 minutes 3 seconds in), so always include the hours. Clock times also work when they carry AM/PM ( [02:15:07 PM] ) or match the clock time of startTime as written, so give startTime in the meeting’s local offset ( 2026-11-05T09:30:00-08:00 , not the same instant as 17:30:00Z ). They are converted to elapsed time, including across midnight. A transcript may span at most 24 hours ; a longer one is refused when it is submitted. Generic labels such as Speaker 2 or Room are kept as speaker names. A line without a leading time continues the previous speaker. Each call takes at most 50,000 characters . A longer transcript goes in up to 40 numbered parts, each cut at a line break. Sending a part number again replaces that part, so a retry never duplicates text.
+fireflies_create_meeting_from_transcript
+Tool
+Description: Creates a new meeting from a text transcript and returns its link. Parameters:
+title (string, required) - Meeting title (max 256 characters)
+startTime (string, required) - ISO 8601 with the offset of the time zone the meeting took place in, e.g. 2026-11-05T09:30:00-08:00 ; not in the future. A date without a time of day is refused.
+transcript (string, required) - Part 1 of the transcript, in the format above
+complete (boolean, required) - true if this is the whole transcript, false if more parts follow
+Each user can create at most 50 meetings this way per day (UTC). After that the tool answers with a rate-limit error and the time to retry. Parts and complete: true for a meeting already created are not counted. Returns: meeting_id , url , status ( receiving , submitting or submitted ), and the parts received so far. Once submitted, the url opens right away, and the transcript appears there within a few minutes. If the meeting was created but the transcript could not be submitted, the call still returns its meeting_id , with a message saying how to retry.
+fireflies_add_transcript_part
+Tool
+Description: Adds or replaces a numbered part of the transcript. Set complete: true on the last part to build the transcript. After that, the meeting cannot change. Parameters:
+meetingId (string, required) - From fireflies_create_meeting_from_transcript
+partNumber (integer, required) - 2, 3, … in transcript order (max 40); part 1 is the text sent at creation
+text (string, optional) - The part, in the format above. Omit it, with complete: true , to only submit the parts already sent.
+complete (boolean, required) - true on the last part
+If complete: true answers submitting or a temporary error, send complete: true again in a couple of minutes. The transcript is resent only if Fireflies did not receive it.
+fireflies_get_transcript_parts
+Tool
+Description: Checks the status of a text transcript import and shows which parts Fireflies received. Use it after a failed upload call to decide which parts to resend. To read an existing meeting transcript, use fireflies_get_transcript instead. Parameters:
+meetingId (string, required) - Only the meeting_id returned by fireflies_create_meeting_from_transcript .
+User & Team Tools
+fireflies_get_user
+Tool
+Description: Fetch user account details. Returns authenticated user if no ID provided. Parameters:
+userId (string, optional) - User ID (omit for current user)
+Example:
+{
+"userId" : "user-id-12345"
+}
+Returns: User ID, email, name, transcript count, recent meeting date, minutes consumed, admin status, and integrations.
+fireflies_get_usergroups
+Tool
+Description: Fetch user groups for the authenticated user or team. Parameters:
+mine (boolean) - true for user’s groups only, false (default) for all team groups
+Example:
+{
+"mine" : false
+}
+Returns: Group ID, name, handle, members with emails and roles.
+fireflies_get_user_contacts
+Tool
+Description: Fetch contact list sorted by most recent meeting date. Parameters:
+format (string) - “toon” (default), “json”, or “text”
+Example:
+{
+"format" : "json"
+}
+Returns: Contact emails, names, profile pictures, and last meeting dates.
+Automation Tools
+fireflies_get_rule_executions
+Tool
+Description: Retrieves rule execution logs grouped by meeting. Shows which automation rules were triggered on meetings, including the actions taken (sharing, moving to channels, changing privacy). Requires Enterprise tier access. Results are paginated. Parameters:
+ruleId (string, optional) - Filter by a specific rule ID
+meetingId (string, optional) - Filter by a specific meeting ID
+dateFrom (string, optional) - Filter executions from this date (ISO 8601 format, e.g. "2024-01-01T00:00:00Z" )
+dateTo (string, optional) - Filter executions up to this date (ISO 8601 format, e.g. "2024-12-31T23:59:59Z" )
+limit (number, optional) - Maximum number of meeting groups to return (default: 10, max: 50)
+cursor (string, optional) - Pagination cursor from a previous response to fetch the next page
+Example:
+{
+"dateFrom" : "2024-01-01T00:00:00Z" ,
+"dateTo" : "2024-12-31T23:59:59Z" ,
+"limit" : 20
+}
+Returns: Rule execution logs grouped by meeting, including rule names, actions taken, and execution status.
+MCP Apps tools
+These read-only tools are listed when MCP Apps is enabled for your account and client. Clients that support MCP Apps can render interactive panels. Other clients get a text response.
+fireflies_open_app
+Tool
+Description: Opens the Fireflies meeting workspace. Returns suggested prompts and up to four recent meetings you can access. Parameters: None.
+fireflies_show_meeting
+Tool
+Description: Shows a meeting summary, action items, and any cited transcript moments. Parameters:
+transcriptId (string, required) - Meeting ID (at most 255 characters).
+citedTimestamps (array of strings, optional) - Up to 10 sentence start times copied from fireflies_get_transcript , such as 12:34 or 1:02:03 . Omit to show no cited moments.
+Fred Tools
+These tools let an assistant ask Fred, the Fireflies AI assistant, about your meetings and manage the resulting Fred sessions. They are listed only on an OAuth connection whose client requests the askfred.read or askfred.write scope, after you keep the matching Fred permission checked on the Fireflies consent screen. API keys never see them. askfred.read lists search, events, gather and attachments; askfred.write lists create and nest; either lists interact, whose get action needs askfred.read and every other action needs askfred.write . Fred calls count against Fred usage limits, not the regular API quota.
+A Fred session runs asynchronously: start it with fred_session_create , wait with fred_session_gather , then read the answer once with fred_session_interact ( action: "get" ). In a session, Fred may take write actions for you, such as sending messages, booking meetings or changing records in connected apps. It usually asks in its answer first (depending on your Fred settings it may act on an explicit request), and your reply is the only consent the write gets, so approve only actions you want.
+Fred session tools accept an optional correlationId (max 128 characters, [A-Za-z0-9_.-] ), echoed into audit logs. Quest tools do not accept this input.
+https://api.fireflies.ai/mcp is the only customer MCP endpoint and where new Fred features are available. https://askfred.fireflies.ai/mcp is deprecated.
+When Fred Quests are enabled, an OAuth connection with askfred.read can use fred_get_meeting_context (or read fred://context/manifest ) to see available conversation coverage and get_quest_state to read your level, unlocks, and next quest. The four Quest prompts also require askfred.read . Fred session results can include structured metadata such as verified citations, recent activity, or an optional quest hint. To dismiss or snooze a quest, go to Settings → Vitals .
+fred_session_create
+Tool
+Description: Asks Fred a question or gives it a task about your meetings, in a new Fred session. Use it when the answer spans many meetings or a period of time, needs your connected apps, or is something to produce, such as a report or a follow-up draft. Returns immediately with state running . Parameters:
+message (string, required) - The question or instruction for Fred (max 32,000 characters)
+title (string, optional) - Session title (max 256 characters)
+idempotencyKey (string, optional) - Retries with the same key replay the original result (1-128 characters, [A-Za-z0-9_.:-] )
+Example:
+{
+"message" : "What did we decide about the Q1 roadmap in last week's meetings?"
+}
+fred_session_interact
+Tool
+Description: Interacts with a Fred session you own: get its detail, send a message, answer a pending question, cancel a running message, or archive or unarchive it. Parameters:
+sessionId (string, required) - The Fred session ID
+action (enum, required) - "get" , "message" , "cancel" , "archive" or "unarchive"
+message (string, optional) - The message to send, required for action: "message" (max 32,000 characters)
+hitlResponse (object, optional) - { toolCallId, response } , the answer to a pending question; only valid when the session state is awaiting_input
+idempotencyKey (string, optional) - As for fred_session_create
+Example:
+{
+"sessionId" : "session-id-12345" ,
+"action" : "get"
+}
+fred_session_search
+Tool
+Description: Lists or searches your earlier Fred sessions. It does not search meetings or transcripts, and it returns nothing until a session exists. Parameters:
+query (string, optional) - Only sessions whose title contains this text
+archived (boolean, optional) - true returns only archived sessions; false or omitted returns only non-archived ones
+origin (enum, optional) - "app" for sessions started in the Fred app, "external" for those started through an MCP connection; omitted returns both
+limit (number, optional) - Max items to return (1-50, default 20)
+cursor (string, optional) - nextCursor from a previous response
+fred_session_events
+Tool
+Description: Lists, gets the details of, or searches the events of a Fred session you own. Parameters:
+sessionId (string, required) - The Fred session ID
+action (enum, required) - "list" , "details" (needs eventId ) or "search"
+eventId (string, optional) - Required for action: "details"
+typeFilter (string, optional) - Filter events by type
+textFilter (string, optional) - Filter events by text content
+limit (number, optional) - Max items to return (1-50, default 20)
+cursor (string, optional) - nextCursor from a previous response
+fred_session_gather
+Tool
+Description: Waits across your Fred sessions until any or all of them settle, or the timeout passes. Use it instead of polling fred_session_interact , and pass every session you are waiting on in one call. Parameters:
+sessionIds (array, required) - Session IDs to wait on (1-50)
+timeoutMs (number, optional) - Timeout in milliseconds (1,000-55,000, default 30,000)
+waitFor (enum, optional) - "any" or "all" (default "all" )
+Example:
+{
+"sessionIds" : [ "session-id-12345" ],
+"waitFor" : "all"
+}
+fred_session_attachments
+Tool
+Description: Lists the attachments of a Fred session you own, optionally with short-lived download URLs. Parameters:
+sessionId (string, required) - The Fred session ID
+includeDownloadUrls (boolean, optional) - Include short-lived signed download URLs; never store or cache them
+fred_session_nest
+Tool
+Description: Moves your external Fred sessions under a session you own, into a named Stack, or back to the top level. Choose exactly one of parentSessionId , stackKey or action: "unnest" . Parameters:
+sessionIds (array, required) - Session IDs to move (up to 100, each up to 64 characters)
+parentSessionId (string, optional) - Parent session ID (up to 64 characters)
+stackKey (string, optional) - Stack key (up to 128 characters)
+stackTitle (string, optional) - Title for a new named Stack (up to 256 characters)
+action (enum, optional) - "unnest"
+dryRun (boolean, optional) - Report the outcomes without moving any session
+Read and write tool index
+Tool
+Access
+Content type
+Summary
+Inputs at a glance
+Best for
+fireflies_search
+Read
+Multiple meetings
+Yes
+Complex grammar
+Advanced filtering with mini grammar
+fireflies_get_transcripts
+Read
+Multiple meetings
+Yes
+Structured params
+Structured queries with clear filters
+fireflies_get_transcript
+Read
+Single meeting
+No
+Meeting ID only
+Full conversation with timestamps
+fireflies_fetch
+Read
+Single meeting
+Yes
+Meeting ID only
+Complete meeting data in one call
+fireflies_get_summary
+Read
+Single meeting
+Yes
+Meeting ID only
+Quick insights and action items
+fireflies_get_active_meetings
+Read
+Active meetings
+No
+Optional email/states
+Monitoring live meetings
+fireflies_get_analytics
+Read
+Team analytics
+N/A
+Optional date range
+Meeting and conversation metrics
+fireflies_share_meeting
+Write
+Single meeting
+N/A
+Meeting ID + emails
+Sharing access with others
+fireflies_revoke_meeting_access
+Write
+Single meeting
+N/A
+Meeting ID + email
+Removing shared access
+fireflies_update_meeting_title
+Write
+Single meeting
+N/A
+Meeting ID + title
+Renaming meetings
+fireflies_update_meeting_privacy
+Write
+Single meeting
+N/A
+Meeting ID + privacy
+Changing who can view a meeting
+fireflies_move_meeting
+Write
+Multiple meetings
+N/A
+Meeting IDs + channel
+Organizing into channels
+fireflies_list_channels
+Read
+Channel list
+N/A
+None
+Viewing available channels
+fireflies_get_channel
+Read
+Single channel
+N/A
+Channel ID
+Channel details and members
+fireflies_get_soundbites
+Read
+Soundbite list
+N/A
+Filter params
+Browsing meeting clips
+fireflies_create_soundbite
+Write
+Single soundbite
+N/A
+Transcript ID + times
+Creating meeting clips
+fireflies_create_upload_url
+Write
+Upload URL
+N/A
+Content type + file size
+Uploading a local recording
+fireflies_confirm_upload
+Write
+Single meeting
+N/A
+Meeting ID
+Starting transcription of an uploaded file
+fireflies_create_meeting_from_transcript
+Write
+New meeting
+N/A
+Title + start time + text
+Importing a transcript from another app
+fireflies_add_transcript_part
+Write
+Transcript part
+N/A
+Meeting ID + part number
+Sending a long transcript in parts
+fireflies_get_transcript_parts
+Read
+Import status
+N/A
+Meeting ID
+Checking what landed after a failed call
+fireflies_get_user
+Read
+User data
+N/A
+Optional user ID
+Profile and account information
+fireflies_get_usergroups
+Read
+Team data
+N/A
+Optional mine filter
+Team structure and membership
+fireflies_get_user_contacts
+Read
+Contact list
+N/A
+Optional format
+Recent interaction history
+fireflies_get_rule_executions
+Read
+Automation logs
+N/A
+Filter params
+Viewing rule execution history
+fireflies_open_app
+Read
+Workspace
+No
+None
+Opening recent meetings
+fireflies_show_meeting
+Read
+Single meeting
+Yes
+Meeting ID, optional citation times
+Viewing a meeting panel
+fred_session_create
+Write
+New Fred session
+N/A
+Message
+Asking Fred about your meetings
+fred_session_interact
+Read or write
+Single Fred session
+N/A
+Session ID + action
+Reading an answer or following up
+fred_session_search
+Read
+Fred session list
+N/A
+Optional filters
+Finding earlier Fred sessions
+fred_session_events
+Read
+Session events
+N/A
+Session ID + action
+Inspecting what happened in a session
+fred_session_gather
+Read
+Fred sessions
+N/A
+Session IDs
+Waiting for Fred to finish
+fred_session_attachments
+Read
+Session attachments
+N/A
+Session ID
+Getting files Fred produced
+fred_session_nest
+Write
+Fred sessions
+N/A
+Session IDs + target
+Organizing Fred sessions
+Response Formats
+Several tools support multiple response formats via the format parameter:
+toon (default) - Token-efficient format optimized for AI model consumption
+json - Standard JSON format for programmatic processing
+text - Human-readable text format for display
+Common Workflows
+Search and Retrieve Pattern
+Find meetings with fireflies_get_transcripts . Pass keyword with scope: "sentences" to match spoken content or scope: "all" to include titles. If your client lists fireflies_search , you can pass the same filters in its query string. Both tools find matching meetings by keyword; they don’t return the matching passages.
+Copy a meeting ID from the results.
+Pass the ID to fireflies_get_summary for key points and action items, or use fireflies_get_transcript for exact quotes and timestamps. If your client lists fireflies_fetch , it can return the transcript and summary together.
+Team Analysis Pattern
+Use fireflies_get_usergroups to get team structure
+Extract member emails from target groups
+Use fireflies_get_transcripts with participants filter
+Optionally use fireflies_get_user for individual member details
+Contact-Based Search Pattern
+Use fireflies_get_user_contacts to get contact list
+Find target contact by name or email
+Use fireflies_get_transcripts with contact email in participants
+Retrieve detailed transcripts or summaries as needed
+To find meetings with a company, filter by the email addresses of known participants or organizers. If the company’s name is in the meeting title or conversation, you can search for it with keyword and scope: "all" .
+What you can ask Fred over MCP
+Ask Fred through the Fred session tools on your main Fireflies connection for questions that need an answer across meetings, such as “What objections came up in sales calls this week?” Start with fred_session_create , wait with fred_session_gather , then read the answer with fred_session_interact and action: "get" . For follow-up questions, use action: "message" in the same session.
+Starting a Fred turn requires askfred.write ; reading the result requires askfred.read . Fred turns can use AI credits and may return INSUFFICIENT_CREDITS if your account is out of credits and has no free-week access.
+These are requests you give Fred through the session tools, not tools you call directly. What Fred can do depends on your enabled tools, feature availability, account permissions, and connected apps. Write actions aren’t available in read-only sessions. Confirm the exact change with the user before requesting or approving a write.
+Capability
+What to ask Fred
+Meetings
+Find meetings, read their summaries and full transcripts, and compare findings across meetings. The analysis tool can process up to 75 meetings per call.
+Meeting edits
+With Update Meeting enabled, change a title, speaker label, transcript text, summary section (including action items), or transcription language. Fred can move a meeting to an existing folder or clear its folder assignments. Summary edits require the meeting owner or calendar organizer; folder changes require the meeting owner or a team admin.
+Soundbites
+Find highlights, create clips, export captioned video cards, and list or create playlists and add clips to them.
+Live meetings
+List active meetings, read live captions, send the notetaker, or post a message as the Fireflies bot where live tools and meeting permissions allow it.
+Voice agents and bots
+Create a voice agent with instructions, voice, language, and duration and get a shareable link. Where bot tools are enabled, create or update a Fireflies bot and its routines.
+Calendar
+Read calendar events, check attendee availability, and prepare a calendar booking link when a supported calendar is connected.
+Knowledge Base
+Read, search, create, edit, move, or delete files you have permission to access in /private and /shared . Private Knowledge Base files are separate from a meeting’s notes.
+Artifacts and visuals
+Generate PDFs and images, or extract text from an accessible PDF attachment. With Clip tools enabled, Fred can read saved screen notes for accessible Fireflies Clips. fred_session_attachments lists files attached to the Fred session, not all attachments for a meeting.
+Memory
+Read standing instructions and remember preferences for future chats when Knowledge Base memory is enabled.
+Delegation
+Start a background Fred session, schedule a one-off follow-up, or manage a work queue when the corresponding tools are enabled.
+Web
+Search the public web and look up public X and LinkedIn posts.
+Connected apps
+Ask Fred to work with apps such as Slack, Gmail, or Notion when they’re connected and enabled. Available actions depend on the connector and the permissions you granted.
+For transcript imports and audio or video uploads for transcription, use the direct Fireflies import and upload tools above.
+Meeting Management Pattern
+Use fireflies_get_transcripts to find meetings to organize
+Use fireflies_list_channels to see available channels
+Use fireflies_move_meeting to move meetings into channels
+Use fireflies_update_meeting_title to rename meetings as needed
+Use fireflies_update_meeting_privacy to change who can view them
+Soundbite Workflow
+Use fireflies_get_transcript to review a meeting’s conversation
+Identify key moments by timestamp
+Use fireflies_create_soundbite to clip important segments
+Use fireflies_get_soundbites to browse existing clips
+Ask Fred Pattern
+Use fred_session_create with your question
+Use fred_session_gather to wait until the session settles. If it is still running when the timeout passes, call fred_session_gather again
+Use fred_session_interact with action: "get" to read the answer
+Use fred_session_interact with action: "message" to follow up. If the session state is awaiting_input , Fred is waiting on a pending question: show it to the user and send their answer with fred_session_interact and hitlResponse: { toolCallId, response } instead
+Meeting Sharing Pattern
+Use fireflies_get_transcripts to find meetings to share
+Use fireflies_share_meeting to share with external or internal users
+Use fireflies_revoke_meeting_access to remove access when no longer needed
+Getting Started
+To use these tools:
+Configure MCP Server - Add Fireflies MCP Server to your AI application
+Remote server URL: https://api.fireflies.ai/mcp
+Supports OAuth or API key authentication
+Authenticate - Use OAuth flow or provide API key in configuration
+Invoke Tools - Call tools using their standardized names with JSON parameters
+For detailed setup instructions, see MCP Server Configuration .
+Additional Resources
+MCP Configuration
+Set up the Fireflies MCP Server in your AI application
+GraphQL API
+Direct GraphQL API access for custom integrations
+Authorization
+Learn about API authentication and security
+LLM Development
+Enhance AI coding experience with Fireflies data
+Was this page helpful?
+Yes No

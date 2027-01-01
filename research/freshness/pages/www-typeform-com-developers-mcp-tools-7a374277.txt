@@ -1,0 +1,544 @@
+Developers Search Ctrl K
+Get Started
+Guides
+Run in Postman
+Applications
+Login button script
+OAuth 2.0 scopes
+Personal access token
+EU Responses Data Center
+Get hands-on
+Data portability
+MCP Server
+Guides
+Build an MCP connector
+Core concepts
+Supported tools
+Plans and feature access
+Testing
+Submit feedback
+Create API
+Guides
+Walkthroughs
+Translations
+URL Parameters
+Logic Jumps
+Image sizes
+Score and price
+Recall Information
+Workspaces
+Reference
+Retrieve account workspaces
+Create account workspace
+Retrieve workspaces
+Create workspace
+Delete workspace
+Retrieve workspace
+Update workspace
+Retrieve forms
+Create form
+Delete form
+Retrieve form
+Update form (patch)
+Update form
+Retrieve custom form messages
+Update custom messages
+Retrieve translation payload
+Retrieve translation statuses
+Delete form translation
+Retrieve form translation
+Update form translation
+Auto-translate form
+Retrieve images collection
+Create image
+Delete image
+Retrieve image
+Retrieve background by size
+Retrieve choice image by size
+Retrieve image by size
+Upload a video file
+Batch fetch videos with clip configurations
+Retrieve themes
+Create theme
+Delete theme
+Retrieve theme
+Update theme (partial update)
+Update theme (whole definition)
+Responses API
+Guides
+Walkthroughs
+JSON response explanation
+Right To Be Forgotten (RTBF)
+RTBF custom script
+Reference
+Delete responses
+Retrieve responses
+Search responses using advanced filters
+Download all files uploaded by respondents for a form
+Get a file from a response
+Get audio master file (download)
+Request audio master file generation
+Get video master file (download)
+Request video master file generation
+Webhooks API
+Guides
+Walkthroughs
+Example webhook payload
+Secure your webhooks
+Reference
+Retrieve webhooks
+Delete webhook
+Retrieve single webhook
+Create or update webhook
+Embed
+Guides
+Vanilla Embed Library
+-- Inline embed
+-- Modal embeds
+-- Configuration
+-- Hidden Fields
+-- Callbacks
+React Embed Library
+Contributing
+Mobile apps
+Custom embeds
+Supported tools
+Our MCP server supports tools for:
+Building and editing forms
+Building, editing, and publishing Typeform Pages
+Creating and managing form and page themes
+Connecting custom domains to pages
+Reading brand kits
+Building and editing automations, including AI action steps
+Read-write access to Contacts
+Reading and analyzing form responses
+Reading research studies, their sessions, and favorites
+Looking up plans, plan features, and an account's subscription
+The tool list is the same for every account. Access to the underlying features is plan-dependent and enforced when a tool is called — see Plans and feature access .
+Before authoring form changes or running analytics queries, read Core concepts — several tools must be called in a specific order.
+Tools marked ⚠️ are destructive and cannot be undone.
+Tools are grouped by the domain prefix in their name, which is the fastest way to find the one you need.
+Accounts and workspaces
+Resolve where you are before anything else. Almost every other tool needs the account_id these return.
+Tool name
+Required OAuth scopes
+Description
+accounts-list_accounts
+accounts:read
+Lists all accounts the authenticated user is a member of. Call this first — most tools need the account_id .
+workspaces-list_workspaces
+workspaces:read
+Lists the workspaces the caller can see, including ID, name, form count, and type.
+Custom domains
+The lifecycle of a custom domain on an account: add it, get it verified, and remove it. Once a domain is verified, connect it to a page with the pages-public_*_page_domain_route tools — see Pages and Connecting a custom domain .
+Every domain tool takes a product . Only pages is supported today; forms is reserved.
+Tool name
+Required OAuth scopes
+Description
+accounts-public_list_domains
+pages:read
+Lists the custom domains on an account, with their verification status and the DNS records each one needs.
+accounts-public_get_domain_status
+pages:read
+Returns the stored verification status and DNS setup of one domain, without re-checking DNS.
+accounts-public_create_domain
+pages:write
+Adds a hostname the customer already owns (for example pages.example.com ) to an account, unverified, and returns the DNS records to configure. Idempotent: a hostname the account already has is returned with created: false . Fails with DOMAIN_ALREADY_IN_USE if another account uses it.
+accounts-public_create_domain_setup_link
+pages:write
+Returns a short-lived link the customer follows to configure DNS automatically at their provider. Only available when the domain's setup.automatic_setup is present.
+accounts-public_revalidate_domain
+pages:write
+Runs a fresh DNS check and updates the domain's status to verified or unverified . Safe to retry while DNS propagates.
+accounts-public_delete_domain
+pages:write
+⚠️ Removes a custom domain from the account. Content served on it stops resolving through Typeform.
+Forms
+Creating, reading, editing, and publishing forms. Editing is patch-based and ordered — see Core concepts .
+Tool name
+Required OAuth scopes
+Description
+forms-public_get_capabilities
+forms:read
+Returns the field types, block operations, and logic operators supported by the form editing tools. Call this before building or editing a form to understand available options.
+forms-public_get_form
+forms:read
+Retrieves a form's current state. Supports a view parameter for targeted output: full (default), fields , or skeleton (structure only).
+forms-public_list_forms
+forms:read
+Lists forms owned by your user, with optional search and pagination.
+forms-public_create_form
+forms:write
+Creates a new, empty Typeform in a given workspace. Returns the form ID needed for subsequent editing tools.
+forms-public_validate_patch
+forms:write
+Validates a batch of patch operations against a form draft without saving anything. Returns a validation_token that must be passed to forms-public_patch_form to commit the changes.
+forms-public_patch_form
+forms:write
+Applies validated patch operations to a form draft. Requires a validation_token from forms-public_validate_patch . Changes are saved but not published — call forms-public_publish_form to make them live.
+forms-public_publish_form
+forms:write
+Publishes the current draft of a form, making it live. Only call this when the user explicitly wants the form to go live.
+forms-public_duplicate_form
+forms:write
+Copies an existing form into a workspace you choose, including its fields, logic, theme, and screens. The copy is always created unpublished. 3rd party connections are cleared (e.g., Stripe, Google Calendar), and a new title can be set.
+forms-public_update_form_metadata
+forms:write
+Updates a form's title.
+forms-public_delete_form
+forms:write
+⚠️ Deletes a form by its ID.
+forms-public_preview_form
+forms:read
+Shows the user an interactive preview of the latest draft, as respondents will see it. Submissions are disabled in the preview.
+forms-public_open_library
+forms:read
+Opens an interactive view where the user can browse their forms and preview them.
+forms-public_preview_form and forms-public_open_library render an interactive UI in clients that support MCP Apps , such as ChatGPT and Claude. They're for showing something to a person, not for reading data: use forms-public_get_form and forms-public_list_forms when your connector needs the form itself.
+Pages
+Creating, editing, and publishing Typeform Pages. A page's content lives in a variant : edits go to the variant's draft and only reach visitors when you call pages-public_publish_variant . See Building pages for the call order.
+Tool name
+Required OAuth scopes
+Description
+pages-public_list_pages
+pages:read
+Lists up to 10 pages in an account, optionally scoped to a workspace, most recently updated first. Returns each page's default_variant_id , which the draft editing tools need, and a total_count .
+pages-public_get_page
+pages:read
+Returns a page's metadata, public URLs, builder URL, and publication status ( empty_draft , draft , published , or changed ). Doesn't return content.
+pages-public_create_page
+pages:write
+Creates an empty page in a workspace, with a default variant. Returns the variant.id to pass to the draft editing tools.
+pages-public_get_block_catalog
+pages:read
+Returns the block types you can add, the variants each supports, and the content and settings schemas for each variant, plus the paths pages-public_update_block can edit. Call this before adding or editing blocks.
+pages-public_get_draft
+pages:read
+Reads a variant's draft. view selects the projection: skeleton (blocks, layout, metadata, settings, theme), blocks (full block content), or styles (page- or block-level style overrides).
+pages-public_add_block
+pages:write
+Inserts a block into the draft at the start, the end, or after a given block. Content is validated against the variant's schema. navbar , hero , and footer can appear at most once and have fixed positions.
+pages-public_update_block
+pages:write
+Applies set , append , and remove operations to an existing block's content or settings, atomically. Can't change a block's type, variant, or position.
+pages-public_remove_block
+pages:write
+⚠️ Removes a block from the draft. Rejected with COMPOSITION_VIOLATION if it would leave the page invalid.
+pages-public_set_theme
+pages:write
+Applies a saved page theme to the draft. Get theme IDs from themes-list_page_themes .
+pages-public_get_metadata_catalog
+pages:read
+Returns the schema for page SEO and social metadata: title, description, site name, favicon, social image, and whether the page shows in search results.
+pages-public_set_metadata
+pages:write
+Sets or removes metadata fields on the draft, atomically.
+pages-public_get_settings_catalog
+pages:read
+Returns the schema for page-level settings.
+pages-public_set_settings
+pages:write
+Updates page-level settings on the draft, such as hide_typeform_branding . Hiding branding is plan-gated — see Plans and feature access .
+pages-public_publish_variant
+pages:write
+Publishes a variant's draft as an immutable revision, making it live, and returns the page's public URL. Returns the existing revision unchanged if there's nothing new to publish.
+pages-public_soft_delete_page
+pages:write
+⚠️ Deletes a page with all its variants and revisions. Published URLs stop resolving, and there's no MCP tool to restore it.
+pages-public_list_page_domain_routes
+pages:read
+Lists the routes on a custom domain — which page is served at which path. Works on unverified domains too.
+pages-public_create_page_domain_route
+pages:write
+Serves a page at a verified custom domain and path: / or a single-segment alias of 5–15 characters such as /spring-sale . A page can use only one custom domain. Idempotent.
+pages-public_update_page_domain_route
+pages:write
+⚠️ Changes the path of an existing route. The old URL stops resolving immediately.
+pages-public_disconnect_page_domain_route
+pages:write
+⚠️ Removes a route. The page and the domain are unaffected, but the URL stops resolving immediately.
+To add images to a Typeform Page through MCP, provide a publicly accessible HTTPS URL that links directly to an image file. This applies to images in page blocks and metadata.
+Images hosted outside Typeform are automatically copied to the Typeform CDN, and the CDN URL is stored instead of the original.
+Uploading images from your device isn't supported through MCP yet. To use a local image, open the Typeform page builder and manually add or replace it. Alternatively, use computer use to do this.
+Themes
+Listing, reading, creating, and updating themes. Form themes and page themes are separate: a form theme can't be applied to a page, or the other way round.
+Form themes
+Tool name
+Required OAuth scopes
+Description
+themes-public_list_themes
+accounts:read
+Lists the themes available to the user, including themes they own, themes from the specified account’s brand kits, and, optionally, Typeform’s built-in gallery themes. Filterable by theme name. Only pass include_properties: true when you need the full styling values — it significantly increases the response size.
+themes-get_theme
+accounts:read
+Returns a specific theme by ID. Works for user-owned themes, brand-kit themes, and Typeform’s built-in gallery themes.
+themes-create_theme
+forms:write
+Creates a new form theme. Use origin: "new" to build from scratch, or origin: "duplicate" to copy an existing theme — own, brand-kit, or gallery.
+themes-update_theme
+forms:write
+⚠️ Updates an existing form theme's properties using a leaf-level patch. Changes apply immediately to every live form using the theme.
+themes-public_list_themes can return three types of themes, each with different scoping rules:
+User themes : Created by the user and available in every account they belong to. As a result, the same theme ID appears for multiple account_id values. These themes have visibility: private and no brandkit_id .
+Brand kit themes : Belong to a single account, so the supplied account_id determines which themes are available. These themes include a brandkit_id . Use brandkit_ids to filter by specific brand kits; this filter applies only to form themes.
+Gallery themes : Typeform’s built-in themes, which are the same across all accounts. They are returned only when include_typeform_gallery_themes is true and have visibility: public or premium .
+Brand kits
+Tool name
+Required OAuth scopes
+Description
+brandkit-list_brand_kits
+accounts:read
+Lists an account's brand kits with their colors, logos, images, and fonts, grouped by collection. Returns image URLs, never image bytes. Pass brand_kit_id or sections ( colors , media , fonts ) to read less. Read-only.
+Brand kit values are copied into a theme when applied, not linked. To use a brand kit's assets on a form, create a theme from them with themes-create_theme , or pick one of the brand kit themes themes-public_list_themes returns.
+Applying a theme to a form is a patch operation, not a tool: pass the theme ID to set_theme through forms-public_validate_patch and forms-public_patch_form . See Editing forms .
+Page themes
+Tool name
+Required OAuth scopes
+Description
+themes-list_page_themes
+pages:read
+Lists the page themes available to the user: Typeform's shared system themes first, then the user's own themes, newest first. Never empty.
+themes-get_page_theme
+pages:read
+Returns a page theme by ID.
+themes-create_page_theme
+pages:write
+Creates a page theme from fonts, colors, and optional background image, logo, text alignment, and corner radius values.
+themes-update_page_theme
+pages:write
+⚠️ Replaces a page theme. This is a full replacement, not a patch: any optional field you leave out, such as logo or background , is reset and its previous value is lost.
+Page themes belong to the user, not to an account. Apply one to a page with pages-public_set_theme .
+Responses
+Reading individual form responses.
+Tool name
+Required OAuth scopes
+Description
+responses-public_list_responses
+responses:read
+Lists a form's responses, newest first, one item per response: the respondent's answers with question titles, plus metadata, hidden fields, variables, score, outcome, and tags. Narrow with filter_group , answered_fields , response_type ( started , partial , completed ) or a free-text query , and return only the answers you need with fields . Paginate with before_response_id / after_response_id . Field and choice IDs come from forms-public_get_form with view: full — never pass a field's ref .
+Fetch only the responses and answers the question needs. For counts, averages, NPS, rankings, or trends, use the insights-* tools instead of paginating through responses.
+Insights
+Analyzing responses. insights-public_discover resolves the schema and must be called first.
+Tool name
+Required OAuth scopes
+Description
+insights-public_discover
+insights:read
+Returns the schema of analytics data available for a given form or audience, including queryable fields and measures. Call this before any other insights tool.
+insights-public_aggregate
+insights:read
+Returns counts, averages, sums, and NPS for a field or a whole dataset.
+insights-public_timeseries
+insights:read
+Returns measures bucketed by time, from hour to year, with up to two breakdown dimensions.
+insights-public_toplist
+insights:read
+Returns top-N and ranked results, grouped by one or two dimensions.
+insights-public_list
+insights:read
+Returns paginated row-level response data for a single field in a dataset.
+Automations
+Building, editing, and publishing automations, including their steps and triggers. Reacting to a form submission is an automation, not a form.
+Tool name
+Required OAuth scopes
+Description
+automations-public_list_automations
+automations:read
+List all automations for the authenticated account.
+automations-public_get_automation
+automations:read
+Get an existing automation by its ID, including its trigger and steps. Returns the working state.
+automations-public_get_email_notification
+automations:read
+Get the working state of an email notification template.
+automations-public_get_authorized_email_domains
+automations:read , accounts:read
+Get the authorized email domains for the current account, to pick an email step's sender.
+automations-public_list_referenceable_fields
+automations:read
+List the fields available to reference (on emails, triggers) for a given automation.
+automations-public_create_automation
+automations:write
+Create a new automation.
+automations-public_patch_trigger
+automations:write
+Patch a trigger by applying JSON Patch operations.
+automations-public_add_step
+automations:write , webhooks:write
+Add a step to an automation. step.type is SEND_EMAIL , DELAY (10 minutes to 30 days), SEND_WEBHOOK , SEND_TO_INTEGRATION , or TYPEFORM_AI (an AI action). Insert it at the entrypoint , the tail (default), or after a given step.
+automations-public_update_step
+automations:write , webhooks:write
+Update an existing step. step.type must match the step's type. Omitted fields are kept; list fields in step.clear to reset them. Setting an email body replaces the whole body.
+automations-public_reorder_step
+automations:write
+Move an existing step to a new position in an automation.
+automations-public_remove_steps
+automations:write
+Remove one or more steps from an existing automation.
+automations-public_publish_automation
+automations:write
+Publish an automation.
+automations-public_pause_automation
+automations:write
+Pause an automation by disabling its trigger. Optionally stop existing runs.
+A few step types need more than the call:
+SEND_TO_INTEGRATION adds a placeholder for a third-party app (Slack, HubSpot, Google Sheets, Zapier, and others). It doesn't configure or authorize the integration: the user has to finish the setup in the Typeform UI.
+TYPEFORM_AI adds an AI action: an agent that runs for each submission or contact reaching the step. Set name , and optionally goal , user_context , and enabled_connections . An automation can have at most one, and it's always the last step. Its configuration goes live when the automation is published.
+SEND_EMAIL with scope: self needs real recipient addresses in to . A step with an empty to is saved but can't be published until it's set.
+Contacts
+The contacts database, lists (segments), custom properties, and form-to-contact property mappings.
+Tool name
+Required OAuth scopes
+Description
+contacts-public_get_contact
+contacts:read
+Gets a single contact by ID with all properties and their metadata.
+contacts-public_get_contacts_database_properties
+contacts:read
+Gets specific contact properties by their IDs.
+contacts-public_get_form_property_compatibility
+contacts:read
+Gets compatible contact property mappings for a given form's fields and variables.
+contacts-public_get_form_property_mappings
+contacts:read
+Gets the property mappings (sync config) for a specific form.
+contacts-public_list_contacts
+contacts:read
+Lists contacts from the Contacts database, with optional filtering and pagination.
+contacts-public_list_contacts_database_properties
+contacts:read
+Lists all contact properties defined in the Contacts database schema.
+contacts-public_list_contacts_lists
+contacts:read
+Lists all saved contact lists in the Contacts database.
+contacts-public_list_form_property_mappings
+contacts:read
+Lists all form-to-contact property mappings (sync configs).
+contacts-public_bulk_create_contacts_lists
+contacts:write
+Creates one or more contacts lists (segments) in a single call.
+contacts-public_bulk_create_custom_contacts_database_properties
+contacts:write
+Creates multiple custom contact properties on the Contacts database schema in a single operation.
+contacts-public_create_custom_contacts_database_property
+contacts:write
+Creates one custom contact property: long_text , email , number , phone_number , timestamp , or text_list (multiple choice, with constraints ). The type is permanent.
+contacts-public_update_custom_contacts_database_property
+contacts:write
+Renames a custom contact property. Standard properties can't be updated.
+contacts-public_bulk_upsert_contacts
+contacts:write
+Creates or updates multiple contacts in a single operation, matching on identifier.
+contacts-public_create_contact
+contacts:write
+Creates a new contact in the Contacts database.
+contacts-public_create_form_property_mappings
+contacts:write
+Creates a form property mapping to connect a form's fields to contact properties.
+contacts-public_delete_contact
+contacts:write
+⚠️ Deletes a contact from the Contacts database.
+contacts-public_delete_contacts_database_properties
+contacts:write
+⚠️ Deletes multiple custom properties from the Contacts database schema in a single operation. Irreversible, and breaks any form property mappings and enrichment configs that reference them.
+contacts-public_delete_contacts_database_property
+contacts:write
+⚠️ Deletes a single custom property from the Contacts database schema. Irreversible, and breaks any form property mappings and enrichment configs that reference it.
+contacts-public_delete_contacts_list
+contacts:write
+⚠️ Deletes a contacts list (segment) from the Contacts database.
+contacts-public_delete_form_property_mappings
+contacts:write
+⚠️ Deletes a form property mapping (sync config) by its ID.
+contacts-public_enable_standard_contacts_database_properties
+contacts:write
+Activates one or more disabled standard (built-in) contact properties.
+contacts-public_import_form_responses_by_mapping
+contacts:write
+Schedules an import of form responses into contacts using an existing form property mapping.
+contacts-public_update_contact
+contacts:write
+Updates an existing contact's properties in the Contacts database.
+contacts-public_update_contacts_list
+contacts:write
+Updates an existing contacts list's name or filter/sort settings.
+contacts-public_update_form_property_mappings
+contacts:write
+Updates an existing form property mapping, replacing all field mappings.
+Research studies
+Reading Typeform research studies (AI-moderated interviews and usability tests), their sessions, and what the researcher favorited. Studies are not forms: use the forms-* tools for forms and surveys.
+This product is marketed as "Research Flow".
+Tool name
+Required OAuth scopes
+Description
+studies-list_studies
+studies:read
+Lists the user's studies, most recently updated first, with title, research goal, workspace, status, and links to the editor, results, and Insights report. Filter by search , status , or workspace_id . With view: full and a study_id , returns one study with its session counts and its published tasks and questions, including their refs.
+studies-list_sessions
+sessions:read
+Lists a study's sessions — one participant's conversation with the AI moderator each — newest first, with status, AI-written summary, and usability results. view: transcript adds the conversation and view: full adds every answer and URL parameter. Narrow the content with question_refs or task_refs , and choose sessions with filters , search , or time_range .
+insights-list_favorites
+sessions:read
+Lists what a researcher favorited in a study: whole sessions, transcript messages, and Insights report quotes, newest first. Optionally scoped to one session_id .
+Get study_id from studies-list_studies , and question, task, and choice refs from studies-list_studies with view: full . For counts and charts over a study's answers, use the insights-* tools.
+Plans and billing
+Looking up Typeform plans, what they include, and an account's subscription. Both tools take an intent that selects the operation.
+Tool name
+Required OAuth scopes
+Description
+packages-public_plan_features
+packages:read
+Plan catalog and entitlements. Intents: get_active_plans , get_plan_features , get_feature_availability (which plans include given features, and at what limits), compare_plans , and get_account_features (an account's effective features after overrides and add-ons).
+subscriptions-public_subscriptions
+subscriptions:read
+Subscriptions and pricing. Intents: get_subscription , get_billing_details , get_pricing_plans , and get_order_summary , which previews the cost of moving an account to a plan and returns a checkout link. Read-only: nothing is purchased.
+plan_name is the shared key between the two tools, and it's an internal code: when you name a plan to a user, use the name that packages-public_plan_features returns for it. Pass order_summary.checkout_url to the user exactly as returned rather than building checkout links yourself. See Plans and feature access for how plan gating surfaces at call time.
+Feedback
+Report a blocker or send feedback from inside a session — see Feedback .
+Tool name
+Required OAuth scopes
+Description
+submit_feedback
+—
+Reports a blocker or sends feedback about the MCP server from inside a session. See Feedback .
+Deprecated tools
+These tools are no longer in tools/list , but still answer calls for now so existing connectors keep working. Move to the replacement: they will be removed.
+Deprecated tool
+Use instead
+insights-public_list_responses
+responses-public_list_responses (needs responses:read )
+automations-public_add_delay_step , automations-public_add_email_step , automations-public_add_integration_step , automations-public_add_webhook_step
+automations-public_add_step with the matching step.type
+automations-public_update_delay_step , automations-public_update_email_step , automations-public_update_webhook_step
+automations-public_update_step
+automations-public_get_trigger has been removed. automations-public_get_automation returns the automation's trigger.
+Not yet supported
+These Typeform capabilities have no MCP equivalent today. Use the REST API for them rather than trying to work around the gap:
+Not available over MCP yet
+Use instead
+Response deletion and bulk response export. responses-public_list_responses reads responses a page at a time, up to 500 per page
+Responses API
+Legacy form-level webhook create, list, update, delete. Use webhooks from automations instead
+Webhooks API
+Deleting a form theme, and creating or editing brand kits. brandkit-list_brand_kits is read-only
+Create API
+Deleting a page theme
+Manual
+Custom domains for forms. The domain tools accept product: pages only
+Manual
+Uploading images from the user's device to a page. Only public image URLs are accepted
+Manual
+Restoring a deleted page
+Not available
+Creating, updating, or deleting workspaces, and moving a form between workspaces
+Create API
+Retrieving embed codes
+Create API
+Deleting an automation
+Manual
+Managing account members
+Manual
+Changing a custom contact property's type. Properties can be created, renamed, and deleted, but their type is permanent
+Not available
+Creating or editing research studies, and purchasing or changing a plan. The studies-* , subscriptions-* and packages-* tools are read-only
+Manual

@@ -1,0 +1,159 @@
+Skip to main content
+Build with AI
+Build Zaps from your AI tool and get help along the way.
+Zapier MCP
+Next Gen Zaps
+Build Week
+MCP prompt library
+Share your thoughts
+Help shape what we build next.
+Feature Requests
+Feedback
+Get Help
+Get Support
+Have a question? Let's get you an answer!
+How Do I...?
+Troubleshooting
+Code & Webhooks
+Developer Zone
+Other Help Resources
+Wait, there's more! Check out these Community sourced spaces for additional resources.
+Zapier Help Center
+Hire an Expert
+Learn & Share
+Learning Resources
+All of our best learning resources can be found here.
+Featured Articles
+Show & Tell
+Asked & Answered
+Zapier's products
+Zapier Tools Hub
+Share your knowledge
+Give back to the Community by sharing your automation wins and helping to answer questions.
+Share your success
+See unanswered questions
+User Groups
+Other Learning Resources
+Some of our favorite additional ways to upskill your Zapier knowledge.
+Zapier Academy
+Zapier Blog
+Zapier Webinars
+What's New
+Product Updates
+Check out what is new and upcoming with Zapier with our regular product updates.
+Product Updates
+Early Access Program
+Want to join Early Access? Learn more here .
+New Post
+Log in
+Free 1:1 sessions to help you build your first Next Gen Zap
+1 month ago
+Home
+Get Help
+Troubleshooting
+Zapier says I’m over my 100-task limit after using 25 task
+Best answer
+Zapier says I’m over my 100-task limit after using 25 task
+3 months ago
+Sep 26, 2026 2:27 PM UTC
+5 replies
+117 views
+T
+ThePMac
+Beginner
+My plan includes 100 tasks per month. My billing cycle began September 6, and my account shows 25 tasks used since then. Zapier is now telling me I’m over my limit and need to upgrade.
+It also says my tasks won’t reset until October 29. I expected them to reset on October 6, when my next billing cycle begins.
+Can someone help me understand:
+Which usage is causing the over-limit notice if I’ve used 25 of 100 tasks?
+Why is the task reset date October 29 instead of October 6? (or is hold date different?)
+Is this an account or billing issue that support needs to correct?
+Images below, thanks all.
+Best answer by SamB
+Hi ​ @ThePMac 👋
+For all billing and account-related questions, our Support team are the best folks to contact. That said, I can see you’ve done that and they were able to identify what the unexpected task usage was coming from.
+Which usage is causing the over-limit notice if I’ve used 25 of 100 tasks?
+Not sure if you’ve already seen their email reply, but it seems a large number of MCP calls to Zapier were made and that is what caused your plan’s task limits to be exceeded. Zapier MCP tool calls use 2 tasks for each successful tool call. You can learn more about that here: How is task usage measured in Zapier?
+MCP tool calls aren’t included in the task usage graph you shared a screenshot of, as that only shows Zap workflow task usage specifically. To see the tasks used by MCP calls, you’ll need to go to the Usage tab on the Billing and usage settings page.
+Why is the task reset date October 29 instead of October 6? (or is hold date different?)
+Yes, the hold date is different. The task usage reset date is October 6, and the October 29 date relates to how long we’ll keep the currently held Zap runs available for you to replay them.
+Is this an account or billing issue that support needs to correct?
+If you’ve not used Zapier MCP at all, then I’d definitely suggest following up with our Support team over email to get to the bottom of that. For now, you’d either need to wait until your plan’s limits reset on October 6, or upgrade to a paid plan to replay those held Zap runs now.
+Hope that helps to clarify things. Let us know how you get on replaying the held Zap runs, want to make sure you’re all set!
+View original
+B
+1 person likes this
+Like
+Share
+5 replies
++11
+SamB
+Community Manager
+Answer
+3 months ago
+Sep 28, 2026 10:14 AM UTC
+Hi ​ @ThePMac 👋
+For all billing and account-related questions, our Support team are the best folks to contact. That said, I can see you’ve done that and they were able to identify what the unexpected task usage was coming from.
+Which usage is causing the over-limit notice if I’ve used 25 of 100 tasks?
+Not sure if you’ve already seen their email reply, but it seems a large number of MCP calls to Zapier were made and that is what caused your plan’s task limits to be exceeded. Zapier MCP tool calls use 2 tasks for each successful tool call. You can learn more about that here: How is task usage measured in Zapier?
+MCP tool calls aren’t included in the task usage graph you shared a screenshot of, as that only shows Zap workflow task usage specifically. To see the tasks used by MCP calls, you’ll need to go to the Usage tab on the Billing and usage settings page.
+Why is the task reset date October 29 instead of October 6? (or is hold date different?)
+Yes, the hold date is different. The task usage reset date is October 6, and the October 29 date relates to how long we’ll keep the currently held Zap runs available for you to replay them.
+Is this an account or billing issue that support needs to correct?
+If you’ve not used Zapier MCP at all, then I’d definitely suggest following up with our Support team over email to get to the bottom of that. For now, you’d either need to wait until your plan’s limits reset on October 6, or upgrade to a paid plan to replay those held Zap runs now.
+Hope that helps to clarify things. Let us know how you get on replaying the held Zap runs, want to make sure you’re all set!
+Like
+T
+ThePMac
+Author
+Beginner
+3 months ago
+Sep 28, 2026 4:55 PM UTC
+Thank you! I can't seem to find that email in my inbox, so I really appreciate you taking the time to help me out. Yep, I think Claude being integrated with Zapier is a problem, and I'll remove that right away. Thanks for letting me know (and to your Support Team).
+Like
++11
+SamB
+Community Manager
+3 months ago
+Sep 29, 2026 11:36 AM UTC
+No worries ​ @ThePMac ! Glad we could help. 😊
+Sorry to hear Support’s reply didn’t come through, maybe it landed in your spam or junk folder? If you run into anything else, just let us know.
+Like
+Z
+ZapBillAudit
+New
+1 month ago
+Nov 4, 2026 9:15 AM UTC
+One thing that trips almost everyone on this screen: there are effectively two counters, and the chart in your screenshot only shows one of them.
+The usage chart counts tasks from your Zaps. But MCP tool calls also bill against your plan limit — 2 tasks per call — and they don't appear in that Zap usage chart. If an AI assistant or agent has been reading or searching through your Zapier account, it can burn through a 100-task plan without any single Zap looking busy. That is the most common reason "25 used" and "over your limit" show up at the same time.
+The October 29 date is a separate thing: when runs get held (usually because a Zap hit an error or the account hit its limit), the held runs sit in a queue with their own release date, which does not have to match your billing cycle reset on the 6th.
+Quick way to confirm: check the task usage / billing page for the MCP usage line and compare it with the Zap chart total. If the gap between the two is roughly your "missing" tasks, that is your answer. Pausing the MCP connection for a day and watching whether the counter stops moving confirms it.
+If you paste the two totals (Zap tasks vs MCP calls), people here can usually tell in a minute whether MCP explains the whole gap.
+Like
+A
+Alex_Morgan
+New
+29 days ago
+Dec 3, 2026 1:03 AM UTC
+Do you actually use Zapier MCP anywhere, given support blamed MCP calls for blowing past 100 tasks while your graph showed 25?
+Like
+New
+Next Gen Zaps
+Build and deploy automations from AI tools you already use. With Agentic Management, if anything breaks, the agent diagnoses the issue and proposes a fix.
+Get started
+Useful links
+Code of conduct
+Using the Community
+Community expectations
+Powered by Gainsight
+Terms & Conditions Accessibility statement
+Sign up
+Already have an account? Login
+Use your Zapier credentials
+Log in with Zapier
+Log in to the Community
+Use your Zapier credentials
+Log in with Zapier
+Enter your E-mail address. We'll send you an e-mail with instructions to reset your password.
+Enter your e-mail address
+Send
+Back to overview

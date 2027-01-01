@@ -1,0 +1,512 @@
+Skip to main content
+Trello support
+Apps
+Documentation
+Resources
+Contact us
+Sign in
+Trello Cloud
+Documentation
+Getting started
+Get started with the Trello guide
+Which Trello plan is best for me?
+How to use Trello like a pro
+Using Trello
+Add and customize cards and lists
+Add a card
+Add a card cover
+Add a Custom Field to a card
+Add a due date or start date to a card
+Add a label to a card
+Add an attachment to a card
+Add custom stickers to cards
+Add, delete, and manage checklists
+Archive or delete a card
+Archive or delete a list
+Card mirroring
+Card types
+Change the color of a list
+Collapse or expand a list
+Copy a card, list, or board
+Create a template card
+Create cards by email
+Create cards with voice capture in Trello
+Format text in Trello
+Import data into Trello
+Link cards
+Mark a card as complete
+Merge cards
+Move cards or lists
+Scan text with your camera on mobile
+Set a due date from the card title
+Set due dates for checklist items
+Sort cards in a list
+Use AI to help write or edit content
+View work from Jira in a Trello list
+Configure board permissions
+Change permissions on a board
+Change the visibility of a board
+Disable commenting on a board
+What is an inactive user?
+What's a virtual user?
+Create and customize a board
+AI-generated boards
+Change a board background
+Changing a board's title and description
+Close a board
+Community template gallery
+Create a board
+Delete a board
+Reopen a closed board
+Star a board
+The board menu
+Turn your board into a template
+Why can't I create a board?
+Create Jira work items from Trello cards
+Invite people to a board or card
+Add a person to a board
+Add a person to a card
+Add an observer to a board
+Invite people with a shareable link
+Leave a board in Trello
+Make someone an admin of a board
+Remove a person from a board
+Keyboard shortcuts in Trello
+Repeat an action in Trello
+Undo an action in Trello
+Navigate Trello
+New card back
+Notifications and comments
+Comment on a card
+Mobile push notification settings
+Notifications are not working
+Receive Trello notifications
+Watch a card, list, or board
+Search, filter, and custom views
+Calendar view
+Dashboard view
+Filtering for cards on a board
+Filtering vs. searching
+Find cards and checklist items assigned to you
+Map view
+Save search queries
+Search for cards and boards
+Table view
+Timeline view
+View all cards you're a member of
+Share, export, and print
+Export data from Trello
+Making sense of Trello's JSON export
+Print a board or card
+Share a link to a board, card, comment, or action
+Trello desktop apps
+Trello Inbox
+Trello Planner
+Your Trello home page
+Account settings, billing, and security
+Delete your Trello profile
+Billing
+Change or cancel your Trello plan
+Change or cancel your Trello plan with centralized billing
+Find an invoice or receipt for a Trello subscription with centralized billing
+Find an invoice or receipt for your Trello subscription
+How billing works with Trello Premium and Standard
+How centralized billing works with Trello Premium and Standard
+Multi-board guests
+Sales tax for your Trello subscription
+Trello pricing changes
+Trello Standard plan
+Why can't I submit a Support ticket?
+Why doesn't my board have upgraded features?
+Privacy, security, and legal
+Cloud Terms of Service - FAQs
+Cloud Terms of Service - Summary of Changes
+Dormant Trello account policy
+Protect your account from phishing
+Public data vs. private data in Trello
+Sanctioned countries
+Security, backup, and data
+Subject access requests
+Trello and GDPR - Our Commitment to Data Privacy
+Trello mobile permissions on Android
+Trello's Trademark
+Trello’s Privacy Policy update - FAQs
+What to do if your account is compromised
+Why Support can't grant access to your account
+Update your profile, account, and settings
+Change Trello profile visibility
+Change your email address
+Change your language in Trello
+Change your profile photo
+Change your public name and username
+Does Trello offer support in other languages?
+Enable suggested actions
+Enable two-factor authentication for your Trello account
+How to transfer board memberships to a new account
+Merging and splitting multiple Trello accounts
+Switching between Trello accounts
+Turn on international time and date formatting
+What is Trello Labs?
+Atlassian administration
+Managed Atlassian accounts for Trello
+How to manage Trello in your organization
+Configure SSO for Trello with Atlassian Guard
+Manage Shadow IT in Trello
+Manage an Enterprise
+Organization insights
+Organization visible boards
+Claim and manage Enterprise Workspaces
+Add a Workspace to an Enterprise
+Set a default Enterprise Workspace
+Workspace Reports for Enterprise
+Workspaces migration for managed Enterprise members
+Configure Enterprise settings and security
+Change who can give Enterprise seats to users
+Enterprise migration to Atlassian Guard
+Enterprise Power-Up Administration
+Enterprise relationship with Planner and Inbox content
+Enterprise wide permissions
+Linking a Trello Enterprise to an Atlassian organization
+Manage public boards in an Enterprise
+What are Enterprise data restrictions?
+Get started as a Trello Enterprise admin
+Enterprise admin dashboard overview
+Find your Workspace URL for an Enterprise upgrade
+What is an Enterprise admin?
+Give users access to Trello Enterprise
+Add or remove an Enterprise admin
+Filter users on the Enterprise admin dashboard
+Manage Enterprise members on Atlassian Admin
+Manage licenses in Trello Enterprise
+Managed Enterprise accounts
+Managing Enterprise licenses automatically
+Remove an Enterprise license from a user
+Request additional Trello seats
+Trello Enterprise and Atlassian accounts
+Manage new Trello features as an Enterprise admin
+Manage a Workspace
+Why can't I edit my Trello board?
+Create and configure a Workspace
+Activate AI for your Trello Workspace or Enterprise
+Create a new Workspace
+Delete a Workspace
+Manage a Workspace
+Merge Workspaces
+Set the visibility of a Workspace
+Workspace admin features
+Get started as a Workspace admin
+Set up a Premium Workspace
+Trello Premium user guide
+Manage Workspace members and boards
+Add an admin to a Workspace
+Collaborator limit for free Workspaces
+Create a collection of boards in a Premium Workspace
+Invite people to a Workspace
+Move a board to a different Workspace
+Recover a Workspace or board when the admin is gone
+Remove a collaborator from a free Workspace
+Remove a member from a Workspace
+What is a deactivated user?
+What is a Workspace guest?
+View cards from multiple boards
+Workspace Calendar view
+Workspace Table view
+Workspace views
+What is a Trello Workspace?
+Troubleshooting
+Recover a deleted description or card name
+Reinvite someone who didn't get their invitation email
+Emailed attachments show up as winmail.dat file
+Bidirectional warning in code blocks
+Can't log in or access Trello
+Configure your firewall for Trello
+Loading resources from Trello's CDN
+Losing connection to Trello servers
+Not receiving confirmation emails or password reset emails
+Recovering your Trello account
+Troubleshooting a slow board
+Troubleshooting browser issues with Trello
+Troubleshooting two-step verification
+Emails sent to Trello Inbox never arrive
+Power-Up isn't working
+Power-Up won't authorize
+Revoke a Trello token
+Unable to load Power-Up error
+Submit a bug or improvement request
+Report a Trello bug
+Submit a feature request for Trello
+Troubleshooting Trello desktop and mobile
+How to uninstall Trello desktop on Mac and Windows
+Troubleshooting for Trello on iOS
+Troubleshooting Trello desktop for Mac and Windows
+Troubleshooting Trello for Android
+What browsers and platforms does Trello support?
+Trello for Android
+Where do I find information about Trello's Android app?
+Trello for Android beta program
+Trello Widget for Android
+Use Trello Planner on mobile
+Trello for iOS
+Viewing your cards’ due dates on a calendar in iOS
+Trello for iOS Beta Program
+Automate with URL Scheme
+Open Trello links in the iOS App
+Trello for iPhone
+Trello Siri capture through Shortcuts
+Trello Widgets for iOS
+Automation, Power-Ups, and integrations
+View Trello dates in other calendars
+Use Trello with Google Calendar
+Use Trello with Microsoft Outlook
+Trigger actions with automation
+Administrative powers in automation
+Append text to a card name or description with automation
+Archiving cards automatically
+Automation overview
+Automation quotas and limits
+Automation variables
+Butler Bot vs. Automation in Trello
+Create and manage automations
+Create and manage task dependencies
+Create email reports with automation
+Format and adjust dates and times in automation
+Importing Butler Bot commands for legacy accounts
+Issue HTTP requests
+Newline character in automation
+Organize and share automation with libraries
+Pattern matching and wildcards
+Reference a list by its number instead of its name
+Set the timezone used for your automations
+Synchronizing cards in a free Workspace
+Trigger actions in Jira, Slack and Bitbucket with automation
+Use Custom Fields in automation
+Use the find and lookup actions with automation
+View automation logs
+View automation quota usage
+Enable and manage a Power-Up on a board
+Power-Ups made by Trello
+What are Power-Ups?
+Can't authenticate because localStorage is disabled
+Trello and Zendesk integration
+Use the Box Power-Up
+Use the Calendar Power-Up
+Use the Card Aging Power-Up
+Use the Card Repeater Power-Up
+Use the Dashcards Power-Up
+Use the Giphy Power-Up
+Use the GitHub Power-Up
+Use the Google Drive Power-Up
+Use the MailChimp Power-Up
+Use the Package Tracker Power-Up
+Use the Salesforce Power-Up
+Use the Voting Power-Up
+Use the Evernote Power-Up
+Requested scopes for the Slack app
+Integrations made by Trello
+Connect Trello to AI Assistants with Trello MCP
+Save Slack messages to Inbox
+The Trello app for Slack
+Trello Browser Extension
+Trello for Google Chat
+Trello for Google Workspace
+Troubleshoot Trello MCP connection errors
+Trello's API
+API Rate Limits
+Convert a Trello ID into a timestamp
+Get started with Trello's REST API
+Use Confluence in Trello
+Use Jira in Trello
+Connect Trello to AI Assistants with Trello MCP
+Trello MCP (Model Context Protocol) is a cloud-based bridge between your Trello account and compatible external AI assistants. Once configured, it lets those tools interact with your Trello boards, cards, checklists, and tasks using natural language.
+With Trello MCP, you can manage work without constantly switching between apps. Your AI assistant can read Trello data, search across it, and take actions on your behalf based on the permissions you grant.
+You can connect multiple Trello workspaces simultaneously to your AI assistant. Seamlessly manage personal, team, and project workspaces all in one setup.
+Supported AI platforms
+Trello MCP supports any app with MCP support, including:
+OpenAI ChatGPT
+Claude
+Cursor
+Visual Studio Code
+Google Gemini CLI
+For setup details, refer to your AI client’s MCP documentation or built-in instructions.
+Before you start
+Ensure your environment meets the necessary requirements to successfully connect to Trello MCP.
+Prerequisites
+A Trello account on any plan
+Access to a supported AI client
+A modern browser to complete the authorisation flow
+How to connect
+Add Trello MCP directly from the ChatGPT or Claude listing pages.
+Listing on other AI platform marketplaces may become available over time. Until then, you can connect by manually adding the MCP URL in your AI client.
+Add the Trello MCP server URL to your AI client’s MCP settings: https://mcp.trello.com/v1
+Start the connection flow from your AI client.
+On the consent screen, select the Trello workspace(s) you want to authorise from the workspace drop-down menu. You can select multiple workspaces.
+Review and approve the permissions you want to grant.
+Tip: If you later want to use a feature that requires a permission you did not grant, disconnect Trello MCP and reconnect it with the updated permissions.
+Data and security
+Authentication - Trello MCP uses OAuth 2.0 for secure authentication and access control.
+Workspace-scoped access - Your AI assistant can only access the workspace you explicitly authorise on the consent screen.
+Permission management - All actions respect your existing Trello permissions. Your AI assistant cannot perform actions beyond what you can do in Trello directly.
+No destructive operations - Destructive delete operations are not supported. Your assistant can archive boards, cards and lists, but cannot permanently delete them.
+Revocable access - You can revoke your AI assistant's access at any time.
+Admin controls
+Organization admins can manage how Trello MCP is used through the Atlassian Administration.
+Control Atlassian Rovo MCP server settings - Manage which MCP server domains are allowed or blocked for your organization.
+Configure Atlassian Rovo MCP server permission - Control what level of access (Read, Write, Search) is allowed when users connect to MCP servers, including Trello MCP.
+Admin MCP access controls - Enterprise organizations managed through admin.atlassian.com can configure MCP access controls in Atlassian Administration.
+Trello MCP server uses the same admin control framework as the Atlassian Rovo MCP server. Separate Trello-specific admin tooling is not required.
+What you can do
+Once connected, you can ask your AI assistant to perform a variety of tasks.
+Capture and organise ideas
+“Create a Trello board for the project plan we just discussed.”
+“Add these books to my reading list board in Trello.”
+View your work
+“What Trello tasks are due this week for me?”
+“Show me everything that’s overdue across my boards.”
+“What’s the current progress on my kitchen renovation board?”
+Update tasks
+“Add a checklist called ‘Prep Steps’ to my Quarterly Review card.”
+“Mark my ‘Submit report’ card as done.”
+“Move ‘Fix login bug’ card to the In Progress list on my Sprint Board.”
+Clean up and triage
+“Archive everything in my Inbox that’s older than a week.”
+“Move everything in my Inbox to the corresponding boards.”
+“Help me consolidate these three boards into one.”
+Schedule focus time
+“Block 2 hours tomorrow morning for ‘Draft social copy’.”
+“When’s a good time today for me to rehearse my presentation?”
+Personal insights and board enrichment
+“Pull every Trello card I marked as done over the last year and write a recap I can use in my annual performance review.”
+“Review the tasks on my wedding planning board and add anything missing.”
+Collaborate with team members & comments
+“Add a comment to the ‘Design Review’ card asking the team for final feedback.”
+“Summarise the latest comments on the ‘Launch Plan’ card.”
+“Assign Sarah and John to the ‘Prepare Q3 Review Deck’ card.”
+Track activity and updates
+“Who recently made updates on the Marketing Sprint board?”
+“Show me all comments added to my assigned cards over the past week.”
+Manage custom fields & attachments
+“What is the ‘Priority’ custom field set to across my open tasks?”
+“Add a custom field for ‘Estimated Hours’ on the Product Roadmap board.”
+“Add https://example.com/spec-doc as a link attachment to the ‘Architecture Specs’ card.”
+Manage checklist items
+“Assign Sarah to the ‘Review copy’ checklist item on my ‘Website Launch’ card.”
+“Set the due date for the ‘Review copy’ checklist item to Friday at 3 PM.”
+“Move ‘Review copy’ from the ‘To do’ checklist to the ‘Ready for review’ checklist on the same card.”
+Manage boards and labels
+“Rename my ‘Marketing’ board to ‘Marketing Launch Plan’.”
+“Update the description of my ‘Marketing Launch Plan’ board to ‘Planning and tracking for our upcoming launch’.”
+“Change my ‘Marketing Launch Plan’ board’s visibility to Private.”
+“Archive my ‘Completed Campaign’ board.”
+“Create a label called ‘Needs review’ on my ‘Marketing Launch Plan’ board.”
+“Rename the ‘Needs review’ label to ‘Ready for review’.”
+Supported capabilities
+Category
+What you can do
+Member
+View your profile, defaults, and member information across workspaces, boards, and cards
+Workspaces
+View workspace details; connect and manage multiple workspaces simultaneously
+Boards
+View and create boards; update board names, descriptions, and visibility; archive boards
+Lists
+View and move lists
+Cards
+View, create, update, move, archive, and mark cards done; attach and detach labels; assign card members
+Checklists
+View, create, and update checklists; add and update checklist items; assign members and set or update item due dates; move items between checklists on the same card
+Comments
+Read, add, and edit comments on cards
+Search
+Search for cards and boards by keyword
+Planner
+View calendar events; create focus-time events; link and unlink cards to events
+Inbox
+View, create, update, and archive Inbox cards
+Planner and focus time
+Users can connect their Google or Outlook calendar to Planner to read calendar events. However, creating focus time in Planner requires Trello Premium or enterprise.
+Activity & History
+View action history and generate activity summaries across cards, lists, and boards
+Custom Fields
+Fetch custom field data and create/update custom fields (Standard, Premium, and Enterprise plans)
+Attachments
+Read existing card attachments; attach web URLs and links to cards (local file upload not supported)
+Labels
+View, create, and update board labels
+Checklist limitations: Moving a checklist item between checklists is currently supported only when both checklists are on the same card. Assigning members and setting due dates on checklist items requires a board in a Standard, Premium, or Enterprise Workspace. Each checklist item can have one assigned member.
+More capabilities coming soon
+Trello MCP is actively being developed. The current release includes core tools for managing boards, lists, cards, checklists, and search. Additional tools are planned for upcoming releases to expand what your AI assistant can do with Trello:
+Category
+What's coming
+Attachments
+Upload local files directly from your computer
+Cards
+Copy cards
+Members
+View and manage board, workspace, and card members
+Planner
+View events linked to specific cards
+We'll update this page as new capabilities become available.
+Trello MCP vs. Atlassian Rovo MCP
+Trello MCP
+Atlassian Rovo MCP
+Access
+Trello data only
+Jira, Confluence, Compass, Bitbucket, and more Atlassian product data
+Who it’s for
+Trello users connecting to external AI assistants
+Atlassian Cloud users connecting external AI assistants to Atlassian products
+Scope
+Connect one or multiple authorized Trello workspaces
+Atlassian cloud site scope
+In a future release, Trello data may also be available through the Atlassian Rovo MCP server for customers who use Trello alongside other Atlassian products.
+FAQ
+Do I need a paid Trello plan to use Trello MCP?
+No. Trello MCP works with all Trello plans, but some actions require a paid plan. Assigning members and setting due dates on checklist items requires Standard, Premium, or Enterprise. Creating focus time in Planner requires Premium or Enterprise. Reading calendar events from a connected Google or Outlook calendar in Planner is available more broadly.
+What is a Trello MCP server?
+A Trello MCP server is the secure connection layer that allows AI assistants such as Claude or ChatGPT to access Trello data based on the permissions you approve.
+What permissions can I grant?
+Trello MCP can request Read and Write permissions. Read lets AI assistants view your existing work as context. Write lets them create and update work on your behalf using your existing Trello permissions. Search lets them find relevant Trello content without changing it.
+What happens if I do not grant all permissions?
+Some Trello MCP features may not work. If you later want to use a feature that depends on a permission you did not grant, disconnect Trello MCP and reconnect it with the updated permissions.
+Why can’t I grant Inbox and Planner permissions for a workspace outside my organization?
+Inbox and Planner permissions operate at the account level and are tied to your organization’s management controls. If you select a workspace that is not owned by your organization, those permissions may be disabled. You can still grant Read and Write permissions for that workspace's boards and cards.
+I see “Access to this domain is restricted.” What does that mean?
+Your organization admin has blocked the MCP server domain in your organization’s settings. Contact your organization admin to request access or review domain restriction settings .
+I see “Permissions are blocked for this workspace.” What should I do?
+Your admin has not allowed MCP permissions for that workspace or product access combination. Contact your organization admin or review MCP permission settings .
+I see “No Trello workspaces found” or “No workspaces available.” Why?
+This can happen if you signed in with a different Atlassian account than the one you use for Trello, if you no longer belong to any Trello workspace, or if your access has changed. In some cases, you may still be able to connect Inbox and Planner even without a workspace, but boards, cards, and lists will not be available until you join or create a workspace.
+I see “You no longer have access to this workspace.” What happened?
+Your access to that workspace has been removed. Select another workspace if available, or contact the workspace admin to restore access.
+I see “Something went wrong” on the permissions screen. What should I do?
+This usually means the permissions data could not be loaded. Refresh the page and try again. If the issue continues, contact Trello support .
+Can my AI assistant permanently delete boards or cards?
+No. Trello MCP does not support destructive delete operations. Your assistant can archive boards, cards and lists, but cannot permanently delete them.
+Is my data secure?
+Yes. Trello MCP uses OAuth 2.0 for authentication. Your AI assistant can only access the workspace you explicitly authorise on the consent screen. You can revoke access at any time.
+I'm a Trello Enterprise admin. How do I control whether my users can use Trello MCP?
+Go to Atlassian Administration. Select Connectors , then Atlassian MCP server . Select Edit details under Read or Write, and uncheck read_trello or write_trello .
+As Enterprise admin, can I restrict which MCP server domains my users connect to without disabling Trello MCP entirely?
+Yes. Go to Atlassian Administration. Select Connectors , then Atlassian MCP server . Select Domains to allow or block specific MCP server domains.
+Does the API token authentication setting in Atlassian Administration apply to Trello MCP?
+No. The "Authentication" tab in Atlassian Administration’s Atlassian MCP server page is not relevant to Trello MCP . Trello does not currently support API token-based authentication for MCP connections. Trello MCP uses OAuth consent (users authorise via the consent screen when connecting their AI client).
+However, if your organization also uses the Atlassian MCP server (for Jira/Confluence), the API token authentication setting does apply there. These are separate configurations, and changes to the Authentication tab will not affect Trello MCP access.
+Something isn’t working as expected. What can I do?
+If something’s not working right, your AI may have cached an older version of the MCP connection and might benefit from a manual refresh. In ChatGPT, go to Connector Settings , select the Trello app, and select refresh. In Claude Desktop, restart the desktop app. For other platforms, check the support documentation for how to refresh a MCP tool. If refresh the tools doesn't work, try to disconnect and reconnect with our MCP. If that doesn’t fix it, please share feedback on your experience. To do so, look for the megaphone icon at the top right of your Trello board or contact Support .
+Was this helpful?
+Yes
+No
+It wasn't accurate It wasn't clear It wasn't relevant
+Provide feedback about this article
+Still need help?
+The Atlassian Community is here for you.
+Ask the Community
+Integrations made by Trello
+Connect Trello to AI Assistants with Trello MCP
+Save Slack messages to Inbox
+The Trello app for Slack
+Trello Browser Extension
+Trello for Google Chat
+Show more
+On this page Supported AI platforms Before you start Prerequisites How to connect Data and security Admin controls What you can do Capture and organise ideas View your work Update tasks Clean up and triage Schedule focus time Personal insights and board enrichment Collaborate with team members & comments Track activity and updates Manage custom fields & attachments Manage checklist items Manage boards and labels Supported capabilities More capabilities coming soon Trello MCP vs. Atlassian Rovo MCP FAQ
+Community Questions, discussions, and articles

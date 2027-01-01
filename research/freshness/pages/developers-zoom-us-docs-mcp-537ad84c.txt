@@ -1,0 +1,81 @@
+Now Available: Zoom AI Services Summarizer & Translator APIs.
+Help
+Getting started with Zoom MCP
+Copy for LLM
+View as Markdown
+On this page
+Zoom's MCP servers let AI assistants and agents work with Zoom meetings, recordings, transcripts, notes, chat, and docs through the Model Context Protocol (MCP) , an open standard for connecting AI applications to tools and data. There are three ways to use Zoom with MCP:
+Use a Zoom-built integration in Claude, ChatGPT, Codex, Slackbot, or Microsoft 365 Copilot. No code needed.
+Connect your own MCP client or agent to Zoom's remote MCP servers.
+Connect external MCP servers to Zoom so Zoom AI Companion custom agents can use them. See Zoom as client
+Option 1: Install Official Zoom MCP Integrations (Claude, ChatGPT, Codex, Slackbot, Copilot) #
+Zoom builds and maintains integrations for these assistants. Install the integration from the assistant's directory and sign in to Zoom.
+AI assistant
+Zoom integration
+Customer guide
+Claude
+Zoom connector for Claude , from Claude's connector directory
+KB0085220
+ChatGPT and Codex
+Zoom plugin for ChatGPT and Codex , from ChatGPT's Plugins directory
+KB0083574
+Slack (Slackbot)
+Zoom MCP for Slack , in Slackbot > Manage apps
+KB0086051
+Microsoft 365 Copilot
+Zoom for Microsoft 365 Copilot , listed as Zoom Connector in the Microsoft 365 admin center
+KB0088547
+To learn what each integration can do, see Zoom integrations for AI assistants .
+Option 2: Connect a Custom MCP Client to Zoom Remote MCP Servers #
+To connect an MCP client or agent that you build or run, such as Cursor, VS Code, or a custom agent, follow these steps.
+Create a Zoom app. In the Zoom App Marketplace , select Developers , click the plus (+) icon and Build app , then select General app and click Create . Zoom MCP servers use manual client registration.
+Add scopes. Add the scopes for the tools you need. Each server page lists its tools and scopes, for example the Zoom MCP server .
+Authenticate. Use OAuth 2.1 with the authorization code grant and PKCE. Send the access token as a Bearer token.
+Connect. Point your client at the server's streamable HTTP endpoint, for example https://mcp.zoom.us/mcp/zoom/streamable .
+Make a first call. List the server's tools, then call search with a query such as "pricing meeting last week".
+For the full steps, see Connect to Zoom MCP servers .
+Option 3: Connect External MCP Servers to Zoom AI Companion (Zoom as Client) #
+Zoom MCP Regional Gateway Base URLs (US, EU, AU, CA, IN, SA, SG) #
+Region
+Gateway URL
+Global
+https://mcp.zoom.us/
+Australia
+https://mcp-au.zoom.us/
+Canada
+https://mcp-ca.zoom.us/
+European Union
+https://mcp-eu.zoom.us/
+India
+https://mcp-in.zoom.us/
+Saudi Arabia
+https://mcp-sa.zoom.us/
+Singapore
+https://mcp-sg.zoom.us/
+United States
+https://mcp-us.zoom.us/
+Zoom MCP Glossary: Client, Server, Plugin, and Connector #
+Terms vary across the industry, and companies may call the same thing a plugin or a connector.
+Term
+What it means
+Zoom example
+MCP client
+An app or agent that calls MCP tools
+Claude, ChatGPT, Codex, Slackbot, Microsoft 365 Copilot
+MCP server
+Exposes tools and data over MCP
+The Zoom MCP server
+Plugin
+Packages tools, skills, and workflows for a client
+The Zoom plugin for ChatGPT and Codex
+Connector
+Handles sign-in and the connection to a server
+The Zoom connector for Claude
+Zoom MCP Support, Changelog, and Developer Resources #
+Use these resources to get help with Zoom MCP.
+Zoom developer forum
+Developer Support , including Premier Developer Support
+Zoom Support for help using an integration
+Zoom status
+MCP changelog
+Last updated: November 2026

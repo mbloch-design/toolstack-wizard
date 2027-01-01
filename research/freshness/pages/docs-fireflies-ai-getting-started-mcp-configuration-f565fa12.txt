@@ -1,0 +1,78 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Fireflies home page
+Search...
+⌘ K Ask Assistant ⌘ I
+Search...
+Navigation
+Getting Started
+MCP Server Configuration
+Getting Started
+MCP Server Configuration
+Copy page Copy page
+Connect your AI tools directly to your meeting data with Fireflies MCP Server.
+Copy page Copy page
+Overview
+The Fireflies MCP Server enables AI tools to connect directly to your meeting data without switching platforms or copying transcript excerpts. This integration allows you to ask questions like “What were the main objections in this week’s sales calls?” or “Create a summary of all product feedback from user interviews this month” directly from your AI coding tools.
+What is MCP?
+Model Context Protocol (MCP) is an open standard that enables AI applications to securely connect to external data sources and tools. With Fireflies MCP Server, your AI tools can access meeting transcripts, summaries, action items, and insights directly from your Fireflies account.
+Getting Started
+Prerequisites
+Active Fireflies.ai account
+AI tool that supports MCP (such as Claude, OpenAI Connector, Cursor, Devin, or other MCP-compatible applications)
+Installation
+Configure your AI tool
+Add the Fireflies MCP server to your AI tool’s configuration. The remote server URL is https://api.fireflies.ai/mcp which uses OAuth with your Fireflies account: your tool asks you to sign in to Fireflies the first time it connects. The steps for the most common tools:
+Claude Code : run this in your terminal:
+claude mcp add --transport http fireflies https://api.fireflies.ai/mcp
+Then run /mcp inside Claude Code and pick fireflies to sign in.
+Claude (claude.ai and Claude Desktop) : open Customize → Connectors → Add → Add custom connector and paste the server URL. On Team and Enterprise plans an Owner or Primary Owner (on Enterprise, also a custom role with Manage access to Libraries) adds it first under Organization settings → Connectors → Add → Custom → Web ; members then find it under Customize → Connectors and click Connect . See Anthropic’s guide .
+ChatGPT : add the server URL as a custom MCP server. Which plans can do this, and whether a workspace admin has to allow it first, is set by OpenAI and has changed recently, so follow OpenAI’s guide for the current steps.
+Cursor : Add to Cursor opens Cursor with the server filled in.
+VS Code : Add to VS Code opens VS Code with the server filled in.
+Devin : Devin MCP Marketplace
+Any other MCP-compatible tool works too if it supports Streamable HTTP: point it at the server URL above (see the transport note below if it reports a 405 or 410). Opening https://api.fireflies.ai/mcp in a browser shows the same steps for Claude Code, Claude, ChatGPT, Cursor and VS Code.
+Use your Fireflies API key on Claude Desktop (Optional):
+Add this config to your claude_desktop_config.json file:
+{
+"mcpServers" : {
+"fireflies" : {
+"command" : "npx" ,
+"args" : [
+"mcp-remote" ,
+"https://api.fireflies.ai/mcp" ,
+"--header" ,
+"Authorization: Bearer YOUR_API_KEY_HERE"
+]
+}
+Get your API Key from Fireflies
+Go to Settings > Developer Settings and Copy your API key
+See how to get your API key →
+Once you have the API key, paste it in your claude_desktop_config.json
+Replace YOUR_API_KEY_HERE with your actual API key
+Restart Claude Desktop
+Transport note. The Fireflies MCP server speaks Streamable HTTP only, at POST https://api.fireflies.ai/mcp , and supports both the current MCP protocol revision (2026-07-28) and the earlier ones your client may still use. The older HTTP+SSE transport ( GET /mcp stream + POST /messages , from MCP revision 2024-11-05) has been retired at Fireflies. The 2026-07-28 revision of the MCP specification marks that transport deprecated — its deprecation window has run out, so a future revision may remove it — and the current SDK keeps it only as a frozen legacy package. If your client reports a 405 or 410 from Fireflies, it is configured for that retired transport:
+mcp-remote : remove --transport sse-only (the default, or --transport http-only , works).
+OpenClaw : add --transport http when adding the server ( openclaw mcp add fireflies --transport http --url https://api.fireflies.ai/mcp ), or set "transportType": "streamable-http" on an imported server entry.
+Check your tools
+Open the tool list for your Fireflies connection in your client. The Fireflies MCP tool reference covers both read and write tools. Your available tools can vary by client, Fireflies plan, and feature rollout. A connector directory can show fewer tools than your connection lists.
+If a tool is listed but reports insufficient permissions, review your Fireflies access and the permissions you granted. Reconnect and approve the needed scopes for OAuth, or use a key with the required scopes for API key authentication. Write tools act as your Fireflies user. Confirm what the client is about to change before asking it to proceed.
+Fred permissions. When your client asks for them, the Fireflies sign-in screen also lists Fred read and Fred write permissions, both checked by default. Keep them to let your AI tool ask Fred, the Fireflies AI assistant, through the Fred session tools on this same connection. You don’t need a separate Fred connection. Clear Fred write to keep Fred read-only. API key connections don’t list the Fred tools. If you connected before the Fred tools were available and don’t see them, disconnect and connect again.
+Use Cases
+Sales Analysis : “What were the common objections in this week’s sales calls?”
+Product Feedback : “Summarize all product feedback from user interviews this month”
+Meeting Insights : “What action items were assigned to John across all meetings?”
+Trend Analysis : “How has customer sentiment changed over the past quarter?”
+Additional Resources
+MCP Tools
+Complete reference for all available MCP tools and their parameters
+LLM-based Development
+Enhance your AI coding experience with LLM readable documentation
+Authorization
+Authenticating your requests with the Fireflies API
+Was this page helpful?
+Yes No

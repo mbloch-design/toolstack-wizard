@@ -1,0 +1,180 @@
+For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page.
+Search
+/
+Ask AI
+Log in / Sign up
+Resources
+Docs API reference Changelog
+Skip to navigation
+MCP
+Calendly MCP: Supported Tools
+Copy page
+A reference of all tools available through the Calendly MCP server
+Below is the complete list of tools exposed by the Calendly MCP server, organized by category with the equivalent REST endpoint for each.
+For setup, authentication, and integration details, refer to the full Calendly MCP Server documentation .
+Category
+Tool Name
+Description
+Equivalent Endpoint
+Scheduling
+event_types-create_event_type
+Create a new event type
+POST /event_types
+event_types-update_event_type
+Update event type details
+PATCH /event_types/{uuid}
+event_types-list_event_types
+List event types for a user/org
+GET /event_types
+event_types-get_event_type
+Retrieve event type details
+GET /event_types/{uuid}
+event_types-list_event_type_available_times
+List available time slots
+GET /event_type_available_times
+event_types-list_event_type_availability_schedule
+List availability schedules
+GET /event_types/{uuid}/availability_schedules
+event_types-update_event_type_availability_schedule
+Update an availability schedule
+PUT /event_types/{uuid}/availability_schedule
+locations-list_user_meeting_locations
+List a user’s meeting locations
+GET /user_meeting_locations
+meetings-list_events
+List scheduled events
+GET /scheduled_events
+meetings-get_event
+Retrieve event details
+GET /scheduled_events/{uuid}
+meetings-cancel_event
+Cancel a scheduled event
+POST /scheduled_events/{uuid}/cancellation
+meetings-create_invitee
+Create a new booking (Scheduling API)
+POST /invitees
+meetings-list_event_invitees
+List invitees for an event
+GET /scheduled_events/{uuid}/invitees
+meetings-get_event_invitee
+Get invitee details
+GET /scheduled_events/{uuid}/invitees/{invitee_uuid}
+scheduling_links-create_single_use_scheduling_link
+Create a single-use scheduling link from an existing event type without any customization.
+POST /scheduling_links
+shares-create_share
+Create and customize a single-use scheduling link from an existing event type.
+POST /share
+availability-list_user_availability_schedules
+List user availability schedules
+GET /user_availability_schedules
+availability-get_user_availability_schedule
+Get a schedule’s details
+GET /user_availability_schedules/{uuid}
+availability-list_user_busy_times
+List busy times within a range
+GET /user_busy_times
+meetings-create_invitee_no_show
+Mark invitee as no-show
+POST /invitee_no_shows
+meetings-get_invitee_no_show
+Get no-show details
+GET /invitee_no_shows/{uuid}
+meetings-delete_invitee_no_show
+Remove no-show status
+DELETE /invitee_no_shows/{uuid}
+routing_forms-list_routing_forms
+List routing forms *Requires a Calendly Teams plan or higher
+GET /routing_forms
+routing_forms-get_routing_form
+Get form details *Requires a Calendly Teams plan or higher
+GET /routing_forms/{uuid}
+routing_forms-list_routing_form_submissions
+List form submissions *Requires a Calendly Teams plan or higher
+GET /routing_forms/{uuid}/submissions
+routing_forms-get_routing_form_submission
+Retrieve a submission *Requires a Calendly Teams plan or higher
+GET /routing_form_submissions/{uuid}
+User & Org Management
+users-get_current_user
+Get the authenticated user
+GET /users/me
+users-get_user
+Get a specific user by UUID
+GET /users/{uuid}
+organizations-get_organization
+Retrieve org details
+GET /organizations/{uuid}
+organizations-list_organization_memberships
+List organization members
+GET /organization_memberships
+organizations-get_organization_membership
+Get membership details
+GET /organization_memberships/{uuid}
+organizations-list_organization_invitations
+List pending invitations
+GET /organizations/{uuid}/invitations
+organizations-create_organization_invitation
+Invite a user
+POST /organizations/{uuid}/invitations
+organizations-revoke_organization_invitation
+Revoke an invitation
+DELETE /organizations/{uuid}/invitations/{invitation_uuid}
+Notetaker
+notetaker-list_recaps
+List meeting recaps *Requires Notetaker on your plan
+GET /meeting_recaps
+notetaker-get_recap
+Get a meeting recap *Requires Notetaker on your plan
+GET /meeting_recaps/{uuid}
+notetaker-get_recap_transcript
+Get a meeting recap transcript, one page per call ( offset ) *Requires Notetaker on your plan
+GET /meeting_recaps/{uuid}/transcript
+Contacts
+contacts-list_contacts
+Find contacts and read their details, including contacts in a List or View
+GET /contacts
+contacts-get_contact
+Get one contact’s full details, including custom fields
+GET /contacts/{uuid}
+contacts-list_custom_fields
+List contact custom field definitions and their valid options
+GET /contacts/custom_field_definitions
+contacts-create_custom_field
+Create a contact custom field definition
+POST /contacts/custom_field_definitions
+contacts-create_contact
+Create a contact
+POST /contacts
+contacts-update_contact
+Update a contact
+PATCH /contacts/{uuid}
+contacts-delete_contact
+Permanently delete one contact. This also deletes the contacts merged into it and the contact’s photo. You cannot undo a delete.
+DELETE /contacts/{uuid}
+contact_lists-get_contact_lists
+List saved contact Lists and Views
+GET /contact_lists
+contact_lists-create_contact_list
+Create a static contact List, optionally with initial contacts
+POST /contact_lists
+contact_lists-update_contact_list
+Rename a contact List or View. You cannot rename the default All Contacts View.
+PATCH /contact_lists/{uuid}
+contact_lists-add_contacts_to_list
+Add contacts to a static contact List
+POST /contact_lists/{uuid}/memberships
+contact_lists-remove_contacts_from_list
+Remove contacts from a static contact List without deleting the contacts
+POST /contact_lists/{uuid}/memberships/removal
+notes-get_notes
+List notes, with optional filters for contacts, reminders, and timestamps
+GET /notes
+notes-create_note
+Create a note about a contact, with an optional reminder
+POST /notes
+Skills
+list_calendly_skills
+List available Calendly skills
+load_calendly_skill
+Retrieve a specific Calendly skill

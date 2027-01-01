@@ -1,0 +1,79 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Suggestions
+How do I build a public Zapier integration? What's the difference between the SDK and Platform CLI? How do I connect Zapier MCP to my MCP client?
+Zapier home page
+Search...
+⌘ K Ask Assistant ⌘ I
+Search...
+Navigation
+Overview
+Usage and billing
+Home
+MCP
+Zaps
+SDK
+Account
+Integrations
+Embed
+API
+Overview
+Usage and billing
+Copy page Copy page
+Understand how Zapier MCP usage is tracked and what happens when you reach your plan’s task limit.
+Copy page Copy page
+Zapier MCP runs on your existing Zapier plan. There is no separate MCP billing. Any tasks your tool calls use come from the same task allowance you use for Zaps and other Zapier products.
+How tasks are counted
+Zapier MCP tool calls are free for a limited time: successful tool calls through your MCP server use no tasks .
+Tool calls that fail do not consume tasks.
+Tool calls to free By Zapier apps, such as Zapier Tables and Zapier Forms, do not use tasks.
+The limited-time offer covers only the MCP charge for each tool call. Actions with their own price use that price instead. For example, AI by Zapier uses its model tier rate, and Zapier Lead Router uses 5 tasks for each lead routed.
+There is no limit on the number of tool calls per session.
+Tasks used through MCP count toward your plan’s total task allowance .
+For example, if you ask your AI to find a contact in HubSpot and then send them an email through Gmail, that is two successful tool calls.
+What counts as a tool call
+A tool call is any operation that interacts with an external app.
+Counts as a tool call
+Does not count
+Sending a Slack message
+Asking what tools are available
+Creating a Google Sheets row
+Authentication and setup
+Searching for emails in Gmail
+Viewing action history
+Creating a task in Asana
+Failed tool calls
+Batch operations
+A bulk or batch tool call is billed once, no matter how many items it handles, such as spreadsheet rows, contacts, or emails.
+For example, one tool call that adds 100 rows to a spreadsheet is billed once. Adding the same 100 rows one at a time takes 100 tool calls.
+Zaps built through MCP
+While your agent builds a Zap, the tool calls it makes, such as fetching sample data, are billed like any other tool call. Zapier MCP tool calls are free for a limited time. After you publish the Zap, its runs are billed as Zap usage, not as MCP tool calls. Each action and each Proxy API call in a run uses 1 task.
+Before you approve a build plan, ask your agent how many tasks one run will use. Learn more in How Zaps and the Zapier SDK are billed .
+Where to find your usage
+The Zapier MCP dashboard does not show task counts. To check your task usage, including usage from Zapier MCP:
+Check the navigation sidebar in Zapier for your total usage this billing period.
+Go to the Usage Insights tab of your billing page for usage grouped by product, including MCP. Only account owners, admins, and super admins can open it.
+On Team and Enterprise plans, go to the Admin Center .
+The History tab of an MCP server lists your tool calls, but does not show how many tasks each one used. Learn more in Where to review your task usage in Zapier .
+Server and tool limits
+Several MCP clients can connect to one MCP server. You can also have more than one server, but each MCP client connects to only one server at a time. Each server can have multiple tools. There is no limit on the number of tools you can add to a server, or the number of tool calls you can make per session. The only usage limit is the task allowance included with your Zapier plan .
+What happens when you reach your task limit
+MCP tool calls count toward the same account task limit as your Zaps. Zapier’s usage emails include your MCP task usage, so you get advance notice before you reach your limit. The same billing rules apply to both:
+If pay-per-task billing is on: tool calls keep working up to a usage cap, and Zapier charges for the extra tasks.
+If pay-per-task billing is off, or your plan does not include it: tool calls stop until your billing cycle resets, you upgrade your plan , or you turn on pay-per-task billing .
+When tool calls stop, they return an error stating that your account has reached its task limit, so you know the failure is not a problem with the app or your connection. Your server configuration and connected apps stay in place, so you do not need to reconfigure anything once tasks are available again.
+If your tools are failing and you still have tasks remaining, the issue is unrelated to your task limit.
+Usage from deleted servers
+When you delete an MCP server, all server logs are also deleted. Tasks already consumed by that server still count toward your usage for the billing period.
+Frequently asked questions
+Can I disable Zapier MCP on my Enterprise account?
+Zapier MCP is enabled by default on Enterprise accounts. If you would like to disable it, reach out to your account manager.
+Do test tool calls count against my limit?
+Test calls count like any other successful tool call. Zapier MCP tool calls, including tests, are free for a limited time.
+Last modified on December 22, 2026
+Was this page helpful?
+Yes No

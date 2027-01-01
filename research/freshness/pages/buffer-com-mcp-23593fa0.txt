@@ -1,0 +1,139 @@
+Social media MCP server
+Make any AI agent your social media manager with Buffer's MCP server
+Draft, schedule, publish, and analyze posts on Instagram, LinkedIn, TikTok, and more from the AI tools you already use.
+Get started for free
+Let’s noodle
+Review the last 6 months of my posts in Buffer and tell me which posts have the most engagement.
+How can I help you today?
+Chat Cowork
+Run your social media from any AI agent
+Your AI tool works with the same posts, ideas, and results you see in Buffer, so you can ask for the work instead of clicking through it.
+Publish your way
+Save a draft, pick an exact time, add it to your queue, or publish right away.
+Manage the queue by asking
+Find, rewrite, reschedule, or delete posts already in Buffer.
+Attach images and video
+Upload media from the chat and add it to a post or an idea.
+Keep an ideas pipeline
+Capture ideas as they come and sort them into your idea groups.
+Get answers on performance
+Ask how a channel did over a date range your plan supports, or how a single post landed.
+Work across every channel
+See which channels are connected, their posting schedules, and which organization you're in.
+Works with the AI tools you already use
+Pick your tool for exact setup steps and prompts to try first.
+Claude
+Analyze your social data, draft posts, and manage your queue
+AI & Agents
+Claude Code
+Draft and schedule social media posts from your changelog and commits
+AI & Agents
+Grok
+Write social media posts with Grok and schedule them to X, LinkedIn, Threads, and more
+AI & Agents
+Cursor
+Draft and schedule Buffer posts from your code editor
+AI & Agents
+Raycast
+Draft, schedule, and check on social media posts without leaving your keyboard.
+AI & Agents Automation
+ChatGPT
+Write a social media post in ChatGPT and schedule it in the same chat
+AI & Agents
+Codex
+Write and schedule social media posts where you write the code
+AI & Agents
+Perplexity
+Research, write, and schedule social media posts from Perplexity
+AI & Agents
+Manus
+Hand off a whole content task, from research to scheduled posts.
+AI & Agents
+Antigravity
+Turn the work you ship into social media posts from your IDE
+AI & Agents
+Notion
+Draft and schedule Buffer posts from a Notion custom agent
+AI & Agents
+Muse
+Draft and schedule Buffer posts from Muse
+AI & Agents
+How do I connect Buffer to my AI tool?
+Connect in about a minute by signing in to Buffer, with no API key or code required.
+Copy
+Help me connect Buffer to this assistant. Read https://developers.buffer.com/guides/mcp-setup.html and follow it.
+Paste this into any AI assistant. It checks whether Buffer is already connected, then walks you through the right setup.
+Or set it up yourself:
+1
+Add Buffer to your AI tool.
+Install the Buffer plugin or connector from your tool's directory, or add the server URL https://mcp.buffer.com/mcp if your tool takes custom MCP servers.
+2
+Sign in and approve access.
+Sign in to Buffer, check the account shown, and approve.
+3
+Try a prompt.
+Ask for what's scheduled this week to check the connection.
+Connect your AI tool
+Try these prompts first
+Each one works as written in any connected AI tool.
+Learn Copy
+Find my five best-performing posts in Buffer from the last 90 days, explain what they have in common, and save three new ideas built on that pattern to my Buffer ideas.
+Reuse Copy
+Find my LinkedIn post with the most engagement this year, explain why it worked, and write three new posts that follow the same structure. Save them as drafts in Buffer.
+Organize Copy
+Review my posts in Buffer from the last 90 days and find the topics I post about most. Share the top five, with a few example posts for each, and suggest a tag name for each topic.
+Add the suggested tags in Buffer to track these topics.
+Plan Copy
+Go through my Buffer ideas, pick the three that are closest to ready, and turn each one into a post in my next open queue slots. Ask me before scheduling anything.
+Check Copy
+Which channels do I have connected in Buffer, and when does each one post?
+Review Copy
+List my Buffer drafts that don't have a scheduled time yet.
+Connect your favorite channels
+Buffer × LinkedIn Buffer × LinkedIn
+Buffer × Threads Buffer × Threads
+Buffer × Pinterest Buffer × Pinterest
+Buffer × Bluesky Buffer × Bluesky
+Buffer × YouTube Buffer × YouTube
+Buffer × X Buffer × X
+Buffer × Google Business Profile Buffer × Google Business Profile
+Buffer × Instagram Buffer × Instagram
+Buffer × Substack Buffer × Substack
+Buffer × Mastodon Buffer × Mastodon
+Buffer × TikTok Buffer × TikTok
+Buffer × Facebook Buffer × Facebook
+FAQs
+What is a social media MCP server?
+A social media MCP server connects an AI assistant to your social media accounts so it can create, schedule, and manage posts for you. MCP, short for Model Context Protocol, is an open standard that lets AI tools like Claude and ChatGPT work with outside apps. Buffer's MCP server gives your assistant access to your Buffer posts, queue, ideas, and analytics, so it acts on what you ask instead of handing you text to copy and paste.
+How do I schedule social media posts with an MCP server?
+Connect Buffer's MCP server to your AI assistant, then ask it to schedule a post in plain language, like "Schedule this to LinkedIn for Tuesday at 9 a.m." Your assistant can save the post as a draft, schedule it for an exact time, add it to your Buffer queue, or publish it right away. Buffer then publishes it to the channel you've connected, following that platform's rules.
+What can Buffer's MCP server do?
+Buffer's MCP server lets your AI assistant handle your posts, ideas, and results without opening Buffer. It can create, edit, reschedule, and delete posts, upload images and video, save ideas and sort them into idea groups, and report on how a single post or a whole channel performed. You can query channel performance over up to 365 days, but on Free, the start date must be within the last 31 days. It works with the channels, posting schedules, and organizations already set up in your Buffer account.
+Which AI assistants work with Buffer?
+Buffer works with any AI assistant that supports MCP, including ChatGPT, Claude, Claude Code, Codex, Cursor, Grok, Perplexity, Manus, Antigravity, Notion, and Raycast. Each tool has its own setup steps and prompts to try. Some tools add their own requirements: Raycast's MCP support, for example, needs Raycast Pro. For any other MCP-compatible client, add https://mcp.buffer.com/mcp as a remote server.
+Does LinkedIn have an MCP server?
+LinkedIn doesn't offer its own public MCP server for publishing posts, but you can post to LinkedIn from an AI assistant through Buffer's MCP server. Connect your LinkedIn profile or page to Buffer, connect Buffer to your assistant, and you can draft, schedule, and publish LinkedIn posts from a prompt. Many third-party LinkedIn MCP servers focus on reading profiles or sending messages, while Buffer's covers publishing and post analytics for your own accounts.
+Is there an MCP server for Instagram, Facebook, or TikTok?
+Yes, Buffer's MCP server lets your AI assistant post to Instagram, Facebook, TikTok, and every other channel you've connected in Buffer through one connection. You don't need a separate server for each network. Connect a new channel in Buffer and your assistant can post to it right away. Each platform's own requirements, like video length and image size, still apply, the same as when you post from Buffer directly.
+How do I build an AI social media agent?
+The quickest way is to give your agent access to Buffer's MCP server at https://mcp.buffer.com/mcp , so it can publish and manage posts without a separate integration for each network. Add the URL as a remote MCP server in your agent framework or client, then sign in to Buffer when prompted. Your agent can then draft, schedule, and analyze posts across your connected channels. Buffer's developer docs cover the available tools and examples.
+Is Buffer's MCP server free?
+Yes, connecting an AI assistant through Buffer's MCP server is included on every Buffer plan, including Free. Your API keys and MCP connections share one set of limits based on your plan, measured over rolling 15-minute, 24-hour, and 30-day windows, and your assistant gets a heads-up as you get close. Paid plans raise those limits. You can compare what's included on each plan .
+Will my AI assistant post without my permission?
+No, your assistant only acts in Buffer when you ask it to. Depending on your request, it can save a draft, schedule a post, add it to your queue, or publish right away, so say which one you want. Drafts and scheduled posts stay in Buffer, where you can review or edit them before they go out. For prompts that change existing posts, ask your assistant to check with you first.
+Is it safe to connect an AI assistant to Buffer?
+Yes, you connect by signing in to Buffer and approving access, so your assistant never sees your social media passwords. A shared Notion agent uses the Buffer account of the person who authorized it. Anyone who can use that agent can use its Buffer tools. See the Notion setup guide for details. If the connected account belongs to more than one organization, the assistant asks which one to use. To remove access, go to Settings > API in Buffer, find the tool under Active Integrations, and remove it. Buffer's API troubleshooting guide covers common connection issues.
+How do I connect Buffer to my AI assistant?
+Install Buffer from your AI assistant's plugin or connector directory, or add https://mcp.buffer.com/mcp as a remote MCP server, then sign in to Buffer and approve access. You can also start in Buffer: go to Apps & Integrations > Integrations and pick your tool for step-by-step setup. New to Buffer? Sign up for free and connect your first channel before you start.
+Resources
+Learn more about Buffer and MCP
+Explore the best MCP servers for social media, learn how to post from Claude, and see what you can build with the Buffer API.
+The Best MCP Servers for Social Media: The 8-Tool Stack I Use Every Week As A Creator
+In this article, I share the best MCPs I use for social media.
+How to Post on Social Media from Claude
+Learn how to post on social media from Claude using Buffer.
+Buffer's API is Open for Building
+Schedule, publish, and manage your social presence from the tools you already use.
+Bring Buffer into your AI workflow
+Free on every plan. Connect your AI tool, sign in, and start posting. Read the developer docs
+Get started for free

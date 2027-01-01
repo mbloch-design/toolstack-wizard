@@ -1,0 +1,213 @@
+For AI agents: the docs index is at https://developers.miro.com/llms.txt. Append .md to any documentation page URL to get its markdown version.
+Jump to Content
+MCP Documentation Resources Marketplace Community
+main
+Documentation API Reference Changelog MCP Documentation Resources Marketplace Community Build your app
+Documentation
+Build your app
+Miro MCP Server Tools
+Learn what you can do with Miro's MCP Server via the tools we extend to agents.
+👍
+Feedback form .
+This page lists the tools AI agents can use to create, search, and understand context in your Miro workspace.
+With a single prompt, you can create a board for a retro workshop, summarize it and create action items in a Miro table with priorities, assignees, and due dates, or visualize complex ideas in the form of diagrams on your Miro board.
+Note that these tools are subject to usage limits .
+Tools
+🎨 Canvas
+Tool Name
+Description
+Type
+canvas_create_from_svg
+Create board items from a canvas-composer SVG document.
+Write / Update
+canvas_update_from_svg
+Apply a canvas-composer SVG document to the board by diffing it against the live board (matched on data-miro-id) and applying only the deltas.
+Write / Update
+canvas_read_as_svg
+Read one board area or specific items as a canvas-composer SVG document.
+Search / Read
+canvas_search
+Search and navigate board content on top of the canvas-composer SVG representation to find relevant items and areas.
+Search / Read
+canvas_get_canvas_composer_skill
+Get the board-authoring workflow instructions and the DSL (Domain-Specific Language) format specification for creating board items.
+Search / Read
+canvas_load_format_skill
+Load supplementary authoring guidance (a skill) for a specific composition format, layered ON TOP OF the general canvas format.
+Search / Read
+canvas_get_html_upload_url
+Reserve slots for uploading html_content documents out of band.
+Search / Read
+📋 Boards
+Tool Name
+Description
+Type
+board_create
+Create a new Miro board.
+Write / Update
+board_create_format
+Create a typed board format, such as a table, timeline, kanban, document, diagram, prototyping container, slide container, activities board, or embed.
+Write / Update
+board_search_boards
+Deprecated. Use content_search instead. Search and list boards accessible to the current user, scoped to their team.
+Search / Read
+content_search
+Search boards, spaces and video call recordings accessible to the current user. Matches titles, descriptions and text inside boards.
+Search / Read
+board_show
+Show a single interactive preview of items on a Miro board.
+Search / Read
+board_get_space
+Find which space a board belongs to.
+Search / Read
+board_move
+Move an existing Miro board under a space or folder.
+Write / Update
+board_move_to_team
+Move a board to a different team.
+Write / Update
+board_restore
+Restore one or more boards from trash.
+Write / Update
+board_update_metadata
+Update a board's title, description and/or icon emoji.
+Write / Update
+🔐 Sharing and access
+Tool Name
+Description
+Type
+content_item_list_roles
+List who can access a board or space and the role each of them holds.
+Search / Read
+board_share
+Grant a user or user group access to a board with a specific role.
+Write / Update
+board_role_update
+Change the role of a user or user group that already has access to a board.
+Write / Update
+space_share
+Grant a user or user group access to a space with a specific role.
+Write / Update
+space_role_update
+Change the role of a user or user group that already has access to a space.
+Write / Update
+📁 Spaces and sections
+Tool Name
+Description
+Type
+space_create
+Create a new Miro space.
+Write / Update
+space_list
+List the spaces in the current user's team.
+Search / Read
+space_list_boards
+List the boards inside one specific space.
+Search / Read
+space_list_children
+List the direct children of a space or section, one level deep.
+Search / Read
+space_update_metadata
+Update a space's title, description and/or icon emoji.
+Write / Update
+section_create
+Create a new section inside a space to group related boards and content.
+Write / Update
+section_update_metadata
+Rename a section or change its position among sibling sections.
+Write / Update
+section_delete
+Delete a section.
+Write / Update
+blog_post_create
+Create a new blog post in a Miro space overview.
+Write / Update
+blog_post_list
+List all blog posts or updates or feed in a Miro space overview.
+Search / Read
+blog_post_update
+Update an existing blog post in a Miro space overview.
+Write / Update
+🗂️ Tables
+Tool Name
+Description
+Type
+table_get_latest_update_history
+Get the history of a row's Latest Update field.
+Search / Read
+💬 Comments
+Tool Name
+Description
+Type
+comment_list_comments
+List comments from a Miro board or a specific item on the board.
+Search / Read
+comment_create
+Create a new comment on the Miro board canvas.
+Write / Update
+comment_reply
+Add a reply message to an existing comment thread on a Miro board.
+Write / Update
+comment_resolve
+Resolve or unresolve a comment thread on a Miro board.
+Write / Update
+🖼️ Images
+Tool Name
+Description
+Type
+image_get_data
+Get the pixels of an image item on a Miro board.
+Search / Read
+image_get_url
+Get image download URL for an image item from a Miro board.
+Search / Read
+image_get_upload_url
+Get a single-use upload URL for a local image.
+Search / Read
+image_create
+Create an image item on a Miro board.
+Write / Update
+📱 Design import
+Tool Name
+Description
+Type
+import-claude-design-from-url
+Import a design into Miro from a publicly fetchable URL.
+Write / Update
+🙋🏻Users and brand
+Tool Name
+Description
+Type
+user_who_am_i
+Returns the identity of the current authenticated user.
+Search / Read
+user_search_organization_users
+Search for people in the current user's organization and return their name, email, and user id.
+Search / Read
+get_brand_context
+Get the organization's brand identity for styling content you author: the brand theme (colors, typography), guidelines rendered for direct use, and a brand asset summary.
+Search / Read
+📘
+Removed tools
+The board_list_items , context_* , layout_* , diagram_* , doc_* and prototype_* tools were removed, along with every table_* tool except table_get_latest_update_history . Use the canvas tools and board_create_format instead. For the full mapping, see Legacy MCP board tools have been removed and Table and prototype MCP tools removed .
+How agents use the canvas tools
+Tool
+When your agent calls it
+canvas_get_canvas_composer_skill
+Once per session, before writing anything. Returns the current SVG spec.
+canvas_load_format_skill
+On top of the base spec, for format-specific guidance such as diagramming notation.
+canvas_search
+To find what is on a board before reading it. Supports an overview mode for a high-level pass.
+canvas_create_from_svg
+To create items from an SVG document.
+canvas_read_as_svg
+To read existing items back as SVG. Every item carries a stable data-miro-id .
+canvas_update_from_svg
+To apply an SVG document as a diff. Creates, updates, and deletes.
+Updated about 2 months ago
+What's next
+Connecting Miro MCP to AI Coding Tools
+Did this page help you?
+Yes
+No

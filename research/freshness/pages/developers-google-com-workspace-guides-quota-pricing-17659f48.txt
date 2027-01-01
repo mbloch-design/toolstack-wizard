@@ -1,0 +1,411 @@
+Skip to main content
+Workspace
+/
+English
+Deutsch
+Español
+Español – América Latina
+Français
+Indonesia
+Italiano
+Polski
+Português – Brasil
+Tiếng Việt
+Türkçe
+Русский
+עברית
+العربيّة
+فارسی
+हिंदी
+বাংলা
+ภาษาไทย
+中文 – 简体
+中文 – 繁體
+日本語
+한국어
+Sign in
+Home
+Google Workspace
+Guides
+Send feedback
+Understand Google Workspace API and MCP server pricing and billing tiers
+Stay organized with collections
+Save and categorize content based on your preferences.
+Google Workspace APIs and Model Context Protocol (MCP) servers provide flexible
+access to Google Workspace services, enabling developers, integrations, and AI
+agents to automate workflows and manage organizational data. As AI agents
+generate growing demand and data risks, Google Workspace uses a
+standardized tiering and pricing model to meet our performance, safety,
+security, and privacy commitments while providing enhanced visibility and
+control over how AI agents access and use Google Workspace data.
+This document introduces the Google Workspace API pricing model, explains how
+daily no-charge allowances and billing tier buckets work, and illustrates how
+monthly costs are computed for apps enrolled in the Scaled Tier.
+Pricing model overview
+The standardized model defines certain usage tiers for Google Cloud projects:
+Standard Tier : Enforces published usage limits on projects and is
+available at no cost across Google Workspace APIs and MCP servers, with
+no Google Cloud Billing account or credit card required at enablement or to
+get started. This tier is enabled by default for any new Google Cloud project
+and is the default tier for all existing projects unless a developer opts in
+to the Scaled Tier.
+Across generally available (GA) Google Workspace MCP servers
+(Gmail, Google Calendar, Google Drive, Google Docs,
+Google Sheets, Google Slides, Google Chat, and Google Tasks), the
+Standard Tier is capped at 5,000 requests per day, per project, per
+product . Submitting additional quota requests isn't possible on the
+Standard Tier. Requesting higher per-project REST API or MCP quotas
+requires enrolling in the Scaled Tier with a linked Google Cloud
+Billing account or attesting to the internal-use exception for eligible
+internal projects. Usage on the Standard Tier never produces a charge on a
+Google Cloud bill, and daily billing thresholds aren't relevant.
+Standard Tier with internal-use exception : Allows
+Google Workspace organizations to request higher per-project
+REST API and MCP server quotas without switching to the Scaled Tier,
+provided the Cloud project is used exclusively by internal
+organizational users. Except for inbound migrations into
+Google Workspace, these projects must not share API or MCP
+access externally. Internal agentic use cases aren't required to use
+MCP and can choose to use REST APIs, MCP servers, or the
+Google Workspace command-line
+interface , gwscli . For eligibility
+requirements, see Turn on the internal-use
+exception .
+Scaled Tier : This tier provides faster, scaled access for developers,
+production apps, and AI agents (using MCP) that require large-scale,
+high-volume data processing beyond Standard Tier quotas. Available for the
+Gmail API, Google Calendar API, and Google Drive API and for GA
+Google Workspace MCP servers (Scaled Tier MCP billing applies to the
+Gmail, Calendar, and Drive MCP
+servers).
+Under this tier:
+Developers can request higher rate quotas (enrolling unlocks quota
+requests; you must submit a request if higher limits are required).
+External AI agents or similar access tools must use MCP or gwscli to
+obtain data from Google Workspace APIs. Starting February 1, 2027,
+external AI agents calling Google Workspace REST APIs directly
+are limited to Standard Tier quotas regardless of tier. Internal
+agentic use cases aren't required to use MCP and can choose to use REST
+APIs, MCP servers, or gwscli .
+You must configure it for the whole Cloud project, not on a
+per-API or per-MCP basis.
+REST APIs include daily no-charge allowances (billing thresholds) for
+each API and billing tier bucket. Starting April 1, 2027, charges
+apply only to successful ( 2xx ) REST API requests consumed after
+exceeding the daily allowance for a billing entity (the linked
+Google Cloud Billing account).
+MCP servers have no daily no-charge allowance on the Scaled Tier.
+Switching from the Standard Tier to the Scaled Tier removes free MCP
+allowances, so starting April 1, 2027, charges apply from the first
+successful ( 2xx ) request on billed MCP servers (Gmail,
+Calendar, and Drive).
+Unlike single REST API calls, some MCP tools count as multiple requests
+because they make multiple API calls. For the list of multi-request
+tools and per-tool daily request counts, see Multi-request MCP
+tools and Method mappings in API
+documentation .
+HTTP 3xx , 4xx , and 5xx responses aren't counted toward billing
+usage. Failed MCP tools/call requests that return HTTP 200 with
+isError: true also don't count toward Scaled Tier billing. This
+exclusion covers tool execution and argument-translation errors such as
+invalid arguments, missing resources, permission denials, and declined
+user confirmations. Failed calls still count toward 1-minute rate-limit
+quotas and the Standard Tier daily MCP limit of 5,000 requests per day,
+per project, per product.
+For more information, see Usage
+tiers .
+Billing tier buckets and unit pricing
+A billing tier bucket is a pricing category (Light, Medium, Plus, or Premium)
+that groups API methods and MCP operations based on their resource intensity,
+operational complexity, and payload size.
+Under the Scaled Tier, REST API operations within a bucket only begin
+counting as billable requests after daily traffic exceeds that bucket's
+independent daily no-charge allowance. By contrast, billed Scaled Tier MCP
+servers (Gmail, Calendar, and
+Drive) have no daily no-charge allowance, so every successful MCP
+operation is billed from the first request at its bucket's unit price per 1,000
+billable requests (billing units).
+Unlike single REST API calls, some composite MCP tools count as multiple
+requests or billing units because a single tool call makes multiple underlying
+API calls. For the current list of multi-request tools across generally
+available Google Workspace MCP servers, see Multi-request MCP
+tools . For full per-tool breakdowns, see Method
+mappings in API documentation and the API usage and quotas
+table .
+The Drive API and its MCP server use all four buckets, whereas the
+Gmail API and its MCP server use Light, Medium, and Premium. All
+requests to the Calendar API and its MCP server use the Plus bucket.
+Billing tier bucket
+Unit price
+Description and typical operations
+Light
+$0.10 per 1K requests
+Metadata reads and lightweight retrieval : Fetching individual item metadata, user profiles, or status checks.
+• Gmail API : drafts.get , labels.list , users.getProfile
+• Drive API : files.get (metadata), about.get , permissions.get
+• MCP : get_file_metadata , get_file_permissions , list_labels
+Medium
+$0.20 per 1K requests
+Standard mutations, message reads, and outbound messaging : Creating, updating, or deleting single resources, reading individual messages, and sending email.
+• Gmail API : drafts.create , drafts.send , messages.get , messages.modify , messages.trash , labels.create
+• Drive API : files.create , files.update , files.copy , comments.create
+• MCP : create_draft , label_message , create_file , copy_file
+Plus
+$0.25 per 1K requests
+Complex queries, list operations, and all Calendar API requests : Large multi-item searches and all Calendar API methods.
+• Calendar API : All methods (for example, events.list , events.insert , calendars.get )
+• Drive API : files.list , changes.list , files.watch
+• MCP : list_recent_files , search_files
+Premium
+$0.50 per 1K requests
+Bulk sync, batch actions, and thread operations : Binary content downloads, export jobs, batch operations, and conversation thread lookups.
+• Gmail API : delegates.create , messages.batchDelete , threads.get , watch
+• Drive API : files.download , files.export
+• MCP : download_file_content , read_file_content , get_thread , search_threads
+For governing billing terms and developer policies, see the
+Google Workspace API Billing
+Terms and Terms of service
+and developer policies .
+Multi-request MCP tools
+The following table lists all generally available Google Workspace MCP
+tools that count as more than 1 daily request or billing unit per call:
+Product
+Tool
+Endpoints
+Daily request cost (billing units)
+Billing tier bucket
+Gmail
+list_drafts
+/mcp/v1 , /mcp/v1self
+10
+Medium
+Gmail
+search_threads
+/mcp/v1 , /mcp/v1self
+10
+Premium
+All other generally available tools across the Gmail,
+Drive, Calendar, Docs,
+Sheets, Slides, Chat, and
+Tasks MCP servers count as 1 request per call toward the
+Standard Tier daily limit and 1 billing unit where Scaled Tier MCP billing
+applies. For full per-tool breakdowns, see each product's MCP quota guide in
+the Google Workspace API
+usage and quotas table .
+Method mappings in API documentation
+To view the complete list of methods assigned to each billing tier bucket and
+per-tool MCP daily request costs, see each API's quota guide:
+Gmail API and MCP server
+quotas , including Gmail
+MCP toolset quotas
+Calendar API and MCP server
+quotas , including
+Calendar MCP toolset
+quotas , where
+all methods use the Plus bucket
+Drive API and MCP server
+quotas , including Drive
+MCP toolset quotas
+Note: In the Google Cloud console, the Project billing
+usage tab and Cost
+estimator tab automatically group your
+API requests and MCP operations into their respective billing tier buckets.
+Daily no-charge allowances for REST APIs
+Each day, your linked Google Cloud Billing account receives an included
+daily no-charge allowance (billing threshold) for each REST API service and
+billing tier bucket. Daily allowances reset every day at midnight Pacific Time
+(PT).
+Important: Daily no-charge allowances apply only to REST APIs . On the
+Standard Tier, GA Google Workspace MCP servers require no billing
+account and are capped at 5,000 no-cost requests per day, per project, per
+product. Switching a project to the Scaled Tier removes free MCP allowances,
+so Gmail, Calendar, and Drive MCP
+usage is billed from the first request with 0 daily no-charge allowance.
+How daily no-charge allowances work
+When building with REST APIs on the Scaled Tier, daily no-charge allowances
+operate according to the following principles:
+Allowances are independent per bucket : Each REST API service and billing
+tier bucket has its own separate daily no-charge allowance. Making calls to
+a method in one bucket (for example, Bucket A: Gmail API Medium)
+consumes only the allowance for that specific bucket. It doesn't affect or
+consume the daily no-charge allowance of other buckets (such as Bucket B:
+Gmail API Premium).
+Requests within the allowance are unbilled (no charge) : For any REST API
+method in a given bucket, the initial requests up to that bucket's daily
+allowance threshold are free of charge. They're excluded from billing
+calculations.
+Billing begins only after exceeding the threshold : For REST APIs,
+charges begin applying only after your billing account's daily request count
+for that specific bucket exceeds its included allowance. You're billed only
+for the incremental calls in that bucket beyond the daily no-charge
+allowance, at that bucket's unit price.
+No retroactive billing : Exceeding the daily no-charge allowance for a
+REST API bucket never triggers retroactive charges for the calls included in
+the allowance. Those initial requests remain free of charge.
+Daily resets protect against sporadic or seasonal spikes : Daily
+no-charge allowances reset every day at midnight Pacific Time (PT). If your
+REST API app experiences sporadic or periodic traffic surges—such as annual
+retail sales events (like Black Friday) or seasonal school events (such as
+semester course enrollment)—you're only billed for overages on the specific
+days that exceed your daily allowance. On all other days when REST API
+traffic remains within the daily allowance, you incur $0 in REST API
+charges.
+The following table lists the daily no-charge allowances per billing account
+across supported Google Workspace REST APIs:
+API service
+Billing tier bucket
+Daily no-charge allowance (per billing account)
+Gmail API
+Light
+70,000,000 requests / day
+Gmail API
+Medium
+10,000,000 requests / day
+Gmail API
+Premium
+1,000,000 requests / day
+Calendar API
+Plus
+1,000,000 requests / day (all Calendar API methods categorized as Plus)
+Drive API
+Light
+20,000,000 requests / day
+Drive API
+Medium
+7,000,000 requests / day
+Drive API
+Plus
+4,000,000 requests / day
+Drive API
+Premium
+1,000,000 requests / day
+Note: If your app's daily REST API request volume remains within these
+allowances, you incur $0 in REST API charges on the Scaled Tier. Scaled Tier
+Gmail, Calendar, and Drive MCP
+usage has no daily no-charge allowance and is billed from the first request
+starting April 1, 2027.
+Programmatic monthly volume discounts
+For high-volume apps enrolled in the Scaled Tier, Google Cloud Billing
+automatically applies programmatic spend-based discounts. Discounts are
+evaluated on separate cumulative monthly spend tracks for
+Google Workspace REST APIs and MCP servers across all projects sharing
+the same billing account.
+Discounts follow a marginal tier schedule:
+Monthly gross spend bracket
+Marginal discount rate
+Effective discount at bracket top
+$0 – $20,000
+0%
+$20,000 – $50,000
+17%
+~10% (at $50,000)
+$50,000 – $100,000
+30%
+~20% (at $100,000)
+$100,000 – $165,000
+70%
+~40% (at $165,000)
+Over $165,000
+40% flat across all spend
+40%
+These discounts apply automatically to your monthly invoice without requiring
+upfront commitments or contract negotiations.
+Monitor and estimate your costs
+The Google Cloud console provides tools to track your API usage and estimate
+monthly costs before enrolling in the Scaled Tier:
+Dashboard tab : Review average
+per-minute quota utilization, monitor Drive API data egress, and
+assess your Cloud project's throttling impact (Low, Medium, or
+High).
+Cost estimator tab : Calculate
+estimated 30-day billable costs, REST API daily no-charge allowances, Scaled
+Tier Gmail, Calendar, and Drive
+MCP costs (priced from the first request), and volume discounts for your
+current project or across multiple projects that share a billing account.
+Project billing usage
+tab : Inspect your
+Cloud project's 30-day API request and MCP tool call volume
+categorized by API or MCP service and billing tier bucket.
+Pricing calculation examples
+The following REST API examples illustrate how daily no-charge allowances and
+volume discounts determine your monthly bill on the Scaled Tier (note that
+Scaled Tier MCP server usage has no daily no-charge allowance and is
+evaluated on a separate volume discount track).
+Example 1: REST API usage within daily no-charge allowances
+A project operates an integration that makes 5,000,000 Gmail API Light
+requests and 500,000 Gmail API Premium requests each day.
+Daily Gmail API Light usage : 5,000,000 requests (below the
+70,000,000 daily allowance) = 0 billable requests.
+Daily Gmail API Premium usage : 500,000 requests (below the
+1,000,000 daily allowance) = 0 billable requests.
+Total billable cost : $0.00 .
+Because REST API usage remains within daily no-charge allowances, you incur $0
+in charges.
+Example 2: REST API app exceeding daily allowances
+A productivity tool makes 10,000,000 Gmail API Light requests (Bucket
+A) and 2,000,000 Gmail API Premium requests (Bucket B) each day
+consistently over a 30-day month.
+Evaluate Gmail API Light (Bucket A) :
+Daily requests: 10,000,000
+Daily no-charge allowance: 70,000,000
+Daily billable requests: 0 (usage remains within the 70,000,000
+allowance; requests are ignored for billing)
+Daily cost: $0.00
+Evaluate Gmail API Premium (Bucket B) :
+Daily requests: 2,000,000
+Daily no-charge allowance: 1,000,000
+Daily billable requests: 2,000,000 - 1,000,000 = 1,000,000 (the first
+1,000,000 requests are free of charge; charges apply only to the
+excess)
+Daily cost: (1,000,000 / 1,000) × $0.50 = 1,000 × $0.50 = $500.00
+Calculate 30-day gross cost :
+30-day gross total: 30 × $500.00 = $15,000.00
+Apply volume discounts :
+Monthly spend of $15,000 falls within the $0–$20,000 bracket (0%
+discount).
+Total monthly bill : $15,000.00 .
+Example 3: High-volume REST API enterprise service
+An enterprise data sync service processes high volumes across the
+Gmail API and Drive API, generating $60,000 in gross
+billable REST API usage during a 30-day month.
+Calculate marginal discount brackets :
+First $20,000 (at 0% discount): $20,000.00
+Next $30,000 ($20,000 to $50,000 at 17% discount): $30,000 × (1 - 0.17)
+= $30,000 × 0.83 = $24,900.00
+Remaining $10,000 ($50,000 to $60,000 at 30% discount): $10,000 × (1 -
+0.30) = $10,000 × 0.70 = $7,000.00
+Calculate net billed total :
+Net monthly bill: $20,000.00 + $24,900.00 + $7,000.00 = $51,900.00
+Total savings from volume discount : $8,100.00 (~13.5% overall
+effective discount).
+Billing questions and Google Cloud Support
+If you are a Google Cloud Support
+customer, Google Workspace APIs are excluded from the support variable fee
+calculation until at least December 2027. Google will communicate any changes
+with at least 90 days' notice.
+To get help with Google Cloud Billing questions, use the following
+resources:
+To view billing reports, see Analyze billing data and cost trends with
+Reports .
+To learn more about billing, read the Cloud Billing
+documentation .
+To request help with billing questions, see Get Cloud Billing
+support .
+Terms of service and developer policies
+Scaled Tier billing and Google Workspace API usage are subject to the
+following terms and policies:
+Google APIs Terms of Service
+Google Workspace API Billing
+Terms
+Google Workspace user data and developer
+policy
+Workspace AI Tools Addendum
+For additional details on AI agent requirements and policy enforcement, see
+Google Workspace developer policy and Google
+terms .
+Related topics
+Configure the Google Workspace MCP
+servers
+Send feedback
+Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
+Last updated 2026-12-09 UTC.

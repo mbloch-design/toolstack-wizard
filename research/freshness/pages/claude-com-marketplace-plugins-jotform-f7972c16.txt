@@ -1,0 +1,88 @@
+Skip to main content
+Contact sales Try Claude
+Jotform
+Create forms, surveys, quizzes & analyze submissions
+Add to Claude
+(opens in new tab)
+Developer tier
+Verified plugins come from developers whose identity Anthropic has verified. Learn more .
+Verified
+Categories Data & analytics , Education , Nonprofit , Productivity , Sales & marketing
+Made by Jotform
+(opens in new tab)
+Sign-in Required
+Plugin URL https://mcp.jotform.com/mcp-app
+Listed November 2025
+More info Documentation (opens in new tab) Support (opens in new tab) Privacy policy (opens in new tab)
+Create, edit, and analyze forms directly inside Claude. Simply describe what you want to collect, and Jotform generates complete forms you can refine through conversation. Whether you're creating surveys, research questionnaires, client intake forms, or internal request workflows, you can update forms, review submissions, and analyze responses using natural language - all without leaving Claude.
+Build surveys, research questionnaires, application and intake forms, request forms, lead generation forms, assessments, evaluation forms, feedback forms, quizzes, registration forms, RSVP forms, appointment booking forms, order forms, and more. Add, remove, and reorder fields, customize layouts and themes, and update your forms at any time through conversation.
+View submissions in real time, filter responses using natural language, summarize feedback, compare results, identify trends, uncover recurring themes, and generate actionable insights from your form data.
+You can use the Jotform connector to:
+Create forms with natural language:
+"Create an employee satisfaction survey with a 1–5 rating scale, department field, and optional comments."
+"Create a language proficiency quiz with 20 multiple-choice questions and automatic scoring."
+Edit existing forms:
+"Open my 'Job Application' form and add a required LinkedIn profile field and an optional portfolio URL."
+"Update my IT Support Request form by adding a priority dropdown and department selector."
+Review and analyze submissions:
+"Summarize the latest customer feedback responses and identify the most common feature requests."
+"Analyze submissions from my employee evaluation form and highlight recurring strengths and improvement areas."
+Tools
+create_form
+edit_form
+send_feedback
+search
+fetch
+upload_file
+create_quiz
+clone_form
+create_smart_pdf_form
+open_form_builder
+generate_qr_code
+create_submission
+list_submissions
+export_submissions
+analyze_submissions
+display_form
+get_teams
+api_request
+assign_form
+get_embed_code
+create_app
+edit_app
+download_app_mobile_export
+create_sign_document
+Show all 34
+Only use plugins from developers you trust. Anthropic does not control which tools developers make available and cannot verify that they will work as intended or that they won’t change.
+Related plugins
+View all plugins
+Notion
+Anthropic verified
+Auto-connect
+Connect your Notion workspace to search, update, and power workflows across tools
+Add Notion in Claude (opens in new tab)
+HubSpot
+Anthropic verified
+Auto-connect
+CRM context for every answer, insight, and action
+Add HubSpot in Claude (opens in new tab)
+Small Business
+Anthropic verified
+Pre-built small business workflows to help you run and grow your business. Supports a majority of the tools you already use. You approve every step that touches money or customers. Install and then ask Claude to help you get onboarded.
+Add Small Business in Claude (opens in new tab)
+Wispr Flow
+Anthropic verified
+Auto-connect
+Your meetings, notes, and tasks from Wispr Flow — now native context for Claude.
+Add Wispr Flow in Claude (opens in new tab)
+Atlassian
+Anthropic verified
+Auto-connect
+Search, read and update Jira, Confluence, Bitbucket, Loom and other Atlassian apps with your existing Atlassian permissions.
+Add Atlassian in Claude (opens in new tab)
+Supabase
+Anthropic verified
+Auto-connect
+Manage databases, authentication, and storage
+Add Supabase in Claude (opens in new tab)
+View more

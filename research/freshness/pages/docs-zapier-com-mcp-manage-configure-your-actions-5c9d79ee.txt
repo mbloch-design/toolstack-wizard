@@ -1,0 +1,82 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Suggestions
+How do I build a public Zapier integration? What's the difference between the SDK and Platform CLI? How do I connect Zapier MCP to my MCP client?
+Zapier home page
+Search...
+⌘ K Ask Assistant ⌘ I
+Search...
+Navigation
+Manage
+Configure your actions
+Home
+MCP
+Zaps
+SDK
+Account
+Integrations
+Embed
+API
+Manage
+Configure your actions
+Copy page Copy page
+Configure the actions on your Zapier MCP server: set field values, choose connections, and control how your agent fills in each field.
+Copy page Copy page
+Each app on your Zapier MCP server has actions that your MCP client can call as tools. You can configure how Zapier runs each of those actions. There are two settings:
+Field values : Control how each field on an action gets its value. You can set a field to a specific value, let the AI fill it in, or limit the AI to a set of choices. For example, set a Salesforce action so it always assigns new leads to the same owner.
+Default connection : Choose which app connection an app uses when its actions run. For example, set your work Gmail as the default instead of your personal one.
+These settings work in both agentic and managed mode .
+Before you begin
+A Zapier MCP server . You must be the owner of the server.
+The action you want to configure is already on the server.
+Set field values
+Each field on an action has a dropdown that controls how it gets its value. The options that appear depend on the field type.
+Option
+What it does
+Set a specific value for this field
+Uses the value you enter every time this action runs. Zapier sends that value on every call and ignores any value your MCP client sends.
+Have AI generate a value for this field
+Your MCP client fills in the field each time.
+Let AI select a value from one of these choices
+Limits your MCP client to a set of options you choose. Available for dropdown fields on write actions only.
+Use default
+Uses the default value built into the app. Only appears when the field has a default.
+Do not include a value for this field
+Leaves the field empty. Only appears for optional fields with no default.
+To set field values for an action:
+Go to mcp.zapier.com and select your server.
+Select the Apps tab and find the action you want to change.
+Click the ⋮ menu next to the action and select Configure .
+For each field, select an option from the dropdown.
+If the option you selected requires a value, enter it.
+Click Save .
+The setting takes effect immediately. Your MCP client does not need to reconnect.
+Set the default connection
+You can set one default app connection per app on your server. Every action for that app then uses it. You can also override the default for a single action.
+Change the default for an app
+Click the ⋮ menu next to the app name (not the one next to an individual action).
+Select Manage connection .
+Select an existing connection from the dropdown, or add a new one.
+Click Set default connection .
+If your server uses agentic mode , you can also set the default connection by asking your agent in the chat. For example: “Set my work Gmail as the default connection.”
+Override the default for a single action
+Click the ⋮ menu next to the action and select Configure .
+In the connection dropdown, select a different connection.
+Click Save .
+To go back to the app’s default, select Use default from the connection dropdown.
+What these settings do not change
+Admin controls still apply. These are your personal settings for how your agent acts. Account-level app and action restrictions set by an admin are enforced separately.
+Related
+How Zapier MCP tools work
+What actions and tools are, and how agentic and managed mode work.
+App connections on Zapier
+What app connections are, how authentication works, and how to manage them.
+Security
+How admin controls apply to Zapier MCP.
+Last modified on October 22, 2026
+Was this page helpful?
+Yes No

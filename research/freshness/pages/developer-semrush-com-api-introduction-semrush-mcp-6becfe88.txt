@@ -1,0 +1,55 @@
+Skip to content
+Developer
+API
+Knowledge Base Contact Sales Get Support
+Version 4
+Overview
+Copy page
+Jump to Use Semrush API data in your AI tools Use Semrush API data in your AI tools
+The Semrush Model Context Protocol (MCP) server gives AI tools secure access to Semrush API data.
+Choose a setup guide for your tool:
+Claude
+Claude Code
+Microsoft Copilot
+ChatGPT
+Cursor
+VS Code
+Antigravity 2.0
+Antigravity CLI
+Perplexity
+Lovable
+Notion
+For other clients, refer to Custom MCP client setup for the endpoint and authentication options.
+Jump to Use cases Use cases
+With Semrush MCP, you can pull Semrush data through your AI agents and speed up decision-making. For example:
+Scan keyword and backlink data daily with an AI agent to spot ranking drops and growth opportunities early.
+Track competitor traffic and get alerts when their performance changes.
+Generate monthly traffic and SEO reports automatically in Google Docs or Notion to save time on manual reporting.
+Add Semrush data directly to dashboards, reports, or analytics features.
+For more examples, see how Semrush MCP connects AI tools to marketing data .
+Jump to Prompts and skills Prompts and skills
+If you’re not sure what to ask first, start with the Semrush MCP prompt library . It has two sections:
+Prompts : 50+ ready-to-use prompts that you can copy into your AI tool. Each prompt is linked to a use case and workflow, and you can browse and filter prompts without going through a full use case first.
+Skills : Sets of instructions that tell an AI agent which Semrush MCP tools to call, in what order, with which parameters, and how to interpret the results. All skills, along with instructions on how to install and use them in your AI tool, are also available in the public Semrush skills repository , so AI tools and agents can load them directly from GitHub.
+AI-generated responses disclaimer
+The Semrush Public MCP brings Semrush API data into your AI agents to get information and guidance.
+AI responses may be incomplete or inaccurate, so always verify them before using for decisions, publication, or other critical tasks.
+Semrush cannot guarantee the accuracy or reliability of AI agents and is not liable for outcomes based on their use.
+Jump to FAQ FAQ
+Jump to What is Semrush MCP? What is Semrush MCP?
+Semrush MCP (Model Context Protocol) lets compatible AI assistants securely access Semrush data using natural language. Instead of calling the APIs directly, you can ask your AI assistant to retrieve SEO, traffic, competitor, and project data on your behalf.
+Jump to Which AI assistants support Semrush MCP? Which AI assistants support Semrush MCP?
+See the setup guides for supported tools.
+Jump to What data can I access through Semrush MCP? What data can I access through Semrush MCP?
+Depending on your subscription, Semrush MCP provides access to SEO, website traffic, market, and project data. See Get Semrush MCP access for details.
+Jump to Do I need a Semrush subscription? Do I need a Semrush subscription?
+Yes. Using Semrush MCP requires an eligible Semrush subscription. The data you can access depends on your subscription and API access .
+Jump to Does Semrush MCP consume API units? Does Semrush MCP consume API units?
+Yes. Requests made through Semrush MCP use the same API units as direct API requests. There are no additional MCP usage fees. See MCP and API units .
+Jump to How do I connect to Semrush MCP? How do I connect to Semrush MCP?
+Most supported AI assistants use OAuth to connect automatically.
+Clients that don’t support OAuth can authenticate with an API key.
+Refer to Authentication for setup instructions.
+Last updated: December 7, 2026
+Was this page helpful?
+Yes No

@@ -1,0 +1,3843 @@
+Aller au contenu
+Initialisation de la recherche
+Retour sur Axonaut
+Catalogue des outils Catalogue des outils
+Automatisation
+English
+Catalogue des outils ¶
+104 outils 57 lecture 47 écriture 0 suppression 23 catégories
+Pilotez Axonaut depuis Claude, ChatGPT et vos plateformes d'automatisation.
+Vue d'ensemble ¶
+Ce serveur MCP fournit 104 outils pour interagir avec l'API Axonaut. Aucun outil de suppression n'est exposé — les suppressions restent dans l'interface Axonaut pour audit. Cliquez sur une catégorie pour y accéder directement.
+Entreprises
+Gestion complète des entreprises clientes
+6 outils 4 Lecture 2 Écriture
+Catégories d'entreprises
+Classifications et natures
+2 outils 1 Lecture 1 Écriture
+Adresses d'entreprises
+Facturation, livraison, siège
+3 outils 1 Lecture 2 Écriture
+Contrats clients
+Contrats et commandes clients
+9 outils 5 Lecture 4 Écriture
+Contacts et employés
+Interlocuteurs des entreprises
+5 outils 3 Lecture 2 Écriture
+Fournisseurs
+Gestion fournisseurs
+3 outils 2 Lecture 1 Écriture
+Contrats fournisseurs
+Accords et engagements
+3 outils 2 Lecture 1 Écriture
+Livraisons fournisseurs
+Réceptions marchandises
+3 outils 2 Lecture 1 Écriture
+Bons de commande
+Commandes PDF aux fournisseurs
+4 outils 2 Lecture 2 Écriture
+Produits et services
+Catalogue, stocks, tarification, taux de TVA
+8 outils 5 Lecture 3 Écriture
+Devis
+Création, modification, acceptation, refus
+6 outils 2 Lecture 4 Écriture
+Factures
+Facturation et suivi
+3 outils 2 Lecture 1 Écriture
+Dépenses
+Dépenses professionnelles
+4 outils 2 Lecture 2 Écriture
+Documents
+PDFs factures, devis, contrats
+2 outils 2 Lecture
+Paiements
+Paiements factures clients
+3 outils 2 Lecture 1 Écriture
+Paiements de dépenses
+Règlements fournisseurs
+3 outils 2 Lecture 1 Écriture
+Projets et types
+Gestion projets et natures
+5 outils 3 Lecture 2 Écriture
+Tâches
+Suivi et assignation
+6 outils 3 Lecture 3 Écriture
+Collaborateurs
+Équipe interne, coût horaire, absences
+4 outils 3 Lecture 1 Écriture
+Temps passés
+Saisie des temps sur tâches, tickets, projets
+3 outils 1 Lecture 2 Écriture
+Opportunités commerciales
+Pipeline commercial
+7 outils 3 Lecture 4 Écriture
+Tickets support
+Support client et backlog
+5 outils 2 Lecture 3 Écriture
+Événements
+Réunions, appels, emails, notes
+7 outils 3 Lecture 4 Écriture
+Entreprises ¶
+6 outils · 4 lecture · 2 écriture
+list_companies Lecture Liste paginée avec filtres 16 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Nom contenant ce texte
+is_active
+boolean
+Non
+true : entreprises actives (défaut), false : entreprises archivées
+type
+string
+Non
+Type : customer , prospect , supplier ou all
+is_customer
+boolean
+Non
+true : clients uniquement, false : hors clients
+is_prospect
+boolean
+Non
+true : prospects uniquement, false : hors prospects
+is_supplier
+boolean
+Non
+true : fournisseurs uniquement, false : hors fournisseurs
+siret
+string
+Non
+SIRET contenant ce texte
+address_zipcode
+string
+Non
+Code postal d'une adresse de l'entreprise (valeur exacte)
+address_city
+string
+Non
+Ville d'une adresse de l'entreprise (valeur exacte)
+internal_id
+string
+Non
+Référence interne (valeur exacte)
+custom_fields
+object
+Non
+Valeurs de champs personnalisés {nom du champ: valeur} , YYYY-MM-DD pour un champ date
+creation_date_after
+string
+Non
+Créées à partir du (YYYY-MM-DD) inclus
+creation_date_before
+string
+Non
+Créées jusqu'au (YYYY-MM-DD) inclus
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id , name , address_city (défaut : -id )
+{ "name": "list_companies", "arguments": { "search": "acme", "is_active": true } }
+get_company Lecture Détails d'une entreprise 1 paramètre
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+ID de l'entreprise
+get_company_mandates Lecture Mandats de prélèvement SEPA d'une entreprise 1 paramètre
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+ID de l'entreprise
+get_company_mandate_signature_url Lecture Lien de signature du mandat SEPA 1 paramètre
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+ID de l'entreprise
+create_company Écriture Créer une entreprise 26 paramètres
+Paramètre
+Type
+Requis
+Description
+name
+string
+Non
+Nom de l'entreprise (recommandé)
+is_prospect
+boolean
+Non
+L'entreprise est un prospect
+is_customer
+boolean
+Non
+L'entreprise est un client
+is_supplier
+boolean
+Non
+L'entreprise est un fournisseur
+siret
+string
+Non
+SIRET (14 chiffres)
+intracommunity_number
+string
+Non
+N° de TVA intracommunautaire (ex. FR1X123456789)
+business_manager
+string
+Non
+Email du responsable commercial
+internal_id
+string
+Non
+Référence interne
+thirdparty_code
+string
+Non
+Code tiers comptable
+supplier_thirdparty_code
+string
+Non
+Code comptable fournisseur, seulement pour un fournisseur
+specific_number_days_before_invoice_due_date
+integer
+Non
+Délai de paiement des factures de l'entreprise, en jours
+language
+string
+Non
+Langue (ex. fr , en )
+currency
+string
+Non
+Devise (ex. EUR )
+comments
+string
+Non
+Commentaires
+iban
+string
+Non
+IBAN
+bic
+string
+Non
+BIC / SWIFT
+address_contact_name
+string
+Non
+Nom du contact à cette adresse
+address_street
+string
+Non
+Rue
+address_zip_code
+string
+Non
+Code postal
+address_city
+string
+Non
+Ville
+address_region
+string
+Non
+Région de l'adresse principale
+address_country
+string
+Non
+Pays, de préférence en code ISO (FR, GB, NL)
+categories
+array<string>
+Non
+Noms de catégories existantes et actives (un nom inconnu est refusé)
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+isB2C
+boolean
+Non
+Client particulier (B2C). Demande une seule personne dans employees
+employees
+array<object>
+Non
+La personne (prénom ou nom). Obligatoire si isB2C est vrai, refusé sinon
+Exemple : « Crée l'entreprise "Acme SA" à Toulouse, client B2B. »
+update_company Écriture Modifier une entreprise existante 26 paramètres
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+ID de l'entreprise
+name
+string
+Non
+Nouveau nom
+is_prospect
+boolean
+Non
+L'entreprise est un prospect
+is_customer
+boolean
+Non
+L'entreprise est un client
+is_supplier
+boolean
+Non
+L'entreprise est un fournisseur
+siret
+string | null
+Non
+SIRET (14 chiffres)
+intracommunity_number
+string | null
+Non
+N° de TVA intracommunautaire (ex. FR1X123456789)
+business_manager
+string | null
+Non
+Email du responsable commercial
+internal_id
+string | null
+Non
+Référence interne
+thirdparty_code
+string
+Non
+Code tiers comptable
+supplier_thirdparty_code
+string
+Non
+Code comptable fournisseur, seulement pour un fournisseur
+specific_number_days_before_invoice_due_date
+integer | null
+Non
+Délai de paiement des factures de l'entreprise, en jours
+language
+string
+Non
+Langue (ex. fr , en )
+currency
+string | null
+Non
+Devise (ex. EUR )
+comments
+string | null
+Non
+Commentaires
+iban
+string | null
+Non
+IBAN
+bic
+string | null
+Non
+BIC / SWIFT
+address_contact_name
+string | null
+Non
+Nom du contact à cette adresse
+address_street
+string | null
+Non
+Rue
+address_zip_code
+string | null
+Non
+Code postal
+address_city
+string | null
+Non
+Ville
+address_region
+string | null
+Non
+Région de l'adresse principale
+address_country
+string
+Non
+Pays, de préférence en code ISO (FR, GB, NL)
+categories
+array<string>
+Non
+Noms de catégories existantes et actives (un nom inconnu est refusé)
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+categories_mode
+string
+Non
+merge (défaut) : ajoute aux catégories existantes ; replace : remplace ( [] les supprime toutes)
+Catégories d'entreprises ¶
+2 outils · 1 lecture · 1 écriture
+list_company_categories Lecture Liste paginée des catégories 5 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Nom contenant ce texte
+is_disabled
+boolean
+Non
+true : catégories désactivées uniquement (défaut : actives uniquement)
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id , name (défaut)
+create_company_category Écriture Créer une catégorie 1 paramètre
+Paramètre
+Type
+Requis
+Description
+name
+string
+Oui
+Nom de la catégorie
+Adresses d'entreprises ¶
+3 outils · 1 lecture · 2 écriture
+list_company_addresses Lecture Toutes les adresses d'une entreprise 6 paramètres
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+ID de l'entreprise
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Nom de l'adresse, de l'entreprise ou ville contenant ce texte
+is_disabled
+boolean
+Non
+true : adresses désactivées uniquement (défaut : actives uniquement)
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id (défaut : -id )
+create_company_address Écriture Ajouter une adresse à une entreprise 12 paramètres
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+Entreprise à laquelle rattacher l'adresse
+name
+string
+Oui
+Libellé (ex. « Siège », « Livraison Lyon »)
+contact_name
+string
+Non
+Nom du contact sur place
+company_name
+string
+Non
+Raison sociale imprimée sur les documents
+address_street
+string
+Non
+Rue
+address_zip_code
+string
+Non
+Code postal
+address_city
+string
+Non
+Ville
+address_region
+string
+Non
+Région
+address_country
+string
+Non
+Pays, de préférence en code ISO (FR, GB, NL)
+is_for_invoice
+boolean
+Non
+Adresse de facturation (défaut : false)
+is_for_delivery
+boolean
+Non
+Adresse de livraison (défaut : false)
+is_for_quotation
+boolean
+Non
+Adresse de devis (défaut : true)
+Exemple : « Ajoute une adresse de livraison à Acme SA : 5 rue de Paris, 31500 Toulouse. »
+update_company_address Écriture Modifier une adresse existante 12 paramètres
+Paramètre
+Type
+Requis
+Description
+address_id
+integer
+Oui
+ID de l'adresse
+name
+string
+Non
+Libellé
+contact_name
+string | null
+Non
+Nom du contact sur place
+company_name
+string | null
+Non
+Raison sociale imprimée sur les documents
+address_street
+string | null
+Non
+Rue
+address_zip_code
+string | null
+Non
+Code postal
+address_city
+string | null
+Non
+Ville
+address_region
+string | null
+Non
+Région
+address_country
+string
+Non
+Pays, de préférence en code ISO (FR, GB, NL)
+is_for_invoice
+boolean
+Non
+Adresse de facturation
+is_for_delivery
+boolean
+Non
+Adresse de livraison
+is_for_quotation
+boolean
+Non
+Adresse de devis
+Contrats clients ¶
+9 outils · 5 lecture · 4 écriture
+list_contracts Lecture Liste paginée de tous les contrats 8 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Nom ou référence contenant ce texte
+ids
+array<integer>
+Non
+Uniquement les commandes ayant ces ID (200 au maximum)
+company_id
+integer
+Non
+Commandes de cette entreprise
+updated_after
+string
+Non
+Modifiées à partir du (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+updated_before
+string
+Non
+Modifiées jusqu'au (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id , last_update_date (défaut : -id )
+list_company_contracts Lecture Contrats paginés d'une entreprise 3 paramètres
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+ID de l'entreprise
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+get_contract Lecture Détails d'un contrat 1 paramètre
+Paramètre
+Type
+Requis
+Description
+contract_id
+integer
+Oui
+ID du contrat
+create_contract Écriture Créer un nouveau contrat 19 paramètres
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+ID de l'entreprise
+name
+string
+Oui
+Nom du contrat
+start_date
+string
+Oui
+Date de début, AAAA-MM-JJ
+end_date
+string
+Non
+Date de fin, AAAA-MM-JJ ; le contrat est clos à cette date
+expected_delivery_date
+string
+Non
+Date de livraison prévue, AAAA-MM-JJ
+actual_delivery_date
+string
+Non
+Date de livraison réelle, AAAA-MM-JJ
+reference
+string
+Non
+Référence de la commande
+comments
+string
+Non
+Commentaires
+project_id
+integer
+Non
+Projet lié (sans entreprise ou même entreprise que le contrat)
+theme_id
+integer
+Non
+ID du thème de la commande
+invoice_address_id
+integer
+Non
+Adresse de facturation
+delivery_address_id
+integer
+Non
+Adresse de livraison
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+user_id
+integer
+Non
+Commercial, utilisateur actif (défaut : le gestionnaire de l'entreprise)
+preauthorized_debit
+boolean
+Non
+Prélèvement autorisé
+invoice_frequency_in_months
+integer
+Non
+Facturation : mois entre deux factures (1 = mensuel). Sans lui, aucune facturation n'est créée
+first_invoice_planned_date
+string
+Non
+Facturation : date de la première facture, AAAA-MM-JJ , après aujourd'hui (défaut : start_date )
+generate_and_send_recurring_invoices
+integer
+Non
+Facturation : 0 pas de génération auto (défaut), 1 générer et envoyer au client, 2 générer sans envoyer
+products
+array<object>
+Non
+Facturation : lignes de chaque facture, obligatoires avec invoice_frequency_in_months
+{ "name": "create_contract", "arguments": { "company_id": 456, "name": "Contrat Annuel 2024", "start_date": "2024-01-01" } }
+update_contract Écriture Modifier un contrat existant 15 paramètres
+Paramètre
+Type
+Requis
+Description
+contract_id
+integer
+Oui
+ID du contrat
+name
+string
+Non
+Nouveau nom
+start_date
+string
+Non
+Date de début, AAAA-MM-JJ
+end_date
+string | null
+Non
+Date de fin, AAAA-MM-JJ ; une date passée ou du jour clôt le contrat, null le rouvre
+expected_delivery_date
+string | null
+Non
+Date de livraison prévue, AAAA-MM-JJ ; null la vide
+actual_delivery_date
+string | null
+Non
+Date de livraison réelle, AAAA-MM-JJ ; null la vide
+reference
+string | null
+Non
+Référence de la commande
+comments
+string | null
+Non
+Commentaires
+project_id
+integer | null
+Non
+Projet lié ; null ou 0 pour délier
+theme_id
+integer | null
+Non
+ID du thème de la commande
+invoice_address_id
+integer | null
+Non
+Adresse de facturation
+delivery_address_id
+integer | null
+Non
+Adresse de livraison
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+user_id
+integer
+Non
+ID de l'utilisateur
+preauthorized_debit
+boolean
+Non
+Prélèvement SEPA des factures récurrentes (mandat actif requis)
+list_contract_forecasts Lecture Prévisions de facturation d'une commande 6 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+contract_id
+integer
+Non
+Prévisions de cette commande
+company_id
+integer
+Non
+Prévisions des commandes de cette entreprise
+search
+string
+Non
+Titre contenant ce texte
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id (défaut : -id )
+get_contract_forecast Lecture Détail d'une prévision de facturation 1 paramètre
+Paramètre
+Type
+Requis
+Description
+forecast_id
+integer
+Oui
+ID de la prévision
+create_contract_forecast Écriture Créer une prévision de facturation 15 paramètres
+Paramètre
+Type
+Requis
+Description
+contract_id
+integer
+Oui
+ID du contrat
+first_invoice_planned_date
+string
+Oui
+Date de la première facture, AAAA-MM-JJ , après aujourd'hui
+title
+string
+Non
+Titre (défaut : nom de la commande)
+end_date
+string
+Non
+Fin des factures récurrentes, AAAA-MM-JJ
+invoice_frequency_in_months
+integer
+Non
+Mois entre deux factures ; absent = facture unique
+generate_and_send_recurring_invoices
+integer
+Non
+0 pas de génération auto (Axonaut liste les factures à émettre dans un onglet), 1 générer et envoyer, 2 générer sans envoyer
+products
+array<object>
+Non
+Lignes (remplace toutes les lignes existantes en modification)
+chapters
+array<object>
+Non
+Chapitres [{title, page_break_before}]
+global_discount_amount
+number
+Non
+Remise globale HT, ou % ; 0 la supprime
+global_discount_unit_is_percent
+boolean
+Non
+La remise globale est un pourcentage
+global_discount_comments
+string
+Non
+Commentaire de la remise globale
+advance_type
+string
+Non
+Acompte : deposit , intermediate_deposit , balance ou vide
+advance_amount
+number
+Non
+Part du total à facturer (en %, ou montant TTC) ; 0 la supprime
+advance_unit_is_percent
+boolean
+Non
+true = %, false = montant TTC
+quotation_template_id
+integer
+Non
+Modèle de devis dont les lignes sont reprises (sans products, commande sans devis)
+update_contract_forecast Écriture Modifier une prévision de facturation 16 paramètres
+Paramètre
+Type
+Requis
+Description
+forecast_id
+integer
+Oui
+ID de la prévision
+contract_id
+integer
+Non
+Inutile : forecast_id suffit
+title
+string
+Non
+Titre (défaut : nom de la commande)
+first_invoice_planned_date
+string
+Non
+Date de la première facture, AAAA-MM-JJ , après aujourd'hui
+end_date
+string
+Non
+Fin des factures récurrentes, AAAA-MM-JJ ; pour l'effacer : clear_end_date
+invoice_frequency_in_months
+integer
+Non
+Mois entre deux factures ; absent = facture unique
+generate_and_send_recurring_invoices
+integer
+Non
+0 pas de génération auto (Axonaut liste les factures à émettre dans un onglet), 1 générer et envoyer, 2 générer sans envoyer
+products
+array<object>
+Non
+Lignes (remplace toutes les lignes existantes en modification)
+chapters
+array<object>
+Non
+Chapitres [{title, page_break_before}]
+global_discount_amount
+number
+Non
+Remise globale HT, ou % ; 0 la supprime
+global_discount_unit_is_percent
+boolean
+Non
+La remise globale est un pourcentage
+global_discount_comments
+string
+Non
+Commentaire de la remise globale
+advance_type
+string
+Non
+Acompte : deposit , intermediate_deposit , balance ou vide
+advance_amount
+number
+Non
+Part du total à facturer (en %, ou montant TTC) ; 0 la supprime
+advance_unit_is_percent
+boolean
+Non
+true = %, false = montant TTC
+clear_end_date
+boolean
+Non
+true supprime la date de fin (absent = conservée)
+Contacts et employés ¶
+5 outils · 3 lecture · 2 écriture
+list_employees Lecture Liste paginée de tous les employés 10 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Prénom, nom, nom complet ou email contenant ce texte
+company_id
+integer
+Non
+Contacts de cette entreprise, même archivée
+email
+string
+Non
+Email contenant ce texte
+firstname
+string
+Non
+Prénom contenant ce texte
+lastname
+string
+Non
+Nom contenant ce texte
+phone
+string
+Non
+Numéro fixe ou mobile, quel que soit son format (espaces, points, 0 ou +33)
+custom_fields
+object
+Non
+Valeurs de champs personnalisés {nom du champ: valeur} , YYYY-MM-DD pour un champ date
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id (défaut : -id )
+list_company_employees Lecture Employés d'une entreprise spécifique 3 paramètres
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+ID de l'entreprise
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+get_employee Lecture Détails d'un employé 1 paramètre
+Paramètre
+Type
+Requis
+Description
+employee_id
+integer
+Oui
+ID de l'employé
+create_employee Écriture Créer un contact employé 10 paramètres
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+ID de l'entreprise
+firstname
+string
+Non
+Prénom
+lastname
+string
+Non
+Nom
+email
+string
+Non
+Email
+phone_number
+string
+Non
+Téléphone
+cellphone_number
+string
+Non
+Téléphone mobile
+job
+string
+Non
+Fonction
+gender
+integer | string
+Non
+Genre : 1 homme, 2 femme, "" non renseigné
+is_billing_contact
+boolean
+Non
+Contact de facturation (défaut : false)
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+{ "name": "create_employee", "arguments": { "company_id": 123, "firstname": "Marie", "lastname": "Dupont", "email": "marie.dupont@example.com" } }
+update_employee Écriture Modifier les informations d'un employé 10 paramètres
+Paramètre
+Type
+Requis
+Description
+employee_id
+integer
+Oui
+ID de l'employé
+firstname
+string | null
+Non
+Prénom
+lastname
+string | null
+Non
+Nom
+email
+string | null
+Non
+Email
+phone_number
+string | null
+Non
+Téléphone
+cellphone_number
+string | null
+Non
+Téléphone mobile
+job
+string | null
+Non
+Fonction
+gender
+integer | string | null
+Non
+Genre : 1 homme, 2 femme, "" non renseigné
+is_billing_contact
+boolean
+Non
+Contact de facturation (défaut : false)
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+Fournisseurs ¶
+3 outils · 2 lecture · 1 écriture
+list_suppliers Lecture Liste paginée des fournisseurs 6 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Recherche par nom
+company_id
+integer
+Non
+Fournisseur lié à cette entreprise
+auto_generated
+boolean
+Non
+true : uniquement les fournisseurs créés automatiquement par Axonaut, sans entreprise. Défaut : ceux liés à une entreprise active
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id (défaut : -id )
+get_supplier Lecture Détails d'un fournisseur 1 paramètre
+Paramètre
+Type
+Requis
+Description
+supplier_id
+integer
+Oui
+ID du fournisseur
+create_supplier Écriture Créer un nouveau fournisseur 20 paramètres
+Paramètre
+Type
+Requis
+Description
+name
+string
+Oui
+Nom du fournisseur
+address_contact_name
+string
+Non
+Nom du contact à cette adresse
+address_street
+string
+Non
+Rue
+address_zip_code
+string
+Non
+Code postal
+address_city
+string
+Non
+Ville
+address_region
+string
+Non
+Région
+address_country
+string
+Non
+Pays, de préférence en code ISO (FR, GB, NL)
+currency
+string
+Non
+Devise (ex. EUR )
+language
+string
+Non
+Langue (ex. fr , en )
+supplier_thirdparty_code
+string
+Non
+Code tiers du fournisseur
+intracommunity_number
+string
+Non
+N° de TVA intracommunautaire (ex. FR1X123456789)
+siret
+string
+Non
+SIRET (14 chiffres)
+iban
+string
+Non
+IBAN
+bic
+string
+Non
+BIC / SWIFT
+specific_number_days_before_invoice_due_date
+integer
+Non
+Délai de paiement en jours
+internal_id
+string
+Non
+Référence interne
+comments
+string
+Non
+Commentaires
+business_manager
+string
+Non
+Email du responsable commercial
+categories
+array<string>
+Non
+Noms de catégories d'entreprise existantes
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+Contrats fournisseurs ¶
+3 outils · 2 lecture · 1 écriture
+list_supplier_contracts Lecture Liste paginée des contrats fournisseurs 9 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Recherche par titre
+supplier_id
+integer
+Non
+ID du fournisseur
+company_id
+integer
+Non
+ID de l'entreprise
+project_id
+integer
+Non
+ID du projet
+start_date_after
+string
+Non
+Débutant à partir de cette date (YYYY-MM-DD)
+start_date_before
+string
+Non
+Débutant jusqu'à cette date (YYYY-MM-DD)
+sort
+string
+Non
+Tri : id ou updatetime
+get_supplier_contract Lecture Détails d'un contrat fournisseur 1 paramètre
+Paramètre
+Type
+Requis
+Description
+contract_id
+integer
+Oui
+ID du contrat
+create_supplier_contract Écriture Créer une commande fournisseur 10 paramètres
+Paramètre
+Type
+Requis
+Description
+title
+string
+Oui
+Titre de la commande
+supplier_id
+integer
+Non
+ID du fournisseur (ou supplier_thirdparty_code , ou company_id )
+supplier_thirdparty_code
+string
+Non
+Code tiers du fournisseur
+company_id
+integer
+Non
+Entreprise du fournisseur, à la place de supplier_id
+start_date
+string
+Non
+Date de début, RFC3339 (ex. 2026-03-15 )
+end_date
+string
+Non
+Date de fin, RFC3339 (ex. 2026-03-15 )
+frequency_in_months
+integer
+Non
+Fréquence en mois d'une commande récurrente ; sans elle, ou avec 0 , commande ponctuelle
+comments
+string
+Non
+Commentaires
+project_id
+integer
+Non
+Projet de la commande fournisseur
+products
+array<object>
+Non
+Lignes {id | internal_id | product_code | name, price, quantity, tax_rate_id | tax_rate, accounting_code}
+Livraisons fournisseurs ¶
+3 outils · 2 lecture · 1 écriture
+list_supplier_deliveries Lecture Liste paginée des livraisons 10 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+supplier_id
+integer
+Non
+ID du fournisseur
+company_id
+integer
+Non
+ID de l'entreprise
+supplier_contract_id
+integer
+Non
+ID de la commande fournisseur
+expense_id
+integer
+Non
+ID de la dépense
+is_received
+boolean
+Non
+true : tout est reçu, false : il reste des produits à recevoir
+order_date_after
+string
+Non
+Commandées à partir de cette date (YYYY-MM-DD)
+order_date_before
+string
+Non
+Commandées jusqu'à cette date (YYYY-MM-DD)
+sort
+string
+Non
+Tri : id ou updatetime
+get_supplier_delivery Lecture Détails d'une livraison 1 paramètre
+Paramètre
+Type
+Requis
+Description
+supplier_delivery_id
+integer
+Oui
+ID de la livraison
+create_supplier_delivery_receipt Écriture Accusé de réception de marchandises 3 paramètres
+Paramètre
+Type
+Requis
+Description
+supplier_delivery_id
+integer
+Oui
+ID de la livraison
+products
+array<object>
+Oui
+Produits reçus
+receipt_date
+string
+Non
+Date de réception (YYYY-MM-DD)
+Bons de commande ¶
+4 outils · 2 lecture · 2 écriture
+list_order_forms Lecture Liste paginée des bons de commande 10 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Recherche
+supplier_contract_id
+integer
+Non
+Filtrer par commande fournisseur
+supplier_id
+integer
+Non
+Filtrer par fournisseur
+company_id
+integer
+Non
+ID de l'entreprise
+project_id
+integer
+Non
+Filtrer par projet
+date_after
+string
+Non
+Datés à partir du (YYYY-MM-DD)
+date_before
+string
+Non
+Datés jusqu'au (YYYY-MM-DD)
+sort
+string
+Non
+Tri : id ou updatetime
+get_order_form Lecture Détails d'un bon de commande 1 paramètre
+Paramètre
+Type
+Requis
+Description
+order_form_id
+integer
+Oui
+ID du bon de commande
+Numéro, fournisseur, adresses, date d'envoi, montant HT et lignes.
+create_order_form Écriture Créer le bon de commande d'une commande fournisseur 7 paramètres
+Paramètre
+Type
+Requis
+Description
+supplier_contract_id
+integer
+Oui
+ID de la commande fournisseur
+date
+string
+Non
+Date, RFC3339 (ex. 2026-03-15 ) (défaut : aujourd'hui)
+title
+string
+Non
+Titre du document
+comments
+string
+Non
+Commentaires (défaut : ceux de la commande fournisseur)
+delivery_address_id
+integer
+Non
+Adresse de livraison du compte
+theme_id
+integer
+Non
+ID du thème du PDF
+products
+array<object>
+Non
+Commande partielle : lignes {id | internal_id | product_code | name, price, quantity} ; sans lignes, toutes celles de la commande
+Exemple : « Crée le bon de commande de la commande fournisseur #55. »
+mark_order_form_sent Écriture Marquer comme envoyé au fournisseur 1 paramètre
+Paramètre
+Type
+Requis
+Description
+order_form_id
+integer
+Oui
+ID du bon de commande
+Si le bon était déjà envoyé, la date d'envoi ne change pas.
+Produits et services ¶
+8 outils · 5 lecture · 3 écriture
+list_products Lecture Liste paginée des produits 7 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Nom ou code produit contenant ce texte
+name
+string
+Non
+Nom contenant ce texte
+product_code
+string
+Non
+Code produit contenant ce texte
+internal_id
+string
+Non
+Référence interne (valeur exacte)
+with_disabled
+boolean
+Non
+Inclure les produits archivés (défaut : oui)
+list_product_categories Lecture Lister les catégories de produits 4 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Nom de catégorie contenant ce texte
+is_disabled
+boolean
+Non
+true : catégories désactivées, false : actives (défaut : toutes)
+get_product Lecture Détails d'un produit 1 paramètre
+Paramètre
+Type
+Requis
+Description
+product_id
+integer
+Oui
+ID du produit
+create_product Écriture Créer un produit ou service 20 paramètres
+Paramètre
+Type
+Requis
+Description
+name
+string
+Oui
+Nom du produit
+price
+number
+Non
+Prix unitaire HT ; le prix TTC est calculé
+tax_rate
+number
+Non
+Taux de TVA (%) d'un taux de vente actif. Obligatoire, sauf avec tax_rate_id ; ne pas envoyer les deux
+tax_rate_id
+integer
+Non
+ID d'un taux de vente actif du compte, à la place de tax_rate ; départage deux taux de même valeur (ex. TVA France / Autriche à 20 %)
+accounting_code
+string
+Non
+Code comptable de vente du produit (ex. 706100 ), parmi les codes actifs du compte ; lié au taux de TVA, à renvoyer si le taux change
+product_type
+integer
+Non
+Type : 601 = matière première, 701 = produit fini, 706 = service, 707 = marchandise, 7 = ni acheté ni vendu
+category
+string
+Non
+Nom d'une catégorie de produits active existante ; un nom inconnu est refusé
+description
+string
+Non
+Description
+product_code
+string
+Non
+Code produit
+internal_id
+string
+Non
+Référence interne
+supplier_product_code
+string
+Non
+Code produit fournisseur
+location
+string
+Non
+Emplacement de stockage
+unit
+string
+Non
+Unité (ex. kg , pcs )
+job_costing
+number
+Non
+Coût de revient
+tax_deee
+number
+Non
+Taxe DEEE (par unité)
+eco_participation
+number
+Non
+Éco-participation (par unité)
+stock_threshold
+number
+Non
+Seuil d'alerte de stock
+disabled
+boolean
+Non
+true archive le produit
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+stock
+number
+Non
+Stock initial (pas pour un service)
+{ "name": "create_product", "arguments": { "name": "Pack Premium", "price": 99.99, "tax_rate": 20 } }
+update_product Écriture Modifier un produit 20 paramètres
+Paramètre
+Type
+Requis
+Description
+product_id
+integer
+Oui
+ID du produit
+name
+string
+Non
+Nouveau nom
+price
+number
+Non
+Prix unitaire HT ; le prix TTC est calculé
+tax_rate
+number
+Non
+Taux de TVA (%) d'un taux de vente actif ; ne pas envoyer avec tax_rate_id
+tax_rate_id
+integer
+Non
+ID d'un taux de vente actif du compte, à la place de tax_rate ; départage deux taux de même valeur (ex. TVA France / Autriche à 20 %)
+accounting_code
+string | null
+Non
+Code comptable de vente du produit (ex. 706100 ), parmi les codes actifs du compte ; lié au taux de TVA, à renvoyer si le taux change
+product_type
+integer
+Non
+Type : 601 = matière première, 701 = produit fini, 706 = service, 707 = marchandise, 7 = ni acheté ni vendu
+category
+string | null
+Non
+Nom d'une catégorie de produits active existante ; un nom inconnu est refusé
+description
+string | null
+Non
+Description
+product_code
+string | null
+Non
+Code produit
+internal_id
+string | null
+Non
+Référence interne
+supplier_product_code
+string | null
+Non
+Code produit fournisseur
+location
+string | null
+Non
+Emplacement de stockage
+unit
+string | null
+Non
+Unité (ex. kg , pcs )
+job_costing
+number | null
+Non
+Coût de revient
+tax_deee
+number | null
+Non
+Taxe DEEE (par unité)
+eco_participation
+number | null
+Non
+Éco-participation (par unité)
+stock_threshold
+number | null
+Non
+Seuil d'alerte de stock
+disabled
+boolean
+Non
+true archive le produit
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+get_product_stock Lecture Consulter le stock actuel 1 paramètre
+Paramètre
+Type
+Requis
+Description
+product_id
+integer
+Oui
+ID du produit
+update_product_stock Écriture Mettre à jour la quantité en stock 3 paramètres
+Paramètre
+Type
+Requis
+Description
+product_id
+integer
+Oui
+ID du produit
+stock
+number
+Oui
+Nouvelle quantité en stock
+update_reason
+string
+Non
+Motif affiché dans les mouvements de stock du produit (ex. inventaire)
+list_tax_rates Lecture Taux de TVA du compte, avec leurs IDs 7 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Nom contenant ce texte
+for_sales
+boolean
+Non
+Taux utilisables à la vente
+for_purchases
+boolean
+Non
+Taux utilisables à l'achat
+disabled
+boolean
+Non
+true : taux désactivés uniquement (défaut : actifs uniquement)
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id (défaut), name
+L'IA s'en sert pour remplir tax_rate_ids sur les lignes de create_invoice , create_quotation et update_quotation , et tax_rate_id sur les produits, par exemple pour choisir entre la TVA France et la TVA Autriche à 20 %. Exemple : « Facture Acme SA pour 2 jours de formation à 600 € HT, avec la TVA autrichienne. »
+Devis ¶
+6 outils · 2 lecture · 4 écriture
+list_quotations Lecture Liste paginée des devis 14 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Numéro ou titre contenant ce texte
+status
+string
+Non
+Statut : accepted , refused , pending , all
+company_id
+integer
+Non
+Filtrer par entreprise
+date_before
+string
+Non
+Devis datés jusqu'au (YYYY-MM-DD) inclus
+date_after
+string
+Non
+Devis datés à partir du (YYYY-MM-DD) inclus
+creation_date_before
+string
+Non
+Créés jusqu'au (YYYY-MM-DD)
+creation_date_after
+string
+Non
+Créés à partir du (YYYY-MM-DD)
+updated_after
+string
+Non
+Enregistrés à partir du (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus ; accepter, refuser ou envoyer un devis ne change pas cette date : voir answered_after et sent_date
+updated_before
+string
+Non
+Enregistrés jusqu'au (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+answered_after
+string
+Non
+Acceptés ou refusés par le client à partir du (YYYY-MM-DD) inclus ; à combiner avec status
+answered_before
+string
+Non
+Acceptés ou refusés par le client jusqu'au (YYYY-MM-DD) inclus
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id , last_update_date (défaut : -id )
+get_quotation Lecture Détails d'un devis 1 paramètre
+Paramètre
+Type
+Requis
+Description
+quotation_id
+integer
+Oui
+ID du devis
+create_quotation Écriture Créer un devis pour une entreprise 19 paramètres
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+Entreprise destinataire
+products
+array<object>
+Oui
+Lignes {id | internal_id | name, price, quantity, tax_rate, tax_rate_ids, ...} ; tax_rate_ids (IDs donnés par list_tax_rates ) passe avant tax_rate et départage deux taux de même valeur (ex. TVA France / Autriche à 20 %) ; sans prix ou sans TVA, ceux du produit existant sont repris
+company_address_id
+integer
+Non
+ID de l'adresse de l'entreprise
+business_manager
+string
+Non
+Email d'un utilisateur actif, commercial ou manager (défaut : l'utilisateur actuel)
+project_id
+integer
+Non
+Projet lié
+opportunity_id
+integer
+Non
+Opportunité liée
+theme_id
+integer
+Non
+ID du thème du PDF
+online_payment
+boolean
+Non
+Paiement par carte ( true est refusé si le thème ne l'autorise pas)
+transfer_payment
+boolean
+Non
+Paiement par virement ( true est refusé si le thème ne l'autorise pas)
+comments
+string
+Non
+Commentaires du devis
+date
+string
+Non
+Date du devis, AAAA-MM-JJ (défaut : aujourd'hui)
+expiry_date
+string
+Non
+Date d'expiration, AAAA-MM-JJ , pas avant date (défaut : durée de validité du thème)
+global_discount_amount
+number
+Non
+Remise globale (en % si global_discount_unit_is_percent , sinon montant)
+global_discount_unit_is_percent
+boolean
+Non
+La remise globale est un pourcentage
+global_discount_comments
+string
+Non
+Libellé de la remise globale
+payment_terms
+string
+Non
+Conditions de paiement
+mandatory_mentions
+string
+Non
+Mentions obligatoires
+deposit_percent
+integer
+Non
+Acompte (%)
+chapters
+array<object>
+Non
+Ordre et réglages des chapitres {title, page_break_before, is_excluded_from_total} , seulement avec products
+Exemple : « Crée un devis pour Acme SA avec 3 licences "Serveur MCP Pro" à 890€ HT. »
+update_quotation Écriture Modifier un devis en attente 19 paramètres
+Paramètre
+Type
+Requis
+Description
+quotation_id
+integer
+Oui
+ID du devis
+company_address_id
+integer
+Non
+ID de l'adresse de l'entreprise
+business_manager
+string
+Non
+Email du responsable commercial
+project_id
+integer | null
+Non
+Projet lié ; null ou 0 pour délier
+opportunity_id
+integer | null
+Non
+Opportunité liée ; null ou 0 pour délier
+theme_id
+integer
+Non
+ID du thème du PDF
+online_payment
+boolean
+Non
+Paiement par carte ( true est refusé si le thème ne l'autorise pas)
+transfer_payment
+boolean
+Non
+Paiement par virement ( true est refusé si le thème ne l'autorise pas)
+comments
+string | null
+Non
+Commentaires du devis ; null les vide
+date
+string
+Non
+Date du devis, AAAA-MM-JJ
+expiry_date
+string
+Non
+Date d'expiration, AAAA-MM-JJ , pas avant date
+global_discount_amount
+number | null
+Non
+Remise globale (en % si global_discount_unit_is_percent , sinon montant) ; null ou 0 la supprime
+global_discount_unit_is_percent
+boolean
+Non
+La remise globale est un pourcentage
+global_discount_comments
+string | null
+Non
+Libellé de la remise globale
+payment_terms
+string | null
+Non
+Conditions de paiement ; null = celles du thème
+mandatory_mentions
+string | null
+Non
+Mentions obligatoires ; null = celles du thème
+deposit_percent
+integer
+Non
+Acompte (%) de 0 à 100 ; 0 le supprime
+products
+array<object>
+Non
+Remplace toutes les lignes et chapitres {id | internal_id | name, price, quantity, tax_rate, tax_rate_ids, ...} ; tax_rate_ids (IDs donnés par list_tax_rates ) passe avant tax_rate et départage deux taux de même valeur (ex. TVA France / Autriche à 20 %)
+chapters
+array<object>
+Non
+Ordre et réglages des chapitres {title, page_break_before, is_excluded_from_total} , seulement avec products
+Seuls les champs envoyés sont modifiés ; l'entreprise ne peut pas changer. Uniquement un devis en attente (ni accepté ni refusé), sans commande, facture ni signature électronique. L'envoi et la signature sont réinitialisés et le PDF régénéré : renvoyez le devis au client.
+mark_quotation_accepted Écriture Accepter un devis → crée la commande 1 paramètre
+Paramètre
+Type
+Requis
+Description
+quotation_id
+integer
+Oui
+ID du devis
+Crée la commande (contract_id), liée au projet du devis s'il en a un. Sans effet si le devis est déjà accepté.
+mark_quotation_refused Écriture Refuser un devis 1 paramètre
+Paramètre
+Type
+Requis
+Description
+quotation_id
+integer
+Oui
+ID du devis
+Un devis accepté (qui a une commande) ne peut pas être refusé.
+Factures ¶
+3 outils · 2 lecture · 1 écriture
+list_invoices Lecture Liste paginée des factures 16 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Numéro, titre ou référence interne contenant ce texte
+company_id
+integer
+Non
+ID de l'entreprise
+product_id
+integer
+Non
+Uniquement les factures contenant ce produit
+number
+string
+Non
+Numéro de facture
+internal_ref
+string
+Non
+Référence interne
+date_before
+string
+Non
+Datés jusqu'au (YYYY-MM-DD)
+date_after
+string
+Non
+Datés à partir du (YYYY-MM-DD)
+paid_date
+string
+Non
+Date de paiement exacte (YYYY-MM-DD)
+is_paid
+string
+Non
+Filtrer payées / impayées
+is_imported
+string
+Non
+Filtrer les factures importées
+updated_before
+string
+Non
+Modifiées jusqu'au (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+updated_after
+string
+Non
+Modifiées à partir du (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus ; un paiement ne change pas cette date
+creation_date_before
+string
+Non
+Créés jusqu'au (YYYY-MM-DD)
+creation_date_after
+string
+Non
+Créés à partir du (YYYY-MM-DD)
+{ "name": "list_invoices", "arguments": { "is_paid": "false", "date_after": "2026-01-01" } }
+get_invoice Lecture Détails d'une facture 1 paramètre
+Paramètre
+Type
+Requis
+Description
+invoice_id
+integer
+Oui
+ID de la facture
+create_invoice Écriture Créer une facture pour une entreprise 27 paramètres
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+Entreprise à facturer
+products
+array<object>
+Oui
+Lignes {id | internal_id | name, price, quantity, tax_rate, tax_rate_ids, ...} ; tax_rate_ids (IDs donnés par list_tax_rates ) passe avant tax_rate et départage deux taux de même valeur (ex. TVA France / Autriche à 20 %) ; sans prix ou sans TVA, ceux du produit existant sont repris
+chapters
+array<object>
+Non
+Ordre et réglages des chapitres {title, page_break_before}
+date
+string
+Non
+Date de la facture, RFC3339 (ex. 2026-03-15 )
+due_date
+string
+Non
+Date d'échéance, RFC3339 (ex. 2026-03-15 )
+order_number
+string
+Non
+Numéro de commande
+contract_id
+integer
+Non
+Commande liée
+project_id
+integer
+Non
+Projet lié
+origin_invoice_id
+integer
+Non
+Avoir uniquement : ID de la facture d'origine
+company_address_id
+integer
+Non
+ID de l'adresse de l'entreprise
+delivery_address
+object
+Non
+Adresse de livraison
+theme_id
+integer
+Non
+ID du thème du PDF
+business_manager
+string
+Non
+Email du responsable commercial
+service_start_date
+string
+Non
+Début de la prestation, RFC3339 (ex. 2026-03-15 )
+service_end_date
+string
+Non
+Fin de la prestation, RFC3339 (ex. 2026-03-15 )
+payment_terms
+string
+Non
+Conditions de paiement
+mandatory_mentions
+string
+Non
+Mentions légales obligatoires
+allow_gocardless_payment
+boolean
+Non
+Prélèvement (défaut : true si disponible) ; avec un mandat actif, il est ordonné dès la création
+allow_stripe_payment
+boolean
+Non
+Autoriser le paiement Stripe
+allow_paypal_payment
+boolean
+Non
+Autoriser le paiement PayPal
+allow_transfer_payment
+boolean
+Non
+Autoriser le virement
+global_discount_amount
+number
+Non
+Remise globale (en % si global_discount_unit_is_percent , sinon montant)
+global_discount_unit_is_percent
+boolean
+Non
+La remise globale est un pourcentage
+global_discount_comments
+string
+Non
+Libellé de la remise globale
+advance_type
+string
+Non
+Facture d'acompte : deposit (acompte), intermediate_deposit (acompte intermédiaire), balance (solde)
+advance_amount
+number
+Non
+Part du total à facturer : pourcentage, ou montant TTC si advance_unit_is_percent est false
+advance_unit_is_percent
+boolean
+Non
+false : advance_amount est un montant TTC
+Exemple : « Facture Acme SA pour 2 jours de formation à 600 € HT. »
+Dépenses ¶
+4 outils · 2 lecture · 2 écriture
+list_expenses Lecture Liste paginée des dépenses 16 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Titre ou numéro contenant ce texte
+company_id
+integer
+Non
+Dépenses du fournisseur lié à cette entreprise
+supplier_id
+integer
+Non
+Dépenses de ce fournisseur
+project_id
+integer
+Non
+Dépenses liées à ce projet, y compris ventilées entre plusieurs projets
+supplier_contract_id
+integer
+Non
+Dépenses de cette commande fournisseur
+is_paid
+boolean
+Non
+true : payées, false : impayées
+include_refused
+boolean
+Non
+Inclure les factures électroniques refusées (défaut : non)
+date_after
+string
+Non
+Datées à partir du (YYYY-MM-DD) inclus
+date_before
+string
+Non
+Datées jusqu'au (YYYY-MM-DD) inclus
+creation_date_after
+string
+Non
+Créées à partir du (YYYY-MM-DD) inclus
+creation_date_before
+string
+Non
+Créées jusqu'au (YYYY-MM-DD) inclus
+updated_after
+string
+Non
+Modifiées à partir du (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+updated_before
+string
+Non
+Modifiées jusqu'au (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id , last_update_date (défaut : -last_update_date )
+get_expense Lecture Détails d'une dépense 1 paramètre
+Paramètre
+Type
+Requis
+Description
+expense_id
+integer
+Oui
+ID de la dépense
+create_expense Écriture Créer une nouvelle dépense 10 paramètres
+Paramètre
+Type
+Requis
+Description
+title
+string
+Oui
+Titre de la dépense
+pre_tax_amount
+number
+Oui
+Montant HT ; négatif pour un avoir fournisseur
+company_id
+integer
+Non
+Entreprise du fournisseur (un seul identifiant de fournisseur suffit)
+supplier_id
+integer
+Non
+ID du fournisseur, différent de l'ID de son entreprise
+supplier_thirdparty_code
+string
+Non
+Code tiers du fournisseur
+date
+string
+Non
+Date de la dépense, AAAA-MM-JJ (défaut : aujourd'hui), dans l'exercice en cours
+taxes
+array<object>
+Non
+Montant de TVA par taux {tax_rate_id | tax_rate, amount} ; absent = sans TVA
+supplier_contract_id
+integer
+Non
+ID de la commande fournisseur
+project_id
+integer
+Non
+Projet lié
+workforce_id
+integer
+Non
+Collaborateur à rembourser (note de frais)
+update_expense Écriture Modifier titre, projet, collaborateur ou commande fournisseur 5 paramètres
+Paramètre
+Type
+Requis
+Description
+expense_id
+integer
+Oui
+ID de la dépense
+title
+string
+Non
+Nouveau titre
+project_id
+integer | null
+Non
+Projet lié ; null ou 0 pour délier
+workforce_id
+integer | null
+Non
+Collaborateur lié ; null ou 0 pour délier
+supplier_contract_id
+integer | null
+Non
+Commande fournisseur liée ; null pour délier
+Montants, taxes et date non modifiables. Impossible sur une dépense antérieure au début de l'exercice en cours.
+Documents ¶
+2 outils · 2 lecture
+get_document Lecture Détails d'un document 1 paramètre
+Paramètre
+Type
+Requis
+Description
+document_id
+integer
+Oui
+ID du document
+get_company_documents Lecture Documents d'une entreprise 7 paramètres
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+ID de l'entreprise
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Recherche
+creation_date_after
+string
+Non
+Créés à partir du (YYYY-MM-DD)
+creation_date_before
+string
+Non
+Créés jusqu'au (YYYY-MM-DD)
+sort
+string
+Non
+Tri : id ou updatetime
+Paiements ¶
+3 outils · 2 lecture · 1 écriture
+list_payments Lecture Liste paginée des paiements 11 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Référence contenant ce texte
+company_id
+integer
+Non
+Paiements des factures de cette entreprise
+invoice_id
+integer
+Non
+Paiements de cette facture
+invoice_number
+string
+Non
+Paiements de la facture portant ce numéro exact
+date_after
+string
+Non
+Datés à partir du (YYYY-MM-DD) inclus
+date_before
+string
+Non
+Datés jusqu'au (YYYY-MM-DD) inclus
+creation_date_after
+string
+Non
+Saisis dans Axonaut à partir du (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus, quelle que soit la date du paiement
+creation_date_before
+string
+Non
+Saisis dans Axonaut jusqu'au (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id , date (défaut : -date )
+get_payment Lecture Détails d'un paiement 1 paramètre
+Paramètre
+Type
+Requis
+Description
+payment_id
+integer
+Oui
+ID du paiement
+create_payment Écriture Créer un paiement de facture 5 paramètres
+Paramètre
+Type
+Requis
+Description
+invoice_id
+integer
+Oui
+ID de la facture
+nature
+integer
+Oui
+Mode : 1 prélèvement, 2 virement, 3 chèque, 4 CB, 5 espèces, 6 autre
+amount
+number
+Oui
+Montant ; négatif pour le remboursement d'un avoir
+date
+string
+Oui
+Date du paiement (YYYY-MM-DD ou RFC3339)
+reference
+string
+Non
+Référence du paiement
+{ "name": "create_payment", "arguments": { "invoice_id": 789, "nature": 2, "amount": 1500.00, "date": "2024-10-08" } }
+Paiements de dépenses ¶
+3 outils · 2 lecture · 1 écriture
+list_expense_payments Lecture Liste paiements de dépenses 9 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Référence contenant ce texte
+expense_id
+integer
+Non
+Paiements de cette dépense
+supplier_id
+integer
+Non
+Paiements des dépenses de ce fournisseur
+company_id
+integer
+Non
+Paiements des dépenses du fournisseur lié à cette entreprise
+date_after
+string
+Non
+Datés à partir du (YYYY-MM-DD) inclus
+date_before
+string
+Non
+Datés jusqu'au (YYYY-MM-DD) inclus
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id , date (défaut : -date )
+get_expense_payment Lecture Détail d'un paiement de dépense 1 paramètre
+Paramètre
+Type
+Requis
+Description
+expense_payment_id
+integer
+Oui
+ID du paiement de dépense
+create_expense_payment Écriture Créer un paiement pour une dépense 5 paramètres
+Paramètre
+Type
+Requis
+Description
+expense_id
+integer
+Oui
+ID de la dépense
+nature
+integer
+Oui
+Mode : 1 prélèvement, 2 virement, 3 chèque, 4 CB, 5 espèces, 6 autre
+amount
+number
+Oui
+Montant ; négatif pour un avoir fournisseur
+date
+string
+Oui
+Date, RFC3339 (ex. 2026-03-15 )
+reference
+string
+Non
+Référence du paiement
+Projets et types ¶
+5 outils · 3 lecture · 2 écriture
+list_projects Lecture Liste paginée des projets 11 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Nom ou numéro contenant ce texte
+name
+string
+Non
+Nom exact
+number
+string
+Non
+Numéro exact
+company_id
+integer
+Non
+Projets de cette entreprise
+parent_project_id
+integer
+Non
+Sous-projets directs de ce projet
+estimated_end_after
+string
+Non
+Fin estimée à partir du (YYYY-MM-DD) inclus
+estimated_end_before
+string
+Non
+Fin estimée jusqu'au (YYYY-MM-DD) inclus
+actual_end_after
+string
+Non
+Fin réelle à partir du (YYYY-MM-DD) inclus
+actual_end_before
+string
+Non
+Fin réelle jusqu'au (YYYY-MM-DD) inclus
+get_project Lecture Détails d'un projet 1 paramètre
+Paramètre
+Type
+Requis
+Description
+project_id
+integer
+Oui
+ID du projet
+create_project Écriture Créer un nouveau projet 15 paramètres
+Paramètre
+Type
+Requis
+Description
+name
+string
+Oui
+Nom du projet
+number
+string
+Non
+Numéro du projet (défaut : numéro suivant du compte)
+company_id
+integer
+Non
+ID de l'entreprise
+parent_project_id
+integer
+Non
+ID du projet parent
+project_nature_id
+integer
+Non
+ID du type de projet (voir list_project_natures )
+project_status_id
+integer
+Non
+ID du statut de projet
+comments
+string
+Non
+Commentaires
+estimated_start
+string
+Non
+Début prévu (YYYY-MM-DD ou RFC3339)
+estimated_end
+string
+Non
+Fin prévue (YYYY-MM-DD ou RFC3339)
+actual_end
+string
+Non
+Date à laquelle le projet a été terminé (YYYY-MM-DD ou RFC3339)
+estimated_hours
+number
+Non
+Charge prévue (heures)
+estimated_cost
+number
+Non
+Coût prévu
+estimated_revenue
+number
+Non
+Chiffre d'affaires prévu
+workforces_ids
+array<integer>
+Non
+IDs des collaborateurs
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+update_project Écriture Modifier un projet existant 16 paramètres
+Paramètre
+Type
+Requis
+Description
+project_id
+integer
+Oui
+ID du projet
+name
+string
+Non
+Nouveau nom
+number
+string
+Non
+Numéro
+company_id
+integer | null
+Non
+ID de l'entreprise
+parent_project_id
+integer | null
+Non
+ID du projet parent
+project_nature_id
+integer | null
+Non
+ID du type de projet (voir list_project_natures )
+project_status_id
+integer | null
+Non
+ID du statut de projet
+comments
+string | null
+Non
+Commentaires
+estimated_start
+string | null
+Non
+Début prévu (YYYY-MM-DD ou RFC3339)
+estimated_end
+string | null
+Non
+Fin prévue (YYYY-MM-DD ou RFC3339)
+actual_end
+string | null
+Non
+Date à laquelle le projet a été terminé (YYYY-MM-DD ou RFC3339) ; null le rouvre
+estimated_hours
+number | null
+Non
+Charge prévue (heures)
+estimated_cost
+number | null
+Non
+Coût prévu
+estimated_revenue
+number | null
+Non
+Chiffre d'affaires prévu
+workforces_ids
+array<integer>
+Non
+IDs des collaborateurs
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+list_project_natures Lecture Types de projets disponibles 5 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Recherche
+is_disabled
+boolean
+Non
+true pour les types désactivés (masqués par défaut)
+sort
+string
+Non
+Tri : id ou updatetime
+Tâches ¶
+6 outils · 3 lecture · 3 écriture
+list_tasks Lecture Liste paginée des tâches 10 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Titre contenant ce texte
+project_id
+integer
+Non
+Tâches de ce projet
+company_id
+integer
+Non
+Tâches liées directement à cette entreprise (pas celles liées seulement par un projet)
+user_id
+integer
+Non
+Tâches attribuées à cet utilisateur
+workforce_id
+integer
+Non
+Tâches attribuées à ce collaborateur
+is_done
+boolean
+Non
+true : terminées, false : non terminées
+estimated_end_date_after
+string
+Non
+Échéance à partir du (YYYY-MM-DD) inclus
+estimated_end_date_before
+string
+Non
+Échéance jusqu'au (YYYY-MM-DD) inclus
+{ "name": "list_tasks", "arguments": { "project_id": 42, "priority": "haute" } }
+get_task Lecture Détails d'une tâche 1 paramètre
+Paramètre
+Type
+Requis
+Description
+task_id
+integer
+Oui
+ID de la tâche
+list_task_comments Lecture Lister les commentaires des tâches 8 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+task_id
+integer
+Non
+Uniquement les commentaires de cette tâche
+project_id
+integer
+Non
+Uniquement les commentaires des tâches de ce projet
+user_id
+integer
+Non
+Uniquement les commentaires écrits par cet utilisateur
+date_after
+string
+Non
+Écrits à partir du (YYYY-MM-DD) inclus
+date_before
+string
+Non
+Écrits jusqu'au (YYYY-MM-DD) inclus
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id ou date (défaut : -date )
+create_task_comment Écriture Commenter une tâche (les personnes qui la suivent reçoivent un email) 2 paramètres
+Paramètre
+Type
+Requis
+Description
+task_id
+integer
+Oui
+Tâche à commenter
+text
+string
+Oui
+Commentaire, en texte brut ; les retours à la ligne sont gardés
+create_task Écriture Créer une nouvelle tâche 11 paramètres
+Paramètre
+Type
+Requis
+Description
+title
+string
+Oui
+Titre de la tâche
+description
+string
+Non
+Description
+priority
+string
+Non
+Priorité : basse , normale , haute , urgente (défaut : normale )
+estimated_workload
+number
+Non
+Charge estimée (heures)
+task_nature_id
+integer
+Non
+ID du type de tâche
+workforces_ids
+array<integer>
+Non
+IDs des collaborateurs
+company_id
+integer
+Non
+ID de l'entreprise
+project_id
+integer
+Non
+ID du projet
+start_date
+string
+Non
+Date de début (YYYY-MM-DD ou RFC3339)
+estimated_end_date
+string
+Non
+Échéance (YYYY-MM-DD ou RFC3339)
+end_date
+string
+Non
+Date de fin (YYYY-MM-DD ou RFC3339)
+update_task Écriture Modifier titre, statut, priorité, assignation 13 paramètres
+Paramètre
+Type
+Requis
+Description
+task_id
+integer
+Oui
+ID de la tâche
+title
+string
+Non
+Nouveau titre
+description
+string | null
+Non
+Description
+priority
+string
+Non
+Priorité : basse , normale , haute , urgente
+estimated_workload
+number | null
+Non
+Charge estimée (heures)
+task_nature_id
+integer | null
+Non
+ID du type de tâche
+workforces_ids
+array<integer>
+Non
+IDs des collaborateurs
+company_id
+integer | null
+Non
+ID de l'entreprise
+project_id
+integer | null
+Non
+ID du projet
+start_date
+string | null
+Non
+Date de début (YYYY-MM-DD ou RFC3339)
+estimated_end_date
+string | null
+Non
+Échéance (YYYY-MM-DD ou RFC3339)
+end_date
+string | null
+Non
+Date de fin (YYYY-MM-DD ou RFC3339)
+task_status_id
+integer
+Non
+ID du statut (étape du workflow)
+Collaborateurs ¶
+4 outils · 3 lecture · 1 écriture
+list_workforces Lecture Liste paginée des collaborateurs 5 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Recherche
+is_disabled
+boolean
+Non
+true pour les collaborateurs désactivés (masqués par défaut)
+sort
+string
+Non
+Tri : id ou updatetime
+get_workforce Lecture Détails d'un collaborateur 1 paramètre
+Paramètre
+Type
+Requis
+Description
+workforce_id
+integer
+Oui
+ID du collaborateur
+update_workforce Écriture Modifier le coût horaire moyen 2 paramètres
+Paramètre
+Type
+Requis
+Description
+workforce_id
+integer
+Oui
+ID du collaborateur
+average_hourly_cost
+number | null
+Oui
+Coût horaire moyen ; null pour l'effacer
+Seul champ modifiable. Il sert à calculer le coût du temps passé sur les projets.
+list_absences Lecture Absences des collaborateurs sur une période 6 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+date_from
+string
+Non
+Début de période (YYYY-MM-DD) : absences finissant ce jour ou après (défaut : aujourd'hui)
+date_to
+string
+Non
+Fin de période (YYYY-MM-DD) : absences commençant ce jour ou avant (défaut : sans limite)
+workforce_id
+integer
+Non
+Uniquement les absences de ce collaborateur
+status
+string
+Non
+Statut : pending , approved , rejected , all (défaut : en attente et validées)
+Par défaut : absences en cours et à venir, hors refusées. Pour savoir qui est absent un jour donné, mettre ce jour dans date_from et date_to . La nature de l'absence est vide pour les utilisateurs ni managers ni RH.
+Temps passés ¶
+3 outils · 1 lecture · 2 écriture
+list_timetrackings Lecture Temps passés avec filtres 13 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+task_id
+integer
+Non
+Temps passé sur cette tâche
+ticket_id
+integer
+Non
+Temps passé sur ce ticket
+project_id
+integer
+Non
+Temps passé sur ce projet, ses tâches et ses tickets
+workforce_id
+integer
+Non
+Temps passé par ce collaborateur
+started_after
+string
+Non
+Commencés à partir du (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+started_before
+string
+Non
+Commencés jusqu'au (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+ended_after
+string
+Non
+Terminés à partir du (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+ended_before
+string
+Non
+Terminés jusqu'au (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+tasks
+string
+Non
+Plusieurs tâches à la fois, IDs séparés par des virgules ; se combine seulement avec tickets , workforce_id , started_after et ended_before
+tickets
+string
+Non
+Plusieurs tickets à la fois, IDs séparés par des virgules ; se combine seulement avec tasks , workforce_id , started_after et ended_before
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id , start_date (défaut : -id )
+create_timetracking Écriture Saisir un temps passé 8 paramètres
+Paramètre
+Type
+Requis
+Description
+startDate
+string
+Oui
+Début : jour (YYYY-MM-DD) ou date et heure RFC3339
+hours
+number
+Oui
+Heures passées
+task_id
+integer
+Non
+Tâche
+ticket_id
+integer
+Non
+Ticket
+project_id
+integer
+Non
+Projet
+workforce_id
+integer
+Non
+Collaborateur (défaut : l'utilisateur de la clé API)
+endDate
+string
+Non
+Fin, pas avant le début : jour (YYYY-MM-DD) ou date et heure RFC3339
+comment
+string
+Non
+Commentaire
+Une cible obligatoire parmi task_id, ticket_id, project_id (priorité dans cet ordre). Exemple : « Saisis 2 h pour Claire sur la tâche #15 ce matin. »
+update_timetracking Écriture Modifier ou déplacer un temps passé 9 paramètres
+Paramètre
+Type
+Requis
+Description
+timetracking_id
+integer
+Oui
+ID du temps passé (voir list_timetrackings )
+task_id
+integer
+Non
+Déplacer vers cette tâche
+ticket_id
+integer
+Non
+Déplacer vers ce ticket
+project_id
+integer
+Non
+Déplacer vers ce projet
+workforce_id
+integer
+Non
+Collaborateur
+startDate
+string
+Non
+Début : jour (YYYY-MM-DD) ou date et heure RFC3339
+endDate
+string | null
+Non
+Fin, pas avant le début : jour (YYYY-MM-DD) ou date et heure RFC3339
+hours
+number
+Non
+Heures passées
+comment
+string | null
+Non
+Commentaire
+Seuls les champs envoyés sont modifiés.
+Opportunités commerciales ¶
+7 outils · 3 lecture · 4 écriture
+list_opportunities Lecture Liste paginée des opportunités 15 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Nom de l'opportunité ou de l'entreprise contenant ce texte
+company_id
+integer
+Non
+Opportunités de cette entreprise
+is_win
+boolean
+Non
+true : gagnées, false : non gagnées (perdues ou en cours)
+is_archived
+boolean
+Non
+true : archivées (perdues comprises), false : non archivées
+pipe_name
+string
+Non
+Nom exact du pipeline
+due_date_after
+string
+Non
+Échéance à partir du (YYYY-MM-DD) inclus
+due_date_before
+string
+Non
+Échéance jusqu'au (YYYY-MM-DD) inclus
+end_date_after
+string
+Non
+Clôture à partir du (YYYY-MM-DD) inclus
+end_date_before
+string
+Non
+Clôture jusqu'au (YYYY-MM-DD) inclus
+date_after
+string
+Non
+Créées à partir du (YYYY-MM-DD) inclus
+date_before
+string
+Non
+Créées jusqu'au (YYYY-MM-DD) inclus
+creation_date_after
+string
+Non
+Alias de date_after
+creation_date_before
+string
+Non
+Alias de date_before
+get_opportunity Lecture Détails d'une opportunité 1 paramètre
+Paramètre
+Type
+Requis
+Description
+opportunity_id
+integer
+Oui
+ID de l'opportunité
+get_company_opportunities Lecture Opportunités d'une entreprise 3 paramètres
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+ID de l'entreprise
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 200, max : 200)
+create_opportunity Écriture Créer une opportunité dans le pipeline 13 paramètres
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+ID de l'entreprise
+pipe_name
+string
+Oui
+Nom du pipeline
+pipe_step_name
+string
+Oui
+Étape du pipeline
+name
+string
+Non
+Nom de l'opportunité
+amount
+number
+Non
+Montant de l'opportunité, arrondi à l'entier
+probability
+number
+Non
+Probabilité de gain (0-100 %), arrondie à l'entier ; une étape qui a sa propre probabilité l'impose
+comments
+string
+Non
+Commentaires
+due_date
+string
+Non
+Date de signature visée ( AAAA-MM-JJ )
+due_date_ts
+integer
+Non
+Comme due_date , en timestamp Unix
+business_manager_email
+string
+Non
+Email du responsable commercial (défaut : l'utilisateur actuel)
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+pipe_step_date_ts
+integer
+Non
+Obsolète : l'étape est toujours datée d'aujourd'hui, un autre jour est refusé
+employees
+array<object>
+Non
+Contacts liés
+{ "name": "create_opportunity", "arguments": { "company_id": 123, "pipe_name": "Ventes", "pipe_step_name": "Qualification", "amount": 50000 } }
+update_opportunity Écriture Modifier montant, probabilité, étape 10 paramètres
+Paramètre
+Type
+Requis
+Description
+opportunity_id
+integer
+Oui
+ID de l'opportunité
+name
+string
+Non
+Nom
+amount
+number
+Non
+Nouveau montant, arrondi à l'entier
+probability
+number
+Non
+Probabilité de gain (0-100 %), arrondie à l'entier ; une étape qui a sa propre probabilité l'impose
+comments
+string | null
+Non
+Commentaires
+due_date
+string | null
+Non
+Date de signature visée ( AAAA-MM-JJ )
+due_date_ts
+integer
+Non
+Comme due_date , en timestamp Unix
+pipe_step_name
+string
+Non
+Nouvelle étape
+business_manager_email
+string
+Non
+Email du responsable commercial
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+mark_opportunity_won Écriture Marquer une opportunité gagnée 2 paramètres
+Paramètre
+Type
+Requis
+Description
+opportunity_id
+integer
+Oui
+ID de l'opportunité
+date
+string
+Non
+Jour du gain ( AAAA-MM-JJ ), pas dans le futur (défaut : la date de clôture actuelle, sinon aujourd'hui)
+mark_opportunity_lost Écriture Marquer une opportunité perdue 2 paramètres
+Paramètre
+Type
+Requis
+Description
+opportunity_id
+integer
+Oui
+ID de l'opportunité
+date
+string
+Non
+Jour de la perte ( AAAA-MM-JJ ), pas dans le futur (défaut : la date de clôture actuelle, sinon aujourd'hui)
+Tickets support ¶
+5 outils · 2 lecture · 3 écriture
+list_tickets Lecture Liste tickets avec filtres, sans commentaires ni e-mails 9 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Titre ou référence contenant ce texte ; un nombre cherche aussi l'ID ou le numéro du ticket
+company_id
+integer
+Non
+Tickets de cette entreprise
+is_closed
+boolean
+Non
+true : clos, false : ouverts
+workforce_id
+integer
+Non
+Tickets assignés à ce collaborateur
+updated_after
+string
+Non
+Modifiés à partir du (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+updated_before
+string
+Non
+Modifiés jusqu'au (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id , last_update_date (défaut : -id )
+Exemple : « Liste tous les tickets ouverts de l'entreprise Acme SA. »
+get_ticket Lecture Contenu complet d'un ticket : e-mails échangés et commentaires internes 1 paramètre
+Paramètre
+Type
+Requis
+Description
+ticket_id
+integer
+Oui
+ID du ticket
+create_ticket Écriture Créer un ticket support 9 paramètres
+Paramètre
+Type
+Requis
+Description
+title
+string
+Oui
+Titre du ticket
+priority
+string
+Non
+Priorité : basse , normale , haute , urgente
+company_id
+integer
+Non
+Entreprise liée
+project_id
+integer
+Non
+Projet lié
+workforce_id
+integer
+Non
+Collaborateur assigné
+employees_ids
+array<integer>
+Non
+IDs des contacts liés
+tags
+array<string>
+Non
+Tags du ticket ; un tag inconnu est créé
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+description
+string
+Non
+Description longue
+Exemple : « Crée un ticket urgent "Panne serveur mail" sur Acme SA, priorité haute. »
+update_ticket Écriture Modifier, assigner ou clore un ticket 10 paramètres
+Paramètre
+Type
+Requis
+Description
+ticket_id
+integer
+Oui
+ID du ticket
+title
+string
+Non
+Nouveau titre
+priority
+string
+Non
+Priorité : basse , normale , haute , urgente
+company_id
+integer | null
+Non
+Réaffecter l'entreprise
+project_id
+integer | null
+Non
+Réaffecter le projet
+workforce_id
+integer | null
+Non
+Réaffecter le collaborateur
+employees_ids
+array<integer>
+Non
+IDs des contacts liés
+tags
+array<string>
+Non
+Remplace tous les tags (liste complète ; [] les supprime tous)
+custom_fields
+object
+Non
+Champs personnalisés {nom du champ: valeur}
+is_closed
+boolean
+Non
+true = clore, false = rouvrir
+Exemple : « Marque le ticket #1523 comme clos. »
+create_ticket_comment Écriture Commenter un ticket 2 paramètres
+Paramètre
+Type
+Requis
+Description
+ticket_id
+integer
+Oui
+ID du ticket
+text
+string
+Oui
+Texte du commentaire (texte brut, retours à la ligne conservés)
+Publié au nom de l'utilisateur de la clé API, avec les mêmes notifications qu'un commentaire saisi dans Axonaut. Rôle requis : commercial, manager, SAV ou responsable commercial. Exemple : « Ajoute au ticket #1204 : client rappelé, intervention prévue jeudi. »
+Événements ¶
+7 outils · 3 lecture · 4 écriture
+list_events Lecture Événements avec filtres temporels 13 paramètres
+Paramètre
+Type
+Requis
+Description
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+search
+string
+Non
+Titre contenant ce texte
+company_id
+integer
+Non
+Uniquement les événements de cette entreprise
+date_after
+string
+Non
+Datés à partir du (YYYY-MM-DD) inclus (défaut : 90 derniers jours, sans filtre entreprise, ticket, projet ou date)
+date_before
+string
+Non
+Datés jusqu'au (YYYY-MM-DD) inclus
+updated_after
+string
+Non
+Modifiés à partir du (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+updated_before
+string
+Non
+Modifiés jusqu'au (YYYY-MM-DD, ou date et heure avec fuseau : 2026-12-30T14:30:00Z ) inclus
+sort
+string
+Non
+Tri, préfixe - pour décroissant : id ou date (défaut : id )
+ticket_id
+integer
+Non
+Uniquement les échanges de ce ticket
+project_id
+integer
+Non
+Uniquement les échanges de ce projet (ses commentaires sont les notes, nature 6)
+nature
+integer
+Non
+Uniquement cette nature : 1 rendez-vous, 2 email, 3 appel, 4 courrier, 5 SMS, 6 note
+user_id
+integer
+Non
+Uniquement les événements dont cet utilisateur fait partie
+Exemple : « Liste les événements enregistrés cette semaine. »
+get_event Lecture Détail d'un événement 1 paramètre
+Paramètre
+Type
+Requis
+Description
+event_id
+integer
+Oui
+ID de l'événement
+get_company_events Lecture Événements liés à une entreprise 3 paramètres
+Paramètre
+Type
+Requis
+Description
+company_id
+integer
+Oui
+ID de l'entreprise
+page
+integer
+Non
+Numéro de page (défaut : 1)
+per_page
+integer
+Non
+Éléments par page (défaut : 25, max : 200)
+Exemple : « Résume l'historique des interactions avec Acme SA sur 30 jours. »
+create_event Écriture Créer réunion, appel, email ou note 13 paramètres
+Paramètre
+Type
+Requis
+Description
+date
+string
+Oui
+Date et heure, RFC3339 (ex. 2026-03-15 )
+content
+string
+Oui
+Contenu, en HTML ( <br> pour un retour à la ligne)
+nature
+integer
+Non
+1 réunion (défaut), 2 email, 3 appel, 4 courrier, 5 SMS, 6 note
+is_done
+boolean
+Non
+true si c'est déjà fait, false sinon (défaut). Obligatoire pour un email ou un SMS : avec false , il part automatiquement à sa date (le SMS est débité des crédits du compte)
+title
+string
+Non
+Titre court
+duration
+integer
+Non
+Durée (minutes)
+company_id
+integer
+Non
+Entreprise liée
+employees_ids
+array<integer>
+Non
+Contacts de l'entreprise concernés (ex. : destinataires d'un email) ; demande company_id ou project_id
+employee_email
+string
+Non
+Email d'un contact existant, à la place de employees_ids
+opportunity_id
+integer
+Non
+Opportunité liée
+project_id
+integer
+Non
+Projet lié ; sans company_id , l'entreprise du projet est reprise
+users
+array<string>
+Non
+Emails des utilisateurs Axonaut participants (défaut : l'utilisateur). Un email part de la messagerie du premier par ordre alphabétique
+attachments
+object
+Non
+Documents de l'entreprise à joindre, pour un email : {invoices_ids, quotations_ids, documents_ids}
+Exemple : « Ajoute un Meeting sur Migration Cloud aujourd'hui 14h. »
+create_project_comment Écriture Commenter un projet (onglet « Échanges ») 3 paramètres
+Paramètre
+Type
+Requis
+Description
+project_id
+integer
+Oui
+Projet à commenter
+text
+string
+Oui
+Commentaire, en texte brut ; les retours à la ligne sont gardés
+title
+string
+Non
+Titre court du commentaire
+send_event Écriture Envoyer par email un événement de type email 1 paramètre
+Paramètre
+Type
+Requis
+Description
+event_id
+integer
+Oui
+ID de l'événement
+mark_event_done Écriture Marquer un événement comme fait ou non fait 2 paramètres
+Paramètre
+Type
+Requis
+Description
+event_id
+integer
+Oui
+ID de l'événement
+is_done
+boolean
+Non
+"true" ou "false" (texte)
+Prêt à démarrer ?
+Configurez votre connexion MCP en 5 minutes.
+Connecter Claude Guide ChatGPT
+Documentation complémentaire ¶
+Connecter Claude — Configuration en 5 minutes
+Intégration Zapier — Automatisation sans code
+Intégration Make — Workflows visuels
+Intégration n8n — Solution auto-hébergée
+API Axonaut Officielle — Documentation technique
+Retour en haut de la page

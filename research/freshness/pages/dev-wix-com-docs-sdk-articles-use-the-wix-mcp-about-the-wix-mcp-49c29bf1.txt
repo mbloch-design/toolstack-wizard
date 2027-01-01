@@ -1,0 +1,93 @@
+In This Article
+About the Wix MCP
+Wix provides a Model Context Protocol (MCP) server that allows you to work with Wix tools and services in your chosen AI agent. By configuring the Wix MCP server, you enable your agent to search the Wix documentation, write code for the Wix platform, and make API calls on Wix sites. This saves you the time and effort of finding and applying the information in the documentation yourself.
+Note: The Wix MCP connects your AI agent to Wix. To let visitors' AI agents interact with a single Wix site instead, see the Wix Site MCP and the Wix WebMCP .
+Connect without manual configuration
+Some AI agents can connect to Wix without any JSON configuration:
+Claude: Use the built-in Wix connector in Claude to access all Wix MCP tools.
+ChatGPT: Enable the Wix app in ChatGPT from the ChatGPT app directory. The app uses the Wix MCP.
+Gemini app: In the Gemini web app, add a custom app with the Wix MCP server URL, https://mcp.wix.com/mcp . For the steps, see Connect & manage custom apps for Gemini Apps .
+Microsoft 365 Copilot: In Copilot, open Plugins in the sidebar and add the Wix app .
+Claude Code, Cursor, Codex, VS Code, and Gemini CLI: Install the Wix Plugin , which adds the Wix MCP and Wix Skills in one step. Wix Skills are instruction sets that guide your agent through Wix tasks, and they work alongside the MCP.
+For all other AI agents, follow the configuration instructions below.
+Configure the Wix MCP
+This section shows you the basic configuration you need to add to your AI agent to use the Wix MCP server. Watch our video to see a demo of how to set up the MCP:
+Before you begin
+If you use an npx configuration, make sure you have Node.js version 19.9.0 or higher installed.
+Required configuration
+Wix provides multiple ways to configure the Wix MCP server. Most AI agents read an mcpServers JSON object from an MCP server configuration file. Add the configuration for your authentication method to that file.
+Codex , Gemini CLI , and Antigravity use a different format. Follow their sections under Agent-specific setup instead.
+Authenticate with your Wix account
+By default, your AI agent signs in to your Wix account when it connects to the MCP server.
+For agents that support remote MCP:
+Copy
+The supported values for the type field are "sse" and "http" . The type you select depends on your agent. Agents that read this format and support remote MCP include Claude, Cursor , and Claude Code .
+For agents that don't support remote MCP:
+Copy
+Authenticate with an API key
+Instead of signing in to your Wix account, you can authenticate with an API key and your Wix account ID. This is useful for AI agents like n8n .
+For agents that support remote MCP:
+Copy
+The supported values for the type field are "sse" and "http" . The type you select depends on your agent. Use this configuration to set up the MCP in n8n, or in Cursor if you want to authenticate with an API key.
+For agents that don't support remote MCP:
+Copy
+Agent-specific setup
+Depending on your AI agent, you may be able to configure the MCP server through the agent's settings, or even ask the agent itself to add the configuration. The following AI agents have their own setup steps or configuration formats.
+Claude Code
+If you're working with Claude Code , run the following command to add the Wix MCP:
+Copy
+You can also add the configuration manually to your ~/.claude/settings.json :
+Copy
+Codex
+If you're working with Codex , run the following command to add the Wix MCP, and then sign in to your Wix account:
+Copy
+You can also add the configuration manually to ~/.codex/config.toml :
+Copy
+The Codex CLI, IDE extension, and ChatGPT desktop app share this configuration.
+Gemini CLI
+If you're working with Gemini CLI , add the following to your ~/.gemini/settings.json :
+Copy
+Antigravity
+If you're working with Antigravity , add the following to your global ~/.gemini/config/mcp_config.json , or to <workspace>/.agents/mcp_config.json to use the Wix MCP in one workspace only:
+Copy
+Antigravity doesn't support the httpUrl field that Gemini CLI uses, so make sure you use serverUrl .
+Cursor
+If you're working with Cursor and not using an API key to authenticate, you no longer need to configure the MCP manually. Click below to install the Wix MCP.
+You can also add the Wix MCP from the Cursor MCP library .
+Other AI agents
+For other AI agents, see their MCP setup documentation:
+Claude
+ChatGPT
+Grok Build
+Grok Bot
+Devin Desktop (formerly Windsurf)
+VS Code / GitHub Copilot
+n8n
+Available tools
+The Wix MCP provides tools for the following sorts of actions, all enabled by default:
+Search and read documentation: Search across Wix REST, SDK, CLI, Build Apps, Headless, Wix Design System, and Help Center documentation. Fetch full article text and inspect API method schemas.
+Write code for Wix: Get step-by-step instructions for multi-step Wix tasks and generate correct REST and SDK code.
+Call APIs on sites: Run REST API calls on specific sites, including chaining and paginating across multiple calls.
+Manage sites and accounts: Create sites from templates, deploy and publish sites, check domain availability, upload images to the Media Manager, and perform account-level management tasks.
+When you connect the Wix MCP to your AI agent, you can ask your agent to list the available tools at any time.
+Troubleshooting
+Share your feedback
+Want to share feedback about your MCP experience? Tell your AI agent to submit feedback to Wix. The agent prompts you for your message and sends it directly to us. We review all feedback as part of our ongoing effort to improve.
+If you're getting errors when running the MCP server, try the following:
+Check your AI agent's logs, such as the IDE logs.
+Restart your AI agent or IDE.
+In your AI agent's MCP settings, log out of the Wix MCP server, then log back in to reconnect.
+If you use an npx configuration, you can also try the following:
+Check whether your package manager causes the error. Make sure the latest Node version is the default on your path.
+Check that you entered the npx arguments correctly in the configuration. Make sure you included -y and the correct npm registry.
+Include the full path to Node.
+Run the MCP server directly on the command line:
+Copy
+If the connection drops after a long period of inactivity, or after you switch the Wix account you authenticate with, delete ~/.mcp-auth on Mac or C:\Users\<username>\.mcp-auth on Windows.
+If the server still isn't working, check the MCP debugging guide for more help.
+See also
+Wix MCP Sample Prompts
+Wix MCP Sample Prompts for App Developers
+Last updated: 29 November 2026
+Did this help?
+Yes No

@@ -1,0 +1,122 @@
+Aller au contenu
+Docs Rechercher
+Passer au thème sombre Passer au thème clair Obtenir une clé d’API
+Démarrer avec le MCP
+Pilotez vos factures, clients et déclarations URSSAF depuis votre assistant IA. Il faut Abby Plus ou une offre supérieure.
+Copier pour une IA Copié Échec
+Voir en Markdown (nouvel onglet)
+Choisir un client compatible
+Claude ChatGPT Claude Code Cursor
+Configurer Claude Desktop
+Claude sur le web et Claude Desktop utilisent les connecteurs de votre compte Claude. Ajoutez le serveur une seule fois, depuis votre navigateur. Avec une offre Team ou Enterprise, un propriétaire l'ajoute d'abord pour l'équipe.
+Ouvrir les connecteurs de Claude (nouvel onglet)
+https://api.abby.fr/mcp
+Copier l'adresse Copié Échec
+Cliquez sur « + Ajouter », puis sur « Ajouter un connecteur personnalisé ».
+Saisissez l'URL https://api.abby.fr/mcp , puis cliquez sur « Continuer ».
+Vérifiez que la méthode de connexion est « OAuth », puis cliquez sur « Ajouter ».
+Connectez-vous à Abby et autorisez l'accès.
+Offre Team ou Enterprise : le propriétaire passe par « Paramètres de l'organisation > Connecteurs ». Chaque membre ouvre ensuite la page Connecteurs et clique sur « Connecter ».
+N'ajoutez pas ce serveur dans le fichier claude_ desktop_ config. json : il sert aux serveurs installés sur votre ordinateur. Si un menu a changé, suivez l'article officiel de Claude .
+Configurer ChatGPT
+ChatGPT accepte un serveur MCP personnalisé sur le web, avec une offre Business, Enterprise ou Edu. Avec l'offre Business, seul un administrateur ou un propriétaire peut l'ajouter. Avec les offres Enterprise et Edu, un administrateur peut aussi donner ce droit à d'autres membres.
+Ouvrir ChatGPT (nouvel onglet)
+https://api.abby.fr/mcp
+Copier l'adresse Copié Échec
+Ouvrez « Plugins », cliquez sur le bouton plus, puis sur « Ajouter un serveur MCP personnalisé » (« Add custom MCP server »).
+Donnez un nom au serveur. Sous « Connexion », saisissez l'URL https://api.abby.fr/mcp , puis choisissez l'authentification OAuth.
+Lisez l'avertissement et cochez la case qui l'accepte. Cliquez ensuite sur « Créer en tant que plugin » (« Create as a plugin »).
+Installez le plugin que vous venez de créer. Quand ChatGPT vous le demande, autorisez l'accès à Abby.
+Si un menu a changé, suivez l'article officiel d'OpenAI .
+Configurer Claude Code
+Ouvrir la documentation (nouvel onglet)
+Terminal
+claude mcp add --transport http abby https://api.abby.fr/mcp
+Dans un terminal, ajoutez le serveur avec la commande ci-dessus.
+Dans Claude Code, lancez ensuite /mcp .
+Suivez les étapes de connexion dans votre navigateur.
+Configurer Cursor
+Ouvrir le guide de Cursor (nouvel onglet)
+https://api.abby.fr/mcp
+Copier l'adresse Copié Échec
+Dans les paramètres de Cursor, ajoutez un nouveau serveur MCP :
+Nom : Abby
+Type : StreamableHTTP
+URL : https://api.abby.fr/mcp
+Posez votre première question
+Cette question ne fait que lire vos données : rien ne change dans Abby.
+Quelles factures sont en retard de paiement ?
+Copier la question Copié Échec
+Vérifier l'accès selon l'offre
+Offre : Abby Plus et les offres supérieures incluent l'accès. Abby vérifie ensuite l'accès accordé à votre entreprise : s'il manque, le bouton « Autoriser » reste inactif. S'il prend fin plus tard, par exemple avec l'essai, chaque outil renvoie une erreur avec le lien pour souscrire : réessayer n'y change rien. Le message peut encore citer Abby Pro, l'ancien nom d'Abby Plus.
+Droits : l'écran d'autorisation liste les accès demandés. S'il n'affiche que de la lecture, l'assistant ne pourra rien créer.
+Couper l'accès : dans les paramètres d'Abby, ouvrez « Intégrations / MCP ». Dans la carte « Applications intégrées », cliquez sur « Déconnecter » en face de l'assistant, puis confirmez.
+Parcourir les outils disponibles
+Une fois connecté, vous voyez 46 outils dans 4 domaines. Trois outils de facturation ne sont pas encore ouverts : ne les utilisez pas.
+Domaine
+Outils
+Description
+Facturation
+24
+Factures, devis, acomptes, avoirs, statistiques
+Catalogue
+5
+Produits et services
+Clients
+15
+Contacts et organisations
+Déclarations URSSAF
+2
+Estimation du chiffre d'affaires et déclaration
+Pour enchaîner plusieurs outils sur un cas concret, voir Flux de travail .
+Comprendre le MCP
+Le Model Context Protocol (MCP) est un protocole ouvert qui relie un assistant IA à des services externes. Celui d'Abby agit sur votre vrai compte, avec les droits que vous accordez.
+Si vous écrivez du code qui appelle Abby, ou si vous automatisez sans code, comparez les options dans Choisir son intégration .
+Se connecter au serveur
+Tout client compatible avec le transport StreamableHTTP peut se connecter à cette adresse :
+https://api.abby.fr/mcp
+Copier l'adresse Copié Échec
+S'authentifier
+Claude, ChatGPT et les autres assistants gèrent la connexion seuls. Lisez cette partie seulement si vous écrivez votre propre client.
+Le serveur utilise OAuth 2.0 et publie les métadonnées de ressource protégée de la RFC 9728 :
+Envoyez une première requête sans jeton. Le serveur répond 401 avec l'en-tête WWW-Authenticate: Bearer resource_metadata="…" . Cette URL mène à /.well-known/oauth-protected-resource .
+Lisez ces métadonnées, puis celles du serveur d'autorisation d'Abby ( /.well-known/oauth-authorization-server ).
+Redirigez l'utilisateur vers la page d'autorisation d'Abby, où il autorise l'accès à son compte.
+Envoyez le jeton d'accès dans chaque requête : Authorization: Bearer <jeton> .
+Un jeton invalide ou expiré reçoit un 401 avec error="invalid_token" dans WWW-Authenticate : relancez alors le flux.
+Un refus lié à l'offre est un résultat d'outil en erreur, et non le statut HTTP 402 de l'API REST (voir Erreurs ).
+Information
+Le serveur accepte aussi une clé API Abby (préfixes suk_ , usk_ ou sk_ ) dans l'en-tête Authorization: Bearer . Une clé API n'a pas de scopes : elle donne accès à tous les outils. Si vous en utilisez une, gardez-la côté serveur ; voir Authentification .
+Connecter un client personnalisé ou automatisé
+Vous pouvez connecter votre propre client MCP, par exemple un script planifié.
+Le client s'enregistre lui-même (enregistrement dynamique, RFC 7591) auprès du point registration_endpoint publié dans /.well-known/oauth-authorization-server . Aucune validation par Abby n'est nécessaire.
+Il lance le flux authorization_code avec PKCE S256 en demandant les scopes voulus et offline_access , par exemple billing:read client:read offline_access .
+Un utilisateur de l'entreprise autorise l'accès dans son navigateur. Cette étape est manuelle et n'a lieu qu'une fois : le flux client_credentials n'est pas pris en charge.
+Le client renouvelle ensuite son jeton sans intervention ; voir Renouveler un jeton .
+Un client enregistré lui-même qui ne demande aucun scope reçoit tous les scopes :read , et aucun scope :write .
+Comprendre les scopes
+Les scopes sont accordés lors du flux OAuth. Chaque outil en exige un seul. Un jeton qui n'a pas le scope d'un outil reçoit l'erreur Insufficient scope. Required: <scope> .
+Scope
+Ce qu'il donne
+billing:read
+Lecture des documents de facturation
+billing:write
+Création et modification des documents de facturation
+catalog:read
+Lecture du catalogue
+catalog:write
+Création, modification et suppression de produits
+client:read
+Lecture des contacts et des organisations
+client:write
+Création, modification, archivage et suppression de clients
+declaration:read
+Lecture des estimations URSSAF
+declaration:write
+Déclaration et paiement URSSAF
+mcp:read
+Accorde chaque scope :read ci-dessus
+mcp:write
+Accorde chaque scope :write ci-dessus
+Les scopes mcp:read et mcp:write sont des raccourcis : à l'autorisation, Abby leur ajoute les scopes de données correspondants ( mcp:read ajoute chaque scope :read , mcp:write chaque scope :write ). Aucun outil ne vérifie mcp:read ou mcp:write directement.
+Le détail par outil est dans les pages Facturation , Catalogue , Clients et Déclarations URSSAF , et les conventions communes dans Conventions .

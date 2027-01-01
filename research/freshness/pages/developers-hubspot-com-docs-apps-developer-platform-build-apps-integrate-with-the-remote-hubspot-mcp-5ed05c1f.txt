@@ -1,0 +1,121 @@
+Documentation Index
+Fetch the complete documentation index at: /docs/llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+HubSpot docs home page
+Platform
+Search...
+⌘ K Ask Assistant ⌘ I
+Search...
+Navigation
+HubSpot MCP server
+Overview of the remote HubSpot MCP server
+Home
+Get Started
+Apps
+CMS
+APIs
+Developer Tooling
+Build with AI
+HubSpot MCP server
+Overview of the remote HubSpot MCP server
+Learn how the remote HubSpot MCP server authenticates requests, which data and tools it supports, and its limits.
+The HubSpot Model Context Protocol (MCP) server enables AI assistants and Large Language Models to securely interact with your HubSpot CRM data through natural conversation. By implementing the Model Context Protocol standard, this remote server acts as a bridge between AI systems and HubSpot’s APIs, allowing for intelligent automation and insights without requiring users to understand complex API structures.
+For developers, the remote HubSpot MCP server provides secure, granular access to HubSpot CRM data through AI agents and third-party applications, and allows teams to build custom workflows, automate reporting, and integrate HubSpot context into third-party applications. For end-users, it creates a more streamlined, simpler way to work with HubSpot via agents.
+For guidance on when to use the HubSpot MCP server, check out recommended use cases .
+The HubSpot MCP server documented on this page is separate from the developer MCP server . The developer MCP server helps developers build apps and CMS content assets locally on HubSpot’s developer platform. In contrast, the HubSpot MCP server is intended for making requests to an account’s CRM data, similar to using HubSpot’s APIs.
+Ways to use the MCP server
+There are multiple ways to use the HubSpot MCP server:
+Use a HubSpot-built connector: use HubSpot’s built-in AI connectors for Claude , ChatGPT , Gemini , or Microsoft Copilot , which are powered by the HubSpot MCP server and require no custom connector setup.
+Build a custom connector: create a custom MCP connector in your HubSpot account, then connect your client to the HubSpot MCP server at https://mcp.hubspot.com using the connector’s OAuth credentials.
+Below, learn more about how the server authenticates requests, which data and tools it supports, and its limits.
+Was this section helpful?
+Yes No
+Authentication and identity
+The HubSpot MCP server authenticates requests using OAuth with PKCE (Proof Key for Code Exchange). The OAuth credentials come from either a built-in HubSpot AI connector or a custom MCP connector that you create.
+Requests act as a user: during the OAuth flow, a HubSpot user selects an account, grants permissions, and authorizes the connection. Requests made through the connection act as that user.
+Permissions: all actions respect your existing HubSpot user permissions, so users can only view and modify what they can access in HubSpot. Learn more about permissions and scopes .
+Unattended use: because a user must authorize the connection, the MCP server isn’t designed for integrations that run without a signed-in user. For those use cases, use the REST API with a service key or an app’s access token.
+Claude Enterprise admins can restrict connector access to company-provisioned accounts only by enabling verified domain restrictions in their account settings.
+Some MCP clients handle PKCE automatically. If you’re building a custom integration, ensure your OAuth implementation includes PKCE support. Learn more about OAuth 2.1 authorization in the MCP specification .
+Was this section helpful?
+Yes No
+Supported data and permissions
+HubSpot’s remote MCP server provides tools that access the following data and permissions. Visit HubSpot’s Knowledge Base to learn more about the supported object types and permissions for the Claude , ChatGPT , and Gemini connectors.
+Please note: if your HubSpot account has Sensitive Data turned on, conversation data will be blocked from access through the MCP server. This restriction is specific to the MCP server and does not apply to the standard CRM APIs. For example, a Super Admin can grant the HubSpot connector for Claude read-only access to sensitive properties and engagements during installation. Learn more in the Knowledge Base .
+Read access
+Write access
+CRM records: contacts, companies, deals, tickets, leads, users, appointments, courses, listings, projects, services, custom objects, and segments (lists). Revenue objects (carts, invoices, orders, line items, products, quotes, subscriptions) are available in BETA.
+Activities: calls, emails, meetings, notes, and tasks.
+The HubSpot MCP server is based on the CRM search API , which doesn’t include vector search capabilities.
+Content and marketing: blog posts, landing pages, site pages, campaigns, and marketing events.
+Content analytics: conversion rates, submissions, and views for landing pages, website pages, and blog posts.
+Communication content: search the content of call and meeting transcripts, email bodies, notes, meetings, inbox conversations, knowledge base articles, and files.
+Conversations: messages and threads from live chat, team email, WhatsApp, SMS, Facebook Messenger, and custom channels connected to help desk or conversations inbox.
+Conversations access has additional restrictions based on your HubSpot inbox configuration.
+Help desk conversations are visible to all users.
+For the conversations inbox, if access has been restricted to specific users or teams, only those users can query those conversations through the MCP server.
+Marketing emails: draft emails and previews, email analytics data including aggregate send statistics (sends, opens, clicks, bounces, unsubscribes, and deliveries), account email health diagnostics, and per-contact delivery and engagement details.
+Social: list your connected social accounts, browse scheduled and published posts, and view post performance data.
+User and account: authenticated user details and permissions, account information, and organization-wide data including teams, job titles, seat counts, and brands.
+AEO: brand-level metrics, share of voice, tracked prompt performance, and full AI engine response text from ChatGPT, Gemini, Perplexity, and Claude. Available in HubSpot accounts with a Marketing Hub Professional or Enterprise subscription.
+CRM records: create and edit contacts, companies, deals, tickets, leads, line items, products, appointments, courses, listings, projects, services, and custom object records. When creating or updating CRM records, the MCP server respects conditional field logic including custom pipeline stage validations.
+Activities: calls, emails, meetings, notes, and tasks.
+Content: create, edit, and publish landing pages, website pages, and blog posts.
+Campaigns: create and update campaigns and manage campaign asset associations.
+Marketing emails: create and update email drafts.
+Pipelines: create and manage pipelines for supported objects. For HubSpot accounts with free tools, creating custom pipelines is not supported, but this tool can edit the default HubSpot-provided pipeline.
+Properties: create custom properties for CRM objects.
+Association labels: create and edit association labels.
+Custom objects: create and edit custom objects.
+HubSpot-defined object names: rename HubSpot-defined objects, or reset them to their default names.
+HubSpot-defined object activation: activate eligible HubSpot-defined objects.
+Quotes (BETA): create and manage quotes. Requires the manage revenue objects optional scope and is available in HubSpot accounts with a Revenue Hub Professional or Enterprise subscription.
+Segments: create and manage static and dynamic segments, including converting between types, deleting and restoring segments, managing exclusions, and adding or removing records from static segments.
+AEO: create tracked prompts and update the status of brand recommendations. Available in HubSpot accounts with a Marketing Hub Professional or Enterprise subscription.
+Social: create drafts, schedule posts, update or cancel scheduled posts, upload local media, preview posts before publishing, and assign posts to campaigns.
+To create or modify social posts through the MCP server, you must grant the social.publish scope. The social.read and social.edit scopes only provide read-only access.
+Was this section helpful?
+Yes No
+Available tools
+See the full list of available remote MCP server tools .
+An MCP tool is a function that the MCP server exposes to an AI agent. Each tool has a name, a description, and an input schema, which the agent’s client uses to decide when to call the tool and which arguments to send. For example, an agent might call a search tool to find CRM records, or a create tool to add a campaign.
+Tool availability varies by HubSpot subscription, user permissions, account configuration, and connector.
+The MCP server doesn’t have a tool for every HubSpot capability. If you need something the tools don’t cover, you can combine the MCP server with other ways to work with HubSpot:
+REST APIs: use HubSpot’s REST APIs for capabilities that aren’t available as MCP tools, or for unattended integrations and bulk operations.
+Agent CLI (BETA): use the Agent CLI to let your agent work with HubSpot data through a terminal interface.
+To browse each tool and its supported operations, see the full list of available remote MCP server tools .
+Was this section helpful?
+Yes No
+Limits
+Request limits
+The following limits apply to individual tool calls:
+Search: search_crm_objects supports up to five filter groups with up to six filters each, and returns a maximum of 200 results per page.
+Fetch by ID: get_crm_objects accepts a maximum of 100 object IDs per request.
+Owners: search_owners returns a maximum of 100 results.
+Properties: search_properties accepts a maximum of five keywords per request.
+These limits come from the HubSpot APIs that each tool calls. For example, search_crm_objects is subject to the same CRM search API limits as a direct REST API request.
+Each tool’s limits are also included in its description and parameter descriptions, so you can ask your agent for a tool’s limits, or view the tool’s input schema in your MCP client if supported. The tool definitions reflect the current limits, so use them as the most up-to-date source if they differ from the list above.
+Bulk operations
+The HubSpot MCP server doesn’t include tools for bulk import or export. To import or export large datasets, use the imports API and exports API .
+API rate limits
+MCP tool calls make requests to HubSpot’s APIs on your behalf, so they’re subject to the same API rate limits as direct REST API requests. Because MCP requests are authenticated with OAuth, the limits for OAuth-authenticated requests apply.
+The burst limit is tracked per connector and per HubSpot account where it’s installed, and there are no additional per-user or per-tool limits on the MCP server itself. Individual APIs can also have their own limits, such as the CRM search API limits that apply to search_crm_objects .
+Learn more about HubSpot’s API rate limits and the 429 response format in the API usage guidelines .
+Was this section helpful?
+Yes No
+Security, privacy, and compliance
+Data center location: your data center location is respected as data is routed through HubSpot servers.
+Data processing: your use of HubSpot services is governed by HubSpot’s Data Processing Agreement and Business Associate Agreement. Learn more in the HubSpot Knowledge Base .
+Audit logs: actions that create or update data through HubSpot’s built-in connectors are attributed in your account’s audit log to both the user and the connector. You can also retrieve account activity with the account activity API .
+If you’re using a built-in connector, visit HubSpot’s Knowledge Base for more information and frequently asked questions: Claude , ChatGPT , Gemini , or Microsoft Copilot .
+Connecting an AI tool to HubSpot with MCP?
+Compare approaches with other builders.
+Join the headless conversation
+Was this section helpful?
+Yes No
+Last modified on December 7, 2026
+Was this page helpful?
+Yes No

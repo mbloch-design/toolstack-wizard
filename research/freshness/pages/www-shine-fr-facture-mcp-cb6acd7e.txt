@@ -1,0 +1,64 @@
+Facturation électronique obligatoire depuis le 1er septembre Activer ma PA gratuite
+Petites entreprises
+Experts-comptables
+Shine MCP : gérez la facturation directement dans votre outil d'IA
+Connectez Shine Facture à votre assistant IA préféré : ChatGPT, Claude, Perplexity et bien d'autres. Il accède à vos données de facturation et de trésorerie en temps réel et vous pouvez l'interroger et piloter votre activité sans changer d'onglet.
+Découvrir → Créer un compte →
+Connectez Shine facture et votre outil d'IA
+Le MCP Shine est un connecteur sécurisé qui donne à votre outil d'IA un accès direct à vos données Shine, en temps réel. Vous n'avez plus besoin d'expliquer ou de copier/coller des informations dans le chat : il consulte vos informations et peut agir dessus, sous votre contrôle.
+Suivez ce qui se passe : réponses basées sur vos données en temps réel.
+→
+Déléguez des tâches : exécution d'actions simples, toujours avec votre validation.
+→
+Soyez guidé(e) : recommandations pour améliorer votre activité.
+→
+Ce que vous pouvez faire depuis votre assistant IA
+Interrogez vos données
+Votre outil d'IA lit vos données Shine Facture en temps réel et répond à vos questions dans le chat.
+"Quelles factures sont en attente de paiement ce mois-ci ?"
+"Montre-moi l'évolution de ma trésorerie sur les 6 derniers mois."
+"Combien j'ai encaissé ce mois-ci par rapport au mois dernier ?"
+Voir d'autres exemples →
+Exécutez des tâches
+Décrivez ce qu'il faut faire dans le chat, l'IA prépare le brouillon dans votre compte Shine. Rien n'est envoyé sans votre validation.
+"Crée un brouillon de facture pour Acme, 10h à 1 200 €."
+"Importe ce justificatif et prépare une facture d'achat."
+"Crée le client Suchart et un brouillon de devis à son nom"
+Voir d'autres exemples →
+Obtenez des recommandations
+L'IA interprète vos données, vous les explique et vous recommande quoi faire.
+"Que dois-je faire pour ces factures impayées ?"
+"Pourquoi mes revenus ont baissé ce trimestre ?"
+"Aide-moi à prioriser mes tâches."
+Voir d'autres exemples →
+Exemples de questions à poser à l'IA
+"Crée une facture pour Studio SARL avec 3 heures de conseil à 90 €."
+"Crée un brouillon de devis n°912 pour Acme"
+"Prépare un avoir de 150 € sur la facture n°132."
+"Ajoute le SIRET et l'adresse à la fiche client de Monsieur JARRET."
+"Liste les factures impayées et les clients à relancer."
+"Liste mes lignes bancaires sans factures associées."
+Le MCP Shine, simple et universel
+Compatible avec la plupart des outils d'IA
+Configuration en 2 minutes
+Un seule connexion nécessaire
+Tout est sécurisé, vous gardez le contrôle
+Rien ne part sans votre validation
+Vous devez confirmer tout envoi depuis Shine.
+Connexion sécurisée
+Authentification par OAuth, jamais de mot de passe partagé.
+Accès limité et révocable
+Votre outil IA ne voit que vos données, et vous coupez l'accès quand vous voulez.
+Questions fréquentes
+Qu'est-ce que le MCP Shine, concrètement ?
+Un connecteur qui donne à votre outil IA un accès direct à vos données Shine Facture (factures, devis, clients, transactions) pour répondre à vos questions et préparer des brouillons d'action, sans que vous ayez à changer d'onglet. Nous avons rédigé une liste plus exhaustive dans notre documentation technique ➡️ https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp .
+Mon outil IA peut-elle envoyer une facture sans mon accord ?
+Non. Toute création ou modification reste à l'état de brouillon : c'est vous qui validez et envoyez depuis Shine.
+Quels assistants IA sont compatibles ?
+Shine peut se connecter à n'important quel assistant IA compatible MCP. Entre autres, Claude, Claude Code, Cursor, ChatGPT, etc.
+Mes données sont-elles en sécurité ?
+La connexion se fait par OAuth, votre IA n'accède qu'aux données de votre compte, et vous pouvez révoquer l'accès à tout moment.
+Concrètement, comment connecter mon Shine à mon outil IA ?
+Vous pourrez vous connecter au MCP Shine depuis votre outil IA en ajoutant notre lien https://mcp.invoicing-accounting.shine.co/mcp dans la rubrique des connecteurs personnalisés.
+Pour vous connecter à Claude IA, c'est encore plus simple puisque nous sommes connectés en direct avec la plateforme. Pour en savoir plus ➡️ https://help.shine.fr/shine-facture/fr/articles/17430566-utiliser-shine-avec-claude-mcp
+Vous pouvez aussi consulter notre documentation technique pour plus d'information ➡️ https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp .

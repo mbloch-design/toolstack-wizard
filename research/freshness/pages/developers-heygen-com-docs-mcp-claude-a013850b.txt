@@ -1,0 +1,44 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Developer Guide
+API Reference
+MCP
+Skills
+CLI
+Changelog
+Get help
+HeyGen Documentation home page
+Search...
+⌘ K Ask Assistant ⌘ I
+Search...
+Navigation
+Claude Web
+Developer Guide
+API Reference
+MCP
+Skills
+CLI
+Changelog
+Get help
+Claude Web
+Copy page Copy page
+Connect HeyGen to Claude and make AI avatar videos from a chat.
+Copy page Copy page
+Make HeyGen videos from a Claude chat. Requires a paid Claude plan; a HeyGen Creator plan or above is recommended.
+1
+Add the connector
+In Claude, go to + → Connectors → Manage connectors → + Add custom connector . Name it HeyGen and paste this URL:
+https://mcp.heygen.com/mcp/v1
+2
+Connect your HeyGen account
+Click Connect and approve access on HeyGen.
+3
+Ask for a video
+Generate a video using HeyGen MCP about the difference between Skills and MCP.
+Claude picks the avatar, writes the script, and renders the video. Finished videos also appear in Projects in HeyGen.
+Set the HeyGen connector to Always Allow to skip permission prompts.
+⌘ I

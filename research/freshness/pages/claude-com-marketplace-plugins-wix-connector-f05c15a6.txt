@@ -1,0 +1,60 @@
+Skip to main content
+Contact sales Try Claude
+Wix
+Create a website or online store, get a domain, and manage it all on Wix
+Add to Claude
+(opens in new tab)
+Developer tier
+Verified plugins come from developers whose identity Anthropic has verified. Learn more .
+Verified
+Categories Websites
+Made by Wix
+(opens in new tab)
+Sign-in Required
+Plugin URL https://mcp.wix.com/mcp
+Listed January 2026
+More info Documentation (opens in new tab) Support (opens in new tab) Privacy policy (opens in new tab)
+Create a professional website from a prompt, or bring a site you built with code or another AI tool and publish it with reliable hosting and your own domain. Then run your business from the same place: sell products and take payments, schedule appointments, manage events, keep track of your customers, and update your content and forms, all just by asking the chat. From a landing page to a full online business, Wix gets you online in minutes and helps you grow.
+Tools
+WixREADME
+SearchWixWDSDocumentation
+SearchWixRESTDocumentation
+SearchWixSDKDocumentation
+SearchBuildAppsDocumentation
+SearchWixHeadlessDocumentation
+ReadFullDocsArticle
+ReadFullDocsMethodSchema
+CallWixSiteAPI
+ListWixSites
+ManageWixSite
+SupportAndFeedback
+Only use plugins from developers you trust. Anthropic does not control which tools developers make available and cannot verify that they will work as intended or that they won’t change.
+Related plugins
+View all plugins
+Shopify
+Anthropic verified
+Build, manage, and analyze your Shopify store
+Add Shopify in Claude (opens in new tab)
+HubSpot
+Anthropic verified
+Auto-connect
+CRM context for every answer, insight, and action
+Add HubSpot in Claude (opens in new tab)
+Firecrawl
+Anthropic verified
+Search and extract web data
+Add Firecrawl in Claude (opens in new tab)
+Playwright
+Anthropic verified
+Browser automation and end-to-end testing MCP server by Microsoft. Enables Claude to interact with web pages, take screenshots, fill forms, click elements, and perform automated browser testing workflows.
+Add Playwright in Claude (opens in new tab)
+Netlify
+Anthropic verified
+Create, deploy, manage, and secure websites on Netlify.
+Add Netlify in Claude (opens in new tab)
+Lovable
+Anthropic verified
+Auto-connect
+Build, iterate, inspect, and deploy Lovable apps
+Add Lovable in Claude (opens in new tab)
+View more

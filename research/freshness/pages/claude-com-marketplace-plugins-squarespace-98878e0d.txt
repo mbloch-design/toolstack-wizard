@@ -1,0 +1,68 @@
+Skip to main content
+Contact sales Try Claude
+Squarespace
+Find a domain name for your next idea, and run your Squarespace store's orders, products and customers, all from Claude.
+Add to Claude
+(opens in new tab)
+Developer tier
+Verified plugins come from developers whose identity Anthropic has verified. Learn more .
+Verified
+Categories Commerce & shopping , Productivity , Sales & marketing
+Made by Squarespace
+(opens in new tab)
+Sign-in Not required
+Plugin URL https://mcp.squarespace.com/mcp
+Listed October 2026
+More info Documentation (opens in new tab) Support (opens in new tab) Privacy policy (opens in new tab)
+Find a name and a domain for your next idea. Ask Claude whether a domain is available and what it costs, or get name ideas that fit your business.
+Already selling on Squarespace? See your latest orders, add and update products, and keep your customer contacts up to date, all in the same conversation.
+Tools
+account_websites_list
+squarespace_create_contact
+squarespace_create_gift_card_product
+squarespace_create_physical_product
+squarespace_create_service_product
+squarespace_generate_domain_names
+squarespace_get_contact
+squarespace_get_order
+squarespace_get_product
+squarespace_list_store_pages
+squarespace_query_contacts
+squarespace_query_orders
+squarespace_query_products
+squarespace_search_domains
+squarespace_update_contact
+squarespace_update_product
+Only use plugins from developers you trust. Anthropic does not control which tools developers make available and cannot verify that they will work as intended or that they won’t change.
+Related plugins
+View all plugins
+HubSpot
+Anthropic verified
+Auto-connect
+CRM context for every answer, insight, and action
+Add HubSpot in Claude (opens in new tab)
+Wispr Flow
+Anthropic verified
+Auto-connect
+Your meetings, notes, and tasks from Wispr Flow — now native context for Claude.
+Add Wispr Flow in Claude (opens in new tab)
+Notion
+Anthropic verified
+Auto-connect
+Connect your Notion workspace to search, update, and power workflows across tools
+Add Notion in Claude (opens in new tab)
+Atlassian
+Anthropic verified
+Auto-connect
+Search, read and update Jira, Confluence, Bitbucket, Loom and other Atlassian apps with your existing Atlassian permissions.
+Add Atlassian in Claude (opens in new tab)
+Shopify
+Anthropic verified
+Build, manage, and analyze your Shopify store
+Add Shopify in Claude (opens in new tab)
+Linear
+Anthropic verified
+Auto-connect
+Manage issues, projects & team workflows in Linear
+Add Linear in Claude (opens in new tab)
+View more

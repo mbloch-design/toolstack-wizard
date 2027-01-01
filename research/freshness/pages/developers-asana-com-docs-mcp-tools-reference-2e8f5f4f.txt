@@ -1,0 +1,177 @@
+For AI agents: the docs index is at https://developers.asana.com/llms.txt. Append .md to any documentation page URL to get its markdown version.
+Jump to Content
+Home Guides API Reference App directory Docs Forum My apps
+Guides
+App directory Docs Forum My apps
+MCP Tools Reference
+The Asana V2 MCP server exposes a set of tools that allow AI assistants to read from and write to your Asana workspace. This page describes the tools, what they do, and when to use them. Availability and tool versions can vary by client and rollout. Use tools/list in your connected client to see which tools are available to your session.
+🚧
+This list changes over time. Tools may be added, updated, or deprecated as the tool set evolves. Always use the tools/list MCP command in your client to get the current tool schemas. Subscribe to the developer changelog for update notifications.
+How to use this reference
+Tools are grouped into three categories:
+Read tools return data from your workspace without making any changes.
+Write tools create, modify, or delete data in your workspace.
+Interactive tools display task search results or let you review a task or project before creating it. Availability depends on whether the client supports interactive apps.
+Access and permissions: MCP apps in Asana do not use permission scopes. When a user authorizes an MCP client, the token automatically requests full access to all available tools. Once authorized, a tool cannot access projects, tasks, or data that the authenticated user does not already have permission to view in Asana.
+Read tools
+Tool
+Description
+Example prompts
+search_objects
+Searches across Asana objects such as tasks, projects, project templates, portfolios, goals, teams, users, AI Teammates, tags, and custom fields by name or description. Returns the most relevant matches based on recency and usage, and is the recommended first step for finding an object.
+"Find the onboarding project template" / "Find the AI Teammate named Triage Bot"
+get_task
+Returns full details for a task, including assignee, dates, custom fields, projects, dependencies, followers, parent, section memberships, and likes. Recent comments and subtasks are included by default.
+"Show me the details of this task" / "What are the subtasks on the Website Redesign task?"
+get_task_stories
+Returns the activity feed for one or more tasks, including comments and system activity such as assignments, completion changes, due date changes, and project additions. Results can be narrowed to comments only or to activity created after a given time.
+"What changed on this task?" / "Summarize activity across these tasks"
+get_tasks
+Lists tasks in a project, section, tag, user task list, or workspace, with optional filters for assignee and modification or completion dates. Returns task names and IDs.
+"List all incomplete tasks in the Marketing project" / "Show me tasks assigned to me that were modified this week"
+get_my_tasks
+Returns tasks assigned to the authenticated user, optionally limited to incomplete tasks or to tasks completed since a given date.
+"What tasks do I have?" / "Show me my incomplete tasks"
+get_notifications
+Lists Inbox notifications for the authenticated user, including who triggered each notification and the work objects it relates to.
+"What needs my attention in Inbox?" / "What happened while I was away?"
+search_tasks
+Searches task names, descriptions, and comments with full-text search and advanced filters such as assignee, dates, projects, sections, tags, and custom fields. Available on Premium accounts only.
+"Find all overdue tasks assigned to me" / "Search for tasks mentioning 'API redesign' due this month"
+get_project
+Returns project details, including name, description, owner, members, current status, task counts, and optionally its sections. A null task count or sections value means the data could not be retrieved, not that it is zero or empty.
+"Show me the details of the Product Launch project" / "What sections does Sprint 12 have?"
+get_projects
+Lists projects in the workspace, optionally filtered by team, with task counts included by default. A null task count means the counts could not be retrieved, not that the project has no tasks.
+"List all active projects" / "Show me projects for the Engineering team"
+get_portfolio
+Returns details for a portfolio, including its name, owner, and projects.
+"Show me the details of the Q4 portfolio"
+get_portfolios
+Returns a list of portfolios owned by the authenticated user in the current workspace.
+"What portfolios do I own?" / "List all my portfolios"
+get_items_for_portfolio
+Returns the items inside a portfolio, including projects and goals with their names and IDs.
+"What projects are in the Company Goals portfolio?" / "List the items in this portfolio"
+get_status_overview
+Returns an aggregated status report for projects and portfolios matching one or more keywords, including project details, tasks, and status updates. It handles its own search internally, so no separate search is needed first.
+"Give me a status overview of the Rebrand initiative" / "What's the current status of Q2 planning?"
+get_attachments
+Returns attachments for a task, project, or project brief. Includes file names, download URLs, and view URLs.
+"What files are attached to this task?" / "Show me the attachments on the Design Spec project"
+get_user
+Returns a user's name, email, and workspaces, looked up by GID or email address. Returns the authenticated user when no user is specified.
+"Who am I authenticated as?"
+get_me
+Returns the name, email, and workspace memberships of the currently authenticated user. Use when you need specific details about the authenticated user rather than just their GID.
+"What account am I logged in as?" / "Show me my user details"
+get_users
+Lists users in the workspace or the members of a specific team, sorted by name and without pagination. Requests that match more than 2,000 users fail.
+"Who is on the Engineering team?" / "List users in the workspace"
+get_teams
+Returns a list of teams in the workspace. Optionally filter to only teams a specific user belongs to.
+"List all teams in the workspace" / "What teams is this user a member of?"
+get_agent
+Returns the full record for a single AI Teammate, including its name, description, behavior guidance, workspace, and photo.
+"Show me the details of this AI Teammate" / "What does the Triage Bot agent do?"
+get_workspace_agents
+Lists the AI Teammate agents configured in the workspace, with each agent's GID, name, and type. Returns AI Teammates only, not human users.
+"What AI Teammates are configured in this workspace?" / "List all available agents"
+get_table
+Returns a single table, optionally with its custom field schema.
+"Show me the details of this table" / "What fields does the Vendors table have?"
+get_tables
+Lists tables in the workspace.
+"List all tables in the workspace"
+get_record
+Returns a single record, including its most recent comments and activity by default.
+"Show me the details of this record" / "What comments are on this record?"
+get_records
+Lists the records in a single table, with optional filtering by modification date and sorting by creation date.
+"List all records in the Vendors table" / "Show records modified since last Monday"
+search_records
+Searches records across the workspace or within specific tables, filtering by name, teams, followers, creation date, and custom fields.
+"Find records named 'Acme' in the Vendors table" / "Search for records created this week"
+Write tools
+Tool
+Description
+Example prompts
+create_tasks
+Creates one or more tasks immediately, up to 50 per call, without a preview or confirmation step. Returns the created tasks, any failures, and a summary.
+"Create tasks for each item in this list" / "Add three subtasks to this parent task"
+create_project
+Creates a project immediately, optionally with sections and tasks in a single operation. If no team is specified, the project is associated with a default team.
+"Create a project for the Q4 launch with Backlog and In Progress sections" / "Set up a new project for the design team"
+create_task_from_template
+Lists a project's task templates or creates a task from one, matching templates by ID or exact name. Task creation runs asynchronously and may still be in progress when the tool returns.
+"Show the task templates in this project" / "Create a task from the Bug Report template"
+create_project_from_template
+Creates a project from a project template, optionally assigning dates and roles. Creation runs asynchronously, and the new project does not inherit the template's team unless one is specified.
+"Create an onboarding project from our standard template"
+update_project
+Updates a project's details, dates, owner, appearance, privacy, archive status, custom field values, sections, members, and task custom field settings. Adding members, making the project public, or changing default access requires explicit user confirmation, and some changes may apply even if others fail.
+"Archive the completed launch project" / "Add a Review section to this project"
+update_tasks
+Updates one or more tasks, up to 50 per call, including names, assignees, dates, descriptions, completion, parents, dependencies, projects, followers, and custom fields. Reports successes and failures separately, and a failed task may still have some changes applied.
+"Mark these tasks as complete" / "Move these tasks to the Launch project"
+update_notifications
+Marks one or more of the authenticated user's Inbox notifications as read or unread.
+"Mark these notifications as read" / "Mark this notification as unread"
+delete_task
+Deletes a task and any subtasks that are not also members of another project. Use care when deleting tasks.
+"Delete this duplicate task"
+add_comment
+Adds a comment to a task, with support for rich text, @-mentions, and pinning. Intended for human-authored discussion, not for actions Asana already logs automatically, such as assignments or status changes.
+"Add a comment saying the design files are ready for review" / "Post a summary of today's decisions to this task"
+create_project_status_update
+Posts a status update to a project or portfolio, marked as on track, at risk, off track, on hold, not started, or complete. Returns the created update with its author, timestamp, and link.
+"Post a green status update to the Q3 Roadmap project saying we are on track" / "Mark the Product Launch portfolio as at risk"
+create_table
+Creates a table in the workspace, optionally with an initial custom field schema of existing or new fields. The table is still created if some fields fail to be added.
+"Create a Vendors table with a Status field and a Contract value field"
+update_table
+Renames a table and/or adds or removes individual custom fields from its schema. Each change affects only the fields it names, so the schema is never replaced as a whole.
+"Rename this table to Approved Vendors" / "Add a Renewal date field to this table"
+create_records
+Creates up to 50 records in one call, with optional values for custom fields already on the table. Can prevent duplicate records within a table.
+"Add these vendors as records in the Vendors table"
+update_records
+Updates the names or custom field values of up to 50 records in one call.
+"Rename this record" / "Set the status of these records to Approved"
+delete_record
+Permanently deletes a record. This cannot be undone through this tool.
+"Delete this duplicate record"
+add_record_comment
+Adds a comment to a record, with optional rich text formatting and pinning.
+"Comment on this record that the contract was signed"
+Interactive tools
+These tools display interactive search results or a draft for review before creation in clients that support interactive apps. Use tools/list to check the available preview tools and their schemas. Other clients can use the standard read and write tools.
+Tool
+Description
+Example prompts
+create_task_preview
+Drafts a task for review before creation. Supports project and section selection, subtasks, rich text descriptions, and editing after creation.
+"Let me review a follow-up task before creating it" / "Preview a task with two subtasks"
+create_project_preview
+Drafts a project plan with sections and tasks for review before creation. Supports subtasks, rich text task descriptions, and editing after creation.
+"Preview a project plan for our Q4 launch" / "Let me approve the website redesign plan before creating it"
+search_tasks_preview
+Searches tasks and displays results in an interactive UI. Supports text search, assignees, project, due and start date ranges, and completion status.
+"Show me a visual list of tasks due this week" / "Find incomplete tasks assigned to me"
+Tips for developers
+Migrating from V1? Tool names in V2 no longer use the asana_ prefix. Task creation and updates use create_tasks and update_tasks . Many tools that previously required a workspaceGid parameter no longer do, because workspace scope is set at authorization time. Review the V2 changelog post for the full list of what was renamed, consolidated, and dropped.
+Use tools/list for current schemas. Tool parameters may change over time. The authoritative source for parameter names, types, and constraints is the tools/list MCP command, not this page.
+Check batch results. Task creation, task updates, project creation with sections and tasks, project updates, record creation, record updates, table creation, and table updates can partially succeed. Inspect failures before retrying so you do not repeat changes that already succeeded.
+Tokens are workspace-scoped. When you authorize an MCP session, you select a specific workspace. All tool calls in that session are scoped to that workspace. To work across multiple workspaces, you need separate sessions.
+MCP tokens do not work with the Asana REST API. Tokens issued for MCP apps are valid only for the MCP server. For standard API access, create a separate app and authenticate through the standard OAuth flow.
+App visibility can be limited to specific workspaces for private apps. In the Asana developer console under "Manage distribution", you can control which workspaces' users are allowed to see your app.
+Related resources
+Using Asana's MCP Server : setup and connection guide for end users
+Integrating with Asana's MCP Server : OAuth app registration and authorization flow for developers
+Connecting coding clients to Asana's V2 server : setup instructions for Claude Code, Cursor, VS Code, Codex, and more
+API changelog : subscribe for API and MCP updates
+Updated 22 days ago
+Did this page help you?
+Yes
+No
+Copy Page

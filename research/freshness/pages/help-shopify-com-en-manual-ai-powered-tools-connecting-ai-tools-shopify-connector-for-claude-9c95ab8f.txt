@@ -1,0 +1,170 @@
+Help
+Start for free
+Log in
+Contents
+Shopify connector for Claude
+You can use the Shopify connector for Claude to create or manage a Shopify store without leaving your chat. You can describe a business that you want to start and create a store from your chat before you sign up for Shopify, or you can connect a store that you already own.
+Standard Shopify plan pricing applies to a store that you create or run using Claude, and there's no extra Shopify fee for using the connector. You pay any Claude subscription costs to Anthropic rather than to Shopify.
+Note
+Claude is operated by Anthropic, and its interface isn't managed by Shopify. For help with Claude itself, refer to using connectors to extend Claude's capabilities .
+On this page
+Actions the Shopify connector for Claude supports
+Considerations for using the Shopify connector for Claude
+Installing the Shopify connector for Claude
+Building your store with Canvas from Claude
+Managing your store from Claude
+Sourcing products from Shopify Collective
+Achieving the best results with the Shopify connector for Claude
+Getting help with the Shopify connector for Claude
+Actions the Shopify connector for Claude supports
+To start, open Claude and ask for Shopify. For example, you can ask Claude to help you create a Shopify store for your handmade candle business.
+The connector supports the following actions:
+Create a store before you sign up : Describe what you want to sell, and the connector creates a store that you can view and build on before you have a Shopify account. Refer to building a store from Claude .
+Build your store : Ask the connector to add products, create collections, update prices and descriptions, or change your store's design from the chat.
+Start from a sample catalog : Describe what you sell, and the connector suggests sample catalogs from mock.shop with links to preview them. Choose a catalog, and the connector copies a starter set of its collections and products into your store. For a store that you haven't saved yet, the connector can also copy the catalog's design. Sample products are a starting point, so review and replace them before you start selling.
+Save your store : Save your store to a Shopify account to become the store owner. To finish setup after you save a store, refer to setting up a store created with an AI tool or vibe code partner .
+Manage a store that you own : Connect a store that you already own, and then work with your products, collections, inventory, orders, customers, discounts, and analytics. You need to sign in to your Shopify store and approve access for Claude.
+Sell digital products : Turn a file or a link into a digital product with automatic delivery, and publish it to your online store. Refer to selling digital products from an AI tool .
+Source products from Shopify Collective : Describe the products that you want to sell, and then import matching Shopify Collective products that Claude recommends. Refer to sourcing products from Shopify Collective .
+What the connector can do in your store depends on the data access that you approve and on your user permissions. Claude applies its own access controls as well, so a connection can be limited to specific conversations or restricted by whoever owns your Claude workspace. To review the Shopify side of access, refer to authorizing AI tool access to your store .
+Considerations for using the Shopify connector for Claude
+Your Shopify admin is the main place to manage your business. The connector can help you start a store and handle some tasks, but it doesn't replace your Shopify admin, and it doesn't replace Sidekick , the Shopify AI-powered commerce assistant.
+A connected AI tool works within the data access that you approve, and some changes to your store can be made only in your Shopify admin. Review the following considerations:
+Deleting a theme : A connected AI tool can edit any theme, including your live theme, and it can publish a theme after you confirm. It can't delete a theme. To delete a theme, use your Shopify admin.
+Changing store settings : A connected AI tool can't change settings such as your plan, payments, taxes, or domains.
+Editing data without write access : A connected AI tool can read data but not change it, unless you approve write access. Access also depends on the permissions of the staff account that the tool acts through. Some connector actions are read-only by design, which the AI tool's provider controls.
+Moving money : A connected AI tool can't issue refunds, cancel or capture orders, mark orders as paid, process returns, or create and adjust gift cards. These actions are blocked even when you approve write access. A tool that has write access can still edit an order, including an order that's already paid.
+Changing many items at once : A connected AI tool changes items one at a time, so a large batch can stop partway, and some actions cover only a limited number of items. If a batch doesn't complete, then finish it in your Shopify admin.
+Finishing your store setup : A connected AI tool can help with some tasks, but your Shopify admin is still required for payments, taxes, domains, and launch readiness.
+Installing the Shopify connector for Claude
+The Shopify connector for Claude isn't available on the Shopify App Store. You install it from Claude, on the Shopify connector for Claude install page . Installing the connector means that you connect Claude to Shopify, and you're redirected to your Shopify admin to approve the data access that the connector requests.
+Use a desktop browser for setup. Whether the connector is available on a mobile device depends on Claude.
+For the full authorization flow, including how to approve a data access level, switch stores, and revoke access, refer to authorizing AI tool access to your store .
+Building your store with Canvas from Claude
+You can create a Shopify store from Claude before you sign up for Shopify. Describe the business that you want to start, and the connector creates a store and gives you a link to view it. You can keep building the store in your chat, and then save it to a Shopify account when you're ready.
+In Claude, the connector can display screenshots of your store in the chat, and it opens an upload box so that you can add your own images.
+Use a prompt such as Create a Shopify store for my handmade candle business .
+Understanding unsaved stores
+Until you save it, your store isn't connected to a Shopify account. To avoid losing your progress, save your store when you're ready to keep it. Review the following details about a store that you haven't saved yet:
+The store starts with a Canvas theme.
+The storefront is password protected, so customers can't buy from it.
+Anyone who has the store's address can view the store and make changes to it from an AI tool. Share the address only with people you trust.
+The store is set up for the country that you give the connector, or for the United States if you don't give one. A test checkout works only when the store's country matches the country that you're in.
+Products that you add are set to active and published to your online store.
+The connector can change anything that customers view on your storefront. Other actions, such as checking orders or analytics, ask you to sign in first.
+A store that the connector creates is a starting point rather than a finished store, and it can include sample content. Before you start selling, review and update your product names, descriptions, images, prices, store policies, shipping and payment settings, and domain settings in your Shopify admin.
+Viewing your store
+The link to view your store expires after about 30 minutes. If a link expired, then ask the connector for a new one.
+Use a prompt such as Give me a new link to view my store .
+Adding products and collections from Claude
+You can ask the connector to build out anything that customers view on your storefront, before and after you save the store. For example, the connector can add products, create collections, update prices and descriptions, and change your store's design.
+Use a prompt such as Add 3 scented candles for $24 USD each, and put them in a collection called Best sellers .
+Starting from a sample catalog
+You can start with a mock.shop sample catalog instead of an empty store. Describe what you sell, and the connector suggests sample catalogs with links to preview them.
+The connector can copy a catalog's design only to a store that you haven't saved yet, and only when the catalog includes a design. For a store that you've connected, the connector copies sample products only. Choose a catalog, and then choose what to copy into your store from the following options:
+Sample products : The connector copies a starter set of the catalog's collections and products, and publishes them to your online store.
+Design : The connector replaces your store's home page, header, footer, colors, and fonts with the catalog's design. If your store has no products yet, then the home page stays empty until you add products.
+Both : The connector copies the sample products and the design.
+Copying a design replaces earlier edits to those parts of your theme. If your theme has edits that the connector hasn't committed yet, or you changed the design after you copied an earlier catalog's design, then the connector doesn't replace your changes.
+Sample products are a starting point, so review and replace them before you start selling.
+Use a prompt such as Start my candle store from a sample catalog .
+Editing your theme from Claude
+You can ask the connector to change your store's design, such as its colors, fonts, layout, or page content. This works on a store that you haven't saved yet and on a store that you've connected.
+The connector edits your theme's files, and the edits stay pending until the connector commits them. To check an edit before it's committed, ask for a screenshot of the page. Screenshots include pending edits. Committing saves the edits as a new version in your theme's history.
+Use a prompt such as Make the header background dark green and use a serif font for headings .
+Where committed edits are saved depends on the store:
+A store that you haven't saved yet : The edits are saved to your store's live theme.
+A store that you've connected : The edits are saved to the theme that the connector edited. The connector doesn't make a copy of your theme unless you ask for one. If the connector edited your live theme, then the edits are kept as a saved version, and your customers don't view them until you ask the connector to publish them. If it edited an unpublished theme, then ask the connector to publish the theme, or publish it from Online Store > Themes in your Shopify admin. The connector always asks you to confirm before it publishes a theme.
+Adding images to your store
+To add your own images, ask the connector to upload them. The connector opens an upload box in the chat, and then it can add the files that you upload to your products. Each file can be up to 20 MB, and video and 3D model files aren't supported. Before you save your store, you can upload images only, in JPEG, PNG, GIF, WebP, or HEIC format.
+You can also give the connector a link to an image on the web. An image link must be a public web address.
+Saving your store
+When you're ready to keep the store, save it to a Shopify account. Saving the store connects it to your account and makes you the store owner.
+Ask the connector for a link to save your store, open the link, and then sign in to Shopify or create a Shopify account. The save link can take a few minutes to be ready after the store is created.
+Use a prompt such as Give me the link to save my store .
+After you save the store, connect the connector to it to keep working on it from Claude. To review how connecting works, refer to authorizing AI tool access to your store . To finish setting up your account and choose a plan, refer to setting up a store created with an AI tool or vibe code partner .
+Managing your store from Claude
+The Shopify connector for Claude works with the store that you connect to it. You can ask which store the connector is connected to. You can also switch to another store that you own. To review how connecting and switching work, refer to authorizing AI tool access to your store .
+You can ask Claude for business name and domain name ideas before you connect or create a store. The connector doesn't check whether a domain is available or what it costs. To check a domain and buy it, use the Shopify domain name search .
+What the connector can change depends on the data access that you approve and on your user permissions. When the connector takes an action in your store, your chat displays the name of the action as it runs.
+Adding and editing products
+You can build and maintain your product catalog from your chat. The connector supports the following product actions:
+Create a product with a title, description, price, variants, options, and inventory tracking.
+Update a product's title, description, status, images, variant prices, or SKUs.
+Rename variant options, such as color or size names.
+Search your catalog by keyword, or open a single product for its full details.
+Set products to active, draft, or archived, either by naming the products or by choosing a collection.
+Use a prompt such as Add a Vanilla Bean Candle for $24.95 USD .
+Name the product and the price, and the connector writes a description and creates the product. If you include details such as variants, tags, or inventory tracking, then the connector uses what you give it instead of generating its own.
+If you're still deciding what to sell, then describe a product or a category and ask for suggestions. The connector displays sample products that you can browse and add to your store.
+Selling a digital product
+You can sell a file or a link as a digital product from your chat. The connector creates the product, attaches the file or the link, and turns on automatic delivery, so a customer who buys the product is emailed a link to download the file or open the linked content.
+Use a prompt such as Sell my knitting pattern PDF on my Shopify store for $12 USD .
+Steps:
+Ask the connector to sell your file, and name the price or say that it's free. To sell a link instead, give the URL, and the connector attaches it without a separate upload.
+If the Digital Products app isn't installed on your store yet, then click Install in the chat to install the app from your Shopify admin. There's no separate permissions screen. When the installation is finished, go back to the chat and tell the connector to continue.
+If you're selling a file, then select it in the file picker that the connector opens in the chat. Your browser uploads the file directly to Shopify rather than through the conversation.
+When you're ready to sell the product, publish it. If the connector doesn't offer to publish it, then ask it to.
+For the whole flow, including what to review in your Shopify admin afterward, refer to selling digital products from an AI tool .
+Looking up orders
+The connector looks up your orders. It supports the following order actions:
+List your recent orders with the customer, totals, and payment and fulfillment status.
+Open a single order for its line items, fulfillment status, shipping address, and tracking.
+Use a prompt such as Show me my 10 most recent orders .
+Ask for the orders that you want by number, date, or status, and then ask about a single order to get its details. To refund, cancel, or capture payment for an order, or to mark it as paid, use your Shopify admin.
+Checking your store's analytics
+The connector answers questions about your sales, orders, products, customers, and fulfillment from your store's analytics data. It reads this data and doesn't change it.
+Use a prompt such as Show me my total sales for the last 30 days, broken down by product .
+Ask one question at a time. Short, specific questions work best, and a question that layers several comparisons and filters together can fail or return a result that's hard to read. Other questions that work well include What's my average order value this month compared to last month? and How many new versus returning customers did I get this month?
+Organizing products into collections
+You can group products into collections and publish them to your online store. The connector supports the following collection actions:
+Create a manual collection from products that you choose.
+Create a smart collection from rules that add matching products automatically.
+Update a collection's title, description, image, sort order, or rules.
+Add products to a collection that already exists.
+Search your collections, or open a single collection for its details.
+Use a prompt such as Make a Holiday Gifts collection with my three bestsellers .
+Name the collection and say which products belong in it. To build a collection that maintains itself, describe the rule instead, such as every product over a certain price or with a particular tag.
+Managing your inventory
+The connector reads and sets your stock counts. It supports the following inventory actions:
+Check the stock for every variant of a product across your locations.
+Set the quantity available for an item at a specific location, with a reason such as received, correction, or damaged.
+Use prompts such as How many Vanilla Bean Candles are left? and then Set it to 40 .
+Check a count before you change it. The connector reads the current quantity first, so an update stops safely if the count changed after the connector looked.
+Looking up customers
+The connector looks up your customer records. You can look up customers by name, email, location, or tag, and review each customer's order count and total spend.
+Use a prompt such as Show my top-spending customers .
+Name the customer or describe the group that you want.
+Creating discount codes
+The connector creates discount codes. A code can apply to your whole store, to particular products, or to a collection, and you can add a minimum purchase requirement, a start date, and rules for who can use it.
+Use a prompt such as Make a 15 percent off code called COZY15 .
+Name the code, the amount or percentage off, and who can use it.
+Working with pages, menus, and other store data
+Some parts of your store have no dedicated action in the connector, and the connector works with them through the Shopify Admin API instead. This covers your pages, blogs, navigation menus, metafields, markets, and translations. The connector asks you to confirm before it makes a change of this kind.
+Use prompts such as Create an About page about my brand story and Add my About page to my main menu and label it About us .
+Say what you want to create or change, and where it belongs. Results vary more for these changes than for the actions that have a dedicated name, so review what the connector built in your Shopify admin before you rely on it.
+Updating a theme after changes in the Shopify admin
+The connector edits a theme through a working copy of the theme files, which it loads from Shopify the first time that it works on that theme. Changes that are made later in your Shopify admin aren't in the working copy. These include changes from the theme editor, the code editor, and apps.
+The actions in this section are available only for a theme that you can edit, on a store that you've connected. Your store's plan must also include theme editing.
+Use a prompt such as Rebase my live theme onto the current version in my Shopify admin .
+You can ask the connector for the following actions:
+Rebase : The connector loads your current theme from Shopify into the working copy, and keeps its changes that aren't on Shopify yet. If the connector can't combine its changes with the changes from your Shopify admin, then the rebase stops and nothing changes. Your live theme doesn't change.
+Reset : The connector loads your current theme from Shopify into the working copy, and discards its changes that aren't on Shopify yet. Ask for a reset only when you want to discard those changes. Your live theme doesn't change.
+Publish with force : The connector publishes its changes to your live theme, and replaces the changes that were made in your Shopify admin after it last loaded the theme. Ask to publish with force only when you want to discard those changes from your Shopify admin.
+If a publish from the connector stops because your theme changed in your Shopify admin, then ask the connector to rebase the theme. After the rebase succeeds, ask the connector to publish again.
+If the rebase stops because the connector can't combine the changes, then choose the version to keep. Ask for a reset to keep your Shopify admin version, or publish with force to keep the connector's version. If the rebase stops for a different reason, such as another update to the theme that's still in progress, then don't reset or publish with force. Ask the connector to rebase the theme again later.
+Sourcing products from Shopify Collective
+You can ask Claude to find Shopify Collective products that match your business idea or aesthetic. For example, you might ask Claude to find Mediterranean home decor products that you can sell. Claude searches Shopify Collective catalogs and displays matching products for you to import to your store.
+If you don't already have the Shopify Collective app installed, then you're prompted to install it when you import a product, and the import completes after the app is installed.
+Products that you import are displayed in your store as Collective products, and you manage them the same way as any other Collective import. The supplier controls inventory and fulfillment, and you set the retail price. You can view and manage them in the Products section of your Shopify admin. To learn more, refer to using AI tools to source Collective products .
+Achieving the best results with the Shopify connector for Claude
+Mention Shopify by name in your chat request so that Claude uses the connector rather than answering from general knowledge, and confirm that the connector is turned on for your conversation. If the connector is off, or if you don't name Shopify, then Claude might reply with instructions for you to carry out in your Shopify admin instead of making the change for you.
+Keep your requests to one task at a time. Analytics questions in particular work best when they're short and specific, so ask a follow-up question rather than layering several comparisons and filters into a single request.
+Getting help with the Shopify connector for Claude
+Where you go for help with the Shopify connector for Claude depends on whether you noticed the issue in Claude or in your Shopify admin.
+Contact Anthropic for issues with Claude itself, such as signing in to Claude, your Claude subscription, connector access, or Claude not loading. For help from Anthropic, refer to using connectors to extend Claude's capabilities .
+Contact Shopify Support for issues with your Shopify account or your store. For a breakdown of who to contact for each type of issue, refer to getting help with a store created with an AI tool or vibe code partner .
+If Claude responds with general advice after you ask for the Shopify connector by name and you confirm that the connector is turned on, then the issue is with connector access in Claude rather than with your Shopify store.
+If you switch the connector to a different store and it keeps asking you to authorize the store that you left, then start a new conversation. A conversation that started before you switched stores can continue to use the earlier connection.
+Leave feedback
+Chat with us

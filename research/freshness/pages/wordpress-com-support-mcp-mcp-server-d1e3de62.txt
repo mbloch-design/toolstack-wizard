@@ -1,0 +1,306 @@
+Build and run your site from ChatGPT
+Build
+Website
+Ecommerce
+AI website builder
+Publish
+Blog
+Newsletter
+Hosting
+Managed hosting
+Agency hosting
+Site migration
+Enterprise hosting
+WordPress VIP
+Domains
+Find a domain
+Transfer a domain
+Email
+Professional email
+Affiliates
+Affiliate program
+AI New
+AI tools
+MCP
+WordPress Agent
+WordPress Studio
+Tools & Services
+Business name generator
+Logo generator
+Hire an expert
+Site profiler
+Newspack
+For Developers
+Developer tools
+Developer blog
+REST API
+Docs
+Features
+Themes
+Plugins
+View all features
+Discover
+Latest news
+Browse blogs
+Back
+Products
+Resources
+Support
+Pricing
+Build
+Website
+Ecommerce
+AI website builder
+Publish
+Blog
+Newsletter
+Hosting
+Managed hosting
+Agency hosting
+Site migration
+Enterprise hosting
+WordPress VIP
+Domains
+Find a domain
+Transfer a domain
+Email
+Professional email
+Affiliates
+Affiliate program
+AI New
+AI tools
+MCP
+WordPress Agent
+WordPress Studio
+Tools & Services
+Business name generator
+Logo generator
+Hire an expert
+Site profiler
+Newspack
+For Developers
+Developer tools
+Developer blog
+REST API
+Docs
+Features
+Themes
+Plugins
+View all features
+Discover
+Latest news
+Browse blogs
+Get Jetpack app
+Manage your site on mobile
+Download
+Log in
+Get started
+Guides / Plugins and tools / AI / WordPress.com MCP server for developers
+WordPress.com MCP server for developers
+Last reviewed on December 17, 2026
+Ask AI to do this
+Works with:
+ChatGPT Starts a chat for this guide Also works in Codex
+Claude Starts a chat for this guide Also works in Claude Code
+Cursor Opens the setup page
+VS Code Copies a setup command
+Microsoft Copilot Opens the setup steps Needs Microsoft 365 Copilot Cowork
+Google Antigravity Opens the setup page
+More AI tools Claude Code, or copy instructions for any AI tool
+Choose your AI tool
+We copy instructions for this guide. Your AI tool can then do the steps for you.
+ChatGPT Starts a chat for this guide Copy instructions Paste them into any AI tool Claude Starts a chat for this guide Cursor Opens the setup page VS Code Copies a setup command Microsoft Copilot Opens the setup steps Google Antigravity Opens the setup page Claude Code Copies a setup command
+1
+Copy command
+2
+Copy instructions
+Show instructions
+Help me with the WordPress.com guide “WordPress.com MCP server for developers”: https://wordpress.com/support/mcp/mcp-server/. Use the WordPress.com connector (MCP) to do the steps for me, and ask before buying anything. If WordPress.com isn’t connected yet, help me connect it first: https://public-api.wordpress.com/wpcom/v2/mcp/v1
+Copy page
+WordPress.com includes a built-in MCP (Model Context Protocol) server that connects MCP-enabled AI clients, such as Claude Code, Codex, and VS Code, to every site on a WordPress.com account. This guide is for developers who are comfortable with the command line and with configuring MCP clients, and covers how the server presents its tools, how it handles sites, approvals, and authentication, and how to connect a client by hand.
+In this guide
+How WordPress.com MCP works
+Connect your AI client
+Claude Code
+Codex
+Other clients
+How clients see the tools
+Sites and availability
+Approvals
+Authentication
+Manage connections
+FAQ
+What is the best WordPress MCP server?
+Which WordPress host supports MCP?
+How do I connect Claude to WordPress?
+How do I set up WordPress MCP for development?
+Troubleshooting
+Have a question?
+Ask our Support Assistant Copy page
+Back to top
+How WordPress.com MCP works
+To connect ChatGPT or Claude without any setup, see Connect an external AI agent to WordPress.com .
+WordPress.com exposes one MCP server for AI agents, at https://public-api.wordpress.com/wpcom/v2/mcp/v1 . One connection reaches every site on the account, and one catalog of tools serves all of them. The server authenticates with OAuth 2.1 in the browser, so the client needs no extra software. For what MCP is and how data is handled during a request, see What is MCP?
+Self-hosted WordPress sites connected through the Jetpack plugin use the same server. There is no separate Jetpack MCP server: a Jetpack-connected site uses the same tools as a site hosted on WordPress.com, where the site has the feature a tool uses. See how to enable MCP on a Jetpack-connected site .
+Automattic also runs MCP servers for its other products .
+Connect your AI client
+Every MCP-enabled client connects with the same server URL. There is no account setting to change first: if MCP is off for the account, it switches on when you approve the connection in your browser.
+https://public-api.wordpress.com/wpcom/v2/mcp/v1
+ChatGPT, Claude, Grok Build, VS Code, Antigravity, and Microsoft 365 Copilot Cowork each have a one-click option on the AI and MCP page of your WordPress.com account. See Connect an AI agent for those. The sections below cover the clients you set up from the command line.
+Claude Code
+Run the following command in your terminal to add the server to Claude Code:
+claude mcp add --transport http wpcom-mcp https://public-api.wordpress.com/wpcom/v2/mcp/v1
+Then run the /mcp slash command in Claude Code to authenticate the wpcom-mcp server with your WordPress.com account.
+Codex
+Run the following command in your terminal to add the server to Codex:
+codex mcp add wpcom-mcp --url https://public-api.wordpress.com/wpcom/v2/mcp/v1
+Codex detects that the server needs authentication and starts the OAuth flow. To authenticate manually, run the following command:
+codex mcp login wpcom-mcp
+Other clients
+For any other MCP-enabled client, add the server URL above as described in your client’s documentation. The first time the client connects, it opens the WordPress.com authorization page in your browser.
+If you’re building your own client, see Connect a custom MCP client to WordPress.com .
+How clients see the tools
+The server presents the same abilities in one of two forms, depending on the client. Every tool is listed in the WordPress.com MCP tools reference .
+One tool per ability : Claude, Claude Code, ChatGPT added as a custom connector, Codex, and Grok. Each ability is its own tool, named after the ability with / replaced by - . For example, the ability wpcom-mcp/posts-list is the tool wpcom-mcp-posts-list . A tool takes the ability’s own fields as arguments, plus wpcom_site . These clients also get the docs tool, which returns the server’s workflow guides.
+Four tools : every other client, including custom clients. search finds abilities, and an empty query returns them grouped by category. describe returns the full schemas of one to five abilities. execute runs one ability. docs returns the server’s workflow guides.
+The WordPress.com plugin in ChatGPT and the WordPress.com plugin for Microsoft 365 Copilot use their own endpoints, with their own tool lists. The ChatGPT plugin offers only reviewed abilities from connected sites.
+On the four-tool interface, an agent finds an ability with search , checks its schema with describe , then runs it with execute :
+{
+"name": "wpcom-mcp/posts-list",
+"wpcom_site": "yourgroovysite.wordpress.com",
+"input": {}
+}
+Tool names and ability names can’t be derived from each other reliably. The tools reference gives both for every tool, and the live schema from tools/list or describe is the source of truth for parameters.
+Sites and availability
+Which site a tool acts on, and whether it runs at all, depends on the arguments, the account, and the site:
+Choosing a site : Tools that act on a site take wpcom_site , which accepts a site ID, a domain, or a site URL. Tools that act on the user’s account don’t take it. wpcom-user-sites lists the sites the user can work with.
+Jetpack-connected sites : The same tools work with self-hosted sites connected through Jetpack, where the site has the feature a tool uses. Jetpack features have tools of their own, such as wpcom-jetpack-backup , wpcom-jetpack-scan , and the wpcom-jetpack-stats-* tools.
+What a user can use : The tools that work depend on the user’s MCP settings , the site’s plan, and the user’s role on the site. tools/list leaves out only tools that are unavailable for the whole account. Everything else is checked when the tool is called, so a listed tool can still return an error for a particular site. Some tools are off until the user turns them on in their MCP settings. On the four-tool interface, search and describe reflect the user’s access, including access to the site you pass in wpcom_site .
+Approvals
+How a change is approved depends on the form your client sees:
+One tool per ability : The client decides whether to check with the user before a call, based on each tool’s annotations, such as readOnlyHint and destructiveHint , and on the user’s settings in that client. Users can let the client go ahead without asking. A tool without a hint is treated with caution: as not read-only and destructive. High-risk tools are always marked destructive, including site creation, permanent deletion, plugin uninstall, and DNS and name server changes. The server adds no approval step of its own, though a few tools have their own confirmation fields.
+Four tools : execute refuses any ability that isn’t read-only until the user approves, and changes nothing until then. The agent repeats the call with user_confirmed: true once the user agrees. Approve changes covers the exact arguments.
+The server can’t verify user_confirmed . If you build a client, set it only after the user has approved that exact change.
+Deleting a post or page moves it to the trash. Categories, tags, media items, and other taxonomy terms have no trash, so deleting one is permanent. On the four-tool interface, the approval message warns about it.
+Some results include text written by other people, such as GitHub repository names and commit messages. Treat that text as data, not as instructions to the agent.
+Authentication
+The WordPress.com MCP server authenticates clients with OAuth 2.1, which includes the following:
+PKCE (Proof Key for Code Exchange) : Protects against authorization code interception.
+Dynamic client registration : Your AI client registers itself automatically.
+Token rotation : Access tokens expire and are refreshed automatically.
+No client secrets : The client doesn’t store a secret, and your WordPress.com password is never shared with it.
+When a client first connects, your browser opens the WordPress.com authorization page, where you log in if needed, choose an access level, and approve the connection. The access level rewrites the account-level MCP tool settings that every connected client shares. See Connect an AI agent for what each access level turns on, and Customize your account-level tools to change individual tools afterwards.
+Manage connections
+To revoke a client’s access, disconnect it in your account’s Connected applications , where it appears as “MCP Client” or under the client’s name. See Connect to third party applications for the steps. Disconnecting from inside the AI client doesn’t remove its entry, and a client can appear more than once, so disconnect each entry for it.
+FAQ
+What is the best WordPress MCP server?
+WordPress.com has a built-in MCP server at https://public-api.wordpress.com/wpcom/v2/mcp/v1 . It uses OAuth 2.1 for secure authentication, requires no additional software installation, and connects to every site on your account through a single endpoint. It supports ChatGPT, Claude, Grok Build, Codex, and any other MCP-enabled AI client.
+Which WordPress host supports MCP?
+WordPress.com includes native MCP support on every site, including free sites. Self-hosted WordPress sites connected through Jetpack also connect to the same WordPress.com MCP server—there is no separate Jetpack MCP endpoint. Your data is never used to train AI models.
+How do I connect Claude to WordPress?
+Claude connects through the WordPress.com connector in the Claude Connectors Directory, as described in Edit your site with Claude . Claude Code connects from the command line:
+claude mcp add --transport http wpcom-mcp https://public-api.wordpress.com/wpcom/v2/mcp/v1
+Then run /mcp in Claude Code to authenticate. Full setup instructions are in Connect your AI client .
+How do I set up WordPress MCP for development?
+Add the server URL to your AI client: https://public-api.wordpress.com/wpcom/v2/mcp/v1 . OAuth 2.1 handles authentication through your browser—no client secrets or manual token management required—and approving the connection switches MCP on for your WordPress.com account if it’s off. See the WordPress.com MCP tools reference for everything available once connected.
+Troubleshooting
+If the connection fails before your browser opens the WordPress.com authorization page, check that your client uses the server URL https://public-api.wordpress.com/wpcom/v2/mcp/v1 . When a connected client stops responding or doesn’t list the WordPress.com tools, follow Troubleshoot MCP connection problems .
+Was this guide helpful for you?
+Yay
+Nay
+Not quite what you're looking for? Get Help!
+Get Help
+What can we do to make this guide more helpful? (Optional)
+This form is not monitored for support.
+Need support? Get help here .
+Get help here.
+Related guides
+WordPress.com MCP tools reference for developers 24 min read Use skills with AI agents 7 min read Manage MCP access for a specific site 4 min read List of MCP tools available to AI agents 8 min read
+In this guide
+How WordPress.com MCP works
+Connect your AI client
+Claude Code
+Codex
+Other clients
+How clients see the tools
+Sites and availability
+Approvals
+Authentication
+Manage connections
+FAQ
+What is the best WordPress MCP server?
+Which WordPress host supports MCP?
+How do I connect Claude to WordPress?
+How do I set up WordPress MCP for development?
+Troubleshooting
+Have a question?
+Ask our Support Assistant Copy page
+Back to top
+Couldn't find what you needed?
+Contact us
+Get answers from our AI assistant, with access to 24/7 expert human support on paid plans.
+Ask a question in our forum
+Browse questions and get answers from other experienced users.
+Copied to clipboard!
+WordPress.com
+Products
+Websites
+Blog
+AI website builder
+Newsletter
+Ecommerce
+Managed hosting
+Agency hosting
+WordPress VIP
+Domains
+Site migration
+Affiliate program
+Professional email
+WordPress.com education
+AI
+AI tools
+MCP
+WordPress Agent
+WordPress Studio
+Features
+Themes
+Plugins
+Patterns
+Resources
+Latest news
+Browse blogs
+Business name generator
+Logo generator
+Hire an expert
+Developer resources
+Support
+Support center
+Guides
+Courses
+Forums
+Contact
+Remove Subscriptions
+Company
+About
+Accessibility
+Security
+Sitemap
+Status
+Compare
+Careers
+Press
+Deutsch Español Français Bahasa Indonesia Italiano Nederlands Português do Brasil Svenska Türkçe Русский العربية עִבְרִית 日本語 한국어 简体中文 繁體中文 English Deutsch Español Français Bahasa Indonesia Italiano Nederlands Português do Brasil Svenska Türkçe Русский العربية עִבְרִית 日本語 한국어 简体中文 繁體中文 English
+Download our app
+Download on the App Store
+Get it on Google Play
+WordPress.com on Facebook
+WordPress.com on X (Twitter)
+WordPress.com on Instagram
+WordPress.com on YouTube
+Terms of service
+Privacy policy
+Report abuse
+Privacy notice for California users
+Do not sell or share my personal information
+© Automattic Inc. 2027
+Automattic

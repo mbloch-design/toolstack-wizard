@@ -1,0 +1,326 @@
+Build and run your site from ChatGPT
+Build
+Website
+Ecommerce
+AI website builder
+Publish
+Blog
+Newsletter
+Hosting
+Managed hosting
+Agency hosting
+Site migration
+Enterprise hosting
+WordPress VIP
+Domains
+Find a domain
+Transfer a domain
+Email
+Professional email
+Affiliates
+Affiliate program
+AI New
+AI tools
+MCP
+WordPress Agent
+WordPress Studio
+Tools & Services
+Business name generator
+Logo generator
+Hire an expert
+Site profiler
+Newspack
+For Developers
+Developer tools
+Developer blog
+REST API
+Docs
+Features
+Themes
+Plugins
+View all features
+Discover
+Latest news
+Browse blogs
+Back
+Products
+Resources
+Support
+Pricing
+Build
+Website
+Ecommerce
+AI website builder
+Publish
+Blog
+Newsletter
+Hosting
+Managed hosting
+Agency hosting
+Site migration
+Enterprise hosting
+WordPress VIP
+Domains
+Find a domain
+Transfer a domain
+Email
+Professional email
+Affiliates
+Affiliate program
+AI New
+AI tools
+MCP
+WordPress Agent
+WordPress Studio
+Tools & Services
+Business name generator
+Logo generator
+Hire an expert
+Site profiler
+Newspack
+For Developers
+Developer tools
+Developer blog
+REST API
+Docs
+Features
+Themes
+Plugins
+View all features
+Discover
+Latest news
+Browse blogs
+Get Jetpack app
+Manage your site on mobile
+Download
+Log in
+Get started
+Guides / Plugins and tools / AI / Connect an external AI agent to WordPress.com
+Connect an external AI agent to WordPress.com
+Last reviewed on December 23, 2026
+Ask AI to do this
+Works with:
+ChatGPT Starts a chat for this guide Also works in Codex
+Claude Starts a chat for this guide Also works in Claude Code
+Cursor Opens the setup page
+VS Code Copies a setup command
+Microsoft Copilot Opens the setup steps Needs Microsoft 365 Copilot Cowork
+Google Antigravity Opens the setup page
+More AI tools Claude Code, or copy instructions for any AI tool
+Choose your AI tool
+We copy instructions for this guide. Your AI tool can then do the steps for you.
+ChatGPT Starts a chat for this guide Copy instructions Paste them into any AI tool Claude Starts a chat for this guide Cursor Opens the setup page VS Code Copies a setup command Microsoft Copilot Opens the setup steps Google Antigravity Opens the setup page Claude Code Copies a setup command
+1
+Copy command
+2
+Copy instructions
+Show instructions
+Help me with the WordPress.com guide “Connect an external AI agent to WordPress.com”: https://wordpress.com/support/mcp/. Use the WordPress.com connector (MCP) to do the steps for me, and ask before buying anything. If WordPress.com isn’t connected yet, help me connect it first: https://public-api.wordpress.com/wpcom/v2/mcp/v1
+Copy page
+You can connect an external AI agent, such as ChatGPT or Claude, to your WordPress.com account so it can work with your sites, posts, comments, and settings for you. This guide shows you how to add WordPress.com to your agent, like the WordPress plugin for ChatGPT , and how to control what it can access through MCP (Model Context Protocol).
+MCP access is included on every WordPress.com site, including free sites.
+Self-hosted WordPress sites connected through Jetpack can also use MCP, with no Jetpack plan required.
+In this guide
+Video tutorial
+Connect an AI agent
+Other MCP clients
+What your AI agent can do
+What is MCP?
+Enable MCP for all your sites
+Customize your account-level tools
+Exclude a site from MCP tool access
+Enable MCP for a specific site
+Control site tools for AI agents in your browser
+Troubleshoot MCP connection problems
+Have a question?
+Ask our Support Assistant Copy page
+Back to top
+Video tutorial
+In this video you will learn how to connect ChatGPT or Claude to WordPress.com, build a complete website from a single prompt, customize its content and design manually or through conversations with your AI agent, and launch your website.
+Connect an AI agent
+You connect an AI agent from the AI and MCP page in your WordPress.com account, which has an option for ChatGPT, Claude, Claude Code, Grok Build (formerly Cursor), VS Code, Codex, and Antigravity, plus one for any other agent that supports MCP.
+To connect an AI agent, follow these steps:
+Visit the AI and MCP page in your WordPress.com account preferences.
+Under Connect an AI tool to your sites , click the link on your agent’s card:
+Follow the instructions in your agent to add WordPress.com.
+Log in to WordPress.com when prompted and approve the connection.
+Each agent adds the WordPress MCP in its own way:
+ChatGPT : Click the “ Add plugin ” link to open the WordPress plugin for ChatGPT , then install the plugin. See Edit your site with ChatGPT for the full steps.
+Claude : Click the “ Add connector ” link to open the WordPress connector for Claude in the Claude Connectors Directory, then connect it. See Edit your site with Claude for the full steps.
+Claude Code and Codex : Click the “ Copy command ” link, then run the command in your terminal.
+Grok Build (formerly Cursor): Type /add-plugin wordpress-com in a Grok Build chat and send it. Then start a new chat, type @WordPress , and send it to approve the connection to your WordPress.com account.
+VS Code : Click the “ Add server ” link to open VS Code and install the WordPress MCP server.
+Antigravity : Click the “ Copy prompt ” link, then paste the prompt into Antigravity.
+Any other MCP agent : Click the “ Copy URL ” link to copy the server URL, then add it in your agent’s settings. See Other MCP clients below.
+When you approve the connection, choose how much access the agent gets. “ Full access ” turns on all Read and Write tools except those marked Turn on separately . “ Read only ” turns on all Read tools except those marked Turn on separately , and turns off all Write tools. “ Keep existing access ” leaves your settings as they are, and appears only if MCP access is on and you’ve customized your tools. If MCP access is off, click the “ Allow & turn on agent access ” button to turn it on as you approve.
+If you’re not sure which option to choose, click the “ Copy prompt ” button and paste the prompt into your agent. The agent tells you what to click or run, waits while you log in, then lists your sites to confirm the connection works. For step-by-step connection details, click the “ Manual setup ” link, which appears once MCP access is on.
+Other MCP clients
+You can connect any other MCP-compatible client, such as Gemini or Perplexity, to your WordPress.com account. Select the “ Any MCP agent ” option on the AI and MCP page to copy the server URL, then follow your client’s documentation for adding an MCP server. The server URL is:
+https://public-api.wordpress.com/wpcom/v2/mcp/v1
+The OAuth 2.1 authentication flow automatically guides you through browser-based authorization when you first connect.
+Microsoft 365 Copilot Cowork has a WordPress plugin that sets up the connection for you. To find it, open Cowork, select the Customize option in the left sidebar, and search for “WordPress.” Cowork needs a Microsoft 365 Copilot license, and your organization’s IT admin may need to make the plugin available before you can add it. See Microsoft’s guide to using plugins with Cowork for the steps to add it.
+If your MCP connection stops responding, see Troubleshoot MCP connection problems below.
+What your AI agent can do
+Once you have connected an AI client to your WordPress.com account, the AI agent can access your WordPress.com sites through MCP tools. See the full list of MCP tools available to AI agents . For common jobs, such as an accessibility check or an SEO audit, your agent can also follow skills : step-by-step procedures built into the connection.
+You can also get WordPress.com support from your AI agent .
+What is MCP?
+MCP (Model Context Protocol) is an open protocol that standardizes how applications provide context to LLMs (large language models). By connecting your external AI agent to WordPress.com, you can interact with your WordPress.com account and websites using natural language.
+At a high level, here is how MCP connects your AI agent to WordPress.com:
+You ask your AI agent to retrieve information from—or make changes to—your WordPress.com account or sites.
+The AI agent uses an LLM to understand the request and determines that it needs to interact with WordPress.com. It checks for available MCP tools .
+It finds the right MCP tool. Depending on your settings, it asks for your permission before using it.
+The MCP tool completes the request—whether that is retrieving data (like your site stats) or performing an action (like publishing a post).
+The LLM uses the result to generate its response or confirm that the action was completed.
+MCP respects the user role permissions on your site. Access to specific MCP tools is restricted by the same permissions applied to your user role. For example, administrators have full access to all MCP tools, while editors can manage content and comments but cannot change site settings or plugins. Authors and contributors have more limited access.
+For the full breakdown of which tools are available, see the WordPress.com MCP tools reference for developers.
+The MCP server does not share any data with the AI model unless you explicitly choose to send it. It also does not use data from MCP tools to train AI models; the data is used once as part of the original request.
+Enable MCP for all your sites
+Turning on MCP access for all your sites lets any AI agent you connect work with every site on your account. Connecting an agent turns this on for you, so use these steps to turn on access before you connect, or to turn it back on later.
+To turn on MCP access across all your sites, follow these steps:
+Visit Preferences in your WordPress.com account.
+Select “ AI and MCP ” (or go directly to my.wordpress.com/me/preferences/mcp ).
+Under External AI agent access , turn on the “ Enable MCP access ” toggle:
+Enabling MCP access turns on both the Read and Write tool groups by default, so your connected AI agent can view and change your content as soon as access is on. To limit what it can do, customize your account-level tools .
+Once MCP access is on, three more settings appear under External AI agent access :
+Read: Controls which read tools your AI agent can use (viewing posts, stats, settings, and similar). Shows how many are enabled.
+Write: Controls which write tools your AI agent can use (creating, editing, and deleting content). Shows how many are enabled.
+Site exceptions: Lists any sites where MCP access has been individually disabled .
+Customize your account-level tools
+When MCP access is enabled, you can control which tools your AI agent has access to by default. Click Read or Write on the MCP settings page to open the corresponding tool list.
+Each list organizes tools into groups: Content Authoring, Site Editing, Site Editor Context, Site, Account, User Management, Plugin Management, and Other. Each group has a brief description, and the individual tools in a group stay hidden until you expand it. To customize your MCP tools , follow these steps:
+Click Read or Write to open the tool list.
+Use the “ Enable all ” toggle next to a group to turn every tool in that group on or off.
+To be more selective, click the down arrow next to a group to expand it, then toggle individual tools.
+Click the Back button to return to the main MCP settings page.
+When you use “ Enable all ” for a group, WordPress.com saves it as an ongoing preference instead of a fixed list. Most tools added to that group later are enabled automatically. If you turn off an individual tool, that choice always takes precedence—the tool stays off even while “ Enable all ” is on.
+Tools marked Turn on separately stay off until you turn on their own toggle, even with Enable all or Full access on. To use one, expand its group and turn on the tool’s toggle. On a preview site you own, agents can use most of these tools without the toggle until you launch the site.
+These are your account-level defaults. They apply across all your sites unless a site has its own overrides configured (see Manage MCP access for a specific site ). Account tools, such as billing and your profile, always follow your account-level settings.
+Approving a new AI agent connection can also change these defaults. See Connect an AI agent .
+Note: Depending on your settings, your agent can ask for your confirmation before a write operation (including delete), or make the change without asking. Changes your agent makes to your site are recorded in your site’s Activity Log . On sites with the Business or Commerce plan, you can also restore your site from a backup . Deleted posts and pages can be recovered from trash for 30 days. Deleted media, categories, and tags are permanent.
+Exclude a site from MCP tool access
+You can disable MCP tool access for a specific site from your account preferences. This is useful when MCP is enabled for all sites but you want to exclude one or more.
+To disable MCP tools on a site, follow these steps:
+Visit Preferences in your WordPress.com account.
+Select “ AI and MCP ” (or navigate directly to my.wordpress.com/me/preferences/mcp ).
+Scroll to the “ Site exceptions ” section.
+Select a site.
+That specific site will not have MCP tools access. You can remove a site from the exceptions list with the Remove button next to the site name.
+Enable MCP for a specific site
+You can turn on MCP for individual sites instead of your whole account, choose which tools agents can use on each site, and control the abilities your plugins offer to AI agents. Site-level settings take precedence over your account settings. See Manage MCP access for a specific site for the steps.
+Control site tools for AI agents in your browser
+Site tools let an AI agent that runs in your web browser, such as ChatGPT’s, work on the page you have open in the WordPress editor without connecting it to your WordPress.com account. The agent can change the page’s content and some site details, such as menus and styles, but it never saves: its changes stay in the editor until you save them.
+Site tools are on by default, and the setting applies to every site on your account. To turn them off, follow these steps:
+Visit the AI and MCP page in your WordPress.com account preferences.
+Turn off the “ Enable site tools for AI agents ” toggle. The change saves right away and applies the next time you open the editor.
+This setting is separate from MCP access. Turning off “ Enable MCP access ” doesn’t turn off site tools.
+Troubleshoot MCP connection problems
+If your AI agent stops responding, can’t find your WordPress.com tools, or shows an error when it tries to use them, work through these steps in order. MCP connections and tool lists get cached by your AI client, so after any change below, restart the client and start a new chat before testing again—a fix often won’t take effect until you do both.
+Restart your AI client and start a new chat. Quit and reopen Claude, ChatGPT, or whichever app you’re using, then start a new conversation rather than continuing the one where the error happened. This alone clears up most one-off connection issues.
+If that doesn’t help, disconnect and reconnect the connector. In your AI client, disconnect the connector or plugin you used to connect WordPress.com, then reconnect it. The option is usually in the same settings area where you connected the client . Then restart your AI client and start a new chat again before trying your request.
+If your agent still can’t use a tool, refresh your tool toggles. If your AI and MCP settings already show everything enabled, toggling “ Enable all ” or reconnecting won’t help—the settings screen already thinks everything is on. Instead:
+Visit Settings → AI tools for the site, or the Settings tab under Jetpack → Jetpack AI (or my.wordpress.com/me/preferences/mcp for account-level tools).
+Find the specific ability that’s affected and toggle it off, then wait a moment for the change to save before toggling it back on. Switching it too quickly can cause the change to get dropped, so do this one ability at a time.
+Once you’ve cycled through the affected tools, restart your AI client and start a new chat, then try your request again.
+If you’re still stuck after trying these steps, contact us and let us know which AI client you’re using and what error you’re seeing.
+Was this guide helpful for you?
+Yay
+Nay
+Not quite what you're looking for? Get Help!
+Get Help
+What can we do to make this guide more helpful? (Optional)
+This form is not monitored for support.
+Need support? Get help here .
+Get help here.
+Related guides
+WordPress.com MCP tools reference for developers 24 min read WordPress.com MCP server for developers 8 min read Use skills with AI agents 7 min read Manage MCP access for a specific site 4 min read
+In this guide
+Video tutorial
+Connect an AI agent
+Other MCP clients
+What your AI agent can do
+What is MCP?
+Enable MCP for all your sites
+Customize your account-level tools
+Exclude a site from MCP tool access
+Enable MCP for a specific site
+Control site tools for AI agents in your browser
+Troubleshoot MCP connection problems
+Have a question?
+Ask our Support Assistant Copy page
+Back to top
+Couldn't find what you needed?
+Contact us
+Get answers from our AI assistant, with access to 24/7 expert human support on paid plans.
+Ask a question in our forum
+Browse questions and get answers from other experienced users.
+Copied to clipboard!
+WordPress.com
+Products
+Websites
+Blog
+AI website builder
+Newsletter
+Ecommerce
+Managed hosting
+Agency hosting
+WordPress VIP
+Domains
+Site migration
+Affiliate program
+Professional email
+WordPress.com education
+AI
+AI tools
+MCP
+WordPress Agent
+WordPress Studio
+Features
+Themes
+Plugins
+Patterns
+Resources
+Latest news
+Browse blogs
+Business name generator
+Logo generator
+Hire an expert
+Developer resources
+Support
+Support center
+Guides
+Courses
+Forums
+Contact
+Remove Subscriptions
+Company
+About
+Accessibility
+Security
+Sitemap
+Status
+Compare
+Careers
+Press
+Deutsch Español Français Bahasa Indonesia Italiano Nederlands Português do Brasil Svenska Türkçe Русский العربية עִבְרִית 日本語 한국어 简体中文 繁體中文 English Deutsch Español Français Bahasa Indonesia Italiano Nederlands Português do Brasil Svenska Türkçe Русский العربية עִבְרִית 日本語 한국어 简体中文 繁體中文 English
+Download our app
+Download on the App Store
+Get it on Google Play
+WordPress.com on Facebook
+WordPress.com on X (Twitter)
+WordPress.com on Instagram
+WordPress.com on YouTube
+Terms of service
+Privacy policy
+Report abuse
+Privacy notice for California users
+Do not sell or share my personal information
+© Automattic Inc. 2027
+Automattic
+Close
+Previous
+Next
+Loading Comments...
+Write a Comment...
+Email
+Name
+Website

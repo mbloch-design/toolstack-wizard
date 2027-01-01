@@ -1,0 +1,78 @@
+Skip to main content
+Contact sales Try Claude
+Granola
+The AI notepad for meetings, now in Claude. Ask about your notes, transcripts and meeting context.
+Add to Claude
+(opens in new tab)
+Developer tier
+Verified plugins come from developers whose identity Anthropic has verified. Learn more .
+Verified
+Categories Notes and memory
+Made by Granola
+(opens in new tab)
+Sign-in Required
+Plugin URL https://mcp.granola.ai/mcp
+Listed January 2026
+More info Documentation (opens in new tab) Enterprise setup guide (opens in new tab) Support (opens in new tab) Privacy policy (opens in new tab)
+Give Claude your Granola meeting context - notes, AI summaries and full transcripts. With Snapshots turned on, Claude can also see the slides, charts and designs shared in your meetings.
+Ask questions across your meetings and Claude finds the answer, citing the meetings it came from. Search by topic, person, company or date, browse your Granola folders, and pull exact quotes from transcripts.
+Try asking:
+• “What did we decide about pricing in last week’s meeting?”
+• “Where do things stand with Acme across all our calls?”
+• “Draft a follow-up email from today’s call with Acme.”
+• “What was on the roadmap slide in Tuesday’s planning meeting?”
+Claude only sees notes you can already access in Granola. Transcripts and full meeting history need a Business or Enterprise plan.
+Tools
+search_meetings
+search_transcripts
+get_meetings
+get_meeting_transcript
+get_agent_brief
+get_meeting_attachment
+list_meeting_folders
+create_meeting_note_from_transcript
+query_granola_meetings
+generate_summary
+create_folder
+update_folder
+add_note_to_folder
+remove_note_from_folder
+list_templates
+update_private_notes
+update_meeting_title
+update_summary
+get_account_info
+give_feedback
+sign_out
+switch_workspace
+Only use plugins from developers you trust. Anthropic does not control which tools developers make available and cannot verify that they will work as intended or that they won’t change.
+Related plugins
+View all plugins
+Notion
+Anthropic verified
+Auto-connect
+Connect your Notion workspace to search, update, and power workflows across tools
+Add Notion in Claude (opens in new tab)
+Zoom for Claude
+Anthropic verified
+Auto-connect
+Search, recap, and act on your Zoom meetings
+Add Zoom for Claude in Claude (opens in new tab)
+Wispr Flow
+Anthropic verified
+Auto-connect
+Your meetings, notes, and tasks from Wispr Flow — now native context for Claude.
+Add Wispr Flow in Claude (opens in new tab)
+Plaud
+Anthropic verified
+Search and extract insights from your Plaud recordings.
+Add Plaud in Claude (opens in new tab)
+Fathom – Your Meeting Intelligence Layer
+Anthropic verified
+Your meeting notes, transcripts, and context – now part of every Claude conversation
+Add Fathom – Your Meeting Intelligence Layer in Claude (opens in new tab)
+Fireflies
+Anthropic verified
+Search, summarize and act on your Fireflies meetings, and send Fred, the Fireflies AI assistant, to work across every call.
+Add Fireflies in Claude (opens in new tab)
+View more

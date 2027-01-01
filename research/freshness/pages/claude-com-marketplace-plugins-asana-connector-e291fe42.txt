@@ -1,0 +1,66 @@
+Skip to main content
+Contact sales Try Claude
+Asana
+Connect to Asana to coordinate tasks, projects, and goals
+Add to Claude
+(opens in new tab)
+Developer tier
+Verified plugins come from developers whose identity Anthropic has verified. Learn more .
+Verified
+Categories Tickets and tasks
+Made by Asana
+(opens in new tab)
+Sign-in Required
+Plugin URL https://mcp.asana.com/v2/mcp
+Listed November 2025
+More info Documentation (opens in new tab) Enterprise setup guide (opens in new tab) Support (opens in new tab) Privacy policy (opens in new tab)
+Access Asana’s Work Graph directly from Claude to search, create, update, and track tasks, projects, and goals. Coordinate work across teams while connecting AI insights to real deliverables. Complements your Asana workspace with 30+ tools for seamless work management alongside your team’s existing workflows.
+Tools
+create_project_preview
+create_task_preview
+search_tasks_preview
+get_status_overview
+get_items_for_portfolio
+get_portfolio
+get_portfolios
+get_project
+get_projects
+get_task
+get_tasks
+get_user
+get_workspace_users
+search_objects
+update_task
+Only use plugins from developers you trust. Anthropic does not control which tools developers make available and cannot verify that they will work as intended or that they won’t change.
+Related plugins
+View all plugins
+Atlassian
+Anthropic verified
+Auto-connect
+Search, read and update Jira, Confluence, Bitbucket, Loom and other Atlassian apps with your existing Atlassian permissions.
+Add Atlassian in Claude (opens in new tab)
+HubSpot
+Anthropic verified
+Auto-connect
+CRM context for every answer, insight, and action
+Add HubSpot in Claude (opens in new tab)
+Linear
+Anthropic verified
+Auto-connect
+Manage issues, projects & team workflows in Linear
+Add Linear in Claude (opens in new tab)
+ClickUp
+Anthropic verified
+Auto-connect
+Project management & collaboration for teams & agents
+Add ClickUp in Claude (opens in new tab)
+monday.com
+Anthropic verified
+Auto-connect
+monday.com project management & CRM for projects, tasks, portfolios, boards, workflows, milestones, dependencies, forms, dashboards, cross-project portfolio status, and critical paths.
+Add monday.com in Claude (opens in new tab)
+Small Business
+Anthropic verified
+Pre-built small business workflows to help you run and grow your business. Supports a majority of the tools you already use. You approve every step that touches money or customers. Install and then ask Claude to help you get onboarded.
+Add Small Business in Claude (opens in new tab)
+View more

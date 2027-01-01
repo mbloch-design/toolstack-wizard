@@ -1,0 +1,321 @@
+Copyright 2023. Intercom Inc.
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License. Copyright 2023. Intercom Inc.
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License. Passer au contenu principal
+Rechercher un article...
+Connecter Sellsy sur un assistant IA (Mistral / Claude / ChatGPT / Gemini / Copilot...)
+Apprenez à configurer le connecteur MCP Sellsy pour interroger et créer des données directement depuis l'assistant IA.
+Mis à jour il y a plus de 2 semaines
+Table des matières
+Présentation du connecteur MCP Sellsy
+Le connecteur MCP (Model Context Protocol) permet de relier votre compte Sellsy à un assistant IA.
+Une fois configuré, l'assistant peut accéder à vos données Sellsy (clients, opportunités, devis...) et effectuer des actions directement depuis l'interface de discussion, selon les permissions que vous accordez.
+Bon à savoir : Le connecteur Sellsy est actuellement en version bêta et peut évoluer dans les prochains mois et des frais supplémentaires pourront être appliqués.
+Prérequis pour utiliser le connecteur MCP Sellsy
+Pour utiliser le connecteur MCP Sellsy, vous devez :
+Disposer d'une offre Sellsy compatible.
+Disposer d'un compte auprès d'un assistant IA compatible avec le connecteur MCP Sellsy.
+Être autorisé à utiliser le connecteur MCP Sellsy dans votre profil de privilèges.
+Attention : le privilège permettant d'utiliser le connecteur MCP Sellsy est désactivé par défaut. Si vous souhaitez utiliser le connecteur, rapprochez-vous de votre administrateur Sellsy afin qu'il vous accorde les droits nécessaires.
+En tant qu'administrateur, vous pouvez choisir quels collaborateurs sont autorisés à utiliser le connecteur MCP Sellsy depuis les profils de privilèges.
+Pour en savoir plus, consultez notre article : Gérer les accès au connecteur MCP Sellsy
+Ajout du connecteur MCP Sellsy dans Claude
+Attention : cette configuration est réalisée une seule fois, depuis les paramètres de votre compte Claude. Elle nécessite un accès administrateur à votre compte Claude.
+1. Connectez-vous à Claude.ai puis cliquez sur votre profil en bas à gauche de l'écran.
+2. Rendez-vous sur l'url : https://claude.ai/directory/connectors/sellsy
+3. Cliquez sur Connecter à Claude
+​
+4. Autorisez l'accès à votre compte Sellsy
+5. Cliquez sur "Se connecter" et identifiez-vous avec vos identifiants Sellsy (email/mot de passe, Google, Microsoft ou SSO).
+6. Sélectionnez le compte Sellsy à connecter (par exemple, votre environnement de production ou de test).
+7. Un écran de consentement OAuth s'affiche : il liste l'ensemble des droits d'accès demandés (lecture et écriture). Validez explicitement pour autoriser la connexion.
+Peut-on connecter plusieurs comptes Sellsy sur le connecteur Sellsy dans Claude ?
+​
+Pas directement dans Claude, dans sa version web, desktop ou mobile. Chaque connecteur y est lié à un seul compte à la fois : quand vous vous authentifiez, Claude enregistre une connexion unique pour ce connecteur.
+Cette limite vient de Claude et vaut pour tous les connecteurs, pas seulement pour Sellsy.
+Vous ne pouvez pas non plus ajouter le connecteur une deuxième fois en connecteur personnalisé, car Claude refuse deux connecteurs qui pointent vers la même adresse.
+​
+Les alternatives possibles :
+Changer de compte au besoin. Déconnectez le connecteur Sellsy dans les paramètres de Claude (Connecteurs), puis reconnectez-le avec l'autre compte. C'est simple, mais il faut le refaire à chaque changement.
+​
+Utiliser deux comptes Claude distincts. Chaque compte Claude a son propre connecteur Sellsy, relié au compte Sellsy voulu.
+Utiliser Claude Code (pour les utilisateurs techniques). Dans Claude Code, vous pouvez déclarer le serveur MCP Sellsy deux fois sous deux noms différents et authentifier chacun avec un compte différent. Les deux comptes sont alors disponibles en même temps, et il suffit de préciser à Claude lequel utiliser.
+claude mcp add --transport http sellsy-compte-a [URL du MCP Sellsy] claude mcp add --transport http sellsy-compte-b [URL du MCP Sellsy]
+Lancez ensuite la commande /mcp dans Claude Code pour authentifier chaque connexion avec le bon compte.
+En résumé : pour un usage ponctuel, le plus simple est de déconnecter puis reconnecter le connecteur. Pour travailler régulièrement sur deux comptes en même temps, Claude Code est la seule option qui garde les deux connexions actives dans une même session.
+Gestion des permissions dans Claude
+Une fois connecté, chaque outil exposé par le connecteur peut être réglé indépendamment. C'est ce réglage qui permet de bloquer l'écriture tout en gardant la lecture active.
+Lors de la première utilisation d'un outil d'écriture ("Write"), Claude demande une autorisation explicite avant d'agir.
+Ajout du connecteur MCP Sellsy dans Mistral
+Dans Mistral Vibe, ouvrir les paramètres de connecteurs via “Contexte” , et ajouter un connecteur personnalisé avec l'URL du serveur MCP Sellsy :
+https://chat.mistral.ai/connections
+1. Cliquez sur "Contexte" , puis "Connecteurs" :
+2. Cliquez sur le bouton “Ajouter un connecteur” :
+3. Remplissez les informations suivantes :
+Titre: Libre à vous de mettre ce que vous voulez: par défaut “ MCP Sellsy ”
+Serveur: https://mcp.sellsy.com/mcp
+Description: Libre (facultatif)
+Méthode d’authentification: 0Auth 2.1
+4. Cliquez sur le bouton “Connexion”
+Connexion au compte Sellsy (email/mot de passe, Google, Microsoft ou SSO).
+Sélection du compte Sellsy à connecter (si plusieurs comptes disponibles).
+5. Validez explicitement tout accès depuis l'écran de consentement OAuth : liste des scopes demandés (lecture et écriture) :
+Ajout du connecteur MCP Sellsy dans ChatGPT
+Cette configuration s'effectue depuis ChatGPT web (non disponible sur l'application mobile). Les possibilités varient selon votre offre :
+Offre
+Disponibilité
+Droits
+Qui peut configurer
+Business
+Oui
+Lecture et écriture
+Administrateurs et propriétaires de l'espace de travail
+Enterprise / Edu
+Oui
+Lecture et écriture
+Administrateurs, propriétaires et membres autorisés
+Pro
+Oui
+Lecture seule
+L'utilisateur lui-même
+Free, Go, Plus
+Non
+—
+Ajouter Sellsy dans ChatGPT
+Il n'est plus nécessaire d'activer le mode développeur : le serveur s'ajoute directement depuis "Plugins".
+Sur ordinateur, ouvrez chatgpt.com , puis "Plugins".
+Cliquez sur le bouton "+" , puis sur "Add custom MCP server".
+Saisissez Sellsy comme nom et, si vous le souhaitez, une description.
+Sous "Connection" , collez l'URL du serveur MCP Sellsy dans "Server URL" : https://mcp.sellsy.com/mcp
+Configurez l'authentification OAuth avec les informations fournies par Sellsy.
+Lisez l'avertissement de risque et cochez "I understand and want to continue".
+Cliquez sur "Create as a plugin" , puis vérifiez la liste des outils Sellsy détectés.
+Le plugin apparaît ensuite dans vos plugins personnels ou dans l'espace de travail où vous l'avez créé.
+Publier Sellsy pour votre équipe (administrateurs)
+Sur les offres Business et Enterprise, l'administrateur teste Sellsy en privé, puis le publie pour le rendre disponible à l'ensemble de l'espace de travail.
+Droit de création : la permission s'appelle "Create plugins with MCPs" , dans les paramètres de l'espace de travail. Sur Business, seuls les administrateurs et propriétaires en disposent. Sur Enterprise, l'administrateur peut l'accorder à des membres choisis (RBAC).
+Publication : seuls les administrateurs et propriétaires peuvent publier. Sur Enterprise, ils choisissent également les groupes qui y ont accès ainsi que les actions autorisées ( "Configure Actions" , "Configure Access" ).
+Mises à jour : ChatGPT conserve un instantané figé des outils Sellsy approuvés. Lorsque Sellsy ajoute ou modifie des outils, l'administrateur doit les actualiser depuis les paramètres des applications de l'espace de travail. Les nouveaux outils sont désactivés par défaut sur Enterprise.
+Utiliser Sellsy dans une conversation
+Installez le plugin Sellsy depuis "Plugins" , puis connectez-vous à votre compte Sellsy.
+Dans une nouvelle conversation, tapez @ et sélectionnez Sellsy.
+Posez votre question, par exemple : « Liste mes opportunités en cours dont la date de clôture est ce mois-ci » ou « Quelles factures de la société Dupont sont impayées ? »
+La sélection de Sellsy vaut pour le message envoyé : mentionnez à nouveau @Sellsy lorsqu'une question suivante a besoin de nouvelles données. Avant une action qui crée des données, ChatGPT peut vous demander une confirmation. La recherche approfondie (deep research) peut également utiliser Sellsy, en lecture seule.
+​
+Ajout du connecteur MCP Sellsy dans Gemini
+Cette configuration est réalisée par un administrateur et donne accès au connecteur à toute l'équipe. Chaque collaborateur autorise ensuite son propre compte Sellsy.
+Gemini n'accède qu'aux données que chaque utilisateur peut déjà consulter dans Sellsy.
+Avant de commencer
+Seul un administrateur peut ajouter un serveur MCP dans Gemini Enterprise. La procédure dépend de votre édition :
+Edition
+Accès
+Administrateur requis
+Gemini Enterprise – Business edition
+business.gemini.google
+Administrateur Google Workspace ou administrateur d'équipe
+Gemini Enterprise géré dans Google Cloud Console
+Google Cloud
+Administrateur Google Cloud avec les droits IAM pour créer des data stores et des applications
+Bon à savoir : Vous aurez également besoin des informations de connexion OAuth fournies par Sellsy : Authorization URL, Token URL, Client ID et Client Secret. Pour les retrouver, consultez cet article .
+Configuration – Business edition
+Connectez-vous à business.gemini.google avec votre compte administrateur.
+Ouvrez la liste "Connectors & MCP Server" et cliquez sur "Add MCP Server" (vous pouvez également cliquer sur "Add MCP server" dans la bannière de la page d'accueil).
+Dans "MCP info" , saisissez l'URL du serveur MCP Sellsy ( https://mcp.sellsy.com/mcp ) dans "Server URL" et Sellsy dans "Name" , puis cliquez sur "Next".
+Renseignez "Authorization URL" , "Token URL" , "Client ID" et "Client Secret" avec les valeurs fournies par Sellsy. Laissez le champ des paramètres d'URL d'autorisation vide.
+Activez la connexion Sellsy : un serveur MCP personnalisé est désactivé par défaut après sa création.
+Pour supprimer la connexion ultérieurement, sélectionnez Sellsy dans la liste "Connectors & MCP Server" et supprimez-le.
+Configuration – Google Cloud
+Google désigne un connecteur MCP personnalisé sous le terme "data store", et les outils MCP sous le terme "actions".
+Prérequis :
+Un administrateur des règles d'organisation Google Cloud doit autoriser les serveurs MCP personnalisés dans le projet.
+Les domaines du serveur Sellsy (URL du serveur, d'autorisation et de jeton) doivent être autorisés.
+L'URL de redirection OAuth à déclarer côté Sellsy est https://vertexaisearch.cloud.google.com/oauth-redirect .
+Une application Gemini Enterprise doit déjà exister dans le projet.
+Étapes :
+Dans la console Google Cloud, ouvrez "Gemini Enterprise" , puis "Data stores" , et cliquez sur "Create data store".
+Sous "MCP servers" , sélectionnez "Custom MCP Server" et cliquez sur "Add MCP server".
+Saisissez l'URL du serveur MCP Sellsy, puis les valeurs OAuth fournies par Sellsy. Cochez "Enable PKCE Support" si Sellsy le demande.
+Cliquez sur "Login" pour vérifier la connexion, ajoutez une description dans "Advanced options" , puis cliquez sur "Continue".
+Nommez le connecteur (par exemple Sellsy ) et cliquez sur "Create".
+Ouvrez l'onglet "Actions" du connecteur, cliquez sur "Reload custom actions" , sélectionnez les actions souhaitées et activez-les.
+Dans "Apps" , ouvrez votre application Gemini Enterprise, sélectionnez le connecteur Sellsy et cliquez sur "Connect".
+Autoriser et utiliser Sellsy (utilisateurs)
+Une fois le connecteur activé par l'administrateur, chaque collaborateur l'autorise une seule fois :
+Connectez-vous à Gemini Enterprise.
+Ouvrez le menu des connecteurs et cliquez sur "Authorize" à côté de Sellsy (ou demandez directement à Gemini d'utiliser Sellsy).
+Connectez-vous à votre compte Sellsy et acceptez les autorisations demandées.
+​
+Ajout du connecteur MCP Sellsy dans Microsoft Copilot
+Chez Microsoft, un serveur MCP se connecte à un agent créé dans Microsoft Copilot Studio . Une fois l'agent publié, vos équipes l'utilisent dans Microsoft 365 Copilot ou Teams pour interroger leurs données Sellsy en langage naturel.
+Chaque utilisateur se connecte avec son propre compte Sellsy : l'agent n'accède qu'aux données qu'il peut déjà consulter dans Sellsy.
+Avant de commencer
+La configuration se fait dans Copilot Studio, par une personne qui crée ou gère des agents dans votre organisation. Vous avez besoin de :
+un accès à Copilot Studio avec la licence correspondante ;
+un agent Copilot Studio existant, ou les droits pour en créer un ;
+les informations d'authentification OAuth fournies par Sellsy.
+L'application Copilot grand public (compte Microsoft personnel) ne permet pas d'ajouter un serveur MCP. Copilot Studio n'accepte que le transport Streamable HTTP, utilisé par le serveur Sellsy. L'accès aux serveurs MCP passe par les connecteurs Power Platform : si votre organisation applique une stratégie de données (DLP) sur ces connecteurs, elle s'applique également à Sellsy.
+Connecter Sellsy à un agent Copilot Studio
+Bon à savoir : Vous aurez également besoin des informations de connexion OAuth fournies par Sellsy : Authorization URL, Token URL, Client ID et Client Secret. Pour les retrouver, consultez cet article .
+Dans Copilot Studio , ouvrez votre agent puis la page "Tools".
+Cliquez sur "Add a tool" , puis "New tool".
+Dans la section "Create new" , sélectionnez "Model Context Protocol" : l'assistant de connexion MCP s'ouvre.
+Renseignez les champs suivants :
+Server name : Sellsy
+Server description : par exemple « Accès aux sociétés, contacts, opportunités, devis et factures Sellsy de l'utilisateur » . L'agent s'appuie sur cette description pour décider quand appeler Sellsy : veillez à être précis.
+Server URL : l'URL du serveur MCP Sellsy ( https://mcp.sellsy.com/mcp )
+Choisissez "OAuth 2.0" comme type d'authentification, puis le mode indiqué par Sellsy :
+Dynamic discovery si le serveur Sellsy prend en charge l'enregistrement dynamique des clients : aucune autre information n'est à saisir.
+Manual sinon : saisissez "Client ID" , "Client secret" , "Authorization URL" , "Token URL template" et "Refresh URL" fournis par Sellsy.
+Cliquez sur "Create" . En mode manuel, copiez l'URL de rappel (callback URL) affichée et transmettez-la à Sellsy pour qu'elle soit autorisée.
+Cliquez sur "Next" , puis sur "Create a new connection" et connectez-vous à votre compte Sellsy.
+Cliquez sur "Add to agent".
+Tous les outils Sellsy sont activés par défaut. Depuis la page de réglages du serveur Sellsy dans l'agent, vous pouvez désactiver ceux dont vous n'avez pas besoin.
+Utiliser Sellsy dans Copilot
+Testez l'agent dans le volet de test de Copilot Studio, puis publiez-le.
+Rendez-le disponible à vos équipes dans Microsoft 365 Copilot et Teams depuis les canaux de l'agent.
+À la première utilisation, chaque collaborateur se connecte à son compte Sellsy depuis la carte de consentement affichée dans la conversation.
+Outils disponibles dans le connecteur
+​
+💡Bon à savoir : l'assistant accède uniquement aux données que vos droits Sellsy vous permettent de consulter. Un collaborateur sans accès aux factures dans Sellsy n'y aura pas accès non plus depuis son assistant.
+Consulter vos données Sellsy
+Vous souhaitez…
+Exemple de demande
+Ce que l'assistant vous renvoie
+Préparer un rendez-vous client
+« Prépare mon rendez-vous avec la société Dupont »
+La fiche complète : coordonnées, contacts, opportunités en cours, devis et dernières activités
+Faire le point sur une opportunité
+« Où en est l'opportunité Refonte site Dupont ? »
+Le montant, l'étape, le client, les contacts, les devis liés et l'historique des échanges (rendez-vous, tâches, appels, commentaires, emails)
+Lister vos prospects ou clients
+« Liste les prospects créés ce mois-ci à Bordeaux »
+Les sociétés ou particuliers correspondant à vos critères : type (prospect, client, fournisseur), code postal, pays, date de création
+Retrouver les contacts d'une société
+« Qui sont mes contacts chez Dupont ? »
+La liste des contacts rattachés à la société
+Suivre votre pipeline
+« Quelles opportunités sont en négociation ? »
+Les opportunités correspondantes, avec leur montant et leur étape
+Suivre vos devis
+« Combien de devis attendent une réponse, et pour quel montant ? »
+Les devis par statut (brouillon, envoyé, lu, accepté, refusé, expiré) et le total par statut
+Suivre vos encaissements
+« Quelles factures sont en retard de paiement ? »
+Les factures par statut (à régler, en retard, payée, paiement partiel) avec le montant restant à encaisser
+Consulter votre catalogue
+« Liste nos prestations de service »
+Vos produits, services, frais de port et emballages
+Retrouver un élément dont vous connaissez une partie du nom
+« Cherche le contrat Premium »
+Jusqu'à cinq propositions : vous indiquez la bonne à l'assistant
+💡 Bon à savoir : la synthèse d'une fiche client ou d'une opportunité affiche les 40 dernières activités. Pour remonter plus loin, demandez à l'assistant « l'historique complet ».
+Créer des éléments dans Sellsy
+Vous souhaitez créer…
+Exemple de demande
+Bon à savoir
+Une société
+« Crée la société Dupont en prospect »
+Créée en prospect par défaut. Si une société porte déjà ce nom, l'assistant vous le signale avant toute création. Le SIREN et le SIRET sont vérifiés.
+Un contact
+« Ajoute Jean Martin, directeur financier chez Dupont »
+Si l'adresse email existe déjà dans Sellsy, l'assistant vous montre la fiche existante et vous laisse décider.
+Une opportunité
+« Crée une opportunité de 12 000 € pour Dupont »
+Si votre compte comporte plusieurs pipelines, l'assistant vous demande lequel utiliser.
+Un devis
+« Fais un devis de 3 jours de conseil à 750 € HT pour Dupont »
+Le devis est toujours enregistré en brouillon : vous le relisez et l'envoyez depuis Sellsy. Les lignes peuvent reprendre les articles de votre catalogue.
+Une tâche, un rendez-vous, un appel ou un commentaire
+« Rappelle-moi de relancer Dupont vendredi »
+L'élément est rattaché à la fiche société, contact ou opportunité de votre choix. Un lien de visioconférence peut être ajouté aux rendez-vous.
+Comment se déroule une création
+Vous formulez votre demande à l'assistant.
+L'assistant affiche un récapitulatif de ce qui va être créé. À ce stade, rien n'est encore enregistré dans Sellsy.
+Vous validez le récapitulatif. L'assistant crée l'élément et vous donne le lien pour l'ouvrir dans Sellsy.
+💡Bon à savoir : un récapitulatif reste valable environ 10 minutes. Passé ce délai, l'assistant le prépare à nouveau automatiquement.
+⚠️ Attention : le connecteur crée de nouveaux éléments mais ne modifie et ne supprime aucune donnée existante. Pour modifier une fiche, créer une facture ou utiliser vos champs personnalisés, rendez-vous directement dans Sellsy.
+Régler les autorisations de l'assistant
+Dans Mistral, Claude ou autre, chaque action du connecteur peut être autorisée séparément depuis « Paramètres » > « Connecteurs » > « MCP Sellsy prod » . Nous vous conseillons :
+d'autoriser librement les actions de consultation et de préparation : elles n'enregistrent rien dans Sellsy ;
+de demander une validation pour l'action « write » , qui est la seule à créer des éléments dans Sellsy.
+Noms des outils affichés
+Dans les réglages du connecteur, vous pouvez retrouver le nom technique de chaque action.
+Voici leur correspondance :
+Nom affiché dans Claude
+Type d'action
+Ce qu'il fait
+get_third_summary
+Consultation
+Affiche la fiche complète d'un client ou d'un prospect
+get_opportunity_summary
+Consultation
+Affiche la fiche complète d'une opportunité
+search_thirds
+Consultation
+Liste vos sociétés et particuliers selon vos critères
+search_contacts
+Consultation
+Liste vos contacts
+search_opportunities
+Consultation
+Liste vos opportunités
+search_estimates
+Consultation
+Liste vos devis et calcule les totaux par statut
+search_invoices
+Consultation
+Liste vos factures et le montant restant à encaisser
+search_items
+Consultation
+Liste les articles de votre catalogue
+find_any_record
+Consultation
+Retrouve un élément à partir d'une partie de son nom
+search_staff
+Consultation
+Retrouve un collaborateur de votre compte Sellsy
+prepare_company
+Préparation
+Prépare la création d'une société
+prepare_contact
+Préparation
+Prépare la création d'un contact
+prepare_opportunity
+Préparation
+Prépare la création d'une opportunité
+prepare_estimate
+Préparation
+Prépare la création d'un devis
+prepare_task
+Préparation
+Prépare la création d'une tâche
+prepare_event
+Préparation
+Prépare la création d'un rendez-vous
+prepare_phonecall
+Préparation
+Prépare l'enregistrement d'un appel
+prepare_comment
+Préparation
+Prépare l'ajout d'un commentaire
+write
+Création
+Enregistre dans Sellsy l'élément préparé, après votre validation
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déception 😞 Réaction neutre 😐 Smiley de réaction 😃
+Table des matières

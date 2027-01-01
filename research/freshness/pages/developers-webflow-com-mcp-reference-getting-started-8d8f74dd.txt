@@ -1,0 +1,51 @@
+For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page.
+MCP Server
+Use Webflow APIs with AI agents
+Search
+/
+Ask AI
+Guides Reference Prompt Library Changelog
+Skip to navigation
+On this page
+Setup overview
+Prerequisites
+Install in your AI tool
+Connecting to the MCP server manually
+Other Webflow MCP servers
+Scroll to top
+MCP Server
+Getting started
+Copy page
+This page is for MCP Server.
+The Webflow MCP server connects your AI agent directly to your Webflow projects.
+Webflow provides plugins that connect several popular agents directly to the MCP server, and you can also connect agents to the MCP server manually.
+Then, you can authorize your agent to access your sites and start building with natural language prompts.
+Setup overview
+The installation process takes about 5 minutes and includes:
+Configure your AI tool - Add the Webflow connector to Claude Desktop, the Webflow plugin to Grok Build (formerly Cursor), or add the MCP server manually to other tools like Claude Code
+Authorize sites - Connect the MCP server to your Webflow account via OAuth
+Start prompting - Use natural language to interact with your sites
+Prerequisites
+An AI client: Instructions are provided for some popular clients but you can manually connect any agent that supports MCP servers
+A Webflow account with at least one site that you can access
+Install in your AI tool
+Select your AI tool for step-by-step installation instructions:
+Claude Desktop
+Install Webflow’s MCP server using the Claude Desktop connector or a manual configuration.
+Claude Code
+Add the MCP server to Claude Code with the claude mcp add command.
+Grok Build
+Install the Webflow Grok Build plugin or configure the MCP server manually.
+Postman
+Connect to the Webflow MCP server from the Postman AI agent.
+MCP Bridge App installation
+The MCP Bridge App installs automatically during OAuth authorization. It’s not available on the public Webflow App marketplace.
+Connecting to the MCP server manually
+If Webflow does not provide a connector or plugin for your agent, or if you want to connect to the MCP server manually, you can use the server URL https://mcp.webflow.com/mcp .
+For workspaces hosted in the EU, use https://mcp.eu.webflow.com/mcp and sign in with your EU account. See EU Hosting .
+Other Webflow MCP servers
+In addition to the main MCP server, Webflow provides these servers:
+Documentation server
+Connect directly to the documentation MCP server to query Webflow’s developer documentation.
+Beta server
+Try in-development functionality on the Webflow Beta MCP server.

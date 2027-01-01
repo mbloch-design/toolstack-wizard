@@ -1,0 +1,215 @@
+AI platform
+ONE PLATFORM FOR ANY USE CASE
+Built for teams and agents working together
+PMO
+Projects & delivery
+Marketing
+Campaigns & creative
+Operations
+Processes & efficiency
+IT
+Tickets & support
+HR
+Hiring & onboarding
+Sales
+Pipeline & deals
+Legal
+Contracts & compliance
+View all use cases
+PLATFORM capabilities
+AI agents
+Agent builder
+AI assistant
+Notetaker
+AI workflows
+Flexible workspace
+Vibe coding
+Dashboards
+Docs
+Forms
+Connectivity & tools
+Integrations
+Automations
+Our infra
+MCP
+Get Started
+Contact sales
+Solutions
+Company size
+Enterprise
+Gain visibility and control at scale
+SMB
+Run your business in one place
+Business applications
+monday CRM
+For customer-facing teams
+monday service
+For IT & support
+monday dev
+For product & dev teams
+Industries
+Retail
+Media
+Government
+Get Started
+Contact sales
+Resources
+Learn
+About us
+What's new
+Blog
+Get certified
+Customer stories
+AI Trust Center
+Support
+Help center
+24/7 support
+Partners
+Build
+AI template center
+Solution templates
+App development
+Get Started
+Contact sales
+Enterprise
+Pricing Log in Contact sales
+Get Started
+Contact Sales
+AI platform
+Solutions
+Resources
+AI platform
+ONE PLATFORM FOR ANY USE CASE
+PMO
+Projects & delivery
+Marketing
+Campaigns & creative
+Operations
+Processes & efficiency
+IT
+Tickets & support
+HR
+Hiring & onboarding
+Sales
+Pipeline & deals
+View all use cases
+AI agents
+Agent builder
+AI assistant
+Notetaker
+AI workflows
+Flexible workspace
+Vibe coding
+Dashboards
+Docs
+Forms
+Connectivity & tools
+Integrations
+Automations
+Our infra
+MCP
+Solutions
+Company size
+Enterprise
+SMB
+Business applications
+monday CRM
+monday service
+monday dev
+Industries
+Retail
+Media
+Government
+Resources
+Learn
+About us
+What's new
+Blog
+Get certified
+Customer stories
+AI Trust Center
+Support
+Help center
+24/7 support
+Partners
+Build
+AI template center
+Solution templates
+App development
+Enterprise Pricing Contact sales Log in
+Go to homepage
+monday MCP
+Connect your AI tool to
+monday.com with MCP
+Empower AI tools like Claude and Cursor to securely work on your behalf while you stay in control.
+Connect your AI tools
+Projects
+Sales
+Marketing
+Your browser does not support the video tag.
+How monday MCP works
+Step 1
+Connect securely
+Install the MCP app from the monday marketplace and configure access permissions.
+Step 2
+Ask AI to act
+Ask your AI tool to perform any action on your work directly from the chat.
+Step 3
+Get instant results
+Your AI tool will update your data, create tasks, provide analysis, and act on your behalf.
+Get started with your favorite AI tools
+Claude
+Trusted reasoning assistant by Anthropic
+Connect
+Microsoft Copilot
+AI inside Microsoft 365
+Connect
+ChatGPT
+Versatile assistant by OpenAI
+Connect
+Cursor
+AI IDE for coding
+Connect
+Your AI tool gets access. You stay in control.
+Explore our AI Trust Center
+Security
+monday MCP remote server connects via the secure OAuth protocol.
+Permissions
+Your AI tool can only access what your monday.com account permissions allow.
+MCP inspiration from the monday.com team
+Instant migration
+Copy your Jira project to a monday.com board
+Watch now
+Rapid research
+Create a competitor analysis in two minutes
+Watch now
+Smart note conversion
+Translate handwritten notes into monday.com items
+Watch now
+Product lifecycle analysis
+Ask questions about your data and get instant insights
+Watch now
+Put your
+AI tool to work
+Install monday MCP from the monday marketplace and connect your AI tool to your account.
+Connect your AI tool
+Learn more
+FAQ
+What is MCP?
+The Model Context Protocol (MCP) is an open standard that lets AI tools securely understand and act on data from software platforms.
+Who can use the monday MCP?
+MCP is currently available for all monday.com plans. Admins must install the monday MCP app from the monday marketplace to enable access.
+How do I get started with MCP?
+Install the monday MCP app from the marketplace and follow the setup instructions to connect your AI tool via OAuth.
+Which AI tools are compatible with MCP?
+MCP is designed to work with any AI tool that supports the protocol. Compatibility depends on the assistant’s implementation. Check with your AI provider to confirm MCP support.
+Does monday MCP respect my account permissions?
+Yes. monday MCP operates entirely within monday.com’s permission model. You can limit access to specific workspaces, and assistants can only perform actions their connected user is already permitted to do - just like in the UI. However, because MCP enables AI tools to take actions on your behalf, it’s important to carefully scope their access, actively monitor their activity, and ensure you remain in the loop on what actions are being performed.
+Is there a cost associated with using monday MCP?
+There is currently no additional cost to use monday MCP.
+However, you may incur costs from the tool you use to run MCP actions.
+Where can developers learn more about the monday MCP?
+Visit the monday MCP developer documentation for more information about our MCP server.
+Ask me anything about monday.com’s AI offering
+Talk to our AI chat
+‍

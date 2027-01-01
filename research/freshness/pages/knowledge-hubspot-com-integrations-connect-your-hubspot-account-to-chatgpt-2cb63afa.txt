@@ -1,0 +1,330 @@
+Skip to content
+Home
+Knowledge Base
+Menu
+Help Center
+Documentation
+Knowledge Base
+Setup, how-to, and troubleshooting guides
+Developer Documentation
+Reference for API & CMS development
+Training
+Academy Content Library
+A complete library of Academy’s free online video lessons and certification courses.
+Academy Certification Courses
+A collection of lessons and practical exercises leading to an industry-recognized certification in HubSpot’s tools or strategy.
+Classroom Training
+Schedule in-person training for a hands-on and personalized HubSpot training experience.
+Community
+CRM & Sales Hub
+Ask and answer questions about using HubSpot’s CRM and Sales Hub.
+Marketing Hub
+Discuss and learn HubSpot’s marketing tools and inbound strategy.
+Service Hub
+Learn about Service Hub and share your expertise.
+Meet the Experts
+Learn how to get the most out of HubSpot from those who know it best.
+Submit Ideas
+Search, vote for, and submit ideas to improve the HubSpot platform.
+HubSpot Developers
+Ask questions and connect with users building on HubSpot.
+HubSpot User Groups
+Meet regularly with your local community of HubSpot users.
+Blogs
+HubSpot Blog
+Marketing, sales, agency, and customer success blog content.
+Customer Blog
+Examples of how real customers use HubSpot for their business.
+Product Updates Blog
+Updates on the latest releases from HubSpot’s Product team.
+Knowledge Base
+Account & Setup
+Integrations
+Set up and use the HubSpot connector for ChatGPT
+Last updated:
+December 15, 2026
+Available with any of the following subscriptions , except where noted:
+All products and plans
+Ask ChatGPT about your HubSpot data
+The step-by-step guide for connecting HubSpot and ChatGPT is below. Once the HubSpot connector is set up, you can work with your HubSpot data from ChatGPT.
+Here's an example prompt:
+In HubSpot, show me my open deals closing this month, sorted by amount.
+Connect HubSpot with ChatGPT
+Use the
+HubSpot connector for ChatGPT to get quick answers and deep insights from your HubSpot context in ChatGPT. With the connector, you can:
+Use chat to get quick, everyday questions answered about your customer context in HubSpot.
+Use deep research to apply powerful, doctorate-level research and analysis to your customer context for HubSpot records by using natural language prompts.
+Create and update HubSpot CRM records, including contacts and deals, from the ChatGPT chat window.
+Generate insights and take action based on your engagement history, including logging emails, calls, meetings, tasks, and notes.
+Analyze HubSpot marketing campaign performance to track metrics, identify trends, and evaluate content across blog posts, landing pages, and website pages.
+Using HubSpot in ChatGPT? Compare notes with other builders. Join the headless conversation .
+Before you get started
+Before you begin working with the connector, make sure to fully understand what steps should be taken ahead of time, as well as the potential consequences of using it.
+Understand requirements
+Permissions required
+Super Admins and users with App Marketplace Access permissions can connect the HubSpot connector for ChatGPT without prior app approval. For all other users to connect, a Super Admin must first
+approve the connector . During approval, Super Admins select which data permissions the connector can access and who in the account can install it. Learn more about managing access to apps . If you're an admin in your ChatGPT workspace, you can also turn individual permissions for the connector on or off in your ChatGPT workspace settings. You must turn on a permission in both HubSpot and ChatGPT for the connector to use it.
+The HubSpot connector for ChatGPT is available to all HubSpot customers across all tiers with an OpenAI account .
+Understand considerations
+All interactions remain subject to HubSpot’s API usage limits .
+When creating or updating HubSpot records in bulk, you can only create or update 10 records at a time.
+Conditional property rules, pipeline stage validation rules, required properties on record creation, and association label limits are applied.
+When reviewing data for your website pages, landing pages, or blog posts:
+Only data from published pages and posts will be available. For drafts, you'll only be able to access the page or post metadata.
+To pull performance data for individual pages or posts, you must specify the campaign name and date range in your prompt.
+When prompting for data for your users and teams (e.g., user roles, team memberships, reporting structures), it is recommended to use first-person language (e.g., my team , my direct reports ) for personal context or organization-wide language (e.g., our sales team , all managers ) for broader analysis.
+Best practices to use the connector
+For best results:
+Include the term “HubSpot” in your prompts to improve accuracy and automatically trigger the connector.
+Keep your HubSpot data clean to ensure accurate and relevant responses. Clean data yields better insights. Learn more about the HubSpot data quality command center .
+Add context based on how you use HubSpot (e.g., custom properties, or specific object types, etc.) to make responses more tailored and actionable.
+Start small by updating a single record before making bulk changes.
+Always review the changes proposed by ChatGPT before confirming them.
+Use the prompt library for inspiration and example prompts.
+Supported HubSpot objects and tools
+The connector can create and update CRM records in HubSpot, as well as log activities. It can also access and analyze the full engagement history of HubSpot records, such as emails, calls, meetings, notes, and tasks.
+To grant additional access to new objects or new insights data through the connector, a Super Admin must update the connector's data permissions . After a Super Admin updates the data permissions, each user will need to reconnect the connector to gain access to the newly approved data. Users can access only the data allowed by their existing HubSpot user permissions.
+If you're an admin in your ChatGPT workspace, you can also turn individual permissions for the connector on or off in your ChatGPT workspace settings. You must turn on a permission in both HubSpot and ChatGPT for the connector to use it.
+L earn more about what access the ChatGPT connector has to HubSpot objects below.
+Standard CRM objects
+Object name
+Read
+Create
+Update
+Delete
+Contacts
+✓
+-
+Leads
+✓
+-
+Companies
+✓
+-
+Deals
+✓
+-
+Tickets
+✓
+-
+Custom objects
+✓
+-
+Activable objects
+✓
+-
+Marketing tools
+Object name
+Read
+Create
+Update
+Delete
+Brands
+✓
+-
+Campaigns
+✓
+-
+Campaigns: add assets
+✓
+-
+Campaigns: attribution data
+✓
+-
+Landing pages
+✓
+-
+Website pages
+✓
+-
+Blog posts
+✓
+-
+Marketing emails
+✓
+-
+Marketing events
+✓
+-
+Segments (Lists)
+✓
+-
+Social posts
+✓
+-
+Social posts engagement and impression data
+✓
+-
+Commerce objects and tools
+Object name
+Read
+Create
+Update
+Delete
+Line items
+✓
+-
+Quotes
+✓
+-
+Invoices
+✓
+-
+Orders
+✓
+-
+Carts
+✓
+-
+Products
+✓
+-
+Subscriptions
+✓
+-
+CRM activities and conversations
+Object name
+Read
+Create
+Update
+Delete
+Engagements: Calls
+✓
+-
+Engagements: Meetings
+✓
+-
+Engagements: Notes
+✓
+-
+Engagements: Tasks
+✓
+-
+Engagements: Emails
+✓
+-
+Conversations (messages from Inbox or Help Desk channels)
+✓
+-
+Call transcripts
+✓
+-
+Meeting transcripts
+✓
+-
+CRM settings and account information
+Object name
+Read
+Create
+Update
+Delete
+Pipelines
+✓
+-
+Properties
+✓
+-
+Users
+✓
+-
+Teams
+✓
+-
+Audit logs
+✓
+-
+Association labels
+✓
+-
+Custom object definitions
+✓
+-
+HubSpot-defined object names
+✓
+-
+✓
+-
+HubSpot-defined object activation
+✓
+-
+✓
+-
+Other supported objects and tools
+Object name
+Read
+Create
+Update
+Delete
+Partner Client Object
+✓
+-
+AEO
+✓
+-
+Buyer intent
+✓
+-
+Saved reports
+✓
+-
+Knowledge base articles
+✓
+-
+Files
+✓
+-
+Approve the connector (Super Admins)
+Super Admins and users with App Marketplace Access permissions can connect the HubSpot connector for ChatGPT without prior app approval. For all other users to connect the connector, a Super Admin must approve it and configure its data permissions and install access. To approve the connector, follow the steps to review and approve apps . During the approval process, you can also select which optional data permissions the connector can access and who in the account is allowed to install it.
+Set up the HubSpot connector for ChatGPT
+Once a Super Admin has granted you access to install the connector, you can proceed to setup the connector.
+In your ChatGPT chat window, in the left sidebar menu click Plugins .
+Search for and select HubSpot .
+Click + Install plugin .
+In the dialog box, click Continue to HubSpot .
+Authenticate using your HubSpot login credentials.
+Select the HubSpot account you want to connect to.
+On the Connecting HubSpot Connector for ChatGPT to HubSpot page, select the permissions that you want to allow for the connector. Then click Connect App .
+After connecting, you’ll be redirected back to the ChatGPT chat window. You can now use the connector.
+Use the HubSpot connector for ChatGPT
+To start using the connector, you can open HubSpot from the sidebar in ChatGPT to manage your HubSpot tasks and follow-ups . Or start a new chat.
+Use chat
+In your ChatGPT window, click the + icon .
+Click HubSpot to turn on the connector. If your prompt includes the term "HubSpot", the connector will automatically be turned on.
+Add your prompt and press enter .
+If you ask ChatGPT to create or update a record in HubSpot, ChatGPT may show you what the proposed changes are and ask for your confirmation before making any changes. Review the proposed changes. Then select the radio button and confirm the changes.
+Please note: it is recommended that you configure the connector to always ask for approval before updates are made. To do this, navigate to the HubSpot connector tool settings in ChatGPT and set Write tools to Needs Approval .
+If you set the connector to Always allow , edits may occur without asking for approval.
+ChatGPT will confirm that the record has been created in HubSpot and will return a link to the record. Click the link to open the record in your HubSpot account.
+Use deep research
+In your ChatGPT window, click the + icon > Deep research .
+Click the Apps dropdown menu and toggle the HubSpot switch on. If your prompt includes the term "HubSpot", deep research will automatically be turned on.
+Add your deep research prompt and click enter .
+Answer any clarifying questions asked during your deep research query. You can view the progress of the query and the research activity log.
+Once the deep research report is available, view the report sources in the side panel.
+You can use the citation inside the report or sources to jump to HubSpot record pages from the deep research report, and continue taking actions inside HubSpot.
+Disconnect the HubSpot connector for ChatGPT
+In your ChatGPT chat window, in the left sidebar menu click Plugins .
+Click HubSpot .
+In the top right of the HubSpot connector for ChatGPT settings, click the three horizontal dots icon , then select Uninstall .
+Frequently Asked Questions
+To find answers to common questions about the HubSpot connector for ChatGPT, review the AI connectors FAQ article .
+Integrations
+Using HubSpot in ChatGPT? Compare notes with other builders. Join the headless conversation →
+Was this article helpful?
+Yes
+No
+Thanks for letting us know. How would you describe this article?
+Inaccurate: it doesn’t reflect what I see in the product
+Unclear: it’s difficult to understand
+Missing information: it’s not comprehensive enough
+Irrelevant: it doesn’t match what I searched for
+Great! Is there anything we could change to make it even more helpful?
+Is there anything we could change to make this article helpful?
+Allow HubSpot to contact me about my documentation feedback.
+Email address
+Only used if we need clarification on your feedback.
+Thank you for your feedback, it means a lot to us.
+This form is used for documentation feedback only. Learn how to get help with HubSpot .
+Table of contents
+Menu
+Related content

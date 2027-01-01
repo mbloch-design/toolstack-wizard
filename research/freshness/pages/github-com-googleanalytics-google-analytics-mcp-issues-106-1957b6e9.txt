@@ -1,0 +1,70 @@
+Skip to content
+Navigation Menu
+Sign in
+Search /
+Sign in
+Sign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+Repository navigation
+Too hard to install #106
+New issue
+Copy link Open activity panel
+New issue
+Copy link Open activity panel
+Closed as duplicate
+Too hard to install #106
+Copy link Open activity panel
+Labels
+enhancement New feature or request
+Description
+mderazon
+opened on Feb 24, 2026
+Issue body actions
+This MCP service requires python and jumping through multiple env specific hoops to get it working.
+Google Analytics is used a lot by business / non coders and it is simply too hard for them to install it (for example try setting it up in Claude Desktop).
+I don't know what the answer is, perhaps remote MCP... ?
+But this is basically a no-go for many people as it is just too hard to install which is a shame as once you get it working it's magical
+👍 React with 👍 3 Reacted by Stuart Brameld, Oleksandr Tonkovyd and Olivier Tassinari
+Comments
+Preview Sort comments: Oldest
+stuartbrameld commented on Feb 24, 2026
+stuartbrameld
+on Feb 24, 2026
+Last edited by stuartbrameld
+More actions
+Agreed, a hosted MCP server would make life considerably easier for the average marketer and massively expand usage of ga4 in agentic workflows, competitors are already doing this:
+PostHog: https://mcp.posthog.com/mcp (EU: mcp-eu.posthog.com)
+Amplitude: https://mcp.amplitude.com/mcp (EU: mcp.eu.amplitude.com)
+Mixpanel: https://mcp.mixpanel.com/mcp (EU: mcp-eu.mixpanel.com, IN: mcp-in.mixpanel.com)
+👍 React with 👍 3 Reacted by Michael DeRazon, Oleksandr Tonkovyd and Olivier Tassinari
+mderazon commented on Feb 24, 2026
+mderazon
+on Feb 24, 2026
+Last edited by mderazon
+Contributor Author
+More actions
+@stuartbrameld I forgot to mention the authentication setup that requires super complex steps through GCP
+👍 React with 👍 2 Reacted by Oleksandr Tonkovyd and Hamilton Snow
+Sign up for free to join this conversation on GitHub. Already have an account? Sign in to comment
+Metadata
+Assignees
+No one assigned
+Labels
+enhancement New feature or request
+Type
+No type
+Projects
+No projects
+Milestone
+No milestone
+Relationships
+None yet
+Development
+No branches or pull requests
+Issue actions
+Open in GitHub Copilot app
+You can’t perform that action at this time.

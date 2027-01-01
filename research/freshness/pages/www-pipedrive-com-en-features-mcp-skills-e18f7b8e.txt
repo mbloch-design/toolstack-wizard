@@ -1,0 +1,104 @@
+Skip to main content
+All categories Marketplace apps Blog Knowledge Base Academy
+All results : 0
+No results found.
+Log in Try it free
+Pipedrive MCP
+Pipedrive Skills for your AI assistant
+Skills are ready-made instructions that teach Claude, ChatGPT and other AI tools to handle specific sales tasks with your live Pipedrive data. Ask in plain language or run a slash command – and get an answer from your live Pipedrive data.
+Pipedrive is an official connector in Claude and ChatGPT. Find it in the connector directory and connect your account.
+Open in app Opens in new window
+Pipedrive Skills
+PIPELINE BRIEF
+/pipeline-brief
+Where should I focus today?
+See what moved, what’s closing this week and what needs attention, ranked by your team’s own rules. Know what to work on first.
+DEAL TRIAGE
+/deal-triage
+What’s slipping, and what do I do next?
+Catch deals before they go cold. Skills find stalled deals, explain the likely reason and suggest one next step for each.
+REVENUE FORECAST
+/forecast
+Are we on track to hit that target?
+See whether you’ll hit your target this period, how the forecast was calculated and which deals are making the gap. Ask what-if questions to test different outcomes. Built for reps and sales managers.
+DAILY BRIEF
+/daily-brief
+What’s on my plate today?
+Start the day with your meetings and the deal context behind them, plus overdue and due-today activities. Skills flag deals with no next activity, deals going stale and deals closing soon, then suggest what to schedule next.
+CALL PREP
+/call-prep
+What do I need to know before this call?
+Walk in prepared with the deal stage and close date, who’s on the call, a dated timeline of what’s happened and a plan for the conversation. Save the brief as a note on the deal.
+CONTACT DETAILS
+/contact-details
+Who am I talking to?
+See one person or organization at a glance: owner, label, open deals, recent activities and notes. Skills flag anything worth knowing before you reach out.
+MEETING FOLLOW-UP
+/meeting-follow-up
+What happens after the meeting?
+Log the outcome, save your notes and schedule the next activity in one go. Skills also suggest deal and label changes, and nothing updates until you say yes.
+SALES OUTREACH
+/sales-outreach
+What should I say next?
+Get an email draft built from the deal’s notes, activities and synced email, so it sounds like you know the deal. Pick from suggested next activities to keep it moving.
+PIPEDRIVE
+/pipedrive
+What’s going on with this deal?
+Ask about any deal, person, organization, activity, lead or product in plain language. Get an answer from your live data, make small updates after your yes and get pointed to the right skill for bigger jobs.
+Get started
+Claude
+Add the Pipedrive Skills, included in Pipedrive Sales, to Claude.
+Install from GitHub. Paste this link where Claude lets you add plugins.
+https://github.com/pipedrive/skills
+ChatGPT
+Add Pipedrive Skills, included in Pipedrive Sales, to ChatGPT.
+Install from GitHub. Paste this link where ChatGPT lets you add plugins.
+https://github.com/pipedrive/skills
+Other
+Add Pipedrive Skills, included in Pipedrive Sales, to your assistant.
+Install from GitHub. Paste this link where your assistant lets you add plugins.
+https://github.com/pipedrive/skills
+Follow these simple steps to start using Pipedrive Skills:
+1. Copy the GitHub link
+Copy the link to the Pipedrive Skills repository.
+2. Add it to your AI assistant
+Paste the link where your AI assistant lets you add plugins or skills. You only need to do this once, and then the skills are available in any chat.
+Menu names vary by assistant. These instructions apply to the desktop apps for both Claude and ChatGPT. Setup in the web versions may differ.
+Claude: Settings → Plugins → Add → Add marketplace
+ChatGPT: Plugins → Add → Add a marketplace
+3. Start using the skills
+Run a skill with a command or just ask in plain language. For example:
+Command: /pipeline-brief
+Plain language: “What should I focus on today?”
+See how Pipedrive works for your business
+Try it free
+Full access. No credit card required.
+Frequently asked questions
+What are Pipedrive Skills?
+Skills are ready-made instructions that teach Claude, ChatGPT and other AI tools to handle specific sales tasks with your live Pipedrive data. Ask in plain language or run a slash command like /pipeline-brief.
+What is the Pipedrive MCP server?
+Pipedrive MCP (Model Context Protocol) connects your AI assistant directly to Pipedrive, so it can securely access, update and act on your CRM data using natural language.
+Which AI assistants are supported?
+Pipedrive MCP works with any AI assistant that supports custom MCP connections. Pipedrive MCP is also the official connector for Claude and ChatGPT. Other AI assistants can connect using the Pipedrive MCP server URL.
+How do I get started?
+It takes three steps:
+1. Copy the GitHub link: github.com/pipedrive/skills
+2. Add it to your AI assistant. In Claude, go to Settings → Plugins → Add → Add marketplace. In ChatGPT, go to Plugins → Add → Add a marketplace. Web versions may look different.
+3. Start using the skills.
+What can I do with Pipedrive Skills?
+Pipeline Brief shows where to focus today.
+Deal Triage finds stalled deals and suggests one next step for each.
+Revenue Forecast shows whether you’ll hit your target and which deals create the gap.
+Daily Brief lists your meetings, overdue activities and deals that need attention.
+Call Prep builds a brief with deal stage, timeline and a conversation plan.
+Meeting Follow-up logs the outcome and schedules the next activity.
+Sales Outreach drafts emails from your deal notes and activities.
+Contact Details summarizes a person or organization.
+Will my AI assistant change my Pipedrive data on its own?
+No. Small updates need your approval. After a meeting, suggested deal and label changes apply only after you say yes.
+Do the answers use my real Pipedrive data?
+Yes. Skills work with your live Pipedrive data, so answers reflect your current deals, contacts and activities.
+Who are Pipedrive Skills for?
+Sales reps and sales managers. Reps get daily priorities, call prep and follow-up. Managers get forecast and what-if analysis.
+Is there an extra cost?
+Pipedrive MCP and Skills are available on all Pipedrive plans. Usage is based on the token limits in your plan, and you can buy additional tokens if you need them.

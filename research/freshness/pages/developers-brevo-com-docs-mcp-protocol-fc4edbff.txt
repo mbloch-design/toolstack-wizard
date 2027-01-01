@@ -1,0 +1,218 @@
+For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page.
+Search
+/
+Ask AI
+Guides API Reference Apps Changelog
+Skip to navigation
+On this page
+Connect Brevo to your AI assistant
+Install from a marketplace
+What you can do
+Direct connection
+Get your MCP key
+Connect with Claude Desktop
+Connect with ChatGPT
+Connect with Claude Code
+Connect with Codex CLI
+Connect with Cursor
+Connect with another client
+Available servers
+Main server
+Individual servers
+Scroll to top
+Getting started
+Brevo MCP
+Connect Claude, ChatGPT, Claude Code, Codex or Cursor to your Brevo account and work with contacts, campaigns and deals in natural language.
+Ask a question | Copy page | View as Markdown | More actions
+Connect Brevo to your AI assistant
+Pick your assistant. Claude and ChatGPT install from their marketplaces in a few clicks. Coding agents and IDEs connect directly with an MCP key.
+Claude
+ChatGPT
+Claude Code
+Codex CLI
+Cursor
+Other clients
+Install from a marketplace
+Brevo is listed in the Claude and ChatGPT directories. Open the listing, install it, and sign in with your Brevo account. Each marketplace walks you through the rest.
+Claude
+Brevo connector in the Claude marketplace.
+ChatGPT
+Brevo plugin in the ChatGPT plugin directory.
+Marketplace connectors cover the most common use cases, not every Brevo tool. For complete access to the Brevo API surface, use a direct connection below.
+What you can do
+The Brevo MCP Server lets AI assistants act on your Brevo account. Instead of navigating Brevo manually, you ask:
+“How many contacts do I have?”
+“Create an email campaign for my product launch”
+“Show me deals in the Negotiation stage”
+“Add a contact to my newsletter list”
+The server uses the Model Context Protocol (MCP) , an open standard that connects AI assistants to external tools and services.
+There are two ways to connect:
+Marketplace connector
+Direct connection
+Best for
+Getting started quickly from Claude or ChatGPT
+Full access to every Brevo tool, coding agents and IDEs
+Sign-in
+Brevo sign-in, no key to copy
+MCP key (Bearer token)
+Tools
+The most common use cases
+All features, or one module at a time
+Want your assistant to follow Brevo best practices for a job? Install the Brevo skills .
+Direct connection
+A direct connection gives your assistant access to every tool in the Brevo MCP server.
+Get your MCP key
+1
+Open API keys
+Log in to your Brevo account and go to Account > SMTP & API > API Keys .
+2
+Generate a key
+Click Generate a new API key and turn on Create MCP server API key .
+3
+Copy and store the key
+Copy the key immediately and store it securely. It grants full read and write access to your account. Replace paste-your-mcp-key-here in the examples below with this key.
+All direct connections use this endpoint, with the key sent as Authorization: Bearer <key> :
+https://mcp.brevo.com/v1/brevo/mcp
+Connect with Claude Desktop
+Add Brevo as a custom connector in Claude Desktop :
+Open Settings and click Connectors .
+Click Add , then Add custom connector .
+Enter https://mcp.brevo.com/v1/brevo/mcp as the server URL.
+Sign in with your Brevo account when prompted. Brevo MCP endpoints use OAuth 2.1 with PKCE, so no key is needed.
+To authenticate with your MCP key instead, add a request header Authorization with the value Bearer paste-your-mcp-key-here in the connector form. See Anthropic’s guide to custom connectors . A config-file setup is in Connect your AI client .
+Connect with ChatGPT
+Add Brevo as a custom MCP server in ChatGPT on the web:
+Go to Plugins , click the plus button, and select Add custom MCP server .
+Enter a name, for example Brevo .
+Under Connection , enter https://mcp.brevo.com/v1/brevo/mcp .
+Set authentication to OAuth and sign in with your Brevo account when prompted.
+Accept the risk warning, select Create as a plugin , and review the discovered tools.
+In a new conversation, type @ and select the plugin.
+OpenAI makes custom MCP servers available to ChatGPT Business and Enterprise/Edu workspaces, and in Business only admins and owners can create them. See OpenAI’s guide to connecting custom MCP servers . If you can’t add custom servers, use the Brevo plugin from the marketplace .
+Connect with Claude Code
+claude mcp add --transport http --scope user brevo https://mcp.brevo.com/v1/brevo/mcp \
+--header " Authorization: Bearer paste-your-mcp-key-here "
+Verify the server is registered:
+claude mcp list
+Connect with Codex CLI
+Export your key, then add the server. Codex reads the key from the environment variable you name, so it is never written to config.toml :
+export BREVO_MCP_KEY = " paste-your-mcp-key-here "
+codex mcp add brevo --url https://mcp.brevo.com/v1/brevo/mcp --bearer-token-env-var BREVO_MCP_KEY
+Or add it to ~/.codex/config.toml :
+[ mcp_servers . brevo ]
+url = " https://mcp.brevo.com/v1/brevo/mcp "
+bearer_token_env_var = " BREVO_MCP_KEY "
+Make sure BREVO_MCP_KEY is set in the environment where Codex runs.
+Connect with Cursor
+Add this to ~/.cursor/mcp.json (global) or .cursor/mcp.json (per project):
+{
+" mcpServers " : {
+" brevo " : {
+" url " : " https://mcp.brevo.com/v1/brevo/mcp " ,
+" headers " : {
+" Authorization " : " Bearer paste-your-mcp-key-here "
+}
+Restart Cursor after saving.
+Connect with another client
+Claude Desktop, VS Code and Cline are covered step by step in Connect your AI client , along with a generic setup for any other MCP client and troubleshooting.
+Available servers
+Connect to the main server for access to all features, or to individual servers for specific needs. Individual servers give your AI assistant a smaller, more focused set of tools, which can improve response quality.
+Main server
+Endpoint
+Description
+https://mcp.brevo.com/v1/brevo/mcp
+All features combined
+Individual servers
+Server
+Endpoint
+What it does
+contacts
+/v1/brevo_contacts/mcp
+Manage contacts and lists
+email_campaign_management
+/v1/brevo_email_campaign_management/mcp
+Create and manage email campaigns
+campaign_analytics
+/v1/brevo_campaign_analytics/mcp
+View campaign performance
+templates
+/v1/brevo_templates/mcp
+Manage email templates
+transac_templates
+/v1/brevo_transac_templates/mcp
+Manage transactional email templates
+deals
+/v1/brevo_deals/mcp
+Manage CRM deals
+companies
+/v1/brevo_companies/mcp
+Manage CRM companies
+tasks
+/v1/brevo_tasks/mcp
+Manage CRM tasks
+pipelines
+/v1/brevo_pipelines/mcp
+Configure CRM pipelines
+notes
+/v1/brevo_notes/mcp
+Add notes to contacts and deals
+sms_campaigns
+/v1/brevo_sms_campaigns/mcp
+Create and send SMS campaigns
+whatsapp_campaigns
+/v1/brevo_whatsapp_campaigns/mcp
+Create and send WhatsApp campaigns
+whatsapp_management
+/v1/brevo_whatsapp_management/mcp
+Configure WhatsApp settings
+lists
+/v1/brevo_lists/mcp
+Manage contact lists
+segments
+/v1/brevo_segments/mcp
+Manage contact segments
+attributes
+/v1/brevo_attributes/mcp
+Manage contact attributes
+contact_import_export
+/v1/brevo_contact_import_export/mcp
+Import and export contacts in bulk
+folders
+/v1/brevo_folders/mcp
+Organize campaigns into folders
+groups
+/v1/brevo_groups/mcp
+Manage contact groups
+senders
+/v1/brevo_senders/mcp
+Manage sender identities
+domains
+/v1/brevo_domains/mcp
+Manage sender domains
+ips
+/v1/brevo_ips/mcp
+Manage dedicated IPs
+accounts
+/v1/brevo_accounts/mcp
+Manage account and sub-accounts
+users
+/v1/brevo_users/mcp
+Manage users and permissions
+webhooks_management
+/v1/brevo_webhooks_management/mcp
+Configure webhooks
+external_feeds
+/v1/brevo_external_feeds/mcp
+Manage RSS feeds
+processes
+/v1/brevo_processes/mcp
+Monitor background processes
+All endpoints use the base URL https://mcp.brevo.com .
+To use an individual server, replace the main server URL in your configuration. Example for Cursor, contacts only:
+{
+" mcpServers " : {
+" brevo_contacts " : {
+" url " : " https://mcp.brevo.com/v1/brevo_contacts/mcp " ,
+" headers " : {
+" Authorization " : " Bearer paste-your-mcp-key-here "
+}

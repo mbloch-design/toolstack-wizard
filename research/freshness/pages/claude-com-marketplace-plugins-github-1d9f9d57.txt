@@ -1,0 +1,49 @@
+Skip to main content
+Contact sales Try Claude
+GitHub
+Official GitHub MCP server for repository management. Create issues, manage pull requests, review code, search repositories, and interact with GitHub's full API directly from Claude Code.
+Add to Claude
+(opens in new tab)
+Developer tier
+Verified plugins come from developers whose identity Anthropic has verified. Learn more .
+Verified
+Install in Claude Code
+Categories Engineering , APIs , Code , Pull requests , Tickets and tasks
+Installs 319,381
+Source GitHub
+Listed November 2025
+The GitHub plugin connects Claude Code directly to GitHub's platform through the official GitHub MCP server. Manage repositories, issues, pull requests, and workflows without leaving your development environment. Browse code, analyze commits, and understand project structure across all your accessible repositories.
+Key capabilities include creating and updating issues and pull requests, reviewing code with AI assistance, monitoring GitHub Actions workflows, analyzing build failures, and managing releases. The plugin also provides security features like examining code scanning findings and reviewing Dependabot alerts.
+How to use: After connecting your GitHub account, interact naturally with your repositories. Try prompts like "Create an issue for the login bug in my-app repo", "Review the latest PR on my project", "Show me failed GitHub Actions runs", "Search for repositories about machine learning", or "List open issues assigned to me". The plugin handles authentication and API calls automatically.
+What’s included
+GitHub Connects to api.githubcopilot.com Connector
+Related plugins
+View all plugins
+Atlassian
+Anthropic verified
+Auto-connect
+Search, read and update Jira, Confluence, Bitbucket, Loom and other Atlassian apps with your existing Atlassian permissions.
+Add Atlassian in Claude (opens in new tab)
+Superpowers
+Anthropic verified
+Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques
+Add Superpowers in Claude (opens in new tab)
+Supabase
+Anthropic verified
+Auto-connect
+Manage databases, authentication, and storage
+Add Supabase in Claude (opens in new tab)
+Linear
+Anthropic verified
+Auto-connect
+Manage issues, projects & team workflows in Linear
+Add Linear in Claude (opens in new tab)
+Cloudflare
+Anthropic verified
+Build websites and applications, and manage your Cloudflare account
+Add Cloudflare in Claude (opens in new tab)
+Playwright
+Anthropic verified
+Browser automation and end-to-end testing MCP server by Microsoft. Enables Claude to interact with web pages, take screenshots, fill forms, click elements, and perform automated browser testing workflows.
+Add Playwright in Claude (opens in new tab)
+View more

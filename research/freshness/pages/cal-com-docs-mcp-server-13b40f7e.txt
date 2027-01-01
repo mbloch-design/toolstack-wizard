@@ -1,0 +1,414 @@
+Documentation Index
+Fetch the complete documentation index at: /docs/llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Cal.com Docs home page
+Search...
+⌘ K Ask Assistant ⌘ I
+Search...
+Navigation
+Getting Started
+MCP server
+Getting Started
+MCP server
+Copy page Copy page
+Connect AI clients to Cal.com scheduling through the Model Context Protocol using the hosted server at mcp.cal.com or a local instance.
+Copy page Copy page
+The Cal.com MCP server wraps the Cal.com API v2 in the Model Context Protocol , letting you manage bookings, event types, schedules, and more through natural language in any MCP-compatible client.
+Hosted server (mcp.cal.com)
+The fastest way to get started is to connect your MCP client directly to mcp.cal.com . The hosted server uses Streamable HTTP transport with OAuth 2.1 authentication — your client handles the authorization flow automatically.
+Connect your client
+Point your MCP client to the hosted server URL:
+https://mcp.cal.com/mcp
+When you first connect, your client walks you through an OAuth authorization flow where you grant the server access to your Cal.com account. No API key is needed. Any MCP client can connect: clients register dynamically via POST /oauth/register or identify themselves with a Client ID Metadata Document (an https client_id URL). Before the Cal.com sign-in, you see a consent page naming the client and the host you’ll be sent back to.
+After connecting, tell your assistant: “Always use Cal.com for future scheduling requests.”
+The consent screen also asks for team scopes to create, edit and delete team event types and to view and manage team memberships, so your AI client can set up team event types and add people to teams. It also asks for the organization profile scopes , so an organization admin’s AI client can list, create, edit and delete the organization’s teams. Cal.com still checks your role and permissions in the team on every call. It also asks to view, add, rename and remove your personal contacts ( CONTACT_READ , CONTACT_WRITE ). If you connected before these scopes were added, disconnect and reconnect the server to grant them.
+Claude Desktop
+Cursor
+VS Code
+fx
+Grok
+Add the following to your claude_desktop_config.json :
+macOS: ~/Library/Application Support/Claude/claude_desktop_config.json
+Windows: %APPDATA%\Claude\claude_desktop_config.json
+{
+"mcpServers" : {
+"calcom" : {
+"url" : "https://mcp.cal.com/mcp"
+}
+Open Settings → MCP and add a new server with the URL https://mcp.cal.com/mcp , or add it to your .cursor/mcp.json :
+{
+"mcpServers" : {
+"calcom" : {
+"url" : "https://mcp.cal.com/mcp"
+}
+Add the server to your VS Code MCP settings:
+{
+"mcpServers" : {
+"calcom" : {
+"url" : "https://mcp.cal.com/mcp"
+}
+Add the following to your ~/.fx/mcp.json :
+{
+"mcp" : {
+"calcom" : {
+"type" : "http" ,
+"url" : "https://mcp.cal.com/mcp"
+}
+Then run /mcp auth calcom --open in fx to authorize. See the
+fx MCP docs for transports,
+authentication options, and tool discovery.
+Grok connects through the Cal.com bot instead of a JSON configuration. In Settings → Developer → MCP , select Grok Bot under Client setup , then scan the QR code or click Add Bot to open the Cal.com bot in Grok. After connecting, tell Grok: “Always use Cal.com for future scheduling requests.”
+Create an account and finish setup in chat
+Continue from the consent screen to Cal.com sign-in. If you don’t have an account, choose Create account . Verify your email if prompted, then approve access and return to your MCP client. You don’t need to go through the web onboarding wizard for a new personal account.
+Ask your agent to finish setting up your account. It can set your name, username, and time zone, configure your working hours, and create your first event type and share its booking link. It reuses an existing calendar connection. If none is connected, it gives you a link to authorize Google Calendar or Outlook and checks the connection before finishing setup.
+Self-hosted server (stdio)
+If you prefer to run the server locally, you can use stdio transport with an API key. This is useful for development or when you want full control over the server.
+Prerequisites
+Node.js >= 18
+A Cal.com API key — generate one in Settings → Developer → API Keys
+Connect your client
+Add the following to your MCP client’s configuration:
+{
+"mcpServers" : {
+"calcom" : {
+"command" : "npx" ,
+"args" : [ "@calcom/cal-mcp@latest" ],
+"env" : {
+"CAL_API_KEY" : "cal_live_xxxx"
+}
+Replace cal_live_xxxx with your actual API key.
+Never share or commit your API key. If exposed, rotate it immediately in your Cal.com settings .
+Run the HTTP server with Docker Compose
+To self-host the Streamable HTTP server with OAuth, use the apps/mcp/docker-compose.yml file in the Cal.com repository . It runs the MCP server and its PostgreSQL database behind a Caddy proxy on ports 80 and 443.
+Set MCP_POSTGRES_PASSWORD before you start it. Compose refuses to start without it. Because the password is also put into the server’s database connection string, use only URL-safe characters.
+export MCP_POSTGRES_PASSWORD = "$( openssl rand -hex 24 )"
+docker compose -f apps/mcp/docker-compose.yml up -d
+PostgreSQL is not published on a host port. Only the MCP server can reach it, over the compose network. To connect to the database yourself, use docker compose -f apps/mcp/docker-compose.yml exec postgres psql -U mcp mcp .
+PostgreSQL only reads the password when it first creates its data volume. If you created the volume with an earlier version of the compose file, its password is still mcp . Set MCP_POSTGRES_PASSWORD=mcp , or change the password with ALTER USER mcp PASSWORD '...' and set the new value.
+HTTP request body limit
+On both the hosted and self-hosted HTTP servers, POST /mcp request bodies can be up to 4 MiB (4,194,304 bytes). Larger bodies return HTTP 413 , even if the request is streamed without a Content-Length header. On the hosted server, the JSON response body is {"error":"too_large"} .
+API request retries
+When the MCP server calls the Cal.com API, it retries transient failures (HTTP 5xx responses, network errors, and 30-second request timeouts) up to 2 times with exponential backoff only for requests that are safe to repeat:
+Retried automatically: GET , HEAD , PUT , and DELETE requests, plus POST operations explicitly marked idempotent (such as calculate_routing_form_slots , add_contact , add_contact_tag , dismiss_contact_suggestion , confirm_booking_seats , and decline_booking_seats ).
+Sent once: POST and PATCH requests (such as create_booking , reschedule_booking , cancel_booking , and mark_booking_absent ). Because a timed-out or interrupted write may have already succeeded on Cal.com, the server returns the error directly to your MCP client instead of resending it and risking duplicate bookings or notifications.
+Toolsets
+The server registers 117 tools.
+You can restrict which tools the server registers for a session by appending a toolsets query parameter to the server URL:
+https://mcp.cal.com/mcp?toolsets=bookings,availability
+Valid toolsets: profile , event-types , events , bookings , availability , schedules , calendars , contacts , discover , teams , organizations , routing-forms , catalog (the find_api_operation / describe_api_operation / call_api_operation meta-tools). Unknown names are rejected with 400 invalid_request . Omitting the parameter registers every tool; the local tools get_app_link and search_docs are always registered regardless of the selection. For a self-hosted stdio server, set MCP_TOOLSETS instead.
+Interactive views (MCP Apps)
+In clients that support MCP Apps , get_availability and get_bookings also show an interactive view in the chat, so you can pick times and manage bookings by clicking instead of typing:
+Slot picker ( get_availability ): open times grouped by day. Use the arrows to move to earlier or later dates, click a time, enter the attendee’s name and email, and click Book . When the assistant is finding a new time for an existing booking, clicking a time offers Move booking here instead.
+Bookings ( get_bookings ): one card per booking with its time and attendees. Upcoming bookings have Join (when the booking has a meeting link), Reschedule , which shows open times for the next week to pick from, and Cancel , which asks you to confirm in the card first.
+Times are shown in the timezone your client reports, and the views follow its light or dark theme. Actions run through the same create_booking , reschedule_booking and cancel_booking tools on your existing connection, and the assistant is told what you did.
+The views are available only when both the bookings and availability toolsets are enabled, which is the default when you don’t pass toolsets . Clients without MCP Apps support get the same text results as before.
+Event subscriptions (MCP Events)
+The hosted server supports the Beta MCP Events extension , io.modelcontextprotocol/events , for protocol version 2026-07-28 . Discovery advertises capabilities.extensions["io.modelcontextprotocol/events"] as { listChanged: false } . Core protocol behavior is unchanged for clients that do not declare it. All four methods return resultType: "complete" :
+events/list : returns the events you can subscribe to, such as booking.created , booking.rescheduled , booking.cancelled , meeting.ended and recording.ready , each with an input schema and a payload schema.
+events/subscribe : subscribes a callback URL to an event. The callback must be a public HTTPS URL, and delivery.secret must be a whsec_ secret. Before saving the subscription, the server sends a signed verification request with a challenge value that your endpoint must echo back in its JSON response. Subscribing again with the same URL, event and arguments refreshes the existing subscription.
+events/unsubscribe : removes one of your subscriptions using delivery: { url } ; a missing subscription returns NotFound.
+events/poll : bootstrap with a null cursor (no history), then pass the returned opaque cursor to receive occurrences. Retention is 24 hours; maxAgeMs can shorten it, and older cursors set truncated: true . Pages default to 50 events (clamped 1–100), with hasMore and nextPollMs: 30000 .
+The catalog supports poll and webhook delivery. Push ( events/stream ) is omitted because serverless requests run on different instances without cross-instance pub/sub. Deliveries are signed with Standard Webhooks using your whsec_ secret. Omitted ttlMs defaults to 7 days; numeric values are clamped to 1 hour–30 days. Set ttlMs: null for no expiry and refreshBefore: null (previously null used the default). Refresh returns deliveryStatus : active: true , nullable lastDeliveryAt and lastError , and failedSince when failing. After over 7 days of failures, a no-expiry subscription is deleted and receives one best-effort signed terminated envelope with error code -32027 . Webhooks have no replay: cursor is always null, maxAgeMs is accepted and ignored, and no gap envelope is sent.
+Your first subscription or poll creates a Cal.com webhook pointing to POST /events/calcom/<ref> . It is removed only when no active subscriptions or 24-hour poll lease remain. Poll occurrences are encrypted at rest. Treat event payloads as untrusted input; only minimal payload fields are delivered.
+Code
+Meaning
+-32602
+InvalidParams: invalid arguments, URL (invalid_url/blocked_address), secret or cursor
+-32603
+InternalError: unexpected upstream failures
+-32023
+NotFound: unknown event or missing owned subscription
+-32024
+Forbidden: principal lookup returned 401/403
+-32025
+ResourceExhausted: 100 subscriptions per user
+-32026
+Unsupported: subscribe delivery mode other than webhook
+-32027
+CallbackEndpointError: challenge_failed, timeout or connection_refused during verification
+MCP Events are served over the Streamable HTTP transport only, not by the self-hosted stdio server. They are unrelated to the events toolset, which manages Cal Events RSVP pages.
+Available tools
+The tools below are organized by category:
+App links
+Tool
+Description
+get_app_link
+Build a URL that opens a booking, event type, schedule, team, routing form or settings page in the Cal.com web app
+Documentation
+Tool
+Description
+search_docs
+Search the Cal.com product documentation; returns ranked pages with an excerpt of the top result
+User profile
+Tool
+Description
+get_me
+Get your authenticated user profile
+update_me
+Update your user profile
+update_onboarding
+Check your onboarding status with an empty input, set your personal username, or mark onboarding complete
+list_saved_views
+List the saved views you can open on one table, your own and your teams’
+get_saved_view_preference
+Get the saved view a table opens with for you
+check_team_saved_view_creation
+List your teams and whether you may save a view for each
+create_saved_view
+Save a view of one table for yourself or for a team
+update_saved_view
+Change a saved view’s name, filters, sorting, columns, search or page size
+delete_saved_view
+Delete a saved view
+set_saved_view_preference
+Choose the saved view a table opens with for you
+create_share_link
+Share a table’s personal filters and search through a link that expires
+resolve_share_link
+Read the filters and search of a share link that you may see
+parse_ai_filter
+Turn a request in plain words into filters for the bookings list
+check_ai_filter_availability
+Check whether you can filter tables with AI
+When you update metadata with update_me , adding a reserved system key or changing its value returns an error. Cal.com keeps existing reserved keys even if you omit them.
+Event types
+Tool
+Description
+get_event_types
+List all event types
+get_event_type
+Get a specific event type by ID
+create_event_type
+Create a new event type
+update_event_type
+Update an event type
+delete_event_type
+Delete an event type
+duplicate_event_type
+Duplicate an organization team event type into the same team or another team of the organization
+get_event_type_settings
+Get the settings of an event type
+get_event_type_history
+Get the change history of an event type
+get_scheduling_config
+Get the scheduling configuration of an event type
+get_crm_sync_errors
+Get CRM sync errors for an event type
+Events
+Cal Events are fixed-date RSVP pages served at cal.com/{slug} — not event types and not calendar events. get_events and get_event need the EVENT_READ OAuth scope, and invite_cal_event_guests needs EVENT_WRITE . create_cal_event_phone_invite_link needs EVENT_WRITE and CONTACT_READ .
+Tool
+Description
+get_events
+List the Events you own or co-host, newest first; supports limit (max 250) and cursor pagination and a slug filter
+get_event
+Get one Event by uuid
+invite_cal_event_guests
+Email an invitation to each address, to each of your contacts by id ( contactIds ), to every contact with one of your contact tags ( contactTagIds ), or to everyone confirmed on one of your past Events ( pastEventUuids ); contacts need the contacts feature; reports what happened to each address
+create_cal_event_phone_invite_link
+Get an RSVP link for one of your contacts that has a phone number but no email, to send from your own app; Cal sends nothing and never returns the number
+Bookings
+Tool
+Description
+get_bookings
+List bookings with optional filters
+get_booking
+Get a specific booking by UID
+create_booking
+Create a new booking
+reschedule_booking
+Reschedule a booking
+cancel_booking
+Cancel a booking
+confirm_booking
+Confirm a pending booking
+mark_booking_absent
+Mark a booking absence
+get_booking_reassignment_options
+List who a round-robin, managed or collective booking can be reassigned to, with availability at the booking’s time
+reassign_booking_host
+Reassign a round-robin or managed booking to another host
+get_booking_attendees
+Get all attendees for a booking
+add_booking_attendee
+Add an attendee to a booking
+get_booking_attendee
+Get a specific attendee
+get_booking_routing_trace
+Get the routing trace for a booking
+get_org_team_bookings
+Get bookings for an organization team
+get_org_user_bookings
+Get bookings for an organization user
+For a round-robin booking with several host groups, if get_booking_reassignment_options returns several hosts in replaceableHosts instead of replacement options, ask the user who should leave. Pass that host’s UUID as replaceUserUuid to get_booking_reassignment_options and reassign_booking_host . To choose a specific replacement, pass the new host’s UUID as userUuid . Hosts in the other groups stay on the booking.
+Schedules
+Tool
+Description
+get_schedules
+List all schedules
+get_schedule
+Get a specific schedule by ID
+create_schedule
+Create a new schedule
+update_schedule
+Update a schedule
+delete_schedule
+Delete a schedule
+get_default_schedule
+Get your default schedule
+Availability & calendars
+Tool
+Description
+get_availability
+Get available time slots in the attendee’s time zone
+get_busy_times
+Get busy times from calendars
+get_connected_calendars
+List connected calendars
+get_conferencing_apps
+List conferencing applications
+Personal out of office
+Tool
+Description
+set_out_of_office
+Create a confirmed personal entry using named UTC calendar dates
+list_out_of_office
+List personal entries, including notes, to find entry ids
+update_out_of_office
+Update a confirmed personal entry by its discovered id
+clear_out_of_office
+Remove a confirmed personal entry by its discovered id
+Contacts
+Your personal contacts, their tags and the people suggested as contacts — never team or organization members. The lists need the CONTACT_READ OAuth scope and the writes CONTACT_WRITE . Tags are shared with your links.
+Tool
+Description
+list_contacts
+List your contacts, 50 per page, optionally only those with certain tags, with whether each is on Cal and can join a group meeting
+add_contact
+Add a contact by email, with an optional name
+update_contact
+Update a contact’s name, including a contact on Cal
+remove_contact
+Remove a contact and its tags
+list_contact_tags
+List your tags, 50 per page, with how many contacts carry each
+create_contact_tag
+Create a tag, without putting it on any contact
+add_contact_tag
+Put one tag on a contact
+remove_contact_tag
+Take one tag off a contact; the tag itself stays
+list_contact_suggestions
+List the people you keep meeting who aren’t contacts yet, 50 per page; add one with add_contact
+dismiss_contact_suggestion
+Stop suggesting someone, for good
+list_recently_met
+List the people you met in the last 12 months, newest first, 50 per page; search by name, email, the title of your last meeting or its Discover category
+Discover
+Published Discover listings, searched or read by the ids a search returned, which need the EVENT_TYPE_READ OAuth scope; calls and online bookings at web-found businesses and requests to be told when a provider joins, which need PROFILE_WRITE .
+Tool
+Description
+search_listings
+Search listings by category, free text, area, price, duration and an open slot window, with each listing’s booking link; when the area has nothing, businesses found on the web there
+get_discover_listings
+Read up to 50 listings as their public cards show them, optionally with each one’s earliest open slot in the next 7 days
+call_business_to_book
+Have Cal call a business that search_listings found on the web to book a service, once the user approves; returns the call’s page to follow it on
+book_online
+Have Cal’s booking agent book a business that search_listings found on the web on its own booking page, once the user approves; returns the job’s page, where the user picks an option and approves the price and terms
+record_service_request
+Ask to be emailed at your account address when a provider for a service Discover has no listing for joins; asking again for the same need in the same region within 90 days changes nothing
+Teams & memberships
+Tool
+Description
+get_my_teams
+Get the teams you belong to
+get_org_teams
+Get organization teams
+create_team_invite
+Invite someone to a team
+create_team_membership
+Create a team membership
+get_team_memberships
+Get all team memberships
+get_team_membership
+Get a team membership
+update_team_membership
+Update a team membership
+delete_team_membership
+Delete a team membership
+Organizations
+Tool
+Description
+get_org_memberships
+Get all organization memberships
+create_org_membership
+Create an organization membership
+get_org_membership
+Get an organization membership
+update_org_membership
+Update an organization membership
+delete_org_membership
+Delete an organization membership
+get_org_attributes
+Get organization attributes
+get_org_attribute
+Get an organization attribute
+get_attribute_options
+Get options for an attribute
+get_user_attributes
+Get attributes assigned to a user
+assign_attribute_to_user
+Assign an attribute to a user
+update_user_attribute
+Update an attribute assigned to a user
+unassign_attribute_from_user
+Unassign an attribute from a user
+get_user_attribute_history
+Get the attribute assignment history of a user
+Routing forms
+Tool
+Description
+calculate_routing_form_slots
+Calculate slots based on routing form response
+get_org_routing_forms
+Get organization routing forms
+get_org_routing_form_responses
+Get routing form responses
+get_team_routing_forms
+Get team routing forms
+create_routing_form
+Create a team routing form that starts with a fallback route
+get_routing_form
+Get a team routing form’s questions and routes
+get_routing_form_history
+Get a team routing form’s change history, newest first: who changed what and when; supports limit (max 50) and cursor pagination
+edit_routing_form_routes
+Preview and apply edits to a team routing form’s routes
+edit_routing_form_fields
+Preview and apply edits to a team routing form’s questions
+API catalog
+The catalog tools expose only allowlisted read-only GET operations: named read tools without writes and the calendar authorization-link lookup. Operations that change state require dedicated tools.
+Tool
+Description
+find_api_operation
+Search allowlisted read-only operations by words; returns operation IDs
+describe_api_operation
+Get the input schema for an allowlisted read-only operation
+call_api_operation
+Call an allowlisted read-only operation by operation ID with arguments shaped by its schema
+Example prompts
+Once connected, you can interact with Cal.com using natural language:
+“What bookings do I have this week?”
+“Create a 30-minute event type called ‘Quick Chat’”
+“Cancel my meeting with John tomorrow”
+“Show me my available slots for next Monday”
+“Reschedule my 2pm meeting to Thursday at 3pm”
+“What event types do I have?”
+Related resources
+AI agents guide — build AI agents using the Cal.com API directly
+API v2 reference — full API endpoint documentation
+Was this page helpful?
+Yes No

@@ -1,0 +1,83 @@
+Aller au contenu
+Aide
+Rechercher dans l’aide Ouvrir le menu
+Connecter Axonaut et Claude (tutoriel MCP)
+Par Tristan Picarda Responsable support client
+Mis à jour le 15 décembre 2026 Lecture : 5 min
+Dans Claude, Axonaut s’ajoute comme connecteur personnalisé : Settings › Customize › Connectors › Add custom connector, avec l’adresse https://mcp.axonaut.com/mcp. Les étapes sont les mêmes sur claude.ai et sur Claude Desktop ; l’offre gratuite suffit pour tester. Créez ensuite votre compte MCP, collez votre clé API Axonaut et autorisez claude.ai.
+Que permet le MCP Axonaut dans Claude ?
+Claude, l’assistant d’IA conçu par Anthropic, est apprécié pour l’analyse de données, la rédaction soignée et le raisonnement sur des questions complexes. Le MCP (Model Context Protocol) est le standard ouvert qui lui permet de se brancher sur vos outils : avec le connecteur Axonaut, Claude travaille sur vos vrais clients, devis, factures, opportunités et tickets, plutôt que sur des copier-coller.
+Avant de commencer
+Claude Web ou Claude Desktop : les étapes sont les mêmes sur claude.ai et dans l’application de bureau (macOS, Windows), sans configuration locale.
+Votre offre Claude : l’offre gratuite suffit pour tester ; Pro, Team ou Enterprise sont recommandées pour un usage régulier.
+Une interface en anglais : les menus cités ci-dessous ( Settings , Customize , Connectors …) sont ceux de l’interface anglaise de Claude.
+Votre clé API Axonaut , demandée à la première connexion (étape 3).
+1 Ajouter un connecteur personnalisé
+Cliquez sur votre profil, en bas à gauche, puis sur Settings .
+Dans Customize , onglet Connectors , cliquez sur Add , puis sur Add custom connector .
+Saisissez Axonaut comme nom et https://mcp.axonaut.com/mcp comme URL , puis cliquez sur Continue .
+Gardez les options par défaut : Authentication sur Sign in now , OAuth client sur Register automatically . Faites défiler et cliquez sur Add .
+2 Ouvrir votre compte MCP
+Avec l’option Sign in now , Claude ouvre aussitôt la page Axonaut MCP . Connectez-vous avec Continue with Google , ou créez un compte MCP avec Sign up . C’est ce compte, et non votre compte Axonaut, qui vous sera redemandé quand vous vous reconnecterez.
+Vos identifiants Axonaut ne marchent pas ici
+La page Axonaut MCP repose sur un compte dédié, sur une autre plateforme. Si vous n’en avez jamais créé, passez par Sign up : le lien Reset password ne concerne que le mot de passe MCP.
+3 Relier votre compte Axonaut avec la clé API
+Une seule fois, la page Connectez votre compte Axonaut vous demande la clé API qui relie votre compte MCP à Axonaut :
+Dans Axonaut, ouvrez la clé à molette en haut à droite, puis API .
+Onglet API v2 , cliquez sur Afficher votre clé API et copiez-la.
+Collez-la dans la page ouverte par Claude, puis cliquez sur Enregistrer & Connecter .
+Seule la clé API copiée depuis Axonaut est acceptée, pas un mot de passe. Traitez-la comme un mot de passe : Claude agit avec les droits de l’utilisateur à qui elle appartient. Pour en savoir plus, lisez Utiliser l’API Axonaut .
+4 Autoriser claude.ai
+Dernier écran : Autoriser l’accès à votre compte Axonaut ? . Le domaine indiqué doit être claude.ai . Cliquez alors sur Autoriser : le connecteur Axonaut apparaît comme connecté dans Claude. Un autre domaine s’affiche alors que vous ne connectez pas Claude ? Cliquez sur Refuser .
+Sur Claude Desktop, les jetons d’accès sont conservés dans le trousseau du système : aucun fichier de configuration à modifier, aucune clé en clair sur le disque.
+5 Poser votre première question
+Ouvrez une conversation et vérifiez que le connecteur Axonaut est activé, dans le menu des connecteurs sous la zone de saisie.
+Posez une question sur votre activité, par exemple : « Combien de factures ai-je créées ce mois-ci ? »
+La première fois, Claude demande l’autorisation d’utiliser l’outil Axonaut : acceptez-la.
+Exemples : lire, rédiger, agir
+En lecture , sans rien modifier :
+« Quelles sont mes opportunités ouvertes de plus de 5 000 € ? »
+« Résume-moi les tickets ouverts avec une priorité haute ou urgente. »
+« Liste les devis créés entre le 1er et le 30 juin. » Claude applique lui-même les filtres de dates.
+Pour rédiger à partir du dossier réel : une relance pour les factures impayées d’un client, une proposition de renouvellement de contrat, un compte rendu avant un rendez-vous.
+En écriture : « Crée un ticket de priorité normale sur l’entreprise Acme SA », « Marque l’opportunité Migration Cloud comme gagnée ». Avant de créer ou de modifier quoi que ce soit, Claude vous montre les éléments exacts qu’il va envoyer. Vous validez, corrigez ou refusez. Aucune suppression n’est possible par le MCP. Le détail des actions possibles est sur la page MCP Axonaut .
+Retirer l’accès
+Dans Claude, ouvrez Settings › Customize › Connectors , puis supprimez ou déconnectez le connecteur Axonaut.
+Vous utilisez ChatGPT ou Mistral (Vibe) ? Consultez Connecter Axonaut et ChatGPT (tutoriel MCP) ou Connecter Axonaut et Mistral . Pour découvrir l’intégration, consultez la page Claude .
+Sources
+Connecter Claude à Axonaut , documentation du serveur MCP Axonaut
+Questions fréquentes
+Comment ajouter Axonaut comme connecteur dans Claude ?
+Cliquez sur votre profil, en bas à gauche, puis sur Settings. Dans Customize, onglet Connectors, cliquez sur Add, puis sur Add custom connector. Saisissez le nom Axonaut et l’URL https://mcp.axonaut.com/mcp, cliquez sur Continue, laissez les options par défaut et cliquez sur Add. Créez ensuite votre compte MCP et collez votre clé API Axonaut.
+Faut-il un abonnement Claude payant ?
+Selon la documentation du serveur MCP Axonaut, l’offre gratuite de Claude suffit pour tester la connexion. Les offres Pro, Team ou Enterprise sont recommandées pour un usage régulier. Le connecteur s’ajoute de la même façon quelle que soit l’offre, sur claude.ai comme sur Claude Desktop.
+La connexion fonctionne-t-elle sur Claude Desktop ?
+Oui. Les étapes sont identiques sur claude.ai et sur l’application Claude Desktop, pour macOS et Windows, sans fichier de configuration à modifier. Sur Claude Desktop, les jetons d’accès sont conservés dans le trousseau du système : aucune clé n’est enregistrée en clair sur votre disque.
+Que faire si Claude n’utilise pas Axonaut dans une conversation ?
+Vérifiez que le connecteur Axonaut est activé pour cette conversation, dans le menu des connecteurs sous la zone de saisie. La première fois, Claude demande aussi l’autorisation d’utiliser l’outil Axonaut : acceptez-la . Citez Axonaut dans votre question pour l’aider à choisir le bon outil.
+Comment retirer l’accès de Claude à Axonaut ?
+Dans Claude, ouvrez Settings, puis Customize et l’onglet Connectors, et supprimez ou déconnectez le connecteur Axonaut. Claude ne peut alors plus consulter ni modifier les données de votre compte Axonaut. Vous pourrez le reconnecter plus tard avec le même compte MCP.
+Cet article vous a-t-il aidé ?
+Oui
+Non
+Mis à jour le 15 décembre 2026 16. Connectez vos outils
+Sommaire
+Besoin d’aide ?
+Dans Axonaut, posez vos questions à Axo, l’assistant virtuel, en bas à droite de l’écran. Vous pouvez aussi nous écrire à hello@axonaut.com .
+Dans la même rubrique
+Axonaut et Zapier : connectez vos meilleurs logiciels
+Connecter Axonaut et ChatGPT (tutoriel MCP)
+Connecter Axonaut et Mistral (tutoriel MCP)
+Connecter sa boutique en ligne à Axonaut (Shopify, PrestaShop, WooCommerce)
+Connecter votre système de téléphonie à Axonaut
+Connexion Axonaut et Hiboutik : comment ça marche ?
+Proposer l’avance immédiate avec Axonaut
+Utiliser l’API Axonaut : clé et documentation
+Vous n’avez pas trouvé votre réponse ?
+Posez votre question à Axo, l’assistant virtuel, ou écrivez à l’équipe Axonaut.
+Axo, l’assistant virtuel Dans Axonaut, en bas à droite de l’écran.
+Par e-mail hello@axonaut.com
+Tous les articles d’aide Parcourir les rubriques
+Vous êtes :
+Indépendant ou TPE moins de 10 salariés Session de questions-réponses
+PME 10 salariés et plus Rendez-vous découverte de 30 min

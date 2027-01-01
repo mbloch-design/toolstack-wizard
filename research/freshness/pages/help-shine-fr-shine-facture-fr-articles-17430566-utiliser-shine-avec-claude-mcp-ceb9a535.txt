@@ -1,0 +1,60 @@
+Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2023, Intercom, Inc. ( legal@intercom.io ) with Reserved Font Name "Inter".
+This Font Software is licensed under the SIL Open Font License, Version 1.1. Passer au contenu principal
+Rechercher ⌘ K
+Prise en main
+Gestion de compte
+Ouvrir un compte et se connecter
+Gérer son compte au quotidien
+Connecter Shine MCP à vos outils IA
+Utiliser Shine avec Claude (MCP)
+Documentation technique MCP
+5 façons d'utiliser Shine avec votre assistant IA
+Supprimer mon compte
+Outil de facturation
+Facturation électronique
+Gestion des dépenses
+Connexion bancaire et analyse de trésorerie
+Gestion administrative et analytique
+Collaboration
+Utiliser Shine avec Claude (MCP)
+Écrit par Emma
+Mis à jour il y a plus de 2 semaines
+Copier pour LLM
+Shine Facture se connecte directement à Claude. Une fois la connexion faite, vous pouvez retrouver vos factures, voir ce que vos clients vous doivent ou préparer un devis depuis la conversation, sans ouvrir Shine.
+🔒 Disponible uniquement avec les offres payantes. La connexion à Claude est réservée aux offres Start et Plus . Elle est également utilisable pendant votre période d'essai. Avec l'offre gratuite, la connexion est refusée.
+Ce que Claude peut faire
+Consulter vos factures, devis, avoirs, clients, produits, factures fournisseurs et comptes. Par exemple : « Qui me doit de l'argent en ce moment ? »
+Préparer des brouillons : une facture, un devis, un avoir, un nouveau client, un nouveau prix. Par exemple : « Crée une facture pour Acme : 10 heures à 1 200 »
+Vous aider à suivre vos comptes : factures en retard, justificatifs à traiter, lignes bancaires à rapprocher, évolution de votre chiffre d'affaires.
+Tout ce que Claude prépare reste à l'état de brouillon : c'est vous qui relisez, validez et envoyez dans Shine. Claude ne peut pas envoyer de documents, valider des écritures, enregistrer des paiements ni déposer de déclarations. Et il n'accède jamais à plus de données que vous : il agit avec vos propres droits dans Shine.
+Comment connecter Shine à Claude
+💡 Découvrez notre démo interactive ou suivez notre guide pas-à-pas ci-dessous.
+La connexion prend quelques minutes et ne nécessite ni installation ni clé d'API.
+Dans Claude, ouvrez Plug-ins dans le menu de gauche et recherchez Shine .
+​
+Choisissez Shine Invoicing & Accounting , puis cliquez sur Connecter .
+​
+Sélectionnez le pays dans lequel votre compte Shine est enregistré ( France ).
+​
+Vérifiez les autorisations demandées, puis cliquez sur Authorise pour autoriser Claude à accéder à votre compte Shine.
+​
+Connectez-vous avec vos identifiants Shine habituels.
+Si votre compte donne accès à plusieurs organisations, choisissez celle que vous souhaitez connecter, puis cliquez sur Continue .
+C'est connecté ! Vous revenez dans Claude, où Shine Invoicing & Accounting apparaît comme Connecté . Essayez par exemple « Montre-moi mes factures impayées » .
+À savoir :
+La connexion expire au bout de 30 jours : il suffit alors de vous reconnecter depuis Plug-ins .
+Vous pouvez activer ou désactiver chaque outil dans les paramètres du connecteur. Par exemple, si vous souhaitez que Claude ne fasse que lire vos données, désactivez les outils de création et de modification.
+Bon à savoir
+Vous pouvez très facilement déconnecter Claude depuis la page Shine Invoicing & Accounting.
+Pour aller plus loin
+Vous utilisez un autre assistant IA (ChatGPT, Cursor, Claude Code…) ? Consultez la documentation technique pour la configuration pas à pas, la liste complète des outils disponibles, les précisions sur la sécurité et les accès, ainsi que le dépannage : Documentation technique MCP
+Pour des idées de demandes à poser à Claude : 5 façons d'utiliser Shine avec votre assistant IA
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déception Réaction neutre Smiley de réaction
+Articles connexes
+Découvrir Shine et Shine Facture
+Comprendre la différence entre Shine Compte Pro et Shine Facture
+Changer l'adresse email de connexion de votre compte Shine Facture
+Documentation technique MCP
+5 façons d'utiliser Shine avec votre assistant IA

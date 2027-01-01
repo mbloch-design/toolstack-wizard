@@ -1,0 +1,240 @@
+Skip to content
+Navigation Menu
+Sign in
+Search /
+Sign in
+Sign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+Repository navigation
+todoist-mcp
+Public
+Notifications You must be signed in to change notification settings
+Fork 59 ( 59 )
+Star 572 ( 572 ) You must be signed in to star a repository
+About
+Tools for AI agents to use Todoist on a user's behalf. Includes MCP support.
+Resources
+Readme
+MIT license
+Contributing
+Activity
+Custom properties
+Stars
+572 stars
+Watchers
+7 watching
+Forks
+59 forks
+Report repository
+main
+Branches Tags
+Go to file
+Code
+Open more actions menu
+Latest commit
+History
+950 Commits
+Folders and files
+Name
+Last commit message
+Last commit date
+.agents
+.claude-plugin
+.claude
+.codex
+.github
+.pi/ extensions
+.vscode
+docs
+plugins/ todoist
+scripts
+src
+.env.example
+.gitignore
+.mcp.json
+.nvmrc
+.oxfmtrc.json
+.oxlintrc.json
+AGENTS.md
+CHANGELOG.md
+CLAUDE.md
+CODEBASE.md
+CONTRIBUTING.md
+LICENSE
+README.md
+gemini-extension.json
+lefthook.yml
+openai-mcp-tools.md
+package-lock.json
+package.json
+release.config.js
+server.json
+tsconfig.json
+vite.config.ts
+vitest.agents.config.ts
+View all files
+Repository files navigation
+Todoist MCP Server
+Library for connecting AI agents to Todoist. Includes tools that can be integrated into LLMs,
+enabling them to access and modify a Todoist account on the user's behalf.
+These tools can be used both through an MCP server, or imported directly in other projects to
+integrate them to your own AI conversational interfaces.
+Hosted MCP server: https://ai.todoist.net/mcp . Add it to your AI client and sign in with your
+Todoist account. See the setup guide for per-client steps.
+Using tools
+1. Add this repository as a dependency
+npm install @todoist/mcp
+This package was previously published as @doist/todoist-mcp .
+2. Import the tools and plug them to an AI
+Here's an example using Vercel's AI SDK .
+import { findTasksByDate , addTasks } from '@todoist/mcp'
+import { TodoistApi } from '@todoist/sdk'
+import { streamText } from 'ai'
+// Create Todoist API client
+const client = new TodoistApi ( process . env . TODOIST_API_KEY )
+// Helper to wrap tools with the client
+function wrapTool ( tool , todoistClient ) {
+return {
+... tool ,
+execute ( args ) {
+return tool . execute ( args , todoistClient )
+} ,
+}
+const result = streamText ( {
+model : yourModel ,
+system : 'You are a helpful Todoist assistant' ,
+tools : {
+findTasksByDate : wrapTool ( findTasksByDate , client ) ,
+addTasks : wrapTool ( addTasks , client ) ,
+} ,
+} )
+When calling an exported tool directly, read result.structuredContent from const result = await tool.execute(args, client) . If you previously read result.textContent , use JSON.stringify(result.structuredContent) for text. Direct calls to viewAttachment.execute() return textContent and, when available, attachment blocks in contentItems .
+Over MCP, tools with structured results also send the same JSON in content[0].text . Direct calls to updateSections.execute() include each section's isArchived in the structured result. Over MCP, an archive or unarchive request reports each confirmed section state in a second text block. For view-attachment , read the attachment blocks from content .
+Using as an MCP server
+Setup Guide
+The Todoist MCP server is available as a streamable HTTP service for easy integration with various AI clients:
+Primary URL (Streamable HTTP): https://ai.todoist.net/mcp
+Claude Desktop
+Open Settings → Connectors → Add custom connector
+Enter https://ai.todoist.net/mcp and complete OAuth authentication
+Cursor
+Create a configuration file:
+Global: ~/.cursor/mcp.json
+Project-specific: .cursor/mcp.json
+{
+"mcpServers" : {
+"todoist" : {
+"command" : " npx " ,
+"args" : [ " -y " , " mcp-remote " , " https://ai.todoist.net/mcp " ]
+}
+Then enable the server in Cursor settings if prompted.
+Claude Code (CLI)
+The fastest setup is the official Todoist plugin, which wires up the MCP server for you:
+/plugin marketplace add todoist/todoist-mcp
+/plugin install todoist@doist
+OAuth runs in your browser the first time you use a Todoist tool. See Anthropic's plugin docs for more.
+If you'd rather configure the MCP server manually, run:
+claude mcp add --transport http todoist https://ai.todoist.net/mcp
+Then launch claude , execute /mcp , and select the todoist MCP server to authenticate.
+Gemini CLI
+Install the official Todoist extension with Gemini CLI 0.67.0 or later:
+gemini extensions install https://github.com/todoist/todoist-mcp
+Start or restart Gemini CLI, then run /mcp auth todoist and sign in with your Todoist account. Todoist hosts the server; no API key or local server is needed.
+The assistant can read and change your Todoist tasks and projects. Revoke access at any time in Todoist under Settings → Integrations.
+Visual Studio Code
+Open Command Palette → MCP: Add Server
+Select HTTP transport and use:
+{
+"servers" : {
+"todoist" : {
+"type" : " http " ,
+"url" : " https://ai.todoist.net/mcp "
+}
+Other MCP Clients
+npx -y mcp-remote https://ai.todoist.net/mcp
+Running locally
+You can run the MCP server directly with npx:
+npx -p @todoist/mcp todoist-mcp
+For more details on setting up and using the MCP server, including creating custom servers, see docs/mcp-server.md .
+Features
+A key feature of this project is that tools can be reused, and are not written specifically for use in an MCP server. They can be hooked up as tools to other conversational AI interfaces (e.g. Vercel's AI SDK).
+This project is in its early stages. Expect more and/or better tools soon.
+Nevertheless, our goal is to provide a small set of tools that enable complete workflows, rather than just atomic actions, striking a balance between flexibility and efficiency for LLMs.
+For our design philosophy, guidelines, and development patterns, see docs/tool-design.md .
+Available Tools
+For a complete list of available tools, see the src/tools directory.
+Skills
+The server also publishes skills over MCP, step-by-step guides a client loads only when a task calls for one: planning the day, a productivity review, working with templates, and writing filter queries. Clients that support skills over MCP (Claude Code, for one) list them alongside the tools; see the src/skills directory.
+OpenAI MCP Compatibility
+This server includes search and fetch tools that follow the OpenAI MCP specification , enabling seamless integration with OpenAI's MCP protocol. These tools return JSON-encoded results optimized for OpenAI's requirements while maintaining compatibility with the broader MCP ecosystem.
+Dependencies
+MCP server using the official @modelcontextprotocol/server
+Todoist Typescript API client @todoist/sdk
+MCP Server Setup
+See docs/mcp-server.md for full instructions on setting up the MCP server.
+Local Development Setup
+See docs/dev-setup.md for full setup instructions and CONTRIBUTING.md for contributor workflows and quality checks.
+MCP Apps
+This project includes support for MCP Apps – interactive UI widgets rendered inline in AI chat interfaces. Widgets provide rich visual representations of tool outputs (e.g., task lists) instead of plain text.
+See docs/mcp-apps.md for the widget architecture, build pipeline, and development workflow.
+Quick Start
+After cloning and setting up the repository:
+npm start - Build and run the MCP inspector for testing
+npm run dev - Development mode with auto-rebuild and restart
+npm run tool:list - List available tools for direct execution
+npm run tool -- <tool-name> '<json-args>' - Run a tool directly without MCP
+When using npm run tool , include -- before tool arguments so npm forwards them to scripts/run-tool.ts .
+Example check before write operations:
+npm run tool -- user-info '{}'
+This confirms which Todoist account the current TODOIST_API_KEY is connected to.
+run-tool uses TODOIST_API_KEY from your .env file (created from .env.example by npm run setup ). Use a test account or a temporary project when running write operations to avoid modifying real data.
+Contributing
+See CONTRIBUTING.md for:
+Development workflow
+Running tools directly with scripts/run-tool.ts
+Testing and quality checks
+Commit conventions
+Releasing
+This project uses release-please to automate version management and package publishing.
+How it works
+Make your changes using Conventional Commits :
+feat: for new features (minor version bump)
+fix: for bug fixes (patch version bump)
+feat!: or fix!: for breaking changes (major version bump)
+docs: for documentation changes
+chore: for maintenance tasks
+ci: for CI changes
+When commits are pushed to main :
+Release-please automatically creates/updates a release PR
+The PR includes version bump and changelog updates
+Review the PR and merge when ready
+After merging the release PR:
+A new GitHub release is automatically created
+A new tag is created
+The publish workflow is triggered
+The package is published to npm
+About
+Tools for AI agents to use Todoist on a user's behalf. Includes MCP support.
+Resources
+Readme
+MIT license
+Contributing
+Activity
+Custom properties
+Stars
+572 stars
+Watchers
+7 watching
+Forks
+59 forks
+Report repository
+Releases
+Packages
+Used by
+Contributors
+Languages
+You can’t perform that action at this time.

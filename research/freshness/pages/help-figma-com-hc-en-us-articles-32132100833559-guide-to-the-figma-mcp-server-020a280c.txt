@@ -1,0 +1,194 @@
+Environment:
+Exit
+Figma Learn
+enter to select
+↑ ↓ to navigate
+esc to close
+Figma Design
+Design and prototype in one place
+Figma Make
+Prompt to code anything you can imagine
+Dev Mode
+Translate designs into code
+Figma Weave
+New
+AI workflows for imagery, video, and audio
+Figma Motion
+New
+Create precise, production-ready animations
+FigJam
+Collaborate with a digital whiteboard
+Figma Draw
+Illustrate with advanced vector tools
+Figma Slides
+Co-create presentations
+Figma Sites
+Beta
+Publish fully responsive websites
+Figma Buzz
+Beta
+Produce on-brand assets at scale
+AI
+Explore all Figma AI features
+Developer docs
+Work with APIs, embeds, and more
+For everyone
+Account
+Manage settings
+Change preferences
+Files and projects
+Use the file browser
+Manage files and projects
+For administration
+Billing
+Overview
+Manage seats
+Manage your plan
+Pay for Figma
+Teams
+Manage a team
+Organizations
+Overview
+Login and authentication
+Deploy Figma
+Members and guests
+Libraries and resources
+Enterprise
+Billing groups
+Workspaces
+Security features
+Find out more
+Courses and collections
+New
+Level up your Figma skills with these comprehensive skill-based courses.
+Projects
+Get hands-on experience in Figma with these practical bite-sized projects.
+Tutorials
+Explore tools and features by watching and following along with these expert-led video tutorials.
+Get solutions
+Troubleshoot
+Get help with common issues and troubleshoot unexpected behavior.
+Work with support
+Submit a bug report, get help collecting log files, and find your system information.
+Common questions
+Get answers to frequently asked questions.
+Figma Community Forum
+Ask the community, share ideas, and connect with other Figma users.
+Get started with the Figma MCP server
+Who can use this feature
+Starter, Professional, Education, Organization, Government, and Enterprise plans
+Requires an MCP client listed in the Figma MCP catalog
+The Model Context Protocol (MCP) is an open-source standard for how different AI agents and applications talk to one another, or to other external systems.
+The Figma MCP server connects Figma to your MCP client : the AI tool you use, like Claude Code, Cursor, or VS Code. Once connected, your client can:
+Read from Figma: Get the components, variables, and layout details in your designs, so the code it generates matches how your UI is actually built.
+Write to Figma: Create and update content in Figma Design, FigJam, and Figma Slides, using the components and variables in your design system.
+Setup usually takes just a few minutes:
+Connect your client
+Check your connection
+Try your first prompt
+Already connected? Jump to Try your first prompt .
+Something isn’t working? See Get help .
+1. Connect your application
+Using Figma for Government? It has its own setup steps. See Use the Figma MCP server with Figma for Government .
+You’ll need:
+A supported MCP client. Supported clients are listed in the Figma MCP catalog .
+A Figma account with access to the file you want to work with.
+Figma offers a remote and a desktop version of the MCP server. We recommend the remote server , which Figma hosts for you:
+No desktop app needed: It connects your client directly to Figma.
+Simple sign-in: You sign in with your Figma account the first time you connect.
+Works anywhere your client runs: Including cloud-based agents and clients that run in your browser.
+All features: Including writing to the canvas, capturing UI, and Figma’s skills.
+Find your client’s setup guide
+The recommended way to connect is to install the Figma plugin for your client. The plugin connects the remote server and adds Figma’s skills in one step. Each guide shows how to install the plugin, or how to add the server directly if your client doesn’t have one.
+Application
+Guide
+ChatGPT
+Connect ChatGPT to Figma
+Figma Design in ChatGPT
+Use ChatGPT with FigJam and Slides
+Claude
+Connect Claude to Figma
+Cursor
+Connect Cursor to Figma
+Gemini CLI
+Connect Gemini CLI to Figma
+VS Code
+Connect VS Code to Figma
+Xcode
+Connect Xcode to Figma
+Don’t see your client? If it’s listed in the Figma MCP catalog , you can still connect it:
+Add a new MCP server in your client.
+Use the HTTP transport and this URL: https://mcp.figma.com/mcp
+Sign in to Figma when prompted, then click Allow access .
+If you’re not sure where to add a server, check your client’s documentation.
+Clients with similar names, like Claude Code and Claude Desktop, have different setup steps. Follow the steps for the client you actually use.
+If you’re a developer who wants to connect a client that isn’t listed, join the waitlist .
+2. Check your connection
+After you finish the sign-in steps in your client’s setup guide, ask your client to confirm which Figma account it’s connected to.
+You type prompts where you normally chat with your client’s AI, not in Figma. For example, the terminal in Claude Code, or the chat panel in Cursor or VS Code.
+Enter this prompt:
+Use the Figma MCP server's whoami tool.
+Your client should reply with the email address, plans, and seats for the Figma account you connected. If you get a different account, sign in again with the right one.
+If your client can’t find the Figma MCP server or its tools, see the Get help section.
+3. Try your first prompt
+Pick one simple frame in a Figma Design file you can access, like a card, header, or button, rather than a full page. Smaller selections return results faster and are less likely to hit your client’s response limits. This prompt only reads the design, so it won’t change your file or need a code project.
+In Figma: Open the file, right-click a frame, and select Copy link to selection .
+In your client’s chat: Paste this prompt, replacing [link to selection] with the link you copied:
+Use the Figma MCP server to describe the layout, components, and colors in this frame: [link to selection]. Don't change the file or generate code.
+Check the response: It should name things you can see in the frame, like its main sections, the components it uses, and its colors. For example: “A card with a header image, a title, body text, and a primary button using the Brand/Blue fill.”
+The link tells your client which part of the design to work with. Include a link whenever you want your client to focus on a specific frame or layer.
+If your client can’t access the frame, compare the account whoami returned with the account that has access to the file.
+Choose what to do next
+Once your connection works, pick a workflow. What you can do depends on your client, Figma plan, seat, and file permissions. For information about per-day limits for your seat and plan, see access and rate limits .
+Use Figma content in your code
+I want to…
+Start here
+What you need
+Generate code from a Figma design
+Design to code tools
+Access to the file
+Generate code that reuses my existing components
+Code Connect and MCP
+Professional, Organization, Government, or Enterprise plan; Full or Dev seat; components connected with Code Connect
+Use FigJam diagrams and flows as context
+get_figjam
+Access to the FigJam file
+Use code from a Figma Make file
+Make resources and MCP
+View access to the Make file
+Build from my team’s requirements in Figma Specs, and keep them up to date
+figma-spec skill
+Access to the spec; edit access and the remote server to update it. Figma Specs is in open beta.
+Create and edit content in Figma
+I want to…
+Start here
+What you need
+Create or edit designs in Figma Design
+Write to canvas
+Remote server; Professional, Education, Organization, or Enterprise plan; edit access to the file. A Full seat is required to edit Figma Design files outside your drafts.
+Create or edit FigJam boards and diagrams
+figma-use-figjam skill
+Create or edit Figma Slides decks
+figma-use-slides skill
+Capture a running app or website as editable Figma layers
+Code to canvas
+Remote server and a supported application
+Bring a code project into Figma as a code layer or Figma Make file
+figma-code-workflows skill
+Edit access to the destination file; a Full seat and access to code layers to create a code layer
+For tips on prompting and getting better results, see MCP server best practices .
+Get more reliable results with skills
+Skills are instructions that help your application follow common Figma workflows, like building with your design system. If you installed the Figma plugin for your application, you already have them. To use one, start your prompt with its name, for example /figma-use .
+Figma skills for MCP : install the skills and see what’s available
+Create skills for the Figma MCP server : write your own
+Skills in the Figma Community : browse skills others have shared
+Get help
+The Figma MCP server FAQs can help when:
+Figma tools aren’t loading or the connection stops working. See Troubleshooting .
+Remote-only tools like use_figma are missing. Your application may be connected to the desktop server instead. See fix a conflicting server setup .
+Your application can’t access a file or reports a permissions error. See Access and rate limits .
+You’ve reached a limit or want to understand your allowance. See Access and rate limits .
+A request is slow, incomplete, or not what you expected. See Troubleshooting .
+For setup problems in a specific application, go back to that application’s setup guide. If you still need help, ask Fig, our support chatbot . You can also contact Figma support .
+Using Figma for Government?
+Figma for Government has its own setup steps. See Use the Figma MCP server with Figma for Government .

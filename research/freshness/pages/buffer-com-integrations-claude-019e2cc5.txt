@@ -1,0 +1,126 @@
+Claude
+Turn your notes, docs, and conversations into scheduled social media posts.
+AI & Agents
+Connect Buffer to Claude
+Built by
+Anthropic
+Status
+Active
+Type
+Third-party
+Website
+Claude
+Manage your social media from Claude
+With Buffer connected, Claude can turn your docs and projects into posts, keep your schedule full, and show you what performed.
+Start from a doc, not a blank page
+Share notes, a PDF, or a meeting transcript, and Claude drafts a version for each channel.
+Keep your voice in a Project
+Add your brand guidelines and past posts to a Claude Project, and every draft follows them.
+Queue it, time it, or post it now
+Save a draft, add it to your queue, set an exact time, or publish straight away.
+See what's working, post by post
+Ask how your posts performed across channels and dates, then plan next week around it.
+Draft from your other tools
+If Google Drive or Notion is also connected to Claude, it can draft from those files and schedule in the same conversation.
+Tidy your queue in one message
+Find empty days, spread out clashes, or reschedule posts without opening Buffer.
+How do I connect Buffer to Claude?
+A one-time setup that takes about a minute. Available on all plans and across web, desktop, and mobile.
+1
+Open Claude.
+Open Claude in your browser or the desktop app.
+2
+Open Plugins.
+Select "Plugins" in the sidebar.
+3
+Find Buffer.
+Search for "Buffer," then select "Add," or use the button below.
+4
+Approve access.
+Select "Connect," then sign in to Buffer if prompted and approve access.
+Connect Buffer to Claude
+Using Claude Code or Claude Cowork?
+They have their own setup. See Buffer for Claude Code and Buffer for Claude Cowork.
+Try these prompts first
+Copy any of these into Claude once Buffer is connected. Some work best with a doc attached or inside a Claude Project, and the note under each one says so.
+Draft Copy
+Read the file I've attached and pull out the three points most worth sharing. Write a LinkedIn post for each and save them as drafts in Buffer.
+Attach a doc, PDF, or meeting transcript first.
+Voice Copy
+Using the brand guidelines in this Project, write five posts for next week and save them as drafts in Buffer, one per weekday.
+Run it in a Claude Project with your guidelines added.
+Plan Copy
+Look at my Buffer schedule for the rest of this month and tell me which channels go quiet for more than three days. Suggest one post for each gap.
+Repurpose Copy
+Find my best-performing LinkedIn post in Buffer from the last 30 days and write fresh versions of it for X and Threads. Save them as drafts.
+Tidy Copy
+Review my scheduled Buffer posts for the next two weeks and flag any that repeat the same topic or link. Suggest which to rewrite or move, and wait for my go-ahead before changing anything.
+Learn Copy
+Look at how my posts performed over the last 30 days, post by post, and tell me which topics I should post more of.
+Connect all your favorite accounts to Claude
+Buffer × LinkedIn Buffer × LinkedIn
+Buffer × Threads Buffer × Threads
+Buffer × Pinterest Buffer × Pinterest
+Buffer × Bluesky Buffer × Bluesky
+Buffer × YouTube Buffer × YouTube
+Buffer × X Buffer × X
+Buffer × Google Business Profile Buffer × Google Business Profile
+Buffer × Instagram Buffer × Instagram
+Buffer × Substack Buffer × Substack
+Buffer × Mastodon Buffer × Mastodon
+Buffer × TikTok Buffer × TikTok
+Buffer × Facebook Buffer × Facebook
+FAQs
+Can Claude post to social media?
+Not by itself. Claude can write a post from your notes or a doc, but it has no way to publish to your accounts or keep a schedule. With the Buffer connector, Claude can schedule or publish to any channel you've connected in Buffer, in the same conversation where you wrote the post.
+How do I use Claude for social media?
+Use Claude to turn the material you already have into posts: notes, docs, blog posts, or meeting transcripts. Give it context like your audience, tone, and channel, and ask for a few options. Once Buffer is connected, you can finish in the same conversation: pick a time, add the post to your queue, or save it as a draft. The prompts above are a good place to start.
+What can Claude access in Buffer?
+Only the Buffer account you connect. Claude can see and manage your channels, scheduled posts, drafts, ideas, templates, and tags, and read how your posts performed. It never sees your social media passwords. If you belong to more than one Buffer organization, Claude asks which one to use, or you can name it in your prompt.
+Which social platforms can Claude post to with Buffer?
+Claude can post to every channel connected to your Buffer account: Instagram, Facebook, LinkedIn, X, Threads, Bluesky, Mastodon, TikTok, YouTube, Pinterest, Google Business Profile, and Substack. Buffer runs the same checks as when you schedule directly, so per-platform limits like video length and image size still apply. Connect a new channel in Buffer and it's available in Claude straight away.
+Can Claude schedule posts or publish them right away?
+Yes. Tell Claude whether you want a draft, a specific date and time, the next open slot in your queue, or an immediate post. It only does what you ask, and drafts wait in Buffer until you've reviewed them.
+Is the Buffer connector for Claude free?
+Yes. Every Buffer plan includes the connector, the free plan too, and you can use it on any Claude plan. Higher Buffer plans allow more requests, which helps if you run a lot of channels. Limits by plan are on Buffer's pricing and features page .
+Is it safe to connect Buffer to Claude?
+Yes. Connecting uses your Buffer sign-in, so Claude never handles your social media passwords or a Buffer API key, and it acts in Buffer only when you ask. You can revoke access at any time: in Buffer, open Settings > API, find Claude under Active Integrations, and remove it.
+Can my team use Buffer in Claude?
+Yes, with each person connecting separately. The connector links one person's Claude account to their own Buffer login, so every action is tied to whoever asked for it, and each teammate can disconnect without affecting anyone else.
+Is there a limit to how much Claude can do in Buffer?
+Yes. Claude's requests count toward your Buffer plan's API limits, measured over rolling 15-minute, 24-hour, and 30-day windows and shared with any other connected tools. As you near a limit, Claude is warned so it can slow down rather than fail. Usage by tool is under Settings > API, and our API troubleshooting guide covers the details.
+What is a Claude connector?
+A connector is how Claude links to an app like Buffer so it can take actions there. Connectors use MCP (Model Context Protocol), the open standard for connecting AI tools to apps, but you don't need to know how it works: add Buffer from Plugins in Claude, sign in, and you're ready. The same Buffer MCP also works with other AI tools that support it.
+Claude, Claude Code, or Claude Cowork: which one do I need?
+Use Claude if you want to write, plan, and schedule posts in a conversation. Use Claude Code if you're a developer working in a repository or terminal, for example turning release notes into a launch post. Use Claude Cowork for longer, multi-step work like a weekly content plan. All three connect to the same Buffer account.
+How do I connect Buffer to Claude?
+Open the Buffer plugin in Claude , select "Add," then "Connect," then sign in to Buffer and approve access. It takes about a minute, and once you're connected it works in Claude on web, desktop, and mobile. If you don't have a Buffer account yet, you can get started for free .
+More ways to use Buffer with AI
+Buffer connects to the AI tools you already use. Pick one to see how.
+Claude Code
+Draft and schedule social media posts from your changelog and commits
+AI & Agents
+Grok
+Write social media posts with Grok and schedule them to X, LinkedIn, Threads, and more
+AI & Agents
+Cursor
+Draft and schedule Buffer posts from your code editor
+AI & Agents
+Raycast
+Draft, schedule, and check on social media posts without leaving your keyboard.
+AI & Agents Automation
+ChatGPT
+Write a social media post in ChatGPT and schedule it in the same chat
+AI & Agents
+Codex
+Write and schedule social media posts where you write the code
+AI & Agents
+Perplexity
+Research, write, and schedule social media posts from Perplexity
+AI & Agents
+Manus
+Hand off a whole content task, from research to scheduled posts.
+AI & Agents
+Start posting from Claude
+Free to connect on any Buffer and Claude plan. No credit card needed.
+Connect Buffer to Claude

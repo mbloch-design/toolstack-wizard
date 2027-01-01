@@ -1,0 +1,1409 @@
+Build and run your site from ChatGPT
+Build
+Website
+Ecommerce
+AI website builder
+Publish
+Blog
+Newsletter
+Hosting
+Managed hosting
+Agency hosting
+Site migration
+Enterprise hosting
+WordPress VIP
+Domains
+Find a domain
+Transfer a domain
+Email
+Professional email
+Affiliates
+Affiliate program
+AI New
+AI tools
+MCP
+WordPress Agent
+WordPress Studio
+Tools & Services
+Business name generator
+Logo generator
+Hire an expert
+Site profiler
+Newspack
+For Developers
+Developer tools
+Developer blog
+REST API
+Docs
+Features
+Themes
+Plugins
+View all features
+Discover
+Latest news
+Browse blogs
+Back
+Products
+Resources
+Support
+Pricing
+Build
+Website
+Ecommerce
+AI website builder
+Publish
+Blog
+Newsletter
+Hosting
+Managed hosting
+Agency hosting
+Site migration
+Enterprise hosting
+WordPress VIP
+Domains
+Find a domain
+Transfer a domain
+Email
+Professional email
+Affiliates
+Affiliate program
+AI New
+AI tools
+MCP
+WordPress Agent
+WordPress Studio
+Tools & Services
+Business name generator
+Logo generator
+Hire an expert
+Site profiler
+Newspack
+For Developers
+Developer tools
+Developer blog
+REST API
+Docs
+Features
+Themes
+Plugins
+View all features
+Discover
+Latest news
+Browse blogs
+Get Jetpack app
+Manage your site on mobile
+Download
+Log in
+Get started
+Guides / Plugins and tools / AI / WordPress.com MCP tools reference for developers
+WordPress.com MCP tools reference for developers
+Last reviewed on December 28, 2026
+Ask AI to do this
+Works with:
+ChatGPT Starts a chat for this guide Also works in Codex
+Claude Starts a chat for this guide Also works in Claude Code
+Cursor Opens the setup page
+VS Code Copies a setup command
+Microsoft Copilot Opens the setup steps Needs Microsoft 365 Copilot Cowork
+Google Antigravity Opens the setup page
+More AI tools Claude Code, or copy instructions for any AI tool
+Choose your AI tool
+We copy instructions for this guide. Your AI tool can then do the steps for you.
+ChatGPT Starts a chat for this guide Copy instructions Paste them into any AI tool Claude Starts a chat for this guide Cursor Opens the setup page VS Code Copies a setup command Microsoft Copilot Opens the setup steps Google Antigravity Opens the setup page Claude Code Copies a setup command
+1
+Copy command
+2
+Copy instructions
+Show instructions
+Help me with the WordPress.com guide “WordPress.com MCP tools reference for developers”: https://wordpress.com/support/mcp/tools-reference/. Use the WordPress.com connector (MCP) to do the steps for me, and ask before buying anything. If WordPress.com isn’t connected yet, help me connect it first: https://public-api.wordpress.com/wpcom/v2/mcp/v1
+Copy page
+The WordPress.com MCP tools reference lists every tool the WordPress.com MCP server offers AI agents, grouped by area, with its tool name, its ability name, and what it does, for developers building or configuring MCP clients. For the tasks you can ask an agent to do in plain language, see the list of MCP tools available to AI agents .
+In this guide
+About this reference
+Sites
+Sites and settings
+Site checks
+Site knowledge and agent tasks
+Content
+Posts
+Pages
+Other post types
+Search and revisions
+Categories, tags, and other taxonomies
+Comments
+Media
+Design
+Themes
+Global styles
+Templates and template parts
+Patterns and blocks
+Menus and widgets
+Plugins
+Hosting
+Server settings
+SFTP, SSH, and cron
+Staging sites
+GitHub deployments
+Logs and metrics
+Jetpack
+Stats and activity
+Newsletter, earning, and promotion
+Newsletter
+Payments and ads
+Promotion
+Import, export, and migration
+Domains and email
+Domains
+DNS and name servers
+Domain transfers
+Email
+Users
+Account
+Profile and settings
+Notifications
+Plans and billing
+Reader
+Support and feedback
+Abilities published by connected sites
+Have a question?
+Ask our Support Assistant Copy page
+Back to top
+About this reference
+Each tool in this reference is listed by its tool name, with its ability name below it. Clients with one tool per ability call the tool name. On the four-tool interface, pass the ability name to describe and execute . Don’t derive one name from the other: ability names start with either wpcom/ or wpcom-mcp/ , so swapping a hyphen for a slash doesn’t always work.
+This reference doesn’t repeat parameters. For a tool’s schema, read it from tools/list , or call describe on the four-tool interface. The live schema is the source of truth.
+The tools work with all WordPress.com sites, on free and paid plans, and with self-hosted sites connected through Jetpack. To connect an agent and choose which tools it can use, see Connect an external AI agent to WordPress.com .
+Sites
+Site tools find and create sites, change a site’s settings and visibility, check how a site looks and performs, and read its knowledge and scheduled agent tasks.
+Sites and settings
+Tool and ability name
+What it does
+wpcom-user-sites
+wpcom/user-sites
+List the sites the user can work with, on WordPress.com and connected through Jetpack. Use it to find a site’s ID.
+wpcom-mcp-create-site
+wpcom-mcp/create-site
+Create a preview site to build and share before it launches. It can start on a chosen WordPress.com theme and style variation, or be the destination for a WordPress migration.
+wpcom-create-site-status
+wpcom/create-site-status
+Check whether a new preview site is still being set up, is ready to edit, or failed.
+wpcom-site-starters
+wpcom/site-starters
+Find starter sites, the ready-made websites a new preview site can start as a copy of, by keyword or category. Also gets one starter site’s preview link and page screenshots.
+wpcom-starter-site-copy
+wpcom/starter-site-copy
+Copy a starter site, with its content, design, and plugins, into a new preview site.
+wpcom-starter-site-copy-status
+wpcom/starter-site-copy-status
+Check whether a starter site copy is still being made, is ready to edit, or failed.
+wpcom-starter-site-build
+wpcom/starter-site-build
+Rewrite the text of an unchanged starter site copy for the user or their business, and publish the result. The design stays the same.
+wpcom-site-build-get
+wpcom/site-build-get
+Check whether an AI build on a preview site, such as a starter site build, is still running, is ready, or failed.
+wpcom-mcp-create-simple-blog
+wpcom-mcp/create-simple-blog
+Create a blog on the Free plan, with a title and tagline. Plugins and uploaded themes aren’t available on it.
+wpcom-manage-site
+wpcom/manage-site
+Get a site’s visibility and plan, launch a site, or change its visibility. Making a site private removes access for active subscribers.
+wpcom-site-settings
+wpcom/site-settings
+Get a site’s settings, such as title, tagline, address, and writing, reading, discussion, and permalink settings.
+wpcom-site-settings-update
+wpcom/site-settings-update
+Change a site’s title, tagline, time zone, date and time formats, start of the week, homepage meta description, SEO title formats, and verification codes.
+wpcom-site-address-update
+wpcom/site-address-update
+Change a site’s WordPress.com address. This can’t be undone, and the old address can’t be used again.
+wpcom-site-redirect-get
+wpcom/site-redirect-get
+See the address a site redirects its visitors to.
+wpcom-site-redirect-update
+wpcom/site-redirect-update
+Change the address a site redirects its visitors to.
+wpcom-site-preview-links-list
+wpcom/site-preview-links-list
+View the preview link that shows a site while it’s in Coming Soon mode.
+wpcom-site-preview-links-create
+wpcom/site-preview-links-create
+Create a preview link that shows a site to anyone who has it while it’s in Coming Soon mode.
+wpcom-site-preview-links-delete
+wpcom/site-preview-links-delete
+Delete a preview link, so it stops showing the site.
+wpcom-site-owner-transfer-start
+wpcom/site-owner-transfer-start
+Start transferring a site and its purchases to a new owner. Nothing changes until the current owner confirms by email.
+wpcom-site-reset-get
+wpcom/site-reset-get
+See what resetting a site would erase.
+wpcom-site-reset
+wpcom/site-reset
+Erase a site’s posts, pages, and media and start again. On a site with hosting features, it also removes every plugin and theme, all settings, and all plugin data, such as store orders. The address, domains, and plan stay. This can’t be undone.
+wpcom-site-delete
+wpcom/site-delete
+Delete a site without hosting features, or one of the user’s preview sites. An administrator can restore a deleted site for a limited time; a preview site can’t be restored. Refused while the site has paid upgrades. Sites with hosting features and Jetpack-connected sites are deleted from the dashboard.
+Site checks
+Tool and ability name
+What it does
+wpcom-site-screenshot-link
+wpcom/site-screenshot-link
+Get a public screenshot link of what visitors see at a URL.
+wpcom-rendered-page-get
+wpcom/rendered-page-get
+Read a page as visitors and search engines get it: its SEO tags, headings, images, and links. Also reads the site’s robots.txt rules and sitemap entries.
+wpcom-page-preview
+wpcom/page-preview
+Read a page as visitors see it, including its forms, even while the site is in Coming Soon mode.
+wpcom-performance-get
+wpcom/performance-get
+See how fast a site is for real visitors, and the latest lab test of a page. Lab tests need a plan that includes performance testing and a launched, public site, and aren’t available for Jetpack-connected sites.
+wpcom-performance-report-run
+wpcom/performance-report-run
+Start a performance test and a security scan of a page. It has the same requirements as wpcom-performance-get .
+Site knowledge and agent tasks
+Tool and ability name
+What it does
+wpcom-get-knowledge
+wpcom/get-knowledge
+Read a site’s guidelines, skills, and memories.
+wpcom-knowledge-types-list
+wpcom/knowledge-types-list
+List the types of knowledge a site can store.
+wpcom-knowledge-types-get
+wpcom/knowledge-types-get
+Get one knowledge type.
+wpcom-scheduled-tasks-list
+wpcom/scheduled-tasks-list
+List the scheduled agent tasks the user created on a site.
+wpcom-scheduled-tasks-delete
+wpcom/scheduled-tasks-delete
+Delete a scheduled agent task. It can’t be restored.
+Content
+WordPress can change content when it saves it, for example by stripping block markup it doesn’t accept. Tools that create or update posts and pages return _content_warnings listing what was changed or ignored. Check it after each write.
+Posts
+Tool and ability name
+What it does
+wpcom-mcp-posts-list
+wpcom-mcp/posts-list
+List posts, filtered by status, author, search terms, category or tag, format, or date.
+wpcom-mcp-posts-get
+wpcom-mcp/posts-get
+Get one post by ID or slug.
+wpcom-mcp-posts-create
+wpcom-mcp/posts-create
+Create a post. It’s saved as a draft unless a status is set, and publishing emails it to the site’s subscribers unless the post opts out.
+wpcom-mcp-posts-update
+wpcom-mcp/posts-update
+Change a post. Only the fields sent change, but categories and tags sent replace the post’s current ones. A publish status makes it live.
+wpcom-mcp-posts-delete
+wpcom-mcp/posts-delete
+Move a post to the trash. Permanent deletion isn’t available.
+wpcom-post-sections-list
+wpcom/post-sections-list
+List a post’s top-level blocks, with the locking tokens the other section tools require.
+wpcom-post-sections-insert
+wpcom/post-sections-insert
+Insert one new top-level block into a post.
+wpcom-post-sections-replace
+wpcom/post-sections-replace
+Replace one top-level block of a post, leaving the rest untouched.
+wpcom-post-sections-move
+wpcom/post-sections-move
+Move one top-level block of a post to a new position.
+wpcom-post-sections-remove
+wpcom/post-sections-remove
+Remove one top-level block from a post.
+Pages
+Tool and ability name
+What it does
+wpcom-mcp-pages-list
+wpcom-mcp/pages-list
+List pages, filtered by parent, status, or search terms.
+wpcom-mcp-pages-get
+wpcom-mcp/pages-get
+Get one page by ID or slug.
+wpcom-mcp-pages-create
+wpcom-mcp/pages-create
+Create a page, including a child page or one with a page template. It’s saved as a draft unless a status is set.
+wpcom-mcp-pages-update
+wpcom-mcp/pages-update
+Change a page. Only the fields sent change, and a publish status makes it live.
+wpcom-mcp-pages-delete
+wpcom-mcp/pages-delete
+Move a page to the trash.
+wpcom-page-sections-list
+wpcom/page-sections-list
+List a page’s top-level blocks, with the locking tokens the other section tools require.
+wpcom-page-sections-insert
+wpcom/page-sections-insert
+Insert one new top-level block into a page.
+wpcom-page-sections-replace
+wpcom/page-sections-replace
+Replace one top-level block of a page, leaving the rest untouched.
+wpcom-page-sections-move
+wpcom/page-sections-move
+Move one top-level block of a page to a new position.
+wpcom-page-sections-remove
+wpcom/page-sections-remove
+Remove one top-level block from a page.
+Other post types
+Tool and ability name
+What it does
+wpcom-content-types-list
+wpcom/content-types-list
+List the post types on a site, including custom post types. Types registered outside the wp/v2 REST namespace aren’t included.
+wpcom-content-types-get
+wpcom/content-types-get
+Get one post type, with the features and taxonomies it supports.
+wpcom-content-items-list
+wpcom/content-items-list
+List the items of a post type.
+wpcom-content-items-get
+wpcom/content-items-get
+Get one item of a post type.
+wpcom-content-items-create
+wpcom/content-items-create
+Create an item of a post type.
+wpcom-content-items-update
+wpcom/content-items-update
+Change an item of a post type.
+wpcom-content-items-bulk-update
+wpcom/content-items-bulk-update
+Change the title, slug, or excerpt of up to 25 items of a post type at once.
+wpcom-content-items-delete
+wpcom/content-items-delete
+Move an item of a post type to the trash. For a post type without trash support, deleting needs force and is permanent.
+Search and revisions
+Tool and ability name
+What it does
+wpcom-mcp-content-search
+wpcom-mcp/content-search
+Search all public post types on a site with full-text search. Only published content is searched.
+wpcom-mcp-site-posts-search
+wpcom-mcp/site-posts-search
+Search a site’s posts, with filters.
+wpcom-manage-revisions
+wpcom/manage-revisions
+List and read the revisions of posts, pages, templates, template parts, and global styles, and restore an earlier one.
+Categories, tags, and other taxonomies
+Tool and ability name
+What it does
+wpcom-mcp-categories-list
+wpcom-mcp/categories-list
+List a site’s categories, with filters.
+wpcom-mcp-categories-get
+wpcom-mcp/categories-get
+Get one category by ID.
+wpcom-mcp-categories-create
+wpcom-mcp/categories-create
+Create a category.
+wpcom-mcp-categories-update
+wpcom-mcp/categories-update
+Change a category.
+wpcom-mcp-categories-delete
+wpcom-mcp/categories-delete
+Delete a category. Categories have no trash, so this is permanent.
+wpcom-mcp-tags-list
+wpcom-mcp/tags-list
+List a site’s tags, with filters.
+wpcom-mcp-tags-get
+wpcom-mcp/tags-get
+Get one tag by ID.
+wpcom-mcp-tags-create
+wpcom-mcp/tags-create
+Create a tag.
+wpcom-mcp-tags-update
+wpcom-mcp/tags-update
+Change a tag.
+wpcom-mcp-tags-delete
+wpcom-mcp/tags-delete
+Delete a tag. Tags have no trash, so this is permanent.
+wpcom-content-terms-list
+wpcom/content-terms-list
+List the terms of any taxonomy.
+wpcom-content-terms-get
+wpcom/content-terms-get
+Get one term of a taxonomy.
+wpcom-content-terms-create
+wpcom/content-terms-create
+Create a term in a taxonomy.
+wpcom-content-terms-update
+wpcom/content-terms-update
+Change a taxonomy term.
+wpcom-content-terms-delete
+wpcom/content-terms-delete
+Delete a taxonomy term permanently.
+Comments
+Tool and ability name
+What it does
+wpcom-mcp-comments-list
+wpcom-mcp/comments-list
+List a site’s comments, with filters.
+wpcom-mcp-comments-get
+wpcom-mcp/comments-get
+Get one comment by ID.
+wpcom-mcp-comments-create
+wpcom-mcp/comments-create
+Add a comment to a site.
+wpcom-mcp-comments-update
+wpcom-mcp/comments-update
+Change a comment.
+wpcom-mcp-comments-delete
+wpcom-mcp/comments-delete
+Move a comment to the trash. Permanent deletion isn’t available.
+Media
+Tool and ability name
+What it does
+wpcom-mcp-media-list
+wpcom-mcp/media-list
+List a site’s media items, with filters.
+wpcom-mcp-media-get
+wpcom-mcp/media-get
+Get one media item by ID.
+wpcom-media-upload
+wpcom/media-upload
+Get a short-lived grant to upload a local file to the media library.
+wpcom-media-create
+wpcom/media-create
+Add a file to the media library: an uploaded file, a file at a public URL, or base64 content.
+wpcom-media-generate
+wpcom/media-generate
+Generate an image from a text prompt with AI and save it to the media library.
+wpcom-mcp-media-update
+wpcom-mcp/media-update
+Change a media item’s details.
+wpcom-mcp-media-delete
+wpcom-mcp/media-delete
+Delete a media item. Media has no trash, so this is permanent.
+Design
+Design tools read and change a site’s theme, global styles, templates, patterns, menus, and widgets.
+Themes
+Tool and ability name
+What it does
+wpcom-get-themes
+wpcom/get-themes
+Browse WordPress.com block themes, with or without a site, with screenshot and preview links and each theme’s style variations.
+wpcom-themes-list
+wpcom/themes-list
+List a site’s installed themes and which one is active.
+wpcom-theme-active
+wpcom/theme-active
+Get a site’s active theme.
+wpcom-switch-theme
+wpcom/switch-theme
+Activate a different theme, changing the site’s overall look and layout.
+wpcom-theme-upload-request
+wpcom/theme-upload-request
+Get a short-lived grant to upload a theme ZIP held as a local file.
+wpcom-theme-upload
+wpcom/theme-upload
+Install a theme from a ZIP file without activating it. Works on sites with hosting features and Jetpack-connected sites.
+wpcom-theme-presets
+wpcom/theme-presets
+Get the active theme’s design presets, such as colors and font sizes, plus WordPress defaults.
+wpcom-theme-styles
+wpcom/theme-styles
+Get the active theme’s own styles, without the site’s global style changes.
+Global styles
+Tool and ability name
+What it does
+wpcom-global-styles-get
+wpcom/global-styles-get
+Get a site’s global style customizations.
+wpcom-global-styles-variations
+wpcom/global-styles-variations
+List the style variations of the active theme.
+wpcom-global-styles-update
+wpcom/global-styles-update
+Change a site’s global styles. The change applies across the site.
+Templates and template parts
+Tool and ability name
+What it does
+wpcom-templates-list
+wpcom/templates-list
+List a site’s block templates.
+wpcom-templates-get
+wpcom/templates-get
+Get one template by ID.
+wpcom-templates-lookup
+wpcom/templates-lookup
+Find the template that renders a post, page, or URL.
+wpcom-templates-create
+wpcom/templates-create
+Create a custom template.
+wpcom-templates-update
+wpcom/templates-update
+Change a template’s content or title. The change applies everywhere the template is used.
+wpcom-templates-delete
+wpcom/templates-delete
+Delete a template. It moves to the trash if the site’s Trash is on, and is deleted permanently if it’s off. A theme’s own template falls back to the theme’s version.
+wpcom-template-parts-list
+wpcom/template-parts-list
+List a site’s template parts, such as the header and footer.
+wpcom-template-parts-get
+wpcom/template-parts-get
+Get one template part by ID.
+wpcom-template-parts-create
+wpcom/template-parts-create
+Create a custom template part.
+wpcom-template-parts-update
+wpcom/template-parts-update
+Change a template part’s content. A header or footer change shows on every page.
+wpcom-template-parts-delete
+wpcom/template-parts-delete
+Delete a template part. It moves to the trash if the site’s Trash is on, and is deleted permanently if it’s off. A theme’s own part falls back to the theme’s version.
+Patterns and blocks
+Tool and ability name
+What it does
+wpcom-patterns-list
+wpcom/patterns-list
+List the block patterns available on a site.
+wpcom-patterns-get
+wpcom/patterns-get
+Get one block pattern by ID.
+wpcom-synced-patterns-list
+wpcom/synced-patterns-list
+List a site’s synced patterns.
+wpcom-synced-patterns-get
+wpcom/synced-patterns-get
+Get one synced pattern by ID.
+wpcom-synced-patterns-create
+wpcom/synced-patterns-create
+Create a synced pattern.
+wpcom-synced-patterns-update
+wpcom/synced-patterns-update
+Change a synced pattern. The change shows everywhere it’s used.
+wpcom-synced-patterns-delete
+wpcom/synced-patterns-delete
+Move a synced pattern to the trash.
+wpcom-blocks-allowed
+wpcom/blocks-allowed
+List the block types registered on a site.
+Menus and widgets
+Tool and ability name
+What it does
+wpcom-navigation-list
+wpcom/navigation-list
+List a block theme’s navigation menus.
+wpcom-navigation-get
+wpcom/navigation-get
+Get one navigation menu by ID.
+wpcom-navigation-create
+wpcom/navigation-create
+Create a navigation menu.
+wpcom-navigation-update
+wpcom/navigation-update
+Change a navigation menu’s content. The change applies across the site.
+wpcom-navigation-delete
+wpcom/navigation-delete
+Move a navigation menu to the trash.
+wpcom-menus-list
+wpcom/menus-list
+List a classic theme’s menus.
+wpcom-menus-get
+wpcom/menus-get
+Get one classic menu by ID.
+wpcom-menus-create
+wpcom/menus-create
+Create a classic menu.
+wpcom-menus-update
+wpcom/menus-update
+Change a classic menu.
+wpcom-menus-delete
+wpcom/menus-delete
+Delete a classic menu permanently.
+wpcom-menu-items-list
+wpcom/menu-items-list
+List the items in a classic menu.
+wpcom-menu-items-get
+wpcom/menu-items-get
+Get one classic menu item by ID.
+wpcom-menu-items-create
+wpcom/menu-items-create
+Add an item to a classic menu.
+wpcom-menu-items-update
+wpcom/menu-items-update
+Change a classic menu item.
+wpcom-menu-items-delete
+wpcom/menu-items-delete
+Delete a classic menu item permanently.
+wpcom-menu-locations-list
+wpcom/menu-locations-list
+List the menu locations a classic theme registers.
+wpcom-sidebars-list
+wpcom/sidebars-list
+List a classic theme’s widget areas, such as its sidebar and footer.
+wpcom-widgets-list
+wpcom/widgets-list
+List the widgets in a classic theme’s widget areas.
+wpcom-widgets-create
+wpcom/widgets-create
+Add a widget to a widget area.
+wpcom-widgets-update
+wpcom/widgets-update
+Change a widget, or move it to another widget area.
+wpcom-widgets-delete
+wpcom/widgets-delete
+Move a widget to Inactive Widgets.
+Plugins
+Plugin tools work on WordPress.com sites with hosting features activated , and on self-hosted sites connected through Jetpack. On other WordPress.com sites, they return an error.
+Tool and ability name
+What it does
+wpcom-plugin-list
+wpcom/plugin-list
+List a site’s installed plugins with their status, version, and available updates.
+wpcom-plugin-search
+wpcom/plugin-search
+Search the WordPress.org and WordPress.com plugin catalogs. Doesn’t need wpcom_site .
+wpcom-plugin-install
+wpcom/plugin-install
+Install a plugin by its WordPress.org or Marketplace slug. Marketplace plugins install only on WordPress.com sites, and need an active purchase on the site.
+wpcom-plugin-upload-request
+wpcom/plugin-upload-request
+Get a short-lived grant to upload a plugin ZIP held as a local file.
+wpcom-plugin-upload
+wpcom/plugin-upload
+Install a plugin ZIP from an HTTPS URL of up to 100 MiB, or from a local file of just under 20 MiB sent with wpcom-plugin-upload-request .
+wpcom-plugin-activate
+wpcom/plugin-activate
+Activate an installed plugin.
+wpcom-plugin-deactivate
+wpcom/plugin-deactivate
+Deactivate one plugin, or every active plugin except Jetpack and Akismet.
+wpcom-plugin-update
+wpcom/plugin-update
+Update one plugin to its latest version.
+wpcom-plugin-uninstall
+wpcom/plugin-uninstall
+Remove a plugin, and possibly its stored data. An active plugin must be deactivated first.
+wpcom-plugin-update-schedules-list
+wpcom/plugin-update-schedules-list
+List a site’s plugin update schedules. Update schedules work on WordPress.com sites with hosting features, not on staging sites, and need an administrator.
+wpcom-plugin-update-schedule-create
+wpcom/plugin-update-schedule-create
+Create a schedule that updates plugins every day or week.
+wpcom-plugin-update-schedule-update
+wpcom/plugin-update-schedule-update
+Change the plugins or timing of an update schedule.
+wpcom-plugin-update-schedule-delete
+wpcom/plugin-update-schedule-delete
+Delete a plugin update schedule.
+wpcom-plugin-update-schedule-logs-list
+wpcom/plugin-update-schedule-logs-list
+Read the log of a plugin update schedule.
+Hosting
+Most of these tools work only on WordPress.com sites with hosting features. The rows note the exceptions.
+Server settings
+Tool and ability name
+What it does
+wpcom-hosting-php-version-get
+wpcom/hosting-php-version-get
+Get the PHP version a site runs.
+wpcom-hosting-php-version-update
+wpcom/hosting-php-version-update
+Change a site’s PHP version. A new version can break plugins or themes.
+wpcom-hosting-wp-version-get
+wpcom/hosting-wp-version-get
+Get the WordPress version a site follows, latest or beta.
+wpcom-hosting-wp-version-update
+wpcom/hosting-wp-version-update
+Switch a site between the latest WordPress version and the beta. A backup runs first.
+wpcom-hosting-edge-cache-get
+wpcom/hosting-edge-cache-get
+See whether a site’s edge cache and defensive mode are on.
+wpcom-hosting-edge-cache-update
+wpcom/hosting-edge-cache-update
+Turn the edge cache on or off, clear it, or turn defensive mode on or off.
+wpcom-hosting-firewall-get
+wpcom/hosting-firewall-get
+Get the Jetpack firewall settings: whether the firewall, automatic rules, and brute force protection are on, and the IP allow and block lists. Works on Jetpack-connected sites, except on hosts where Jetpack doesn’t run the firewall.
+wpcom-hosting-firewall-update
+wpcom/hosting-firewall-update
+Block or allow IP addresses, and turn automatic rules and brute force protection on or off. Works on Jetpack-connected sites.
+wpcom-hosting-data-center-get
+wpcom/hosting-data-center-get
+Get the primary data center chosen for a site. It doesn’t show where the site runs now.
+wpcom-database-password-reset
+wpcom/database-password-reset
+Reset a site’s database password to the one WordPress.com set up, so the site can connect to its database again.
+SFTP, SSH, and cron
+Tool and ability name
+What it does
+wpcom-hosting-sftp-ssh-get
+wpcom/hosting-sftp-ssh-get
+Get a site’s SFTP host, port, and username, and whether SSH is on. Passwords are never shown.
+wpcom-hosting-sftp-user-create
+wpcom/hosting-sftp-user-create
+Create a site’s SFTP user. The password is set in the dashboard.
+wpcom-hosting-ssh-access-update
+wpcom/hosting-ssh-access-update
+Turn SSH access on or off.
+wpcom-hosting-cron-jobs-list
+wpcom/hosting-cron-jobs-list
+List a site’s server cron jobs, with each one’s schedule and command. Secrets in commands are hidden.
+wpcom-hosting-cron-jobs-delete
+wpcom/hosting-cron-jobs-delete
+Delete a server cron job. This can’t be undone.
+Staging sites
+Tool and ability name
+What it does
+wpcom-staging-site-list
+wpcom/staging-site-list
+See a site’s staging site, whether it’s ready, and whether there’s storage to create one.
+wpcom-staging-site-production-get
+wpcom/staging-site-production-get
+From a staging site, find the live site it belongs to.
+wpcom-staging-site-create
+wpcom/staging-site-create
+Create a staging site. While it exists, the plan’s storage is split between the live site and the staging site.
+wpcom-staging-site-sync-create
+wpcom/staging-site-sync-create
+Copy the live site, or the parts you choose, to its staging site. The live site doesn’t change.
+wpcom-staging-site-sync-get
+wpcom/staging-site-sync-get
+See the progress of the latest copy to the staging site.
+wpcom-staging-site-delete
+wpcom/staging-site-delete
+Delete a staging site permanently. The live site doesn’t change.
+GitHub deployments
+Tool and ability name
+What it does
+wpcom-code-deployments-list
+wpcom/code-deployments-list
+List the GitHub repositories connected to a site, with their latest run.
+wpcom-code-deployments-create
+wpcom/code-deployments-create
+Connect a branch of a GitHub repository, to deploy it into a folder such as a theme or plugin folder.
+wpcom-code-deployment-runs-list
+wpcom/code-deployment-runs-list
+List the latest runs of a GitHub deployment.
+wpcom-code-deployment-runs-create
+wpcom/code-deployment-runs-create
+Deploy a connected repository now. It overwrites the files in the target folder.
+wpcom-code-deployment-run-logs-list
+wpcom/code-deployment-run-logs-list
+Read the log of one deployment run.
+wpcom-code-deployment-delete
+wpcom/code-deployment-delete
+Disconnect a GitHub repository. The deployed files stay.
+Logs and metrics
+Tool and ability name
+What it does
+wpcom-site-logs-list
+wpcom/site-logs-list
+Read a site’s PHP error log and web server access log.
+wpcom-site-metrics-get
+wpcom/site-metrics-get
+Read a site’s server response times, request counts, and HTTP status codes.
+Jetpack
+Jetpack tools check and manage a site’s backups, security scans, downtime monitoring, Account Protection, and Jetpack connection.
+Tool and ability name
+What it does
+wpcom-jetpack-backup
+wpcom/jetpack-backup
+Check whether backups are running, when the last one finished, storage used, and why a backup or restore failed. Works on WordPress.com and Jetpack-connected sites.
+wpcom-jetpack-scan
+wpcom/jetpack-scan
+Read the latest scan and its threats, or start a new scan. Works on WordPress.com and Jetpack-connected sites.
+wpcom-jetpack-scan-status
+wpcom/jetpack-scan-status
+Read the latest scan and its threats without starting a new scan.
+wpcom-jetpack-monitor
+wpcom/jetpack-monitor
+Check downtime monitoring, or turn it on or off for every administrator. Works on WordPress.com sites with hosting features and Jetpack-connected sites.
+wpcom-jetpack-monitor-status
+wpcom/jetpack-monitor-status
+Check whether downtime monitoring is on and whether the site is up, without changing it.
+wpcom-jetpack-account-protection
+wpcom/jetpack-account-protection
+Check Account Protection, or turn it on or off for every administrator. Works on WordPress.com sites that can install plugins and Jetpack-connected sites.
+wpcom-jetpack-account-protection-status
+wpcom/jetpack-account-protection-status
+Check whether Account Protection is on, without changing it.
+wpcom-jetpack-connection-status
+wpcom/jetpack-connection-status
+Check a site’s Jetpack connection, with any errors and the recommended next step. Read-only. Works on WordPress.com sites with hosting features and Jetpack-connected sites.
+wpcom-jetpack-connection
+wpcom/jetpack-connection
+Check a site’s Jetpack connection and repair it. Needs administrator access. Works on WordPress.com sites with hosting features and Jetpack-connected sites.
+Stats and activity
+Stats tools work on WordPress.com sites and Jetpack-connected sites, except where a row says otherwise. Jetpack Stats applies its own plan rules.
+Tool and ability name
+What it does
+wpcom-jetpack-stats-overview
+wpcom/jetpack-stats-overview
+Get today’s views and visitors, views for the last 7 and 30 days, and today’s top post and referrer.
+wpcom-jetpack-stats-visits
+wpcom/jetpack-stats-visits
+Get views, visitors, likes, and comments per day, week, month, quarter, or year.
+wpcom-jetpack-stats-download-history
+wpcom/jetpack-stats-download-history
+Download views, visitors, likes, and comments per day, week, month, quarter, or year over the site’s history.
+wpcom-jetpack-stats-top-content
+wpcom/jetpack-stats-top-content
+Rank top posts, referrers, search terms, clicks, tags, authors, locations, devices, UTM campaigns, commenters, downloads, or video plays.
+wpcom-jetpack-stats-post-views
+wpcom/jetpack-stats-post-views
+Get views for one post or page, all-time and per period.
+wpcom-jetpack-stats-post-detail
+wpcom/jetpack-stats-post-detail
+Get one post or page’s all-time views, likes, and comments, the UTM values that brought views, and its newsletter results.
+wpcom-jetpack-stats-author
+wpcom/jetpack-stats-author
+Get views, likes, and comments on one author’s posts per period.
+wpcom-jetpack-stats-insights
+wpcom/jetpack-stats-insights
+Get all-time totals, best day, busiest hour and weekday, posting streak, yearly totals, and Stats plan usage.
+wpcom-jetpack-stats-followers
+wpcom/jetpack-stats-followers
+Get follower counts by source, paid subscribers, and subscriber count over time.
+wpcom-jetpack-stats-subscribers
+wpcom/jetpack-stats-subscribers
+List a site’s subscribers, with their emails, subscription dates, and status. Administrators only; must be turned on individually.
+wpcom-jetpack-stats-emails
+wpcom/jetpack-stats-emails
+Get sends, opens, and clicks for each post emailed to subscribers.
+wpcom-jetpack-stats-email-detail
+wpcom/jetpack-stats-email-detail
+Get one emailed post’s opens and clicks by mail app, device, country, and link, and over time.
+wpcom-jetpack-stats-video
+wpcom/jetpack-stats-video
+Get one video’s plays, impressions, hours watched, and retention, and the pages it was played on.
+wpcom-jetpack-stats-ads
+wpcom/jetpack-stats-ads
+Get WordAds impressions, revenue, and CPM over time, and earnings by month.
+wpcom-jetpack-stats-store-performance
+wpcom/jetpack-stats-store-performance
+Get a WooCommerce store’s sales, refunds, orders, average order value, visitors, conversion rate, and customers per period.
+wpcom-jetpack-stats-store-breakdown
+wpcom/jetpack-stats-store-breakdown
+Get a WooCommerce store’s top products and coupons, customer and order breakdowns, and net sales by marketing channel, source, campaign, and device.
+wpcom-akismet-stats-get
+wpcom/akismet-stats-get
+Get Akismet spam totals, missed spam, false positives, and accuracy by day, month, or year. Works on WordPress.com sites without hosting features.
+wpcom-site-activity-log
+wpcom/site-activity-log
+Read a site’s activity log, newest first: posts, comments, plugin updates, backups, user actions, and more.
+Newsletter, earning, and promotion
+Newsletter, earning, and promotion tools manage a site’s newsletter and subscribers, its paid plans and ads, and its Blaze campaigns and social connections.
+Newsletter
+Tool and ability name
+What it does
+wpcom-jetpack-newsletter-read
+wpcom/jetpack-newsletter-read
+Read newsletter delivery status, settings, and payment readiness.
+wpcom-jetpack-newsletter-write
+wpcom/jetpack-newsletter-write
+Change newsletter settings and create paid newsletter tiers.
+wpcom-newsletter-subscribers-add
+wpcom/newsletter-subscribers-add
+Add up to 100 email addresses as subscribers, after the user confirms they have consent to email each person.
+wpcom-newsletter-subscribers-import-status
+wpcom/newsletter-subscribers-import-status
+Report how many subscribers an import added, found already subscribed, or failed to add.
+wpcom-newsletter-subscribers-remove
+wpcom/newsletter-subscribers-remove
+Remove a subscriber. A paying subscriber is removed only after the user also agrees to cancel their paid subscription.
+wpcom-newsletter-subscribers-list
+wpcom/newsletter-subscribers-list
+List current subscribers with their email addresses and signup dates, and filter them by signup date. Administrators only; must be turned on individually.
+wpcom-newsletter-subscribers-export
+wpcom/newsletter-subscribers-export
+Get a link that downloads a site’s subscriber list as a CSV file for a signed-in site administrator. Returns only the link and no subscriber data. Must be turned on individually.
+Payments and ads
+Tool and ability name
+What it does
+wpcom-payment-plans-list
+wpcom/payment-plans-list
+List the paid plans a site sells, including paid newsletter tiers and donations, with prices and active subscribers.
+wpcom-payment-plans-update
+wpcom/payment-plans-update
+Change a paid plan’s name, price, or description. Existing subscribers keep their price.
+wpcom-payment-plans-delete
+wpcom/payment-plans-delete
+Delete a paid plan. Its subscribers keep their subscriptions and keep paying.
+wpcom-wordads-get
+wpcom/wordads-get
+Check whether a site is eligible for WordAds and whether it’s on.
+wpcom-wordads-enable
+wpcom/wordads-enable
+Turn on WordAds. The agent can accept the Automattic Ads terms for the user.
+Promotion
+Tool and ability name
+What it does
+wpcom-blaze-campaigns-list
+wpcom/blaze-campaigns-list
+List a site’s Blaze campaigns, with status, budget, spend, impressions, and clicks.
+wpcom-blaze-campaign-draft
+wpcom/blaze-campaign-draft
+Get a link that opens Blaze with a post selected. The user sets the budget and pays in Blaze.
+wpcom-blaze-campaign-stop
+wpcom/blaze-campaign-stop
+Stop a Blaze campaign. A stopped campaign can’t be restarted.
+wpcom-social-connections-create
+wpcom/social-connections-create
+Connect a site to a social network with Jetpack Social. The user signs in to the network in the dashboard.
+Import, export, and migration
+Import, export, and migration tools bring content into a site from an export file, a static website, or a self-hosted WordPress site, and export a site’s content.
+Tool and ability name
+What it does
+wpcom-content-import-upload-request
+wpcom/content-import-upload-request
+Get a short-lived grant to upload an export file for importing.
+wpcom-content-import-start
+wpcom/content-import-start
+Import the posts, pages, and media of a WordPress, Medium, or Squarespace export file into an existing site.
+wpcom-content-import-status
+wpcom/content-import-status
+Report the last import and its counts.
+wpcom-static-site-import
+wpcom/static-site-import
+Turn a static website, from files or a URL, into an editable WordPress.com preview site.
+wpcom-static-site-import-status
+wpcom/static-site-import-status
+Check a static site import.
+wpcom-site-migration-configure
+wpcom/site-migration-configure
+Save the self-hosted WordPress site to migrate into a site, and get the steps to connect it.
+wpcom-site-migration-run
+wpcom/site-migration-run
+Start or continue a migration. It replaces the site’s content, themes, and plugins with the source site’s.
+wpcom-site-migration-status
+wpcom/site-migration-status
+Report where a migration is, and why it paused or failed.
+wpcom-site-export-create
+wpcom/site-export-create
+Export a site’s content and email a download link. The file includes private content and commenters’ email and IP addresses, but no media.
+wpcom-site-export-get
+wpcom/site-export-get
+See whether a site’s latest export is running, finished, expired, or failed.
+Domains and email
+Domain and email tools manage the domain names on a user’s sites, their DNS and transfers, and the email set up on them.
+Domains
+Tool and ability name
+What it does
+wpcom-user-domains
+wpcom/user-domains
+List the domains on the user’s sites.
+wpcom-domain-purchase
+wpcom/domain-purchase
+Search for available domains and get checkout links to register them.
+wpcom-domain-details
+wpcom/domain-details
+Get a domain’s details.
+wpcom-attach-domain-to-site
+wpcom/attach-domain-to-site
+Attach a domain to a site, or move it from another of the user’s sites. It can also become the primary domain.
+wpcom-detach-domain-from-site
+wpcom/detach-domain-from-site
+Detach a domain from its site. The domain stays registered and can be attached to another site later.
+wpcom-set-primary-domain
+wpcom/set-primary-domain
+Make a domain name a site’s primary address.
+wpcom-domain-provision-ssl
+wpcom/domain-provision-ssl
+Request an SSL certificate for a domain that’s set up correctly.
+wpcom-domain-security-get
+wpcom/domain-security-get
+Get a domain’s security settings.
+wpcom-domain-dnssec-update
+wpcom/domain-dnssec-update
+Turn DNSSEC on or off for a domain that uses WordPress.com name servers.
+wpcom-domain-contact-get
+wpcom/domain-contact-get
+View a domain’s contact details and who can see them in public WHOIS.
+wpcom-domain-contact-update
+wpcom/domain-contact-update
+Change a domain’s contact details. A change of name, organization, or email can lock the domain against transfer for a time.
+wpcom-domain-privacy-update
+wpcom/domain-privacy-update
+Choose whether a domain’s contact details are hidden or public in WHOIS.
+wpcom-domain-forwarding-list
+wpcom/domain-forwarding-list
+List a domain’s forwarding rules.
+wpcom-domain-forwarding-save
+wpcom/domain-forwarding-save
+Create or change forwarding rules for a domain or subdomain.
+wpcom-domain-forwarding-delete
+wpcom/domain-forwarding-delete
+Delete a domain forwarding rule.
+DNS and name servers
+These tools change live DNS. A mistake can break the site and email on the domain.
+Tool and ability name
+What it does
+wpcom-domain-dns-records
+wpcom/domain-dns-records
+List a domain’s DNS records.
+wpcom-domain-dns-public-check
+wpcom/domain-dns-public-check
+Compare a domain’s DNS records at WordPress.com with what public DNS returns.
+wpcom-domain-update-dns-records
+wpcom/domain-update-dns-records
+Add or remove DNS records for a domain name.
+wpcom-domain-restore-default-dns-records
+wpcom/domain-restore-default-dns-records
+Restore a domain’s default WordPress.com DNS records.
+wpcom-domain-get-nameservers
+wpcom/domain-get-nameservers
+Get a domain’s name servers.
+wpcom-domain-update-nameservers
+wpcom/domain-update-nameservers
+Set a domain’s name servers. Moving to other name servers moves DNS control away from WordPress.com.
+wpcom-domain-glue-records-list
+wpcom/domain-glue-records-list
+List a domain’s glue records.
+wpcom-domain-glue-records-create
+wpcom/domain-glue-records-create
+Create glue records, so a domain can use name servers under itself.
+wpcom-domain-glue-records-update
+wpcom/domain-glue-records-update
+Change the IP addresses of a glue record.
+wpcom-domain-glue-records-delete
+wpcom/domain-glue-records-delete
+Delete a glue record.
+Domain transfers
+Tool and ability name
+What it does
+wpcom-domain-transfer-get
+wpcom/domain-transfer-get
+See whether a domain can be transferred to another registrar.
+wpcom-domain-transfer-lock-update
+wpcom/domain-transfer-lock-update
+Turn a domain’s transfer lock off or on.
+wpcom-domain-auth-code-send
+wpcom/domain-auth-code-send
+Email a domain’s transfer authorization code to its registrant contact.
+wpcom-domain-transfer-in-readiness
+wpcom/domain-transfer-in-readiness
+Check public WHOIS to see whether a domain registered elsewhere is ready to transfer to WordPress.com.
+wpcom-domain-transfer-in-check
+wpcom/domain-transfer-in-check
+Check a domain registered elsewhere with its authorization code, before transferring it to WordPress.com.
+wpcom-domain-transfer-in-status
+wpcom/domain-transfer-in-status
+See how a transfer to WordPress.com is going.
+Email
+Tool and ability name
+What it does
+wpcom-mailboxes-list
+wpcom/mailboxes-list
+List the Professional Email and Google Workspace mailboxes on the user’s domains.
+wpcom-mailboxes-add-url
+wpcom/mailboxes-add-url
+Get the link where the user adds a mailbox. Nothing is bought or created.
+wpcom-mailboxes-delete
+wpcom/mailboxes-delete
+Delete a Professional Email mailbox with all its email, calendar events, and contacts.
+wpcom-domain-email-forwarding-list
+wpcom/domain-email-forwarding-list
+List a domain’s email forwards.
+wpcom-domain-email-forwarding-create
+wpcom/domain-email-forwarding-create
+Create email forwards. A new destination must confirm its address before mail arrives.
+wpcom-domain-email-forwarding-delete
+wpcom/domain-email-forwarding-delete
+Delete an email forward.
+wpcom/domain-email-forwarding-enable-wordpress-com-mail
+(four-tool interface only)
+Point a domain’s mail records at WordPress.com email forwarding. This replaces the domain’s current mail records.
+wpcom-domain-mail-service-records
+wpcom/domain-mail-service-records
+List the mail service DNS records on a domain.
+wpcom-domain-set-mail-service
+wpcom/domain-set-mail-service
+Set up a domain’s DNS for Google Workspace, iCloud Mail, Office 365, or Zoho Mail. This replaces the domain’s mail records.
+Users
+User tools list a site’s users, invite people, and change or remove their access.
+Tool and ability name
+What it does
+wpcom-user-list
+wpcom/user-list
+List a site’s users, with the user IDs the other user tools take.
+wpcom-user-invite
+wpcom/user-invite
+Invite people to a site with a chosen role. Each invite emails the person right away.
+wpcom-user-pending-invites
+wpcom/user-pending-invites
+List a site’s outstanding invites.
+wpcom-user-resend-invite
+wpcom/user-resend-invite
+Email an outstanding invite to the person again.
+wpcom-user-cancel-invite
+wpcom/user-cancel-invite
+Cancel outstanding invites.
+wpcom-user-change-role
+wpcom/user-change-role
+Change a user’s role on a site.
+wpcom-user-remove-access
+wpcom/user-remove-access
+Remove a user from a site. Their WordPress.com account isn’t deleted.
+Account
+Account tools manage the signed-in user’s profile and settings, notifications, plans and billing, Reader activity, and support requests.
+Profile and settings
+Tool and ability name
+What it does
+wpcom-user-profile
+wpcom/user-profile
+Get the user’s profile and preferences.
+wpcom-profile-update
+wpcom/profile-update
+Change the user’s display name, name, bio, URL, interface language, or primary site.
+wpcom-account-settings-get
+wpcom/account-settings-get
+Get the user’s account settings.
+wpcom-user-security
+wpcom/user-security
+Get the user’s security settings and sign-in methods.
+wpcom-account-ssh-keys-list
+wpcom/account-ssh-keys-list
+List the SSH keys on the user’s account.
+wpcom-connected-apps-list
+wpcom/connected-apps-list
+List the apps connected to the user’s account.
+wpcom-connected-apps-delete
+wpcom/connected-apps-delete
+Disconnect an app from the user’s account.
+wpcom-user-connections
+wpcom/user-connections
+List the user’s social media and other service connections, and check their health.
+wpcom-privacy-preferences-update
+wpcom/privacy-preferences-update
+Opt the user in or out of usage analytics and advertising targeting.
+wpcom-user-achievements
+wpcom/user-achievements
+Get the user’s badges and achievements.
+Notifications
+Tool and ability name
+What it does
+wpcom-user-notifications-inbox
+wpcom/user-notifications-inbox
+Read the user’s notifications.
+wpcom-notifications-mark-read
+wpcom/notifications-mark-read
+Mark notifications as read.
+wpcom-notifications-mark-unread
+wpcom/notifications-mark-unread
+Mark notifications as unread. It shares a setting with wpcom-notifications-mark-read .
+wpcom-user-notifications
+wpcom/user-notifications
+Get the user’s notification settings, per site and account-wide.
+wpcom-notifications-update
+wpcom/notifications-update
+Change the user’s notification settings.
+wpcom-user-push-devices
+wpcom/user-push-devices
+List the devices registered for the user’s push notifications.
+Plans and billing
+Tool and ability name
+What it does
+wpcom-plans-list
+wpcom/plans-list
+List WordPress.com plans with prices and features.
+wpcom-jetpack-plans-list
+wpcom/jetpack-plans-list
+Compare Jetpack products and bundles for self-hosted sites, with prices and features.
+wpcom-checkout-url
+wpcom/checkout-url
+Create a checkout link for new products, a theme on a site, or a renewal. Payment happens in the browser.
+wpcom-user-subscriptions-read
+wpcom/user-subscriptions-read
+View the user’s subscriptions, renewals, storage use, billing history, and stored payment methods.
+wpcom-user-subscriptions
+wpcom/user-subscriptions
+Turn renewal on or off, remove stored payment methods, and get links to cancel or change a plan.
+wpcom-user-billing-history
+wpcom/user-billing-history
+List the user’s purchases, refunds, and receipts.
+wpcom-user-payment-methods
+wpcom/user-payment-methods
+List the user’s stored payment methods. Card numbers aren’t returned.
+wpcom-move-plan-to-site
+wpcom/move-plan-to-site
+Move a plan the user owns to another site they administer.
+wpcom-get-account-currency
+wpcom/get-account-currency
+Get the account’s billing currency and the currencies available for new purchases.
+wpcom-change-account-currency
+wpcom/change-account-currency
+Change the account’s billing currency.
+wpcom-tax-details-get
+wpcom/tax-details-get
+View the account’s tax country, tax ID, business name, and billing address.
+wpcom-tax-details-save
+wpcom/tax-details-save
+Change the account’s tax details. Past invoices don’t change.
+Reader
+Tool and ability name
+What it does
+wpcom-reader-posts-list
+wpcom/reader-posts-list
+List the newest posts from the sites the user follows.
+wpcom-reader-feed-search
+wpcom/reader-feed-search
+Search the Reader for sites by topic, name, or address.
+wpcom-reader-follows-list
+wpcom/reader-follows-list
+List the sites the user follows.
+wpcom-reader-follows-create
+wpcom/reader-follows-create
+Follow a site. This also turns on emails of its new posts, unless the user’s default is no emails.
+wpcom-reader-follows-update
+wpcom/reader-follows-update
+Change how the user hears about a followed site’s posts and comments.
+wpcom-reader-follows-delete
+wpcom/reader-follows-delete
+Unfollow a site.
+wpcom-reader-post-like-update
+wpcom/reader-post-like-update
+Like a post on another site, or remove the like.
+wpcom-reader-post-comment-create
+wpcom/reader-post-comment-create
+Post a public comment on a post on another site, under the user’s name.
+wpcom-reader-post-reblog-create
+wpcom/reader-post-reblog-create
+Reblog a post onto one of the user’s sites.
+wpcom-reader-post-saved-update
+wpcom/reader-post-saved-update
+Save a post to the Reader’s saved list, or remove it.
+Support and feedback
+Tool and ability name
+What it does
+wpcom-mcp-support-query
+wpcom-mcp/support-query
+Ask WordPress.com support a question about the account or a site, and continue the conversation.
+wpcom-mcp-send-feedback
+wpcom-mcp/send-feedback
+Send a feature request, bug report, or other feedback about the MCP server.
+Abilities published by connected sites
+Plugins on a site can publish their own abilities, such as listing contact form responses. WordPress.com sites with hosting features activated and self-hosted sites connected through Jetpack can publish them. The site owner chooses which abilities agents can use in the site’s MCP settings, and a user whose account is set to Read only can’t run one that changes the site. How an agent reaches them depends on how its client sees the tools:
+One tool per ability: Four dedicated remote-ability tools reach them, and each takes wpcom_site . search_remote_abilities lists what a site publishes, describe_remote_abilities returns current schemas, execute_remote_read_ability runs a read-only ability, and execute_remote_ability runs any allowed ability. execute_remote_ability asks for approval itself, the same way as execute on the four-tool interface. Claude Code in the terminal and Codex can show an approval form instead. These tools appear only for users who belong to a site that can publish abilities.
+Four tools: search includes them when you pass wpcom_site . Their names start with remote: , for example remote:core/get-site-info . Run them with execute .
+Was this guide helpful for you?
+Yay
+Nay
+Not quite what you're looking for? Get Help!
+Get Help
+What can we do to make this guide more helpful? (Optional)
+This form is not monitored for support.
+Need support? Get help here .
+Get help here.
+Related guides
+WordPress.com MCP server for developers 8 min read Use skills with AI agents 7 min read Manage MCP access for a specific site 4 min read List of MCP tools available to AI agents 8 min read
+In this guide
+About this reference
+Sites
+Sites and settings
+Site checks
+Site knowledge and agent tasks
+Content
+Posts
+Pages
+Other post types
+Search and revisions
+Categories, tags, and other taxonomies
+Comments
+Media
+Design
+Themes
+Global styles
+Templates and template parts
+Patterns and blocks
+Menus and widgets
+Plugins
+Hosting
+Server settings
+SFTP, SSH, and cron
+Staging sites
+GitHub deployments
+Logs and metrics
+Jetpack
+Stats and activity
+Newsletter, earning, and promotion
+Newsletter
+Payments and ads
+Promotion
+Import, export, and migration
+Domains and email
+Domains
+DNS and name servers
+Domain transfers
+Email
+Users
+Account
+Profile and settings
+Notifications
+Plans and billing
+Reader
+Support and feedback
+Abilities published by connected sites
+Have a question?
+Ask our Support Assistant Copy page
+Back to top
+Couldn't find what you needed?
+Contact us
+Get answers from our AI assistant, with access to 24/7 expert human support on paid plans.
+Ask a question in our forum
+Browse questions and get answers from other experienced users.
+Copied to clipboard!
+WordPress.com
+Products
+Websites
+Blog
+AI website builder
+Newsletter
+Ecommerce
+Managed hosting
+Agency hosting
+WordPress VIP
+Domains
+Site migration
+Affiliate program
+Professional email
+WordPress.com education
+AI
+AI tools
+MCP
+WordPress Agent
+WordPress Studio
+Features
+Themes
+Plugins
+Patterns
+Resources
+Latest news
+Browse blogs
+Business name generator
+Logo generator
+Hire an expert
+Developer resources
+Support
+Support center
+Guides
+Courses
+Forums
+Contact
+Remove Subscriptions
+Company
+About
+Accessibility
+Security
+Sitemap
+Status
+Compare
+Careers
+Press
+Download our app
+Download on the App Store
+Get it on Google Play
+WordPress.com on Facebook
+WordPress.com on X (Twitter)
+WordPress.com on Instagram
+WordPress.com on YouTube
+Terms of service
+Privacy policy
+Report abuse
+Privacy notice for California users
+Do not sell or share my personal information
+© Automattic Inc. 2027
+Automattic

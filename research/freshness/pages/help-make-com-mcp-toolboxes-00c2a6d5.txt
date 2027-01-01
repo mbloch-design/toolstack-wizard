@@ -1,0 +1,238 @@
+llms.txt
+Navigate through spaces
+Search K Ask AI
+Get started
+Learn the basics
+Create your first scenario
+Expand your scenario
+Key concepts
+Credits & operations
+Scenarios & connections
+Apps & modules
+Data & mapping
+Tools
+Resources
+Canvas interaction model
+Error handling
+Introduction to errors and warnings
+Overview of error handling
+Error handlers
+Exponential backoff
+Throw
+Common errors and warnings and their fixes
+Explore more
+Scenarios
+Connections
+Tools
+Functions
+Securing data with Make
+Data stores
+Developers
+AI providers and data zones in Make
+Make AI Agent (New)
+Introduction to Make AI Agent (New)
+Create your first AI agent
+Sales outreach AI agent use case
+Create AI agents for different triggers
+Input files and knowledge files for AI agents
+Make AI Agent (New) app
+Make AI Agent (New) best practices
+Credit usage for AI agents
+Make AI Agents
+Introduction to AI agents
+Manage AI agents
+Tools for AI agents
+AI agent best practices
+AI Agents configuration
+Make AI Agents app
+AI agent use case
+Make Knowledge
+Get started with Make Knowledge
+Add sources and keep them in sync
+Use Knowledge with agents and MCP
+Control access to Knowledge
+View and restore document versions
+Sync activity and document usage
+Knowledge limits and plans
+AI Search in Knowledge
+Make Knowledge use cases
+Model Context Protocol
+Introduction to MCP
+Make MCP server
+MCP toolboxes
+Make Skills
+Make Grid
+Introduction to Make Grid
+Access Make Grid
+Explore Make Grid
+How to use Make Grid
+Connect external providers
+Tutorial: How to replace a dependency
+Best practices to use Make Grid
+Maia by Make
+Introduction to Maia by Make
+Maia by Make best practices
+Maia by Make pricing
+Maia by Make system card
+Your organization
+Organizations & teams
+Subscription
+Administration
+Access management
+Make Managed Services (MMS)
+Event subscriptions
+Your profile
+Profile settings
+Make programs
+Switch between appearance modes
+Release notes
+2026
+2025
+2024
+Docs powered by Archbee
+Model Context Protocol
+MCP toolboxes
+11 min
+Copy
+MCP toolboxes are Make MCP servers that allow MCP clients, such as Claude and ChatGPT, to access and use a specific set of tools in Make . Tools are scenarios set to active with on-demand scheduling.
+In this guide, learn when to use MCP toolboxes and how to connect them to MCP clients.
+When to use MCP toolboxes
+Use MCP toolboxes when:
+You want more control over the tools available to MCP clients
+You want a secure way to share MCP tools with team members and clients
+Make MCP server is another way to use MCP with Make. To learn more, see Make MCP server .
+Key features
+MCP toolboxes include:
+Tool management (add, configure, and delete)
+OAuth or API key-based authorization
+A unique URL per toolbox
+The option to create multiple API keys per toolbox for sharing
+Configurable tool labels, descriptions, and types ( Read only and Read & write )
+Create an MCP toolbox
+To create an MCP toolbox:
+1
+In Make, click MCP Toolboxes on the left sidebar, then click Create at the top.
+2
+Name your toolbox.
+3
+Select the tools you want in your toolbox. Only active scenarios with on-demand scheduling appear in the list.
+4
+Click Create .
+5
+Go to the Connect tab.
+6
+Optionally, if you're using an API key instead of OAuth, click Add key to create an API key for your toolbox.
+7
+In MCP server URL , copy the URL. You'll use this URL in an MCP client.
+8
+Optionally, copy the instructions in Connect agent . You can give them to an MCP client to connect.
+9
+Optionally, toggle on Restrict access by IP address and specify the IP addresses or ranges allowed to connect to the toolbox.
+You've now created an MCP toolbox in Make. Next, decide whether to connect to an MCP client with OAuth or an API key.
+Connect an MCP toolbox to an MCP client with OAuth
+To connect with OAuth, share the instructions in MCP Toolboxes > Connect > Connect agent with your MCP client.
+Alternatively, follow the OAuth connection steps for one of these clients:
+Connect to ChatGPT
+Connect to Cursor
+Connect to Claude Desktop
+If your client isn't listed in either option, refer to its custom MCP server documentation to connect.
+Connect an MCP toolbox to an MCP client with an API key
+Use these steps to connect your MCP toolbox to an MCP client with an API key instead of OAuth.
+Configure your URL
+To connect an MCP client to an MCP toolbox, you must have a complete MCP toolbox URL. The format depends on whether your client supports authorization headers.
+To configure your URL:
+Copy these values:
+Placeholder
+Description
+<MCP SERVER URL>
+The URL generated when you created the MCP toolbox.
+<API KEY>
+The API key generated for the MCP toolbox.
+Configure your URL based on what your client supports.
+API key in header
+URL: <MCP SERVER URL>
+Header name: Authorization
+Header value: Bearer <API KEY>
+Example:
+URL: https://eu2.make.com/mcp/server/•••••••••••••
+Header: Authorization: Bearer •••••••••••••
+API key in URL
+URL: <MCP SERVER URL> /t/ <API KEY>
+Example:
+URL: https://eu2.make.com/mcp/server/•••••••••••••/t/•••••••••••••
+Connect to any MCP client
+To connect an MCP toolbox to an MCP client:
+1
+Go to your client's documentation for adding custom MCP servers. Alternatively, see the documentation below:
+Connect to ChatGPT
+Connect to Claude Desktop
+Connect to Cursor
+2
+Start following the steps. When your client asks for a URL, add the URL that you configured in Step 1. If applicable, add the API key in the authorization header.
+3
+Complete the steps.
+You've now connected your MCP toolbox to an MCP client.
+Manage your MCP toolbox
+Once you create an MCP toolbox, you can add or edit tools, add keys, and delete the toolbox.
+Add tools
+To add tools to an existing MCP toolbox:
+1
+In MCP Toolboxes , click an existing toolbox.
+2
+In Tools , click Add .
+3
+Search or select a tool or multiple tools.
+4
+Click Save .
+You've now added tools to an existing MCP toolbox.
+Configure tools
+Optionally, configure your tool's name, description, and behavior.
+Name and description
+Give your tool a custom tool name and description when its existing ones in Make may confuse an MCP client or prevent it from choosing the tool correctly. By default, the client sees existing names and descriptions, but custom ones replace them.
+Behavior
+Select Read only and Read & write as tool annotations. In MCP clients that support them, annotations help clients understand how cautious to be with a tool, such as asking for permission before running it. By default, tools are Read & write . Mark a tool as Read only if it only reads data rather than making changes, such as adding or deleting. This option helps the client run your tools more quickly.
+To configure tools:
+1
+In MCP Toolboxes , click an existing toolbox.
+2
+In Tools , click the settings icon.
+3
+In Tool name , enter a custom tool name, for example, "Watches unread emails." Alternatively, leave the field empty to use the default name.
+4
+In Tool description , enter a custom tool description, for example, "Watches inbox for unread emails with a Lead label." Alternatively, leave the field empty to use the default description.
+5
+In Behavior , select Read only or Read & write from the dropdown.
+6
+Click Save .
+You can go back to configure your tools at any time.
+Add keys
+Each MCP toolbox can have multiple keys to share or use across MCP clients.
+To add keys to your MCP toolbox:
+1
+In MCP Toolboxes , click an existing toolbox.
+2
+In Keys , click Add .
+3
+In Name , name your key so you can identify it.
+4
+Save the key in a safe place so you can share it later.
+5
+Click Close .
+You've now added a key to your toolbox. To delete a key, click the X symbol next to the key to delete.
+Delete an MCP toolbox
+To delete an MCP toolbox:
+1
+In MCP Toolboxes , click the three-dot menu next to an existing toolbox.
+2
+Click Delete .
+3
+Click Delete to confirm.
+You've now deleted an MCP toolbox.
+MCP toolbox timeout: Your MCP toolbox scenarios must finish running within 40 seconds. If a scenario runs longer, the connection times out, and no outputs return to the client.
+Updated 09 Dec 2026
+PREVIOUS
+Get started with Make MCP server
+NEXT
+Connect to Claude Desktop
+Docs powered by Archbee
+&times;

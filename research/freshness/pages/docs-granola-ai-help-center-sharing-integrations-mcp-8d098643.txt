@@ -1,0 +1,247 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Help Center
+Granola API
+Policies & Documents
+Learning Hub
+Granola Docs & Help Center home page
+Search...
+⌘ K
+Search...
+Navigation
+Integrations, MCP & API
+Granola MCP quickstart and tools
+Help Center
+Granola API
+Policies & Documents
+Learning Hub
+Integrations, MCP & API
+Granola MCP quickstart and tools
+Copy page Copy page
+Connect Claude, ChatGPT, Cursor, and other AI tools to your meeting notes, and see what each MCP tool can do.
+Copy page Copy page
+Once you connect, ask your AI tool to search your notes and transcripts, pull out action items and decisions, or browse your folders. You can also import past meetings from other tools .
+On paid plans, your AI tool can also organize notes into folders, rename meetings, add to private notes, edit summaries, and regenerate a summary with one of your templates. On Business and Enterprise plans, it can read your agent brief .
+For individual connections, Granola MCP signs in as you through browser-based OAuth and only accesses notes you can already open; Enterprise workspaces can use Enterprise-Managed Authorization instead. For scripts, automations, or custom integrations that need an API key, use the Granola API .
+Before you begin
+A Granola account with meeting notes.
+An AI tool that supports MCP, such as Claude or ChatGPT. It doesn’t need to use the same email address as Granola.
+On Enterprise, your workspace admin controls what AI tools can access .
+How to connect
+Add Granola in your AI tool, then sign in with the Granola account whose notes you want to use.
+Claude
+Open Granola in the Claude directory , or go to Settings > Connectors in Claude and search for Granola .
+Click Connect and sign in to your Granola account.
+Make sure the Granola connector is turned on in your chat.
+ChatGPT
+Open Granola in ChatGPT , or go to Settings in ChatGPT and search for Granola .
+Connect your Granola account.
+Mention @Granola or ask ChatGPT about your meetings.
+Gemini
+Open Granola in Gemini Connectors , or search for Granola in Gemini’s connector settings.
+Click Connect and sign in to your Granola account.
+Mention @Granola or ask Gemini about your meetings.
+If Granola doesn’t appear or the link redirects to the main Connectors page, the connector may not be available on your Google account or Workspace plan yet.
+Microsoft 365 Copilot
+To connect Granola in Microsoft 365 Copilot Chat, you need a Microsoft 365 Copilot Business or Enterprise license. Copilot Studio agents have separate licensing requirements. A Microsoft 365 Global or Search Administrator must enable Granola once in the Microsoft 365 admin center :
+Under Agents > Settings > Agent and plugin access , allow agents and plugins from external publishers (or turn Granola on individually in Your connections ).
+Under Agents > Settings > User access , make sure the users who need Granola are included.
+Under Copilot > Connectors > Your connections > Granola , enable it and make sure its Staged rollout covers those users. See Microsoft’s Manage federated connector availability guide for details.
+Changes can take up to 10 minutes. Once enabled:
+Open Microsoft 365 Copilot Chat .
+Select the … menu, then Settings > Sources .
+Find Granola , select Connect , and sign in to your Granola account.
+Ask Copilot about your meetings.
+If you’re building a custom agent in Copilot Studio , add Granola under Tools > Add a tool > New tool > Model Context Protocol using https://mcp.granola.ai/mcp (Streamable HTTP) and OAuth 2.0 with Dynamic discovery .
+Claude Code
+Run claude in your terminal.
+Add the Granola MCP server:
+claude mcp add granola --transport http https://mcp.granola.ai/mcp
+Open a new terminal tab and run claude again.
+Run /mcp , choose granola , and select Authenticate .
+Ask Claude about your meetings.
+Cursor
+Open Granola in the Cursor Marketplace , or search for Granola under Marketplace in Cursor.
+Click Install and sign in to your Granola account when prompted.
+Ask Cursor about your meetings.
+Antigravity
+Open Antigravity and go to Customizations > Marketplace .
+Search for Granola and install the plugin.
+Sign in to your Granola account when prompted.
+Ask Antigravity about your meetings.
+Perplexity
+Open Granola in Perplexity Connectors , or search for Granola in Perplexity’s connector settings.
+Connect and sign in to your Granola account.
+Ask Perplexity about your meetings.
+Other AI tools, including your own
+Add https://mcp.granola.ai/mcp as a custom MCP connection. Your AI tool needs to support:
+Streamable HTTP transport from the MCP specification .
+OAuth 2.0 and metadata discovery , including opening a browser window so you can sign in to Granola and receive a bearer token.
+Each connection signs in as an individual Granola user. MCP doesn’t support API keys or service accounts, though Enterprise workspaces can use Enterprise-Managed Authorization to skip individual sign-in. For scripts, automations, or custom integrations that need an API key, use the Granola API instead.
+What MCP can access
+MCP connects as you and returns notes from your active workspace , the one selected in the Granola app.
+It searches one workspace at a time. To change it, switch workspaces in Granola or ask your AI tool to switch for you .
+Notes created in another workspace aren’t included, even if someone shared them with you in your active workspace.
+Access scope
+What’s included
+Personal notes
+Notes you own, notes shared directly with you, and notes in private folders shared with you (all in your active workspace). Other private notes in the workspace aren’t included.
+Public notes
+Notes visible to everyone in your active workspace, including notes in the Team space.
+Plan
+MCP access
+Basic (Free)
+Personal and public notes from the last 30 days. Transcript tools and tools that edit notes or folders require a paid plan.
+Business
+Personal and public notes.
+Enterprise
+Workspace admins choose which scopes workspace members get . If neither scope is enabled, workspace members can’t use Granola MCP.
+If you upgrade from Basic, the extra tools and higher rate limits take effect on your next query.
+Tools and descriptions
+Your AI tool picks the right tools based on what you ask, so you don’t need to name them. Which tools appear depends on your plan, your workspace’s admin controls , and the AI tool you use.
+Find and read meetings
+All tools in this section are read-only.
+Tool
+Access
+Description
+Example prompt
+search_meetings
+Read-only
+Search meetings by topic, keyword, date, attendee, company, or folder.
+Find my meetings with Acme about pricing this quarter
+search_transcripts
+Read-only
+Search what was said in meeting transcripts and return matching passages with timestamps. (Paid plans)
+When did we last discuss the launch date, and what did we agree?
+get_meetings
+Read-only
+Read meeting details, including meeting ID, title, date, attendees, private notes, summarized notes, and folders.
+What are the remaining action items for each person on this project?
+get_meeting_transcript
+Read-only
+Read a meeting’s full transcript, or the section around a passage found with search_transcripts . (Paid plans)
+Give me specific quotes of how the team described the issue
+get_meeting_attachment
+Read-only
+View snapshots of shared screens (such as slides, charts, or code) and photos attached to a note.
+What was on the pricing slide in today’s review?
+list_meeting_folders
+Read-only
+List folders you can access, with their ID, title, description, and note count.
+What meeting folders do I have access to?
+list_templates
+Read-only
+List your available note templates (Granola’s built-in templates, your own, and templates shared with your workspace).
+Which templates do I have?
+Legacy read-only tools ( list_meetings and query_granola_meetings ) are no longer listed in tools/list for any client, though they remain callable directly for backward compatibility.
+Organize, edit, import, and share notes
+Folder and note-editing tools require a paid plan. Importing transcripts, sharing meetings, and sending feedback are available on all plans, subject to Enterprise admin controls . Your AI tool should only run these when you ask.
+Tool
+Access
+Description
+Example prompt
+create_folder
+Write
+Create a new top-level folder. (Paid plans)
+Create a folder called Hiring
+update_folder
+Write
+Rename a folder or update its description. Requires owner or collaborator access. (Paid plans)
+Rename my Hiring folder to Hiring 2027
+add_note_to_folder
+Write
+Add a note to a folder. Anyone with access to the folder will be able to see the note. (Paid plans)
+Add all of this week’s candidate interviews to my Hiring folder
+remove_note_from_folder
+Write
+Remove a note from a folder. (Paid plans)
+Take the Acme kickoff out of the Sales folder
+update_meeting_title
+Write
+Rename a meeting you own. (Paid plans)
+Rename today’s 2pm call to Acme pricing review
+update_private_notes
+Write
+Prepend, append, or edit text in a meeting’s private notes. (Paid plans)
+Add my prep questions to the private notes for tomorrow’s board meeting
+update_summary
+Write
+Edit a meeting’s summary directly (for example, to fix a misspelled name, correct an action item owner, or add context). Only works on meetings you own. (Paid plans)
+Fix the spelling of Siobhan’s name in this week’s notes
+generate_summary
+Write
+Regenerate a meeting’s summary, optionally with a template. Takes about 30 to 90 seconds. (Paid plans)
+Redo the summary of my call with Acme using my sales call template
+create_meeting_note_from_transcript
+Write
+Create a private note from a meeting transcript you provide. See Import meeting transcripts .
+Import this transcript as a Granola note
+share_meeting
+Write
+Share a meeting note or update its sharing link. Always asks you to confirm before sharing. (Only shown in supported clients)
+Share today’s design review with Sam
+confirm_share_meeting
+Write
+Confirm and complete a meeting share started by share_meeting . (Only shown in clients with interactive cards)
+—
+give_feedback
+Write
+Report when a Granola MCP tool doesn’t work as expected. (Off by default on Enterprise)
+—
+Account and profile
+Tool
+Access
+Description
+Example prompt
+get_agent_brief
+Read-only
+Read your agent brief : role, priorities, people, projects, glossary, and habits. (Business and Enterprise)
+What am I working on? Who do I work with most?
+get_account_info
+Read-only
+Show the email, active workspace, and joined workspaces for the connected Granola account. Useful for checking you signed in with the right account.
+Which Granola account am I signed in with?
+switch_workspace
+Write
+Change your active Granola workspace. This also updates the Granola app and any other connected AI tools. (Only shown if you belong to more than one workspace)
+Switch my Granola workspace to Acme
+sign_out
+Write
+Sign this AI tool out of Granola so you can reconnect with a different account.
+Sign me out of Granola
+Troubleshooting
+MCP can't find my notes, or a specific note
+Ask your AI tool: “Which Granola account am I signed in with?” It will return the email address and active workspace connected to MCP.
+Right email, wrong workspace: Switch workspaces in the Granola desktop app (click your workspace name in the bottom-left corner), or ask your AI tool to “Switch my Granola workspace to [workspace name].”
+Wrong email: Check which email your Granola account uses in Settings ( ⌘ + , on macOS, Ctrl + , on Windows) under your profile picture in the top left, then reconnect MCP with that email. If you use Claude, follow Signed into Claude with the wrong account below.
+Right account and workspace: Check that the note falls within your plan and workspace access scopes (for example, the 30-day window on Basic or your Enterprise admin’s scope settings).
+MCP tools aren't working
+If your AI tool reports that it can’t reach Granola or run MCP tools, disconnect Granola in your AI tool’s settings and sign in again to refresh the connection.
+My AI tool keeps asking me to approve Granola's tools again
+This prompt comes from your AI tool, not from Granola. When you choose “always allow”, your AI tool saves each tool’s description, and asks you to approve the tool again if that description changes. We update Granola’s MCP tools regularly, and which tools you get can change with your plan, so the prompt may come back after an update. Granola has no setting to stop it. Review changed tools before approving; Granola’s workspace and plan permissions still limit the data and actions available.
+Claude shows "No tools available"
+Reset the Granola connector in Claude to restore the tools:
+Open Claude connector settings in a browser (even if you use the Claude desktop app).
+Select Granola , open the three-dot menu in the top right, and choose Disconnect .
+Without refreshing or leaving the page, click Connect and sign in again.
+On a Claude Team or Enterprise plan, a workspace admin may need to disconnect and reconnect Granola for you.
+Signed into Claude with the wrong account
+Ask Claude “Which Granola account am I signed in with?” to see the connected email and active workspace, then:
+Right email, wrong workspace: Ask Claude to “Switch my Granola workspace to [workspace name].” You don’t need to sign out.
+Wrong email: Ask Claude to “Sign me out of Granola.” This disconnects that account from Claude right away. Then reconnect Granola in Claude and sign in with the email address for your Granola account.
+If reconnecting signs you right back into the previous account, open the mcp-auth.granola.ai/api/logout link Claude returned when you signed out, in the same browser, to clear your Granola browser session. Then reconnect.
+Rate limits
+Each tool has its own rate limit, which depends on your plan. These are the standard limits; some accounts have lower ones, and limits may change over time.
+Paid plans: most tools allow 5 requests per second. query_granola_meetings allows 50 an hour, and tools that edit notes have lower limits, such as 10 summaries an hour.
+Basic (Free): query_granola_meetings allows 15 requests an hour, get_meetings , get_meeting_attachment , and list_templates allow 10 an hour each, and other tools allow up to 2 a second.
+Do I need a client ID or client secret?
+Not for a standard browser OAuth connection. Granola MCP uses Dynamic Client Registration (DCR), so your AI tool registers itself automatically. If a third-party platform (such as Composio) shows client ID and client secret fields, leave them blank. For Enterprise-Managed Authorization, see Client ID at resource in the Okta connection values .
+Enterprise admin controls
+On Enterprise, workspace admins choose which notes AI tools can access and what they can read, change, and share. See Enterprise MCP controls .
+Permissions
+Admins can turn off tools such as transcript access, editing, importing, and sharing. See MCP permissions .
+Enterprise-Managed Authorization
+With Enterprise-Managed Authorization (EMA), your company decides who connects to Granola MCP and from which AI tools, and workspace members don’t sign in individually. It needs an Enterprise workspace with SSO. Set up Enterprise-Managed Authorization .
+⌘ I

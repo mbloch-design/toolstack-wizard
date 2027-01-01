@@ -1,0 +1,259 @@
+Talk to sales Log In Get started Get started for free My Account
+My Account
+Log In Get started for free
+Get started for free Talk to sales
+Search ... ⌘ K
+Contact support Report abuse
+Calendly community Developer docs
+Table of contents
+Was this article helpful?
+Let us know so we can improve our content.
+Yes No
+Table of contents
+Connect Calendly to your AI tools
+Updated Dec 17, 2026 · 5 min read
+Available to :
+All users Roles control which account and team settings a person can manage. Your role may vary by organization, team, or group.
+Plans :
+All plans Feature access may vary based on your plan , when your account was created, and any add-ons.
+View plans
+You can connect Calendly to AI tools like Claude or ChatGPT. Then you can manage your scheduling and contacts from your conversation. For example, you can ask your AI tool to:
+"Find times this week for a call with a client."
+"Check what's on my calendar tomorrow."
+"Look up a contact's meeting history before a call."
+"Review all my customer calls from last week and help me prioritize my day."
+The steps to connect vary depending on the AI tool.
+Requirements to connect Calendly to AI tools
+Scheduling actions are available on all plans and AI tools. However, availability of some actions may vary depending on your Calendly plan and AI tool.
+Calendly is available on all Claude, ChatGPT, and Muse plans.
+What you can do
+After connecting Calendly to your AI tools, you can take actions such as:
+Find open time or view busy slots
+Book or cancel meetings
+Create single-use links
+Manage availability, including weekly hours and blocked dates
+Create and manage event types
+Find and summarize Notetaker recaps and transcripts (requires Notetaker)
+Share your availability by email with suggested times (requires a paid Calendly plan and a connected Gmail or Outlook account)
+Look up contacts and view their details, meeting history, and notes
+Create and update contacts, including adding notes and reminders
+Manage lists and views, including creating lists and adding or removing contacts
+Your AI tool asks you to confirm before it creates, changes, or deletes anything.
+Connect and use Calendly in your AI tools
+Claude
+From the sidebar in Claude, select Customize .
+Select Connect your tools and search Calendly .
+Select Connect .
+In the Calendly window that opens, sign in if prompted.
+Select Approve to grant access.
+After connecting, start a new chat, select +, select Connectors, then turn on Calendly.
+ChatGPT
+From the sidebar in ChatGPT, select Plugins .
+Search for and select Calendly .
+Select Connect .
+(Optional) Turn on Reference memories and chats to personalize responses .
+Select Sign in with Calendly .
+In the Calendly window that opens, sign in if prompted.
+Select Approve to grant access.
+After connecting, start a new chat, select +, then select Calendly.
+Muse
+In Muse, go to Settings and select Connectors .
+Find Calendly and select Connect .
+Select Connect again to continue to Calendly.
+In the Calendly window that opens, sign in if prompted.
+Select Approve to grant access.
+Note
+Contacts and Notetaker related actions are not supported on Muse at this time.
+Connect Calendly to other AI tools
+If your AI tool supports Model Context Protocol (MCP) , connect it to Calendly with this MCP server URL: https://mcp.calendly.com/
+In your AI tool, look for an option to add an MCP server or custom connector, then paste this URL. Follow your AI tool's instructions to complete setup.
+Example prompts
+Try these prompts with your connected AI tool:
+"List my event types."
+"Find open time next week for my 30-minute meeting."
+"Create a single-use link for my 1:1 meeting."
+"What is my scheduling link?"
+"Book a 30-minute meeting with Sarah this Thursday at 2 PM."
+"Cancel my 2 PM meeting with Alex."
+"Remove Fridays as available days for my 30-minute meeting."
+"Summarize my last meeting with Jordan and highlight any action items."
+"What decisions did we make across my last three meetings with Amy?"
+"Block August 20 to 22 on my Working hours."
+"Send Priya my Intro Call link and suggest times for next week."
+"Which contacts am I meeting tomorrow?"
+"Show me all the details for Marcus Hale."
+"How many contacts are in New Leads?"
+"Create a contact for Elena Ruiz at elena.ruiz@example.com."
+"Add a note to Tobias Lindqvist to send pricing, due Friday."
+"Show me my overdue notes."
+"Remove Amara Osei from New Leads."
+You can also ask, "What can you help me with in Calendly?" to explore available actions.
+For full technical details and a complete list of supported actions, see the Developer Integration Guide .
+Tip
+Want an automation that keeps running after the chat ends? Connect Zapier to your AI tool. Then describe what you want in plain language. Zapier builds the Zap for you, which can run on a schedule, from a webhook, or from an app event.
+For example, say you want every new booking in a spreadsheet. A Zap can automatically add a new row to a Google Sheet each time someone books.
+Troubleshooting
+If your Contacts or meeting data isn't showing up in your AI tool, you may need to reconnect Calendly. Reconnecting grants the access your AI tool needs to see this data.
+Why aren't my Contacts showing up?
+Contacts access is new. If you connected Calendly to your AI tool before this update, that connection doesn't include Contacts yet.
+Disconnect Calendly in your AI tool.
+Connect Calendly again.
+Select Approve to grant the requested access.
+Your AI tool can only access your own contacts. It can't show contacts that belong to other people in your Calendly account.
+Why aren't my Notetaker recaps and transcripts showing up?
+To use Notetaker recaps and transcripts in your AI tool, Notetaker must be on your plan. If you connected Calendly to your AI tool before you upgraded to a Plus plan, reconnect it.
+Disconnect Calendly in your AI tool.
+Connect Calendly again.
+Select Approve to grant the requested access.
+Does Muse support Contacts and recaps?
+Not yet. Contacts and Notetaker data aren't supported in Muse at this time.
+Frequently asked questions
+How does Calendly connect with my AI tools?
+MCP powers this connection behind the scenes. It lets your AI tool take actions in your Calendly account. Learn how this works in our blog post .
+Was this article helpful?
+Let us know so we can improve our content.
+Yes No
+Related articles
+AI at Calendly
+Calendly + Zapier
+Getting Started with AI Meeting Management
+Calendly + Intercom
+Still need help?
+Calendly's support is available 24/7
+Ask Calendly Community
+Find answers from your peers
+Contact support
+Chat with us or submit a ticket
+Menu
+Managing Calendly
+Account
+Profile settings Plans & billing Analytics & reporting Security & compliance Mobile app Callie Limited Account FAQs
+Admins
+Manage users Teams & groups Tools & settings Managed events & automations SCIM SAML SSO Admins FAQs
+Calendly Products
+Scheduling
+Event types Availability Sharing & booking Routing forms Automations & notifications Scheduling FAQs
+Integrations
+Calendars Video conferencing Embed options Extensions Salesforce Payments Other integrations Integrations FAQs
+Notetaker New
+Notetaker overview Recaps & actons items Settings Notetaker FAQs
+Contacts
+Overview Manage contacts Contact automations Limited Communication tools Contacts FAQs
+Opportunities Limited
+Opportunities overview Manage opportunities Opportunities FAQs
+Payments
+Collect payments Payments FAQs
+Support
+Contact support Report abuse
+Calendly community Developer docs
+Popular articles
+Connect your calendar
+Learn how to connect your calendar to Calendly for better scheduling. Sync meetings, prevent double-booking, and coordinate team availability easily. The article outlines compatible calendars, connection options, and tips for seamless integration.
+Help Center / Integrations / Calendars
+Quick answer
+Here’s how to connect your calendar to Calendly so your availability stays in sync and avoids double bookings:
+In Calendly, go to Availability → Calendar settings.
+Select + Connect calendar account and choose your calendar type (for example, Google, Outlook/Office 365, or Exchange).
+Sign in to your calendar account and allow access.
+Select the calendar(s) Calendly should check for conflicts, and choose where new bookings go.
+Save your settings and make sure your calendar shows as connected.
+Once connected, Calendly checks your calendar for busy times and adds new meetings to it. If you connect more than one calendar, choose one as your main calendar for bookings.
+Was this helpful?
+Embed options overview
+Discover how to seamlessly embed Calendly on your website with options like inline, pop-up text, and pop-up widget. Explore tailored instructions for various website providers and learn about advanced customization features for developers.
+Help Center / Integrations / Embed options
+Quick answer
+Calendly offers three embed options:
+Inline embed – Displays your scheduling page directly within your website.
+Pop-up text – Opens your scheduling page in a pop-up when a link is clicked.
+Pop-up widget – Adds a floating button to your page that opens a pop-up when selected.
+Was this helpful?
+Add Calendly to your website
+Learn how to seamlessly add Calendly to your website with step-by-step instructions. Discover options for embedding, customizing appearance, and integrating with various website providers to enhance user scheduling experiences directly on your site.
+Help Center / Integrations / Embed options
+Quick answer
+To add Calendly to your website:
+Choose the page you want to embed:
+* Landing page embed – Displays all active personal or team event types.
+* Booking page embed – Displays a single event type.
+Select the three dots (•••) next to your chosen page, then click Add to website .
+Choose your embed type: inline embed , pop-up widget , or pop-up text.
+Select Continue , make any adjustments, then click Copy code .
+Was this helpful?
+Troubleshoot unavailable times
+Learn how to troubleshoot unavailable times in Calendly using the Troubleshoot Tool. Discover how to identify time-blocking issues, understand troubleshoot codes, and make necessary adjustments to ensure invitees can schedule with you correctly.
+Help Center / Scheduling / Availability
+Quick answer
+To troubleshoot unavailable times that should be available:
+Open the event type you want to review from your Scheduling page .
+Select Preview .
+Click Troubleshoot at the bottom of the preview page.
+Choose the date and time that appear unavailable but should be open.
+Review the list of reasons explaining why the time is not available.
+Was this helpful?
+How to connect your Google Calendar
+Learn how to connect your Google Calendar to Calendly to streamline scheduling, prevent double bookings, and automate meeting management. Customize settings for availability checks, event additions, and real-time syncing for an efficient calendar ...
+Help Center / Integrations / Calendars
+Quick answer
+To set up your Google Calendar:
+Go to Settings → Scheduling → Calendars .
+Select Connect next to Google Calendar .
+Sign in to your Google account when prompted and return to Calendly.
+Select which calendars to check under Calendars to check for conflicts and choose a calendar under Calendar to add events to .
+Was this helpful?
+Availability best practices
+Discover how to fine-tune your Calendly availability settings by adjusting time increments, limiting bookings, preventing last-minute appointments, locking time zones, and hiding events. Optimize your scheduling efficiency and manage your time eff...
+Help Center / Scheduling / Availability
+Quick answer
+Here's how to fine-tune your availability:
+Go to your Scheduling page and select the event type you want to update.
+Select More options and open the section you want to edit.
+* Limits and buffers: Set meeting limits and buffer times
+* Free/busy rules: Choose what this meeting takes priority over
+* Booking page options: Set start time increments
+When you’re done, select Save changes . Then check your booking page to make sure it looks right.
+Was this helpful?
+How to connect your Office 365 or Outlook.com calendar
+Learn how to connect your Office 365 or Outlook.com calendar to Calendly for seamless scheduling. Manage availability, prevent double bookings, and customize how Calendly interacts with your calendar to optimize your scheduling experience.
+Help Center / Integrations / Calendars
+Quick answer
+To set up your Office 365 or Outlook.com calendar:
+Go to Settings → Scheduling → Calendars .
+Select Connect next to Outlook Calendar .
+Sign in to your Microsoft account when prompted and return to Calendly.
+Select which calendars to check under Calendars to check for conflicts and choose a calendar under Calendar to add events to .
+Was this helpful?
+How to use buffers
+Learn how to effectively use buffer times in Calendly to enhance meeting prep and reduce stress. Customize buffer settings for each event type, manage visibility on your calendar, and ensure smooth scheduling without overlaps.
+Help Center / Scheduling / Availability
+Quick answer
+Here’s how to add time before or after meetings using buffers:
+Go to the Scheduling page and select the event type you want to edit.
+Select More options , then Limits and buffers.
+Select + Set buffer time .
+Add your preferred buffer time before and/or after the meeting.
+Select Save changes .
+Your buffer changes will apply to new bookings and help prevent back-to-back meetings.
+Was this helpful?
+How to add Calendly to a WordPress site
+Learn how to seamlessly embed Calendly on your WordPress site with this step-by-step guide. Discover methods for both WordPress.com and WordPress.org users, including inline embeds and pop-ups to enhance booking capabilities.
+Help Center / Integrations / Embed options
+Quick answer
+Here's how to add your Calendly scheduler to a WordPress site:
+Get your embed code — In Calendly, select the three dots next to event type or landing page you want to share and select Add to website . Choose how you want it to appear, then select Copy code .
+Open your WordPress dashboard and go to the page where you want the scheduler to appear.
+Add a Custom HTML block (or Custom HTML widget) and paste the Calendly embed code.
+Select Publish or Update, then preview the page to confirm the scheduler displays correctly.
+If your plan doesn't support HTML embeds, you can add a link to your Calendly scheduling page instead.
+Was this helpful?
+How to set meeting limits
+Learn how to set meeting limits in Calendly to prevent overbooking and manage your availability effectively. Control bookings per specific event or across all events, ensuring you maintain time for other priorities while managing your schedule.
+Help Center / Scheduling / Availability
+Quick answer
+Here's how to set up meeting limits:
+Go to your Scheduling page and open the Event Type you want to edit.
+Select More options , then find Limits and buffers .
+Turn on Meeting limits and choose how many times this Event Type can be booked per day, week, or month.
+Save your changes so the limits apply.
+The next time someone books this Event Type, Calendly will enforce the limits you set.
+Was this helpful?

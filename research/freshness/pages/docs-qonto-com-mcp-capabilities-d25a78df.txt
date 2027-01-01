@@ -1,0 +1,85 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Qonto home page
+Search...
+⌘ K
+Search...
+Navigation
+MCP
+What you can do
+Home
+Guides
+API
+MCP
+Resources
+Partnerships
+MCP
+What you can do
+Copy page Copy page
+Concrete capabilities the Qonto MCP server gives your assistant
+Copy page Copy page
+The Qonto MCP server exposes a curated set of tools grouped by business domain. Each tool maps to one or more endpoints of the Business API , and each call is authenticated as you, the consenting user. The registration tools are the exception: they go through Qonto’s registration flow, and a guest who continues without an account can use them with no Qonto user. This page is a high-level map; for a full per-tool reference, see Tool reference .
+Read-only insights
+Anything you can see in the Qonto app, your assistant can read through MCP:
+Transactions and statements , list, filter, retrieve transactions; pull monthly statements with presigned download URLs.
+Cards , list cards and view their metadata.
+Clients , list, look up, and inspect clients.
+Invoices, quotes, credit notes , list and retrieve client invoices, supplier invoices, quotes, and credit notes.
+Payment links , list the organization’s payment links; read one together with the payments collected against it.
+Requests , see pending card requests and multi-transfer requests.
+Memberships, teams, labels , discover who is in the organization, the team structure, and the label taxonomy used for transaction tagging.
+Organization , the authenticated organization’s metadata (legal name, IBANs, slug).
+Typical prompts:
+Show me all transactions over €1,000 last month with no attachment.
+Which clients have not paid us in the last 60 days?
+List my pending requests grouped by requester.
+What labels do we use, and which ones are children of “Travel”?
+Day-to-day operations
+The MCP server can also act on your account, within what your role and OAuth scopes allow:
+These tools are available on both endpoints. On the multi-organization endpoint each call names the organization it acts on, among those you consented to.
+Cards , create virtual or physical cards, lock and unlock, mark as lost or stolen, discard.
+Card requests , create or decline a card request on behalf of a teammate. Approving is done by the approver in the Qonto web app; the assistant returns a link to the approve page.
+Multi-transfer requests , bundle several outgoing transfers into one request that an approver can sign with SCA.
+Client invoices , create, update, finalize, mark as paid or unpaid, send by email or over the e-invoicing network, delete drafts.
+Quotes , create, update, send, delete drafts.
+Credit notes , issue a credit note linked to an existing client invoice.
+Supplier invoices , change status (mark paid, unmark paid, reject).
+Payment links , create a shareable checkout page from a basket of items or an existing client invoice.
+Products , create and list the products that appear on client invoices and quotes.
+Clients , create, update, delete clients in your address book.
+Memberships and teams , invite new members (employee or reporting), create teams.
+Typical prompts:
+Issue a €1,200 + VAT invoice to ACME for “Consulting June 2026”.
+Create a virtual card called “Ads” for me with a €500 monthly limit, restricted to online payments.
+Give me the link to approve the pending card requests from the design team.
+Mark supplier invoice INV-3382 as paid.
+Write operations always go through Qonto’s standard approval logic. Approving a request happens in the Qonto web app, not through the assistant. Mutations that need SCA (e.g. some card creations) prompt you in the Qonto mobile app, your assistant will tell you to approve and continue.
+Opening a Qonto account
+The assistant can also help you open a Qonto account:
+Company registration , register an existing French company step by step (company, people, documents, review). You finish by claiming the registration on Qonto through a link. No Qonto account is needed to start. See Registration .
+I want to open a Qonto account for my company.
+How can I open a Qonto account?
+Reporting and analysis
+Because LLMs are good at slicing data once it is in context, the MCP server is at its best when used for reporting:
+Compare this month’s spend vs last month, broken down by label.
+Which suppliers are taking the longest to bill us?
+Plot my cash inflows for Q1 by client.
+Forecast next month’s outflows based on the recurring outgoing transactions.
+The assistant pulls the underlying data via list_transactions , list_supplier_invoices , and friends, and then runs the analysis in its own conversation.
+What it does not do
+The MCP tool surface is deliberately narrower than the full Business API. The server does not expose:
+SEPA outgoing transfers to a beneficiary (use the Business API or the Qonto app).
+International transfers (Business API only).
+SEPA direct debit mandates, subscriptions, collections.
+Webhooks (subscriptions, deliveries, signatures).
+Terminals .
+Payment link deactivation (creating, listing, and reading payment links is supported, see Payment links ).
+Registration outside France , and creating a company from scratch. Only the registration of an existing French company is supported, see Registration . To register your own company in other cases, use the Qonto web sign-up flow. Partners registering companies for their customers can use the Onboarding API .
+Embed Auth Links and encoded requests .
+For the other items, head to the Business API reference .
+Example prompts library
+For a deeper set of starter prompts grouped by domain, jump to the tools overview , every domain page lists prompts that exercise the tools in it.
+Was this page helpful?
+Yes No

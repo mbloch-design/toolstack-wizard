@@ -1,0 +1,30 @@
+Documentation Index
+Fetch the complete documentation index at: /llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Notion Docs home page
+Search...
+⌘ K Ask Assistant ⌘ I
+Search...
+Navigation
+Supported tools
+Notion MCP rate limits
+Guides
+API Reference
+CLI Reference
+Workers
+Custom blocks
+Admin API
+Changelog
+Examples
+Supported tools
+Notion MCP rate limits
+Copy page Copy page
+Understand Notion MCP request limits, handle rate-limit errors, and retry tool calls.
+Copy page Copy page
+Notion MCP uses the standard API request limits . Every tool call counts toward them. These limits can change over time.
+What to do if you’re rate-limited
+If you encounter rate limit errors, ask your AI assistant to reduce parallel operations, or try again later.
+Notion MCP retries a rate limit once when the wait is 2 seconds or less. Otherwise it returns the rate limit as a tool error right away instead of waiting it out. The error’s structuredContent.error has code: "rate_limited" , the wait in seconds as retry_after_seconds when known, and the limit that was hit as rate_limit_reason . The text content includes the same structuredContent JSON for clients that read only text. See Request limits .
